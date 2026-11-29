@@ -1,27 +1,27 @@
 # Film identity live match summary
 
 - schema_version: `1.0.0`
-- generated_at: `2026-11-28T15:53:03+00:00`
-- total_unique_source_identities: **211**
+- generated_at: `2026-11-29T15:55:22+00:00`
+- total_unique_source_identities: **208**
 - confirmed_automatic: **115**
 - confirmed_manual: **5**
-- review_required: **35**
-- unmatched: **36**
+- review_required: **33**
+- unmatched: **35**
 - non_film: **20**
 - deferred: **0**
 - rejected: **0**
 - errors: **0**
-- fallback_usage: **91**
-- review_queue_size: **35**
+- fallback_usage: **88**
+- review_queue_size: **33**
 - tmdb_auth_mode: `bearer`
 
 ## Coverage by source
 
 | source | total | auto | manual | review | unmatched | non_film | errors |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| amc | 82 | 28 | 5 | 21 | 15 | 13 | 0 |
+| amc | 81 | 28 | 5 | 20 | 15 | 13 | 0 |
 | anderson_school | 2 | 0 | 0 | 2 | 0 | 0 | 0 |
-| beacon | 40 | 27 | 0 | 4 | 5 | 4 | 0 |
+| beacon | 38 | 27 | 0 | 3 | 4 | 4 | 0 |
 | central_cinema | 2 | 2 | 0 | 0 | 0 | 0 | 0 |
 | grand_illusion | 9 | 4 | 0 | 0 | 5 | 0 | 0 |
 | majestic_bay | 8 | 3 | 0 | 5 | 0 | 0 | 0 |
