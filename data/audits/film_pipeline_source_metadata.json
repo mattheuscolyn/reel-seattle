@@ -1,25 +1,25 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-11-29T07:03:40-08:00",
+  "generated_at": "2026-11-30T10:10:19-08:00",
   "audit_kind": "film_pipeline_source_metadata",
   "logs_dir": "data/daily_logs",
   "sources": {
     "amc": {
       "status": "ok",
-      "latest_log": "data/daily_logs/2026-11-29_amc.json",
-      "generated_at": "2026-11-29T06:51:47-08:00",
-      "record_count": 7122,
+      "latest_log": "data/daily_logs/2026-11-30_amc.json",
+      "generated_at": "2026-11-30T09:57:32-08:00",
+      "record_count": 7221,
       "malformed_record_count": 0,
       "warning_count": 0,
       "error_count": 0,
-      "source_identity_count": 81,
-      "eligible_feature_count": 68,
+      "source_identity_count": 83,
+      "eligible_feature_count": 70,
       "title": {
-        "with_title": 81,
+        "with_title": 83,
         "missing": 0
       },
       "runtime": {
-        "eligible_features_with_runtime": 67,
+        "eligible_features_with_runtime": 69,
         "eligible_features_missing_runtime": 1,
         "missing_feature_samples": [
           "THIS SYMPHONY MAY CONTAIN HOPE."
@@ -28,7 +28,7 @@
       "release_year": {
         "strategy": "source_catalog_join",
         "eligible_features_with_year": 0,
-        "eligible_features_missing_year": 68,
+        "eligible_features_missing_year": 70,
         "missing_feature_samples": [
           "Avengers: Doomsday",
           "Clayface",
@@ -38,8 +38,8 @@
           "Dune: Part Three",
           "The Hunger Games: Sunrise on the Reaping",
           "Violent Night 2",
-          "Werwulf",
-          "Focker In-Law"
+          "Jumanji: Open World",
+          "Werwulf"
         ]
       },
       "cleanup": {
@@ -125,7 +125,7 @@
       },
       "entity_kind_counts": {
         "broadcast_event": 10,
-        "feature_film": 68,
+        "feature_film": 70,
         "live_event": 2,
         "mystery_screening": 1
       },
@@ -249,6 +249,22 @@
           "matcher_title": "Violent Night 2",
           "program_series": null,
           "runtime_min": 110,
+          "release_year": null,
+          "eligibility": "eligible",
+          "entity_kind": "feature_film",
+          "adapter_cleanup": false,
+          "matcher_cleanup": false,
+          "normalization_rules": [
+            "normalized_source_fallback"
+          ]
+        },
+        {
+          "source_identity_key": "id:78614",
+          "source_title": "Jumanji: Open World",
+          "adapter_identity_title": null,
+          "matcher_title": "Jumanji: Open World",
+          "program_series": null,
+          "runtime_min": 126,
           "release_year": null,
           "eligibility": "eligible",
           "entity_kind": "feature_film",
@@ -760,7 +776,7 @@
           "adapter_identity_title": null,
           "matcher_title": "La Bola Negra",
           "program_series": null,
-          "runtime_min": 155,
+          "runtime_min": 159,
           "release_year": null,
           "eligibility": "eligible",
           "entity_kind": "feature_film",
@@ -1301,6 +1317,22 @@
           ]
         },
         {
+          "source_identity_key": "id:85592",
+          "source_title": "Project Hail Mary (RE26)",
+          "adapter_identity_title": null,
+          "matcher_title": "Project Hail Mary (RE26)",
+          "program_series": null,
+          "runtime_min": 156,
+          "release_year": null,
+          "eligibility": "eligible",
+          "entity_kind": "feature_film",
+          "adapter_cleanup": false,
+          "matcher_cleanup": false,
+          "normalization_rules": [
+            "normalized_source_fallback"
+          ]
+        },
+        {
           "source_identity_key": "id:85597",
           "source_title": "Prince 3121 Las Vegas Live",
           "adapter_identity_title": null,
@@ -1432,9 +1464,9 @@
     },
     "siff": {
       "status": "ok",
-      "latest_log": "data/daily_logs/2026-11-29_siff.json",
-      "generated_at": "2026-11-29T06:51:01-08:00",
-      "record_count": 215,
+      "latest_log": "data/daily_logs/2026-11-30_siff.json",
+      "generated_at": "2026-11-30T09:56:53-08:00",
+      "record_count": 201,
       "malformed_record_count": 0,
       "warning_count": 7,
       "error_count": 0,
@@ -2162,20 +2194,20 @@
     },
     "beacon": {
       "status": "ok",
-      "latest_log": "data/daily_logs/2026-11-29_beacon.json",
-      "generated_at": "2026-11-29T06:51:01-08:00",
-      "record_count": 65,
+      "latest_log": "data/daily_logs/2026-11-30_beacon.json",
+      "generated_at": "2026-11-30T09:56:53-08:00",
+      "record_count": 63,
       "malformed_record_count": 0,
       "warning_count": 0,
       "error_count": 0,
-      "source_identity_count": 38,
-      "eligible_feature_count": 35,
+      "source_identity_count": 37,
+      "eligible_feature_count": 34,
       "title": {
-        "with_title": 38,
+        "with_title": 37,
         "missing": 0
       },
       "runtime": {
-        "eligible_features_with_runtime": 34,
+        "eligible_features_with_runtime": 33,
         "eligible_features_missing_runtime": 1,
         "missing_feature_samples": [
           "?????? CINEMA"
@@ -2183,7 +2215,7 @@
       },
       "release_year": {
         "strategy": "source_page_when_published",
-        "eligible_features_with_year": 31,
+        "eligible_features_with_year": 30,
         "eligible_features_missing_year": 4,
         "missing_feature_samples": [
           "?????? CINEMA",
@@ -2222,7 +2254,7 @@
       },
       "entity_kind_counts": {
         "composite_event": 1,
-        "feature_film": 35,
+        "feature_film": 34,
         "multi_feature_program": 1,
         "mystery_screening": 1
       },
@@ -2283,22 +2315,6 @@
           "program_series": null,
           "runtime_min": 80,
           "release_year": 1953,
-          "eligibility": "eligible",
-          "entity_kind": "feature_film",
-          "adapter_cleanup": false,
-          "matcher_cleanup": false,
-          "normalization_rules": [
-            "normalized_source_fallback"
-          ]
-        },
-        {
-          "source_identity_key": "id:baxter-vera-baxter",
-          "source_title": "BAXTER. VERA BAXTER",
-          "adapter_identity_title": null,
-          "matcher_title": "Baxter. Vera Baxter",
-          "program_series": null,
-          "runtime_min": 95,
-          "release_year": 1977,
           "eligibility": "eligible",
           "entity_kind": "feature_film",
           "adapter_cleanup": false,
@@ -2839,20 +2855,20 @@
     },
     "nwff": {
       "status": "ok",
-      "latest_log": "data/daily_logs/2026-11-29_nwff.json",
-      "generated_at": "2026-11-29T06:49:45-08:00",
-      "record_count": 83,
+      "latest_log": "data/daily_logs/2026-11-30_nwff.json",
+      "generated_at": "2026-11-30T09:55:29-08:00",
+      "record_count": 79,
       "malformed_record_count": 0,
       "warning_count": 0,
       "error_count": 0,
-      "source_identity_count": 31,
-      "eligible_feature_count": 29,
+      "source_identity_count": 29,
+      "eligible_feature_count": 27,
       "title": {
-        "with_title": 31,
+        "with_title": 29,
         "missing": 0
       },
       "runtime": {
-        "eligible_features_with_runtime": 28,
+        "eligible_features_with_runtime": 26,
         "eligible_features_missing_runtime": 1,
         "missing_feature_samples": [
           "Tr*nny Jackass"
@@ -2860,7 +2876,7 @@
       },
       "release_year": {
         "strategy": "source_page_when_published",
-        "eligible_features_with_year": 28,
+        "eligible_features_with_year": 26,
         "eligible_features_missing_year": 1,
         "missing_feature_samples": [
           "Truth To Fiction: Vittorio De Seta's Lost World"
@@ -3031,7 +3047,7 @@
         ]
       },
       "entity_kind_counts": {
-        "feature_film": 29,
+        "feature_film": 27,
         "shorts_program": 2
       },
       "identities": [
@@ -3095,22 +3111,6 @@
           "entity_kind": "feature_film",
           "adapter_cleanup": false,
           "matcher_cleanup": true,
-          "normalization_rules": [
-            "normalized_source_fallback"
-          ]
-        },
-        {
-          "source_identity_key": "id:late-autumn",
-          "source_title": "Late Autumn",
-          "adapter_identity_title": null,
-          "matcher_title": "Late Autumn",
-          "program_series": null,
-          "runtime_min": 128,
-          "release_year": 1960,
-          "eligibility": "eligible",
-          "entity_kind": "feature_film",
-          "adapter_cleanup": false,
-          "matcher_cleanup": false,
           "normalization_rules": [
             "normalized_source_fallback"
           ]
@@ -3268,22 +3268,6 @@
           "program_series": null,
           "runtime_min": 92,
           "release_year": 2003,
-          "eligibility": "eligible",
-          "entity_kind": "feature_film",
-          "adapter_cleanup": false,
-          "matcher_cleanup": false,
-          "normalization_rules": [
-            "normalized_source_fallback"
-          ]
-        },
-        {
-          "source_identity_key": "id:tokyo-story",
-          "source_title": "Tokyo Story",
-          "adapter_identity_title": null,
-          "matcher_title": "Tokyo Story",
-          "program_series": null,
-          "runtime_min": 137,
-          "release_year": 1953,
           "eligibility": "eligible",
           "entity_kind": "feature_film",
           "adapter_cleanup": false,
@@ -3536,28 +3520,29 @@
     },
     "central_cinema": {
       "status": "ok",
-      "latest_log": "data/daily_logs/2026-11-29_central_cinema.json",
-      "generated_at": "2026-11-29T06:50:03-08:00",
+      "latest_log": "data/daily_logs/2026-11-30_central_cinema.json",
+      "generated_at": "2026-11-30T09:55:47-08:00",
       "record_count": 9,
       "malformed_record_count": 0,
       "warning_count": 0,
       "error_count": 0,
-      "source_identity_count": 2,
-      "eligible_feature_count": 2,
+      "source_identity_count": 3,
+      "eligible_feature_count": 3,
       "title": {
-        "with_title": 2,
+        "with_title": 3,
         "missing": 0
       },
       "runtime": {
-        "eligible_features_with_runtime": 2,
+        "eligible_features_with_runtime": 3,
         "eligible_features_missing_runtime": 0,
         "missing_feature_samples": []
       },
       "release_year": {
         "strategy": "source_page_when_published",
         "eligible_features_with_year": 0,
-        "eligible_features_missing_year": 2,
+        "eligible_features_missing_year": 3,
         "missing_feature_samples": [
+          "Best Pancakes in the County",
           "Big Trouble in Little China",
           "Casablanca (1942)"
         ]
@@ -3581,9 +3566,25 @@
         "samples": []
       },
       "entity_kind_counts": {
-        "feature_film": 2
+        "feature_film": 3
       },
       "identities": [
+        {
+          "source_identity_key": "id:best-pancakes-in-the-county",
+          "source_title": "Best Pancakes in the County",
+          "adapter_identity_title": null,
+          "matcher_title": "Best Pancakes in the County",
+          "program_series": null,
+          "runtime_min": 98,
+          "release_year": null,
+          "eligibility": "eligible",
+          "entity_kind": "feature_film",
+          "adapter_cleanup": false,
+          "matcher_cleanup": false,
+          "normalization_rules": [
+            "normalized_source_fallback"
+          ]
+        },
         {
           "source_identity_key": "id:big-trouble-in-little-china",
           "source_title": "Big Trouble in Little China",
@@ -3620,8 +3621,8 @@
     },
     "grand_illusion": {
       "status": "ok",
-      "latest_log": "data/daily_logs/2026-11-29_grand_illusion.json",
-      "generated_at": "2026-11-29T06:51:00-08:00",
+      "latest_log": "data/daily_logs/2026-11-30_grand_illusion.json",
+      "generated_at": "2026-11-30T09:56:51-08:00",
       "record_count": 19,
       "malformed_record_count": 0,
       "warning_count": 0,
@@ -3875,9 +3876,9 @@
     },
     "tasveer": {
       "status": "ok",
-      "latest_log": "data/daily_logs/2026-11-29_tasveer.json",
-      "generated_at": "2026-11-29T06:51:00-08:00",
-      "record_count": 13,
+      "latest_log": "data/daily_logs/2026-11-30_tasveer.json",
+      "generated_at": "2026-11-30T09:56:51-08:00",
+      "record_count": 11,
       "malformed_record_count": 0,
       "warning_count": 0,
       "error_count": 0,
@@ -4003,9 +4004,9 @@
     },
     "anderson_school": {
       "status": "ok",
-      "latest_log": "data/daily_logs/2026-11-29_anderson_school.json",
-      "generated_at": "2026-11-29T06:51:01-08:00",
-      "record_count": 10,
+      "latest_log": "data/daily_logs/2026-11-30_anderson_school.json",
+      "generated_at": "2026-11-30T09:56:52-08:00",
+      "record_count": 7,
       "malformed_record_count": 0,
       "warning_count": 0,
       "error_count": 0,
@@ -4322,9 +4323,9 @@
     },
     "majestic_bay": {
       "status": "ok",
-      "latest_log": "data/daily_logs/2026-11-29_majestic_bay.json",
-      "generated_at": "2026-11-29T06:51:01-08:00",
-      "record_count": 70,
+      "latest_log": "data/daily_logs/2026-11-30_majestic_bay.json",
+      "generated_at": "2026-11-30T09:56:53-08:00",
+      "record_count": 61,
       "malformed_record_count": 0,
       "warning_count": 0,
       "error_count": 0,

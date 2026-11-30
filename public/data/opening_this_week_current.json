@@ -1,10 +1,10 @@
 {
   "schema_version": "1.1.0",
-  "generated_at": "2026-11-29T06:56:47-08:00",
+  "generated_at": "2026-11-30T10:03:08-08:00",
   "timezone": "America/Los_Angeles",
   "week": {
-    "start_date": "2026-11-23",
-    "end_date": "2026-11-29"
+    "start_date": "2026-11-30",
+    "end_date": "2026-12-06"
   },
   "method": {
     "name": "citywide_earliest_scheduled_date",
@@ -12,168 +12,38 @@
     "description": "Citywide opening_date is the earliest non-canceled scheduled Date across enabled Seattle theaters after collapsing variants to parent film identity. A film is a member when week_start <= opening_date <= week_end (Pacific Monday–Sunday). Current showtimes join visibility metadata only. opening_type is soft QA classification (theatrical/repertory/event/limited) and does not affect membership."
   },
   "stats": {
-    "entry_count": 28,
+    "entry_count": 35,
     "low_confidence_count": 0,
     "override_applied_count": 0,
-    "earliest_opening_date": "2026-11-23",
-    "latest_opening_date": "2026-11-29",
+    "earliest_opening_date": "2026-11-30",
+    "latest_opening_date": "2026-12-06",
     "opening_type_counts": {
-      "limited": 9,
-      "event": 2,
-      "theatrical": 11,
-      "repertory": 6
+      "repertory": 8,
+      "limited": 10,
+      "event": 6,
+      "theatrical": 11
     }
   },
   "entries": [
     {
-      "showtime_film_key": "doctor-who-the-satan-pit",
-      "parent_film_key": "doctor-who-the-satan-pit",
-      "film_id": null,
-      "film_title": "Doctor Who: The Satan Pit",
-      "opening_date": "2026-11-23",
-      "theaters_on_opening_date": [
-        "amc-alderwood-mall-16",
-        "amc-southcenter-16"
-      ],
-      "theater_count_on_opening_date": 2,
-      "visible_showtime_count": 0,
-      "engagement_days": 1,
-      "historical_screening_count": 2,
-      "opening_type": "limited",
-      "confidence": "high",
-      "evidence": {
-        "identity_method": "showtime_film_key",
-        "variant_showtime_film_keys": [
-          "doctor-who-the-satan-pit"
-        ],
-        "distinct_scheduled_dates": 1,
-        "bootstrap_theater_ids": [],
-        "mature_theater_ids": [
-          "amc-alderwood-mall-16",
-          "amc-southcenter-16"
-        ],
-        "sources": [
-          "amc"
-        ]
-      },
-      "override": null
-    },
-    {
-      "showtime_film_key": "rings-of-power-s3-ep7-forging-the-one-ring",
-      "parent_film_key": "rings-of-power-s3-ep7-forging-the-one-ring",
-      "film_id": null,
-      "film_title": "The Rings of Power S3 Ep7 - Forging the One Ring",
-      "opening_date": "2026-11-23",
-      "theaters_on_opening_date": [
-        "amc-alderwood-mall-16",
-        "amc-southcenter-16"
-      ],
-      "theater_count_on_opening_date": 2,
-      "visible_showtime_count": 0,
-      "engagement_days": 1,
-      "historical_screening_count": 2,
-      "opening_type": "limited",
-      "confidence": "high",
-      "evidence": {
-        "identity_method": "showtime_film_key",
-        "variant_showtime_film_keys": [
-          "rings-of-power-s3-ep7-forging-the-one-ring"
-        ],
-        "distinct_scheduled_dates": 1,
-        "bootstrap_theater_ids": [],
-        "mature_theater_ids": [
-          "amc-alderwood-mall-16",
-          "amc-southcenter-16"
-        ],
-        "sources": [
-          "amc"
-        ]
-      },
-      "override": null
-    },
-    {
-      "showtime_film_key": "beware-the-devil-s-wrath-special-screening-q-a",
-      "parent_film_key": "beware-the-devil-s-wrath",
-      "film_id": null,
-      "film_title": "Beware! The Devil’s Wrath",
-      "opening_date": "2026-11-24",
-      "theaters_on_opening_date": [
-        "siff-film-center"
-      ],
-      "theater_count_on_opening_date": 1,
-      "visible_showtime_count": 0,
-      "engagement_days": 1,
-      "historical_screening_count": 1,
-      "opening_type": "event",
-      "confidence": "high",
-      "evidence": {
-        "identity_method": "parent_film_key",
-        "variant_showtime_film_keys": [
-          "beware-the-devil-s-wrath-special-screening-q-a"
-        ],
-        "distinct_scheduled_dates": 1,
-        "bootstrap_theater_ids": [],
-        "mature_theater_ids": [
-          "siff-film-center"
-        ],
-        "sources": [
-          "siff"
-        ]
-      },
-      "override": null
-    },
-    {
-      "showtime_film_key": "bitter-christmas",
-      "parent_film_key": "bitter-christmas",
-      "film_id": "tmdb:1088548",
-      "film_title": "Bitter Christmas",
-      "opening_date": "2026-11-24",
-      "theaters_on_opening_date": [
-        "amc-alderwood-mall-16"
-      ],
-      "theater_count_on_opening_date": 1,
-      "visible_showtime_count": 24,
-      "engagement_days": 9,
-      "historical_screening_count": 33,
-      "opening_type": "theatrical",
-      "confidence": "high",
-      "evidence": {
-        "identity_method": "film_id",
-        "variant_showtime_film_keys": [
-          "bitter-christmas"
-        ],
-        "distinct_scheduled_dates": 9,
-        "bootstrap_theater_ids": [],
-        "mature_theater_ids": [
-          "amc-alderwood-mall-16",
-          "tasveer-film-center"
-        ],
-        "sources": [
-          "amc",
-          "tasveer"
-        ]
-      },
-      "override": null
-    },
-    {
-      "showtime_film_key": "buffalo-66",
-      "parent_film_key": "buffalo-66",
-      "film_id": null,
-      "film_title": "Buffalo '66",
-      "opening_date": "2026-11-24",
+      "showtime_film_key": "honeymoon-killers",
+      "parent_film_key": "honeymoon-killers",
+      "film_id": "tmdb:10237",
+      "film_title": "The Honeymoon Killers",
+      "opening_date": "2026-11-30",
       "theaters_on_opening_date": [
         "the-beacon"
       ],
       "theater_count_on_opening_date": 1,
-      "visible_showtime_count": 0,
+      "visible_showtime_count": 4,
       "engagement_days": 2,
       "historical_screening_count": 2,
       "opening_type": "repertory",
       "confidence": "high",
       "evidence": {
-        "identity_method": "showtime_film_key",
+        "identity_method": "film_id",
         "variant_showtime_film_keys": [
-          "buffalo-66"
+          "honeymoon-killers"
         ],
         "distinct_scheduled_dates": 2,
         "bootstrap_theater_ids": [],
@@ -187,249 +57,26 @@
       "override": null
     },
     {
-      "showtime_film_key": "disney-s-hexed",
-      "parent_film_key": "disney-s-hexed",
-      "film_id": null,
-      "film_title": "Disney's Hexed",
-      "opening_date": "2026-11-24",
-      "theaters_on_opening_date": [
-        "amc-alderwood-mall-16",
-        "amc-factoria-8",
-        "amc-kent-station-14",
-        "amc-oak-tree-6",
-        "amc-pacific-place-11",
-        "amc-southcenter-16",
-        "amc-woodinville-12"
-      ],
-      "theater_count_on_opening_date": 7,
-      "visible_showtime_count": 670,
-      "engagement_days": 18,
-      "historical_screening_count": 553,
-      "opening_type": "theatrical",
-      "confidence": "high",
-      "evidence": {
-        "identity_method": "showtime_film_key",
-        "variant_showtime_film_keys": [
-          "disney-s-hexed",
-          "disney-s-hexed-sensory-friendly-screening"
-        ],
-        "distinct_scheduled_dates": 18,
-        "bootstrap_theater_ids": [],
-        "mature_theater_ids": [
-          "amc-alderwood-mall-16",
-          "amc-factoria-8",
-          "amc-kent-station-14",
-          "amc-oak-tree-6",
-          "amc-pacific-place-11",
-          "amc-southcenter-16",
-          "amc-woodinville-12"
-        ],
-        "sources": [
-          "amc"
-        ]
-      },
-      "override": null
-    },
-    {
-      "showtime_film_key": "elsinore",
-      "parent_film_key": "elsinore",
-      "film_id": "tmdb:1599230",
-      "film_title": "Elsinore",
-      "opening_date": "2026-11-24",
-      "theaters_on_opening_date": [
-        "amc-alderwood-mall-16",
-        "amc-pacific-place-11"
-      ],
-      "theater_count_on_opening_date": 2,
-      "visible_showtime_count": 238,
-      "engagement_days": 17,
-      "historical_screening_count": 177,
-      "opening_type": "theatrical",
-      "confidence": "high",
-      "evidence": {
-        "identity_method": "film_id",
-        "variant_showtime_film_keys": [
-          "elsinore"
-        ],
-        "distinct_scheduled_dates": 17,
-        "bootstrap_theater_ids": [],
-        "mature_theater_ids": [
-          "amc-alderwood-mall-16",
-          "amc-pacific-place-11",
-          "amc-southcenter-16",
-          "amc-woodinville-12",
-          "siff-cinema-downtown"
-        ],
-        "sources": [
-          "amc",
-          "siff"
-        ]
-      },
-      "override": null
-    },
-    {
-      "showtime_film_key": "hershey",
-      "parent_film_key": "hershey",
-      "film_id": "tmdb:1461490",
-      "film_title": "Hershey",
-      "opening_date": "2026-11-24",
-      "theaters_on_opening_date": [
-        "amc-alderwood-mall-16",
-        "amc-factoria-8",
-        "amc-kent-station-14",
-        "amc-southcenter-16",
-        "amc-woodinville-12"
-      ],
-      "theater_count_on_opening_date": 5,
-      "visible_showtime_count": 162,
-      "engagement_days": 9,
-      "historical_screening_count": 200,
-      "opening_type": "theatrical",
-      "confidence": "high",
-      "evidence": {
-        "identity_method": "film_id",
-        "variant_showtime_film_keys": [
-          "hershey"
-        ],
-        "distinct_scheduled_dates": 9,
-        "bootstrap_theater_ids": [],
-        "mature_theater_ids": [
-          "amc-alderwood-mall-16",
-          "amc-factoria-8",
-          "amc-kent-station-14",
-          "amc-southcenter-16",
-          "amc-woodinville-12"
-        ],
-        "sources": [
-          "amc"
-        ]
-      },
-      "override": null
-    },
-    {
-      "showtime_film_key": "hexed",
-      "parent_film_key": "hexed",
-      "film_id": null,
-      "film_title": "Hexed",
-      "opening_date": "2026-11-24",
-      "theaters_on_opening_date": [
-        "majestic-bay"
-      ],
-      "theater_count_on_opening_date": 1,
-      "visible_showtime_count": 16,
-      "engagement_days": 9,
-      "historical_screening_count": 21,
-      "opening_type": "theatrical",
-      "confidence": "high",
-      "evidence": {
-        "identity_method": "showtime_film_key",
-        "variant_showtime_film_keys": [
-          "hexed"
-        ],
-        "distinct_scheduled_dates": 9,
-        "bootstrap_theater_ids": [],
-        "mature_theater_ids": [
-          "majestic-bay"
-        ],
-        "sources": [
-          "majestic_bay"
-        ]
-      },
-      "override": null
-    },
-    {
-      "showtime_film_key": "paper-tiger",
-      "parent_film_key": "paper-tiger",
-      "film_id": "tmdb:1381273",
-      "film_title": "Paper Tiger",
-      "opening_date": "2026-11-24",
-      "theaters_on_opening_date": [
-        "amc-alderwood-mall-16",
-        "amc-kent-station-14",
-        "amc-pacific-place-11",
-        "amc-southcenter-16",
-        "amc-woodinville-12"
-      ],
-      "theater_count_on_opening_date": 5,
-      "visible_showtime_count": 182,
-      "engagement_days": 10,
-      "historical_screening_count": 212,
-      "opening_type": "theatrical",
-      "confidence": "high",
-      "evidence": {
-        "identity_method": "film_id",
-        "variant_showtime_film_keys": [
-          "paper-tiger"
-        ],
-        "distinct_scheduled_dates": 10,
-        "bootstrap_theater_ids": [],
-        "mature_theater_ids": [
-          "amc-alderwood-mall-16",
-          "amc-kent-station-14",
-          "amc-pacific-place-11",
-          "amc-southcenter-16",
-          "amc-woodinville-12",
-          "siff-cinema-uptown"
-        ],
-        "sources": [
-          "amc",
-          "siff"
-        ]
-      },
-      "override": null
-    },
-    {
-      "showtime_film_key": "seattle-scare-society-chopping-mall",
-      "parent_film_key": "seattle-scare-society-chopping-mall",
-      "film_id": null,
-      "film_title": "Seattle Scare Society: Chopping Mall",
-      "opening_date": "2026-11-24",
-      "theaters_on_opening_date": [
-        "central-cinema"
-      ],
-      "theater_count_on_opening_date": 1,
-      "visible_showtime_count": 0,
-      "engagement_days": 1,
-      "historical_screening_count": 1,
-      "opening_type": "limited",
-      "confidence": "high",
-      "evidence": {
-        "identity_method": "showtime_film_key",
-        "variant_showtime_film_keys": [
-          "seattle-scare-society-chopping-mall"
-        ],
-        "distinct_scheduled_dates": 1,
-        "bootstrap_theater_ids": [],
-        "mature_theater_ids": [
-          "central-cinema"
-        ],
-        "sources": [
-          "central_cinema"
-        ]
-      },
-      "override": null
-    },
-    {
-      "showtime_film_key": "blood-rage",
-      "parent_film_key": "blood-rage",
-      "film_id": null,
-      "film_title": "Blood Rage",
-      "opening_date": "2026-11-25",
+      "showtime_film_key": "sansho-the-bailiff",
+      "parent_film_key": "sansho-the-bailiff",
+      "film_id": "tmdb:20532",
+      "film_title": "Sansho The Bailiff",
+      "opening_date": "2026-12-01",
       "theaters_on_opening_date": [
         "the-beacon"
       ],
       "theater_count_on_opening_date": 1,
-      "visible_showtime_count": 0,
-      "engagement_days": 1,
-      "historical_screening_count": 1,
-      "opening_type": "limited",
+      "visible_showtime_count": 6,
+      "engagement_days": 3,
+      "historical_screening_count": 3,
+      "opening_type": "repertory",
       "confidence": "high",
       "evidence": {
-        "identity_method": "showtime_film_key",
+        "identity_method": "film_id",
         "variant_showtime_film_keys": [
-          "blood-rage"
+          "sansho-the-bailiff"
         ],
-        "distinct_scheduled_dates": 1,
+        "distinct_scheduled_dates": 3,
         "bootstrap_theater_ids": [],
         "mature_theater_ids": [
           "the-beacon"
@@ -441,11 +88,290 @@
       "override": null
     },
     {
-      "showtime_film_key": "focker-in-law",
-      "parent_film_key": "focker-in-law",
-      "film_id": "tmdb:1400336",
-      "film_title": "Focker In-Law",
-      "opening_date": "2026-11-25",
+      "showtime_film_key": "oldest-person-in-the-world",
+      "parent_film_key": "oldest-person-in-the-world",
+      "film_id": "tmdb:1596302",
+      "film_title": "The Oldest Person in the World",
+      "opening_date": "2026-12-01",
+      "theaters_on_opening_date": [
+        "siff-cinema-uptown"
+      ],
+      "theater_count_on_opening_date": 1,
+      "visible_showtime_count": 2,
+      "engagement_days": 1,
+      "historical_screening_count": 1,
+      "opening_type": "limited",
+      "confidence": "high",
+      "evidence": {
+        "identity_method": "film_id",
+        "variant_showtime_film_keys": [
+          "oldest-person-in-the-world"
+        ],
+        "distinct_scheduled_dates": 1,
+        "bootstrap_theater_ids": [],
+        "mature_theater_ids": [
+          "siff-cinema-uptown"
+        ],
+        "sources": [
+          "siff"
+        ]
+      },
+      "override": null
+    },
+    {
+      "showtime_film_key": "best-pancakes-in-the-county",
+      "parent_film_key": "best-pancakes-in-the-county",
+      "film_id": null,
+      "film_title": "Best Pancakes in the County",
+      "opening_date": "2026-12-02",
+      "theaters_on_opening_date": [
+        "central-cinema"
+      ],
+      "theater_count_on_opening_date": 1,
+      "visible_showtime_count": 2,
+      "engagement_days": 1,
+      "historical_screening_count": 2,
+      "opening_type": "limited",
+      "confidence": "high",
+      "evidence": {
+        "identity_method": "showtime_film_key",
+        "variant_showtime_film_keys": [
+          "best-pancakes-in-the-county"
+        ],
+        "distinct_scheduled_dates": 1,
+        "bootstrap_theater_ids": [],
+        "mature_theater_ids": [
+          "central-cinema"
+        ],
+        "sources": [
+          "central_cinema"
+        ]
+      },
+      "override": null
+    },
+    {
+      "showtime_film_key": "natural-born-killers",
+      "parent_film_key": "natural-born-killers",
+      "film_id": "tmdb:241",
+      "film_title": "Natural Born Killers",
+      "opening_date": "2026-12-02",
+      "theaters_on_opening_date": [
+        "the-beacon"
+      ],
+      "theater_count_on_opening_date": 1,
+      "visible_showtime_count": 4,
+      "engagement_days": 2,
+      "historical_screening_count": 2,
+      "opening_type": "repertory",
+      "confidence": "high",
+      "evidence": {
+        "identity_method": "film_id",
+        "variant_showtime_film_keys": [
+          "natural-born-killers"
+        ],
+        "distinct_scheduled_dates": 2,
+        "bootstrap_theater_ids": [],
+        "mature_theater_ids": [
+          "the-beacon"
+        ],
+        "sources": [
+          "beacon"
+        ]
+      },
+      "override": null
+    },
+    {
+      "showtime_film_key": "nmixx-episode-1-zero-frontier-finale-live-viewing",
+      "parent_film_key": "nmixx-episode-1-zero-frontier-finale-viewing",
+      "film_id": null,
+      "film_title": "Nmixx (Episode 1: Zero Frontier) Finale Viewing",
+      "opening_date": "2026-12-02",
+      "theaters_on_opening_date": [
+        "amc-alderwood-mall-16"
+      ],
+      "theater_count_on_opening_date": 1,
+      "visible_showtime_count": 1,
+      "engagement_days": 1,
+      "historical_screening_count": 1,
+      "opening_type": "limited",
+      "confidence": "high",
+      "evidence": {
+        "identity_method": "parent_film_key",
+        "variant_showtime_film_keys": [
+          "nmixx-episode-1-zero-frontier-finale-live-viewing"
+        ],
+        "distinct_scheduled_dates": 1,
+        "bootstrap_theater_ids": [],
+        "mature_theater_ids": [
+          "amc-alderwood-mall-16"
+        ],
+        "sources": [
+          "amc"
+        ]
+      },
+      "override": null
+    },
+    {
+      "showtime_film_key": "seattle-lgbtq-center-presents-we-were-here",
+      "parent_film_key": "seattle-lgbtq-center-presents-we-were-here",
+      "film_id": null,
+      "film_title": "Seattle LGBTQ+ Center Presents: We Were Here",
+      "opening_date": "2026-12-02",
+      "theaters_on_opening_date": [
+        "northwest-film-forum"
+      ],
+      "theater_count_on_opening_date": 1,
+      "visible_showtime_count": 2,
+      "engagement_days": 1,
+      "historical_screening_count": 1,
+      "opening_type": "event",
+      "confidence": "high",
+      "evidence": {
+        "identity_method": "showtime_film_key",
+        "variant_showtime_film_keys": [
+          "seattle-lgbtq-center-presents-we-were-here"
+        ],
+        "distinct_scheduled_dates": 1,
+        "bootstrap_theater_ids": [],
+        "mature_theater_ids": [
+          "northwest-film-forum"
+        ],
+        "sources": [
+          "nwff"
+        ]
+      },
+      "override": null
+    },
+    {
+      "showtime_film_key": "star-trek-first-contact",
+      "parent_film_key": "star-trek-first-contact",
+      "film_id": "tmdb:199",
+      "film_title": "Star Trek: First Contact",
+      "opening_date": "2026-12-02",
+      "theaters_on_opening_date": [
+        "majestic-bay"
+      ],
+      "theater_count_on_opening_date": 1,
+      "visible_showtime_count": 2,
+      "engagement_days": 1,
+      "historical_screening_count": 1,
+      "opening_type": "limited",
+      "confidence": "high",
+      "evidence": {
+        "identity_method": "film_id",
+        "variant_showtime_film_keys": [
+          "star-trek-first-contact"
+        ],
+        "distinct_scheduled_dates": 1,
+        "bootstrap_theater_ids": [],
+        "mature_theater_ids": [
+          "majestic-bay"
+        ],
+        "sources": [
+          "majestic_bay"
+        ]
+      },
+      "override": null
+    },
+    {
+      "showtime_film_key": "musical-w-director-q-a",
+      "parent_film_key": "musical-w-director",
+      "film_id": null,
+      "film_title": "The Musical w/ Director",
+      "opening_date": "2026-12-02",
+      "theaters_on_opening_date": [
+        "siff-film-center"
+      ],
+      "theater_count_on_opening_date": 1,
+      "visible_showtime_count": 1,
+      "engagement_days": 1,
+      "historical_screening_count": 1,
+      "opening_type": "event",
+      "confidence": "high",
+      "evidence": {
+        "identity_method": "parent_film_key",
+        "variant_showtime_film_keys": [
+          "musical-w-director-q-a"
+        ],
+        "distinct_scheduled_dates": 1,
+        "bootstrap_theater_ids": [],
+        "mature_theater_ids": [
+          "siff-film-center"
+        ],
+        "sources": [
+          "siff"
+        ]
+      },
+      "override": null
+    },
+    {
+      "showtime_film_key": "zero-patience",
+      "parent_film_key": "zero-patience",
+      "film_id": "tmdb:85118",
+      "film_title": "Zero Patience",
+      "opening_date": "2026-12-02",
+      "theaters_on_opening_date": [
+        "northwest-film-forum"
+      ],
+      "theater_count_on_opening_date": 1,
+      "visible_showtime_count": 12,
+      "engagement_days": 4,
+      "historical_screening_count": 6,
+      "opening_type": "repertory",
+      "confidence": "high",
+      "evidence": {
+        "identity_method": "film_id",
+        "variant_showtime_film_keys": [
+          "zero-patience"
+        ],
+        "distinct_scheduled_dates": 4,
+        "bootstrap_theater_ids": [],
+        "mature_theater_ids": [
+          "northwest-film-forum"
+        ],
+        "sources": [
+          "nwff"
+        ]
+      },
+      "override": null
+    },
+    {
+      "showtime_film_key": "beavis-and-butt-head-do-america-35mm",
+      "parent_film_key": "beavis-and-butt-head-do-america-35mm",
+      "film_id": "tmdb:3179",
+      "film_title": "Beavis and Butt-Head Do America (35mm)",
+      "opening_date": "2026-12-03",
+      "theaters_on_opening_date": [
+        "siff-cinema-uptown"
+      ],
+      "theater_count_on_opening_date": 1,
+      "visible_showtime_count": 2,
+      "engagement_days": 1,
+      "historical_screening_count": 1,
+      "opening_type": "limited",
+      "confidence": "high",
+      "evidence": {
+        "identity_method": "film_id",
+        "variant_showtime_film_keys": [
+          "beavis-and-butt-head-do-america-35mm"
+        ],
+        "distinct_scheduled_dates": 1,
+        "bootstrap_theater_ids": [],
+        "mature_theater_ids": [
+          "siff-cinema-uptown"
+        ],
+        "sources": [
+          "siff"
+        ]
+      },
+      "override": null
+    },
+    {
+      "showtime_film_key": "behemoth",
+      "parent_film_key": "behemoth",
+      "film_id": "tmdb:1452168",
+      "film_title": "Behemoth!",
+      "opening_date": "2026-12-03",
       "theaters_on_opening_date": [
         "amc-alderwood-mall-16",
         "amc-factoria-8",
@@ -456,17 +382,17 @@
         "amc-woodinville-12"
       ],
       "theater_count_on_opening_date": 7,
-      "visible_showtime_count": 772,
-      "engagement_days": 16,
-      "historical_screening_count": 601,
+      "visible_showtime_count": 512,
+      "engagement_days": 14,
+      "historical_screening_count": 256,
       "opening_type": "theatrical",
       "confidence": "high",
       "evidence": {
         "identity_method": "film_id",
         "variant_showtime_film_keys": [
-          "focker-in-law"
+          "behemoth"
         ],
-        "distinct_scheduled_dates": 16,
+        "distinct_scheduled_dates": 14,
         "bootstrap_theater_ids": [],
         "mature_theater_ids": [
           "amc-alderwood-mall-16",
@@ -484,90 +410,28 @@
       "override": null
     },
     {
-      "showtime_film_key": "legend",
-      "parent_film_key": "legend",
+      "showtime_film_key": "flavia-girl-detective",
+      "parent_film_key": "flavia-girl-detective",
       "film_id": null,
-      "film_title": "Legend",
-      "opening_date": "2026-11-25",
-      "theaters_on_opening_date": [
-        "central-cinema"
-      ],
-      "theater_count_on_opening_date": 1,
-      "visible_showtime_count": 0,
-      "engagement_days": 1,
-      "historical_screening_count": 1,
-      "opening_type": "limited",
-      "confidence": "high",
-      "evidence": {
-        "identity_method": "showtime_film_key",
-        "variant_showtime_film_keys": [
-          "legend"
-        ],
-        "distinct_scheduled_dates": 1,
-        "bootstrap_theater_ids": [],
-        "mature_theater_ids": [
-          "central-cinema"
-        ],
-        "sources": [
-          "central_cinema"
-        ]
-      },
-      "override": null
-    },
-    {
-      "showtime_film_key": "star-trek-iv-the-voyage-home",
-      "parent_film_key": "star-trek-iv-the-voyage-home",
-      "film_id": null,
-      "film_title": "Star Trek IV: The Voyage Home",
-      "opening_date": "2026-11-25",
-      "theaters_on_opening_date": [
-        "majestic-bay"
-      ],
-      "theater_count_on_opening_date": 1,
-      "visible_showtime_count": 0,
-      "engagement_days": 1,
-      "historical_screening_count": 1,
-      "opening_type": "limited",
-      "confidence": "high",
-      "evidence": {
-        "identity_method": "showtime_film_key",
-        "variant_showtime_film_keys": [
-          "star-trek-iv-the-voyage-home"
-        ],
-        "distinct_scheduled_dates": 1,
-        "bootstrap_theater_ids": [],
-        "mature_theater_ids": [
-          "majestic-bay"
-        ],
-        "sources": [
-          "majestic_bay"
-        ]
-      },
-      "override": null
-    },
-    {
-      "showtime_film_key": "further-mis-adventures-of-cliff-booth",
-      "parent_film_key": "further-mis-adventures-of-cliff-booth",
-      "film_id": null,
-      "film_title": "The Further Mis-Adventures Of Cliff Booth",
-      "opening_date": "2026-11-25",
+      "film_title": "Flavia Girl Detective",
+      "opening_date": "2026-12-03",
       "theaters_on_opening_date": [
         "amc-alderwood-mall-16",
         "amc-kent-station-14",
         "amc-southcenter-16"
       ],
       "theater_count_on_opening_date": 3,
-      "visible_showtime_count": 110,
-      "engagement_days": 9,
-      "historical_screening_count": 112,
+      "visible_showtime_count": 46,
+      "engagement_days": 8,
+      "historical_screening_count": 23,
       "opening_type": "theatrical",
       "confidence": "high",
       "evidence": {
         "identity_method": "showtime_film_key",
         "variant_showtime_film_keys": [
-          "further-mis-adventures-of-cliff-booth"
+          "flavia-girl-detective"
         ],
-        "distinct_scheduled_dates": 9,
+        "distinct_scheduled_dates": 8,
         "bootstrap_theater_ids": [],
         "mature_theater_ids": [
           "amc-alderwood-mall-16",
@@ -581,55 +445,119 @@
       "override": null
     },
     {
-      "showtime_film_key": "closed-for-thanksgiving",
-      "parent_film_key": "closed-for-thanksgiving",
-      "film_id": null,
-      "film_title": "Closed for Thanksgiving",
-      "opening_date": "2026-11-26",
+      "showtime_film_key": "kikuyu-land",
+      "parent_film_key": "kikuyu-land",
+      "film_id": "tmdb:1596306",
+      "film_title": "Kikuyu Land",
+      "opening_date": "2026-12-03",
       "theaters_on_opening_date": [
-        "central-cinema"
+        "tasveer-film-center"
       ],
       "theater_count_on_opening_date": 1,
-      "visible_showtime_count": 0,
-      "engagement_days": 1,
-      "historical_screening_count": 1,
-      "opening_type": "limited",
+      "visible_showtime_count": 4,
+      "engagement_days": 2,
+      "historical_screening_count": 2,
+      "opening_type": "theatrical",
       "confidence": "high",
       "evidence": {
-        "identity_method": "showtime_film_key",
+        "identity_method": "film_id",
         "variant_showtime_film_keys": [
-          "closed-for-thanksgiving"
+          "kikuyu-land"
         ],
-        "distinct_scheduled_dates": 1,
+        "distinct_scheduled_dates": 2,
         "bootstrap_theater_ids": [],
         "mature_theater_ids": [
-          "central-cinema"
+          "tasveer-film-center"
         ],
         "sources": [
-          "central_cinema"
+          "tasveer"
         ]
       },
       "override": null
     },
     {
-      "showtime_film_key": "cosmic-samson",
-      "parent_film_key": "cosmic-samson",
+      "showtime_film_key": "november-1963",
+      "parent_film_key": "amc-movie-83683",
       "film_id": null,
-      "film_title": "Cosmic Samson",
-      "opening_date": "2026-11-26",
+      "film_title": "November 1963",
+      "opening_date": "2026-12-03",
       "theaters_on_opening_date": [
-        "amc-alderwood-mall-16"
+        "amc-southcenter-16"
       ],
       "theater_count_on_opening_date": 1,
       "visible_showtime_count": 8,
       "engagement_days": 7,
-      "historical_screening_count": 7,
+      "historical_screening_count": 8,
+      "opening_type": "theatrical",
+      "confidence": "high",
+      "evidence": {
+        "identity_method": "parent_film_key",
+        "variant_showtime_film_keys": [
+          "november-1963"
+        ],
+        "distinct_scheduled_dates": 7,
+        "bootstrap_theater_ids": [],
+        "mature_theater_ids": [
+          "amc-southcenter-16"
+        ],
+        "sources": [
+          "amc"
+        ]
+      },
+      "override": null
+    },
+    {
+      "showtime_film_key": "prince-3121-las-vegas-live",
+      "parent_film_key": "prince-3121-las-vegas",
+      "film_id": null,
+      "film_title": "Prince 3121 Las Vegas",
+      "opening_date": "2026-12-03",
+      "theaters_on_opening_date": [
+        "amc-alderwood-mall-16",
+        "amc-southcenter-16"
+      ],
+      "theater_count_on_opening_date": 2,
+      "visible_showtime_count": 6,
+      "engagement_days": 3,
+      "historical_screening_count": 6,
+      "opening_type": "theatrical",
+      "confidence": "high",
+      "evidence": {
+        "identity_method": "parent_film_key",
+        "variant_showtime_film_keys": [
+          "prince-3121-las-vegas-live"
+        ],
+        "distinct_scheduled_dates": 3,
+        "bootstrap_theater_ids": [],
+        "mature_theater_ids": [
+          "amc-alderwood-mall-16",
+          "amc-southcenter-16"
+        ],
+        "sources": [
+          "amc"
+        ]
+      },
+      "override": null
+    },
+    {
+      "showtime_film_key": "gallerist",
+      "parent_film_key": "gallerist",
+      "film_id": null,
+      "film_title": "The Gallerist",
+      "opening_date": "2026-12-03",
+      "theaters_on_opening_date": [
+        "amc-alderwood-mall-16"
+      ],
+      "theater_count_on_opening_date": 1,
+      "visible_showtime_count": 18,
+      "engagement_days": 7,
+      "historical_screening_count": 9,
       "opening_type": "theatrical",
       "confidence": "high",
       "evidence": {
         "identity_method": "showtime_film_key",
         "variant_showtime_film_keys": [
-          "cosmic-samson"
+          "gallerist"
         ],
         "distinct_scheduled_dates": 7,
         "bootstrap_theater_ids": [],
@@ -643,28 +571,102 @@
       "override": null
     },
     {
-      "showtime_film_key": "yeh-prem-mol-liya",
-      "parent_film_key": "yeh-prem-mol-liya",
-      "film_id": "tmdb:1209723",
-      "film_title": "Yeh Prem Mol Liya",
-      "opening_date": "2026-11-26",
+      "showtime_film_key": "store",
+      "parent_film_key": "store",
+      "film_id": "tmdb:110777",
+      "film_title": "The Store",
+      "opening_date": "2026-12-03",
       "theaters_on_opening_date": [
-        "amc-southcenter-16"
+        "northwest-film-forum"
       ],
       "theater_count_on_opening_date": 1,
-      "visible_showtime_count": 8,
-      "engagement_days": 7,
-      "historical_screening_count": 7,
+      "visible_showtime_count": 2,
+      "engagement_days": 1,
+      "historical_screening_count": 1,
+      "opening_type": "limited",
+      "confidence": "high",
+      "evidence": {
+        "identity_method": "film_id",
+        "variant_showtime_film_keys": [
+          "store"
+        ],
+        "distinct_scheduled_dates": 1,
+        "bootstrap_theater_ids": [],
+        "mature_theater_ids": [
+          "northwest-film-forum"
+        ],
+        "sources": [
+          "nwff"
+        ]
+      },
+      "override": null
+    },
+    {
+      "showtime_film_key": "violent-night-2",
+      "parent_film_key": "violent-night-2",
+      "film_id": "tmdb:1078446",
+      "film_title": "Violent Night 2",
+      "opening_date": "2026-12-03",
+      "theaters_on_opening_date": [
+        "amc-alderwood-mall-16",
+        "amc-factoria-8",
+        "amc-kent-station-14",
+        "amc-pacific-place-11",
+        "amc-southcenter-16",
+        "amc-woodinville-12"
+      ],
+      "theater_count_on_opening_date": 6,
+      "visible_showtime_count": 608,
+      "engagement_days": 16,
+      "historical_screening_count": 304,
       "opening_type": "theatrical",
       "confidence": "high",
       "evidence": {
         "identity_method": "film_id",
         "variant_showtime_film_keys": [
-          "yeh-prem-mol-liya"
+          "violent-night-2"
         ],
-        "distinct_scheduled_dates": 7,
+        "distinct_scheduled_dates": 16,
         "bootstrap_theater_ids": [],
         "mature_theater_ids": [
+          "amc-alderwood-mall-16",
+          "amc-factoria-8",
+          "amc-kent-station-14",
+          "amc-pacific-place-11",
+          "amc-southcenter-16",
+          "amc-woodinville-12"
+        ],
+        "sources": [
+          "amc"
+        ]
+      },
+      "override": null
+    },
+    {
+      "showtime_film_key": "bad-santa",
+      "parent_film_key": "bad-santa",
+      "film_id": "tmdb:10147",
+      "film_title": "Bad Santa",
+      "opening_date": "2026-12-04",
+      "theaters_on_opening_date": [
+        "amc-alderwood-mall-16",
+        "amc-southcenter-16"
+      ],
+      "theater_count_on_opening_date": 2,
+      "visible_showtime_count": 8,
+      "engagement_days": 2,
+      "historical_screening_count": 4,
+      "opening_type": "theatrical",
+      "confidence": "high",
+      "evidence": {
+        "identity_method": "film_id",
+        "variant_showtime_film_keys": [
+          "bad-santa"
+        ],
+        "distinct_scheduled_dates": 2,
+        "bootstrap_theater_ids": [],
+        "mature_theater_ids": [
+          "amc-alderwood-mall-16",
           "amc-southcenter-16"
         ],
         "sources": [
@@ -674,88 +676,26 @@
       "override": null
     },
     {
-      "showtime_film_key": "big-trouble-in-little-china",
-      "parent_film_key": "big-trouble-in-little-china",
-      "film_id": "tmdb:6978",
-      "film_title": "Big Trouble in Little China",
-      "opening_date": "2026-11-27",
-      "theaters_on_opening_date": [
-        "central-cinema"
-      ],
-      "theater_count_on_opening_date": 1,
-      "visible_showtime_count": 12,
-      "engagement_days": 5,
-      "historical_screening_count": 10,
-      "opening_type": "repertory",
-      "confidence": "high",
-      "evidence": {
-        "identity_method": "film_id",
-        "variant_showtime_film_keys": [
-          "big-trouble-in-little-china"
-        ],
-        "distinct_scheduled_dates": 5,
-        "bootstrap_theater_ids": [],
-        "mature_theater_ids": [
-          "central-cinema"
-        ],
-        "sources": [
-          "central_cinema"
-        ]
-      },
-      "override": null
-    },
-    {
-      "showtime_film_key": "casablanca-1942",
-      "parent_film_key": "amc-movie-casablanca-1942",
-      "film_id": "tmdb:289",
-      "film_title": "Casablanca (1942)",
-      "opening_date": "2026-11-27",
-      "theaters_on_opening_date": [
-        "central-cinema"
-      ],
-      "theater_count_on_opening_date": 1,
-      "visible_showtime_count": 3,
-      "engagement_days": 5,
-      "historical_screening_count": 5,
-      "opening_type": "repertory",
-      "confidence": "high",
-      "evidence": {
-        "identity_method": "film_id",
-        "variant_showtime_film_keys": [
-          "casablanca-1942"
-        ],
-        "distinct_scheduled_dates": 5,
-        "bootstrap_theater_ids": [],
-        "mature_theater_ids": [
-          "central-cinema"
-        ],
-        "sources": [
-          "central_cinema"
-        ]
-      },
-      "override": null
-    },
-    {
-      "showtime_film_key": "hen",
-      "parent_film_key": "hen",
-      "film_id": null,
-      "film_title": "Hen",
-      "opening_date": "2026-11-27",
+      "showtime_film_key": "on-the-road",
+      "parent_film_key": "on-the-road",
+      "film_id": "tmdb:1476507",
+      "film_title": "On The Road",
+      "opening_date": "2026-12-04",
       "theaters_on_opening_date": [
         "siff-film-center"
       ],
       "theater_count_on_opening_date": 1,
-      "visible_showtime_count": 20,
-      "engagement_days": 7,
-      "historical_screening_count": 15,
+      "visible_showtime_count": 16,
+      "engagement_days": 3,
+      "historical_screening_count": 8,
       "opening_type": "theatrical",
       "confidence": "high",
       "evidence": {
-        "identity_method": "showtime_film_key",
+        "identity_method": "film_id",
         "variant_showtime_film_keys": [
-          "hen"
+          "on-the-road"
         ],
-        "distinct_scheduled_dates": 7,
+        "distinct_scheduled_dates": 3,
         "bootstrap_theater_ids": [],
         "mature_theater_ids": [
           "siff-film-center"
@@ -767,135 +707,48 @@
       "override": null
     },
     {
-      "showtime_film_key": "late-autumn",
-      "parent_film_key": "late-autumn",
-      "film_id": "tmdb:21967",
-      "film_title": "Late Autumn",
-      "opening_date": "2026-11-28",
-      "theaters_on_opening_date": [
-        "northwest-film-forum"
-      ],
-      "theater_count_on_opening_date": 1,
-      "visible_showtime_count": 4,
-      "engagement_days": 2,
-      "historical_screening_count": 4,
-      "opening_type": "repertory",
-      "confidence": "high",
-      "evidence": {
-        "identity_method": "film_id",
-        "variant_showtime_film_keys": [
-          "late-autumn"
-        ],
-        "distinct_scheduled_dates": 2,
-        "bootstrap_theater_ids": [],
-        "mature_theater_ids": [
-          "northwest-film-forum"
-        ],
-        "sources": [
-          "nwff"
-        ]
-      },
-      "override": null
-    },
-    {
-      "showtime_film_key": "perdita-durango",
-      "parent_film_key": "perdita-durango",
+      "showtime_film_key": "spider-man-brand-new-brand-new-day",
+      "parent_film_key": "spider-man-brand-new-brand-new-day",
       "film_id": null,
-      "film_title": "Perdita Durango",
-      "opening_date": "2026-11-28",
+      "film_title": "Spider-Man: (Brand New) Brand New Day",
+      "opening_date": "2026-12-04",
       "theaters_on_opening_date": [
-        "the-beacon"
+        "amc-alderwood-mall-16",
+        "amc-kent-station-14",
+        "amc-southcenter-16",
+        "amc-woodinville-12"
       ],
-      "theater_count_on_opening_date": 1,
-      "visible_showtime_count": 0,
-      "engagement_days": 1,
-      "historical_screening_count": 1,
-      "opening_type": "limited",
+      "theater_count_on_opening_date": 4,
+      "visible_showtime_count": 84,
+      "engagement_days": 6,
+      "historical_screening_count": 42,
+      "opening_type": "theatrical",
       "confidence": "high",
       "evidence": {
         "identity_method": "showtime_film_key",
         "variant_showtime_film_keys": [
-          "perdita-durango"
+          "spider-man-brand-new-brand-new-day"
         ],
-        "distinct_scheduled_dates": 1,
+        "distinct_scheduled_dates": 6,
         "bootstrap_theater_ids": [],
         "mature_theater_ids": [
-          "the-beacon"
+          "amc-alderwood-mall-16",
+          "amc-kent-station-14",
+          "amc-southcenter-16",
+          "amc-woodinville-12"
         ],
         "sources": [
-          "beacon"
+          "amc"
         ]
       },
       "override": null
     },
     {
-      "showtime_film_key": "burning-of-moses-seattle-unrecognized",
-      "parent_film_key": "burning-of-moses-seattle-unrecognized",
-      "film_id": null,
-      "film_title": "The Burning Of Moses Seattle + Unrecognized",
-      "opening_date": "2026-11-28",
-      "theaters_on_opening_date": [
-        "the-beacon"
-      ],
-      "theater_count_on_opening_date": 1,
-      "visible_showtime_count": 0,
-      "engagement_days": 1,
-      "historical_screening_count": 1,
-      "opening_type": "event",
-      "confidence": "high",
-      "evidence": {
-        "identity_method": "showtime_film_key",
-        "variant_showtime_film_keys": [
-          "burning-of-moses-seattle-unrecognized"
-        ],
-        "distinct_scheduled_dates": 1,
-        "bootstrap_theater_ids": [],
-        "mature_theater_ids": [
-          "the-beacon"
-        ],
-        "sources": [
-          "beacon"
-        ]
-      },
-      "override": null
-    },
-    {
-      "showtime_film_key": "tokyo-story",
-      "parent_film_key": "tokyo-story",
-      "film_id": "tmdb:18148",
-      "film_title": "Tokyo Story",
-      "opening_date": "2026-11-28",
-      "theaters_on_opening_date": [
-        "northwest-film-forum"
-      ],
-      "theater_count_on_opening_date": 1,
-      "visible_showtime_count": 4,
-      "engagement_days": 2,
-      "historical_screening_count": 4,
-      "opening_type": "repertory",
-      "confidence": "high",
-      "evidence": {
-        "identity_method": "film_id",
-        "variant_showtime_film_keys": [
-          "tokyo-story"
-        ],
-        "distinct_scheduled_dates": 2,
-        "bootstrap_theater_ids": [],
-        "mature_theater_ids": [
-          "northwest-film-forum"
-        ],
-        "sources": [
-          "nwff"
-        ]
-      },
-      "override": null
-    },
-    {
-      "showtime_film_key": "all-i-desire",
-      "parent_film_key": "all-i-desire",
-      "film_id": "tmdb:63858",
-      "film_title": "All I Desire",
-      "opening_date": "2026-11-29",
+      "showtime_film_key": "living-end",
+      "parent_film_key": "living-end",
+      "film_id": "tmdb:33247",
+      "film_title": "The Living End",
+      "opening_date": "2026-12-04",
       "theaters_on_opening_date": [
         "the-beacon"
       ],
@@ -908,7 +761,7 @@
       "evidence": {
         "identity_method": "film_id",
         "variant_showtime_film_keys": [
-          "all-i-desire"
+          "living-end"
         ],
         "distinct_scheduled_dates": 2,
         "bootstrap_theater_ids": [],
@@ -922,13 +775,44 @@
       "override": null
     },
     {
-      "showtime_film_key": "baxter-vera-baxter",
-      "parent_film_key": "baxter-vera-baxter",
-      "film_id": "tmdb:65719",
-      "film_title": "Baxter. Vera Baxter",
-      "opening_date": "2026-11-29",
+      "showtime_film_key": "under-an-olive-tree-the-resistance-of-beita",
+      "parent_film_key": "under-an-olive-tree-the-resistance-of-beita",
+      "film_id": null,
+      "film_title": "Under An Olive Tree + The Resistance Of Beita",
+      "opening_date": "2026-12-04",
       "theaters_on_opening_date": [
         "the-beacon"
+      ],
+      "theater_count_on_opening_date": 1,
+      "visible_showtime_count": 2,
+      "engagement_days": 1,
+      "historical_screening_count": 1,
+      "opening_type": "event",
+      "confidence": "high",
+      "evidence": {
+        "identity_method": "showtime_film_key",
+        "variant_showtime_film_keys": [
+          "under-an-olive-tree-the-resistance-of-beita"
+        ],
+        "distinct_scheduled_dates": 1,
+        "bootstrap_theater_ids": [],
+        "mature_theater_ids": [
+          "the-beacon"
+        ],
+        "sources": [
+          "beacon"
+        ]
+      },
+      "override": null
+    },
+    {
+      "showtime_film_key": "carol",
+      "parent_film_key": "carol",
+      "film_id": "tmdb:258480",
+      "film_title": "Carol",
+      "opening_date": "2026-12-05",
+      "theaters_on_opening_date": [
+        "northwest-film-forum"
       ],
       "theater_count_on_opening_date": 1,
       "visible_showtime_count": 2,
@@ -939,15 +823,347 @@
       "evidence": {
         "identity_method": "film_id",
         "variant_showtime_film_keys": [
-          "baxter-vera-baxter"
+          "carol"
         ],
         "distinct_scheduled_dates": 1,
+        "bootstrap_theater_ids": [],
+        "mature_theater_ids": [
+          "northwest-film-forum"
+        ],
+        "sources": [
+          "nwff"
+        ]
+      },
+      "override": null
+    },
+    {
+      "showtime_film_key": "high-ground",
+      "parent_film_key": "high-ground",
+      "film_id": "tmdb:1766349",
+      "film_title": "High Ground",
+      "opening_date": "2026-12-05",
+      "theaters_on_opening_date": [
+        "tasveer-film-center"
+      ],
+      "theater_count_on_opening_date": 1,
+      "visible_showtime_count": 2,
+      "engagement_days": 1,
+      "historical_screening_count": 1,
+      "opening_type": "limited",
+      "confidence": "high",
+      "evidence": {
+        "identity_method": "film_id",
+        "variant_showtime_film_keys": [
+          "high-ground"
+        ],
+        "distinct_scheduled_dates": 1,
+        "bootstrap_theater_ids": [],
+        "mature_theater_ids": [
+          "tasveer-film-center"
+        ],
+        "sources": [
+          "tasveer"
+        ]
+      },
+      "override": null
+    },
+    {
+      "showtime_film_key": "met-opera-samson-et-dalila-2026",
+      "parent_film_key": "amc-movie-83930",
+      "film_id": null,
+      "film_title": "MET Opera: Samson et Dalila (2026)",
+      "opening_date": "2026-12-05",
+      "theaters_on_opening_date": [
+        "amc-alderwood-mall-16",
+        "amc-kent-station-14",
+        "amc-oak-tree-6",
+        "amc-pacific-place-11",
+        "amc-southcenter-16"
+      ],
+      "theater_count_on_opening_date": 5,
+      "visible_showtime_count": 5,
+      "engagement_days": 1,
+      "historical_screening_count": 5,
+      "opening_type": "event",
+      "confidence": "high",
+      "evidence": {
+        "identity_method": "parent_film_key",
+        "variant_showtime_film_keys": [
+          "met-opera-samson-et-dalila-2026"
+        ],
+        "distinct_scheduled_dates": 1,
+        "bootstrap_theater_ids": [],
+        "mature_theater_ids": [
+          "amc-alderwood-mall-16",
+          "amc-kent-station-14",
+          "amc-oak-tree-6",
+          "amc-pacific-place-11",
+          "amc-southcenter-16"
+        ],
+        "sources": [
+          "amc"
+        ]
+      },
+      "override": null
+    },
+    {
+      "showtime_film_key": "tokyo-godfathers",
+      "parent_film_key": "tokyo-godfathers",
+      "film_id": "tmdb:13398",
+      "film_title": "Tokyo Godfathers",
+      "opening_date": "2026-12-05",
+      "theaters_on_opening_date": [
+        "northwest-film-forum"
+      ],
+      "theater_count_on_opening_date": 1,
+      "visible_showtime_count": 10,
+      "engagement_days": 4,
+      "historical_screening_count": 5,
+      "opening_type": "repertory",
+      "confidence": "high",
+      "evidence": {
+        "identity_method": "film_id",
+        "variant_showtime_film_keys": [
+          "tokyo-godfathers"
+        ],
+        "distinct_scheduled_dates": 4,
+        "bootstrap_theater_ids": [],
+        "mature_theater_ids": [
+          "northwest-film-forum"
+        ],
+        "sources": [
+          "nwff"
+        ]
+      },
+      "override": null
+    },
+    {
+      "showtime_film_key": "dr-seuss-how-the-grinch-stole-christmas",
+      "parent_film_key": "dr-seuss-how-the-grinch-stole-christmas",
+      "film_id": null,
+      "film_title": "Dr. Seuss' How The Grinch Stole Christmas",
+      "opening_date": "2026-12-06",
+      "theaters_on_opening_date": [
+        "amc-alderwood-mall-16",
+        "amc-southcenter-16"
+      ],
+      "theater_count_on_opening_date": 2,
+      "visible_showtime_count": 8,
+      "engagement_days": 2,
+      "historical_screening_count": 4,
+      "opening_type": "theatrical",
+      "confidence": "high",
+      "evidence": {
+        "identity_method": "showtime_film_key",
+        "variant_showtime_film_keys": [
+          "dr-seuss-how-the-grinch-stole-christmas"
+        ],
+        "distinct_scheduled_dates": 2,
+        "bootstrap_theater_ids": [],
+        "mature_theater_ids": [
+          "amc-alderwood-mall-16",
+          "amc-southcenter-16"
+        ],
+        "sources": [
+          "amc"
+        ]
+      },
+      "override": null
+    },
+    {
+      "showtime_film_key": "girl-with-hyacinths",
+      "parent_film_key": "girl-with-hyacinths",
+      "film_id": "tmdb:81981",
+      "film_title": "Girl With Hyacinths",
+      "opening_date": "2026-12-06",
+      "theaters_on_opening_date": [
+        "the-beacon"
+      ],
+      "theater_count_on_opening_date": 1,
+      "visible_showtime_count": 6,
+      "engagement_days": 3,
+      "historical_screening_count": 3,
+      "opening_type": "repertory",
+      "confidence": "high",
+      "evidence": {
+        "identity_method": "film_id",
+        "variant_showtime_film_keys": [
+          "girl-with-hyacinths"
+        ],
+        "distinct_scheduled_dates": 3,
         "bootstrap_theater_ids": [],
         "mature_theater_ids": [
           "the-beacon"
         ],
         "sources": [
           "beacon"
+        ]
+      },
+      "override": null
+    },
+    {
+      "showtime_film_key": "it-happened-one-night",
+      "parent_film_key": "it-happened-one-night",
+      "film_id": "tmdb:3078",
+      "film_title": "It Happened One Night",
+      "opening_date": "2026-12-06",
+      "theaters_on_opening_date": [
+        "the-beacon"
+      ],
+      "theater_count_on_opening_date": 1,
+      "visible_showtime_count": 4,
+      "engagement_days": 2,
+      "historical_screening_count": 2,
+      "opening_type": "event",
+      "confidence": "high",
+      "evidence": {
+        "identity_method": "film_id",
+        "variant_showtime_film_keys": [
+          "it-happened-one-night"
+        ],
+        "distinct_scheduled_dates": 2,
+        "bootstrap_theater_ids": [],
+        "mature_theater_ids": [
+          "the-beacon"
+        ],
+        "sources": [
+          "beacon"
+        ]
+      },
+      "override": null
+    },
+    {
+      "showtime_film_key": "rbo-nutcracker-2026",
+      "parent_film_key": "amc-movie-85431",
+      "film_id": null,
+      "film_title": "RBO - Nutcracker (2026)",
+      "opening_date": "2026-12-06",
+      "theaters_on_opening_date": [
+        "amc-pacific-place-11"
+      ],
+      "theater_count_on_opening_date": 1,
+      "visible_showtime_count": 1,
+      "engagement_days": 1,
+      "historical_screening_count": 1,
+      "opening_type": "limited",
+      "confidence": "high",
+      "evidence": {
+        "identity_method": "parent_film_key",
+        "variant_showtime_film_keys": [
+          "rbo-nutcracker-2026"
+        ],
+        "distinct_scheduled_dates": 1,
+        "bootstrap_theater_ids": [],
+        "mature_theater_ids": [
+          "amc-pacific-place-11"
+        ],
+        "sources": [
+          "amc"
+        ]
+      },
+      "override": null
+    },
+    {
+      "showtime_film_key": "maltese-falcon-85th-anniversary",
+      "parent_film_key": "maltese-falcon",
+      "film_id": "tmdb:963",
+      "film_title": "The Maltese Falcon",
+      "opening_date": "2026-12-06",
+      "theaters_on_opening_date": [
+        "amc-alderwood-mall-16",
+        "amc-kent-station-14",
+        "amc-southcenter-16",
+        "amc-woodinville-12"
+      ],
+      "theater_count_on_opening_date": 4,
+      "visible_showtime_count": 8,
+      "engagement_days": 2,
+      "historical_screening_count": 8,
+      "opening_type": "repertory",
+      "confidence": "high",
+      "evidence": {
+        "identity_method": "film_id",
+        "variant_showtime_film_keys": [
+          "maltese-falcon-85th-anniversary"
+        ],
+        "distinct_scheduled_dates": 2,
+        "bootstrap_theater_ids": [],
+        "mature_theater_ids": [
+          "amc-alderwood-mall-16",
+          "amc-kent-station-14",
+          "amc-southcenter-16",
+          "amc-woodinville-12"
+        ],
+        "sources": [
+          "amc"
+        ]
+      },
+      "override": null
+    },
+    {
+      "showtime_film_key": "twilight-35mm",
+      "parent_film_key": "twilight-35mm",
+      "film_id": "tmdb:8966",
+      "film_title": "Twilight (35mm)",
+      "opening_date": "2026-12-06",
+      "theaters_on_opening_date": [
+        "siff-cinema-uptown"
+      ],
+      "theater_count_on_opening_date": 1,
+      "visible_showtime_count": 2,
+      "engagement_days": 1,
+      "historical_screening_count": 1,
+      "opening_type": "limited",
+      "confidence": "high",
+      "evidence": {
+        "identity_method": "film_id",
+        "variant_showtime_film_keys": [
+          "twilight-35mm"
+        ],
+        "distinct_scheduled_dates": 1,
+        "bootstrap_theater_ids": [],
+        "mature_theater_ids": [
+          "siff-cinema-uptown"
+        ],
+        "sources": [
+          "siff"
+        ]
+      },
+      "override": null
+    },
+    {
+      "showtime_film_key": "zero-a-d-the-birth-of-christ-early-access-event",
+      "parent_film_key": "zero-a-d-the-birth-of-christ-event",
+      "film_id": null,
+      "film_title": "ZERO A.D.: The Birth of Christ Event",
+      "opening_date": "2026-12-06",
+      "theaters_on_opening_date": [
+        "amc-alderwood-mall-16",
+        "amc-kent-station-14",
+        "amc-southcenter-16",
+        "amc-woodinville-12"
+      ],
+      "theater_count_on_opening_date": 4,
+      "visible_showtime_count": 4,
+      "engagement_days": 1,
+      "historical_screening_count": 4,
+      "opening_type": "event",
+      "confidence": "high",
+      "evidence": {
+        "identity_method": "parent_film_key",
+        "variant_showtime_film_keys": [
+          "zero-a-d-the-birth-of-christ-early-access-event"
+        ],
+        "distinct_scheduled_dates": 1,
+        "bootstrap_theater_ids": [],
+        "mature_theater_ids": [
+          "amc-alderwood-mall-16",
+          "amc-kent-station-14",
+          "amc-southcenter-16",
+          "amc-woodinville-12"
+        ],
+        "sources": [
+          "amc"
         ]
       },
       "override": null
