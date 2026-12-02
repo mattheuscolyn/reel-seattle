@@ -1,12 +1,12 @@
 {
   "catalog_path": "data/film_identity/film_identity_catalog.json",
   "collisions": 0,
-  "coverage_rate": 0.5706806282722513,
-  "generated_at": "2026-11-30T19:49:04+00:00",
+  "coverage_rate": 0.5323383084577115,
+  "generated_at": "2026-12-02T00:53:20+00:00",
   "index_size": 117,
   "invalid_identities": 0,
-  "mapping_misses": 82,
-  "non_null_film_id": 109,
+  "mapping_misses": 94,
+  "non_null_film_id": 107,
   "notes": [
     "Public film_id emits confirmed tmdb:<id> only; unmatched/program → null.",
     "Mapping key is source_identity_key (source|id|sid preferred).",
@@ -14,12 +14,12 @@
     "Saved/Seen/NI readers prefer filmId with showtimeFilmKey aliases (T-FILMID-03).",
     "Film Detail / Home / Search join enrichment by exact filmId only."
   ],
-  "null_film_id": 82,
+  "null_film_id": 94,
   "per_source": {
     "amc": {
-      "films": 83,
-      "null_film_id": 47,
-      "with_film_id": 36
+      "films": 88,
+      "null_film_id": 53,
+      "with_film_id": 35
     },
     "anderson_school": {
       "films": 1,
@@ -27,13 +27,13 @@
       "with_film_id": 0
     },
     "beacon": {
-      "films": 37,
+      "films": 36,
       "null_film_id": 11,
-      "with_film_id": 26
+      "with_film_id": 25
     },
     "central_cinema": {
-      "films": 3,
-      "null_film_id": 0,
+      "films": 5,
+      "null_film_id": 2,
       "with_film_id": 3
     },
     "grand_illusion": {
@@ -42,13 +42,13 @@
       "with_film_id": 3
     },
     "majestic_bay": {
-      "films": 8,
-      "null_film_id": 4,
-      "with_film_id": 4
+      "films": 10,
+      "null_film_id": 5,
+      "with_film_id": 5
     },
     "nwff": {
-      "films": 29,
-      "null_film_id": 9,
+      "films": 32,
+      "null_film_id": 12,
       "with_film_id": 20
     },
     "siff": {
@@ -57,17 +57,26 @@
       "with_film_id": 26
     },
     "tasveer": {
-      "films": 4,
-      "null_film_id": 1,
-      "with_film_id": 3
+      "films": 6,
+      "null_film_id": 2,
+      "with_film_id": 4
     }
+  },
+  "performance_identity": {
+    "ambiguous": 0,
+    "inherited_from_registry": 12,
+    "matched": 0,
+    "registry_path": "data/performance_identity/performance_identity_current.json",
+    "registry_persisted": false,
+    "registry_upserts": 0,
+    "unmatched_gi": 11
   },
   "repeated_canonical_across_films": 3,
   "schema_version": "1.0.0",
   "source_fallback_emitted": 0,
   "status": "ok",
-  "total_public_films": 191,
-  "unique_tmdb_ids": 106,
+  "total_public_films": 201,
+  "unique_tmdb_ids": 104,
   "warning_count": 0,
   "warnings": []
 }

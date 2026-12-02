@@ -1,6 +1,6 @@
 {
   "schema_version": "1.1.0",
-  "generated_at": "2026-11-30T13:30:54-08:00",
+  "generated_at": "2026-12-01T16:57:35-08:00",
   "timezone": "America/Los_Angeles",
   "week": {
     "start_date": "2026-11-30",
@@ -12,7 +12,7 @@
     "description": "Citywide opening_date is the earliest non-canceled scheduled Date across enabled Seattle theaters after collapsing variants to parent film identity. A film is a member when week_start <= opening_date <= week_end (Pacific Monday–Sunday). Current showtimes join visibility metadata only. opening_type is soft QA classification (theatrical/repertory/event/limited) and does not affect membership."
   },
   "stats": {
-    "entry_count": 35,
+    "entry_count": 39,
     "low_confidence_count": 0,
     "override_applied_count": 0,
     "earliest_opening_date": "2026-11-30",
@@ -21,7 +21,7 @@
       "repertory": 8,
       "limited": 10,
       "event": 6,
-      "theatrical": 11
+      "theatrical": 15
     }
   },
   "entries": [
@@ -35,7 +35,7 @@
         "the-beacon"
       ],
       "theater_count_on_opening_date": 1,
-      "visible_showtime_count": 4,
+      "visible_showtime_count": 2,
       "engagement_days": 2,
       "historical_screening_count": 2,
       "opening_type": "repertory",
@@ -66,9 +66,9 @@
         "the-beacon"
       ],
       "theater_count_on_opening_date": 1,
-      "visible_showtime_count": 6,
-      "engagement_days": 3,
-      "historical_screening_count": 3,
+      "visible_showtime_count": 8,
+      "engagement_days": 4,
+      "historical_screening_count": 4,
       "opening_type": "repertory",
       "confidence": "high",
       "evidence": {
@@ -76,7 +76,7 @@
         "variant_showtime_film_keys": [
           "sansho-the-bailiff"
         ],
-        "distinct_scheduled_dates": 3,
+        "distinct_scheduled_dates": 4,
         "bootstrap_theater_ids": [],
         "mature_theater_ids": [
           "the-beacon"
@@ -336,6 +336,72 @@
       "override": null
     },
     {
+      "showtime_film_key": "above-the-below",
+      "parent_film_key": "above-the-below",
+      "film_id": null,
+      "film_title": "Above the Below",
+      "opening_date": "2026-12-03",
+      "theaters_on_opening_date": [
+        "amc-kent-station-14",
+        "amc-southcenter-16",
+        "amc-woodinville-12"
+      ],
+      "theater_count_on_opening_date": 3,
+      "visible_showtime_count": 58,
+      "engagement_days": 7,
+      "historical_screening_count": 29,
+      "opening_type": "theatrical",
+      "confidence": "high",
+      "evidence": {
+        "identity_method": "showtime_film_key",
+        "variant_showtime_film_keys": [
+          "above-the-below"
+        ],
+        "distinct_scheduled_dates": 7,
+        "bootstrap_theater_ids": [],
+        "mature_theater_ids": [
+          "amc-kent-station-14",
+          "amc-southcenter-16",
+          "amc-woodinville-12"
+        ],
+        "sources": [
+          "amc"
+        ]
+      },
+      "override": null
+    },
+    {
+      "showtime_film_key": "alias-rukmini",
+      "parent_film_key": "alias-rukmini",
+      "film_id": null,
+      "film_title": "Alias Rukmini",
+      "opening_date": "2026-12-03",
+      "theaters_on_opening_date": [
+        "amc-southcenter-16"
+      ],
+      "theater_count_on_opening_date": 1,
+      "visible_showtime_count": 14,
+      "engagement_days": 7,
+      "historical_screening_count": 7,
+      "opening_type": "theatrical",
+      "confidence": "high",
+      "evidence": {
+        "identity_method": "showtime_film_key",
+        "variant_showtime_film_keys": [
+          "alias-rukmini"
+        ],
+        "distinct_scheduled_dates": 7,
+        "bootstrap_theater_ids": [],
+        "mature_theater_ids": [
+          "amc-southcenter-16"
+        ],
+        "sources": [
+          "amc"
+        ]
+      },
+      "override": null
+    },
+    {
       "showtime_film_key": "beavis-and-butt-head-do-america-35mm",
       "parent_film_key": "beavis-and-butt-head-do-america-35mm",
       "film_id": "tmdb:3179",
@@ -382,9 +448,9 @@
         "amc-woodinville-12"
       ],
       "theater_count_on_opening_date": 7,
-      "visible_showtime_count": 512,
+      "visible_showtime_count": 526,
       "engagement_days": 14,
-      "historical_screening_count": 256,
+      "historical_screening_count": 263,
       "opening_type": "theatrical",
       "confidence": "high",
       "evidence": {
@@ -482,12 +548,14 @@
       "film_title": "November 1963",
       "opening_date": "2026-12-03",
       "theaters_on_opening_date": [
-        "amc-southcenter-16"
+        "amc-kent-station-14",
+        "amc-southcenter-16",
+        "amc-woodinville-12"
       ],
-      "theater_count_on_opening_date": 1,
-      "visible_showtime_count": 8,
+      "theater_count_on_opening_date": 3,
+      "visible_showtime_count": 47,
       "engagement_days": 7,
-      "historical_screening_count": 8,
+      "historical_screening_count": 47,
       "opening_type": "theatrical",
       "confidence": "high",
       "evidence": {
@@ -498,7 +566,9 @@
         "distinct_scheduled_dates": 7,
         "bootstrap_theater_ids": [],
         "mature_theater_ids": [
-          "amc-southcenter-16"
+          "amc-kent-station-14",
+          "amc-southcenter-16",
+          "amc-woodinville-12"
         ],
         "sources": [
           "amc"
@@ -549,9 +619,9 @@
         "amc-alderwood-mall-16"
       ],
       "theater_count_on_opening_date": 1,
-      "visible_showtime_count": 18,
+      "visible_showtime_count": 30,
       "engagement_days": 7,
-      "historical_screening_count": 9,
+      "historical_screening_count": 15,
       "opening_type": "theatrical",
       "confidence": "high",
       "evidence": {
@@ -616,15 +686,16 @@
         "amc-woodinville-12"
       ],
       "theater_count_on_opening_date": 6,
-      "visible_showtime_count": 608,
+      "visible_showtime_count": 761,
       "engagement_days": 16,
-      "historical_screening_count": 304,
+      "historical_screening_count": 381,
       "opening_type": "theatrical",
       "confidence": "high",
       "evidence": {
         "identity_method": "film_id",
         "variant_showtime_film_keys": [
-          "violent-night-2"
+          "violent-night-2",
+          "violent-night-2-sensory-friendly-screening"
         ],
         "distinct_scheduled_dates": 16,
         "bootstrap_theater_ids": [],
@@ -635,6 +706,39 @@
           "amc-pacific-place-11",
           "amc-southcenter-16",
           "amc-woodinville-12"
+        ],
+        "sources": [
+          "amc"
+        ]
+      },
+      "override": null
+    },
+    {
+      "showtime_film_key": "vrushakarma",
+      "parent_film_key": "vrushakarma",
+      "film_id": null,
+      "film_title": "Vrushakarma",
+      "opening_date": "2026-12-03",
+      "theaters_on_opening_date": [
+        "amc-alderwood-mall-16",
+        "amc-southcenter-16"
+      ],
+      "theater_count_on_opening_date": 2,
+      "visible_showtime_count": 24,
+      "engagement_days": 7,
+      "historical_screening_count": 12,
+      "opening_type": "theatrical",
+      "confidence": "high",
+      "evidence": {
+        "identity_method": "showtime_film_key",
+        "variant_showtime_film_keys": [
+          "vrushakarma"
+        ],
+        "distinct_scheduled_dates": 7,
+        "bootstrap_theater_ids": [],
+        "mature_theater_ids": [
+          "amc-alderwood-mall-16",
+          "amc-southcenter-16"
         ],
         "sources": [
           "amc"
@@ -668,6 +772,37 @@
         "mature_theater_ids": [
           "amc-alderwood-mall-16",
           "amc-southcenter-16"
+        ],
+        "sources": [
+          "amc"
+        ]
+      },
+      "override": null
+    },
+    {
+      "showtime_film_key": "eetha",
+      "parent_film_key": "eetha",
+      "film_id": null,
+      "film_title": "Eetha",
+      "opening_date": "2026-12-04",
+      "theaters_on_opening_date": [
+        "amc-alderwood-mall-16"
+      ],
+      "theater_count_on_opening_date": 1,
+      "visible_showtime_count": 12,
+      "engagement_days": 6,
+      "historical_screening_count": 6,
+      "opening_type": "theatrical",
+      "confidence": "high",
+      "evidence": {
+        "identity_method": "showtime_film_key",
+        "variant_showtime_film_keys": [
+          "eetha"
+        ],
+        "distinct_scheduled_dates": 6,
+        "bootstrap_theater_ids": [],
+        "mature_theater_ids": [
+          "amc-alderwood-mall-16"
         ],
         "sources": [
           "amc"
@@ -714,14 +849,15 @@
       "opening_date": "2026-12-04",
       "theaters_on_opening_date": [
         "amc-alderwood-mall-16",
+        "amc-factoria-8",
         "amc-kent-station-14",
         "amc-southcenter-16",
         "amc-woodinville-12"
       ],
-      "theater_count_on_opening_date": 4,
-      "visible_showtime_count": 84,
+      "theater_count_on_opening_date": 5,
+      "visible_showtime_count": 250,
       "engagement_days": 6,
-      "historical_screening_count": 42,
+      "historical_screening_count": 125,
       "opening_type": "theatrical",
       "confidence": "high",
       "evidence": {
@@ -733,6 +869,7 @@
         "bootstrap_theater_ids": [],
         "mature_theater_ids": [
           "amc-alderwood-mall-16",
+          "amc-factoria-8",
           "amc-kent-station-14",
           "amc-southcenter-16",
           "amc-woodinville-12"

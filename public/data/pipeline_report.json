@@ -1,18 +1,18 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-11-30T09:58:14-08:00",
+  "generated_at": "2026-12-01T16:53:16-08:00",
   "status": "success",
   "window": {
-    "start_date": "2026-11-30",
-    "end_date": "2027-07-08"
+    "start_date": "2026-12-01",
+    "end_date": "2027-12-01"
   },
   "sources": {
     "amc": {
       "status": "success",
-      "showtime_count": 7218,
-      "film_count": 83,
+      "showtime_count": 8200,
+      "film_count": 88,
       "theater_count": 7,
-      "last_successful_run": "2026-11-30",
+      "last_successful_run": "2026-12-02",
       "warnings": [
         "AMC allowlist: 2 disabled registry matches skipped: AMC Kitsap 8, AMC Lakewood Mall 12"
       ],
@@ -20,45 +20,53 @@
     },
     "siff": {
       "status": "success",
-      "showtime_count": 201,
+      "showtime_count": 191,
       "film_count": 33,
       "theater_count": 3,
       "last_successful_run": "2026-11-30",
       "warnings": [
+        "SIFF date parse failed for cinema/in-theaters/club-kid: 'Tuesday, December 1, 2026' (date_outside_window_or_unresolvable)",
+        "SIFF date parse failed for cinema/in-theaters/elsinore: 'Tuesday, December 1, 2026' (date_outside_window_or_unresolvable)",
+        "SIFF date parse failed for cinema/in-theaters/hen: 'Tuesday, December 1, 2026' (date_outside_window_or_unresolvable)",
+        "SIFF date parse failed for cinema/in-theaters/paper-tiger: 'Tuesday, December 1, 2026' (date_outside_window_or_unresolvable)",
+        "SIFF date parse failed for cinema/in-theaters/the-oldest-person-in-the-world: 'Tuesday, December 1, 2026' (date_outside_window_or_unresolvable)",
+        "SIFF date parse failed for cinema/in-theaters/wild-horse-nine: 'Tuesday, December 1, 2026' (date_outside_window_or_unresolvable)",
         "SIFF parent/series page with no direct showtimes: programs-and-events/celluloid-screenings",
         "SIFF parent/series page with no direct showtimes: programs-and-events/community-screenings",
         "SIFF parent/series page with no direct showtimes: programs-and-events/holiday-favorites",
         "SIFF parent/series page with no direct showtimes: programs-and-events/siff-book-club",
         "SIFF parent/series page with no direct showtimes: programs-and-events/siff-movie-club",
         "SIFF parent/series page with no direct showtimes: programs-and-events/the-godfather-trilogy",
-        "SIFF parent/series page with no direct showtimes: programs-and-events/the-open-road"
+        "SIFF parent/series page with no direct showtimes: programs-and-events/the-open-road",
+        "SIFF scrape partial: 7 showtime occurrence(s) unresolved; retained prior future rows (restate blocked).",
+        "SIFF scrape partial: 52 of 52 program pages parsed; retained prior future rows."
       ],
       "errors": []
     },
     "beacon": {
       "status": "success",
-      "showtime_count": 63,
-      "film_count": 37,
+      "showtime_count": 62,
+      "film_count": 36,
       "theater_count": 1,
-      "last_successful_run": "2026-11-30",
+      "last_successful_run": "2026-12-02",
       "warnings": [],
       "errors": []
     },
     "nwff": {
       "status": "success",
-      "showtime_count": 79,
-      "film_count": 29,
+      "showtime_count": 89,
+      "film_count": 32,
       "theater_count": 1,
-      "last_successful_run": "2026-11-30",
+      "last_successful_run": "2026-12-02",
       "warnings": [],
       "errors": []
     },
     "central_cinema": {
       "status": "success",
-      "showtime_count": 9,
-      "film_count": 3,
+      "showtime_count": 8,
+      "film_count": 5,
       "theater_count": 1,
-      "last_successful_run": "2026-11-30",
+      "last_successful_run": "2026-12-02",
       "warnings": [],
       "errors": []
     },
@@ -70,16 +78,15 @@
       "last_successful_run": "2026-11-12",
       "warnings": [],
       "errors": [
-        "{'code': 'unknown_or_missing_venue', 'message': 'unknown_venue:The Egyptian Theater', 'source_program_id': 'love-exposure-new-4k-restoration', 'source_value': 'The Egyptian Theater – 805 E Pine St, Seattle', 'affects_completeness': True}",
-        "{'code': 'unknown_or_missing_venue', 'message': 'unknown_venue:The Egyptian Theater', 'source_program_id': 'the-host-new-4k-restoration', 'source_value': 'The Egyptian Theater – 805 E Pine St, Seattle', 'affects_completeness': True}"
+        "{'code': 'unknown_or_missing_venue', 'message': 'unknown_venue:The Egyptian Theater', 'source_program_id': 'love-exposure-new-4k-restoration', 'source_value': 'The Egyptian Theater – 805 E Pine St, Seattle', 'affects_completeness': True}"
       ]
     },
     "tasveer": {
       "status": "success",
-      "showtime_count": 11,
-      "film_count": 4,
+      "showtime_count": 36,
+      "film_count": 6,
       "theater_count": 1,
-      "last_successful_run": "2026-11-30",
+      "last_successful_run": "2026-12-02",
       "warnings": [],
       "errors": []
     },
@@ -88,7 +95,7 @@
       "showtime_count": 7,
       "film_count": 1,
       "theater_count": 1,
-      "last_successful_run": "2026-11-30",
+      "last_successful_run": "2026-12-02",
       "warnings": [],
       "errors": []
     },
@@ -105,17 +112,17 @@
     },
     "majestic_bay": {
       "status": "success",
-      "showtime_count": 61,
-      "film_count": 8,
+      "showtime_count": 103,
+      "film_count": 10,
       "theater_count": 1,
-      "last_successful_run": "2026-11-30",
+      "last_successful_run": "2026-12-02",
       "warnings": [],
       "errors": []
     }
   },
   "totals": {
-    "showtime_count": 7660,
-    "film_count": 191,
+    "showtime_count": 8707,
+    "film_count": 201,
     "theater_count": 16
   },
   "messages": [],
@@ -128,15 +135,15 @@
     "outcome": "promoted",
     "artifacts_written_this_run": true,
     "artifacts_retained_from_prior": false,
-    "reported_at": "2026-11-30T10:10:19-08:00",
-    "last_successful_build_at": "2026-11-30T10:08:44-08:00",
+    "reported_at": "2026-12-01T17:04:23-08:00",
+    "last_successful_build_at": "2026-12-01T17:02:43-08:00",
     "message": "AMC source catalog: promoted",
     "warnings": [],
     "errors": [],
     "refresh": {
-      "active_ids": 83,
-      "selected": 83,
-      "success": 83,
+      "active_ids": 88,
+      "selected": 88,
+      "success": 88,
       "failed": 0,
       "invalid": 0
     },
@@ -147,8 +154,8 @@
         "exists": true,
         "valid": true,
         "schema_version": "1.0.0",
-        "generated_at": "2026-11-30T10:08:44-08:00",
-        "record_count": 486,
+        "generated_at": "2026-12-01T17:02:43-08:00",
+        "record_count": 492,
         "written_this_run": true,
         "retained_from_prior": false,
         "warnings": [],
@@ -160,8 +167,8 @@
         "exists": true,
         "valid": true,
         "schema_version": "1.0.0",
-        "generated_at": "2026-11-30T10:08:44-08:00",
-        "record_count": 433,
+        "generated_at": "2026-12-01T17:02:43-08:00",
+        "record_count": 437,
         "written_this_run": true,
         "retained_from_prior": false,
         "warnings": [],
@@ -169,42 +176,42 @@
       }
     },
     "products_summary": {
-      "total": 486,
-      "active": 83,
-      "inactive": 403,
-      "with_release_id": 477,
+      "total": 492,
+      "active": 88,
+      "inactive": 404,
+      "with_release_id": 483,
       "without_release_id": 9,
       "refresh_pending": 0,
-      "refresh_success": 486,
+      "refresh_success": 492,
       "refresh_stale": 0,
       "refresh_failed": 0,
       "refresh_invalid": 0,
       "refresh_status_missing": 0,
       "stored_stats": {
-        "products": 486,
-        "active_products": 83,
-        "inactive_products": 403,
-        "with_release_id": 477,
+        "products": 492,
+        "active_products": 88,
+        "inactive_products": 404,
+        "with_release_id": 483,
         "without_release_id": 9,
         "refresh_pending": 0,
-        "refresh_success": 486,
+        "refresh_success": 492,
         "refresh_stale": 0,
         "refresh_failed": 0,
         "refresh_invalid": 0,
-        "special_presentations": 226
+        "special_presentations": 228
       }
     },
     "releases_summary": {
-      "total": 433,
-      "singleton_groups": 411,
-      "multi_product_groups": 22,
-      "membership_references": 477,
+      "total": 437,
+      "singleton_groups": 414,
+      "multi_product_groups": 23,
+      "membership_references": 483,
       "unresolved_member_references": 0,
       "stored_stats": {
-        "release_observations": 433,
-        "singleton_groups": 411,
-        "multi_product_groups": 22,
-        "largest_group": 19
+        "release_observations": 437,
+        "singleton_groups": 414,
+        "multi_product_groups": 23,
+        "largest_group": 20
       }
     }
   }
