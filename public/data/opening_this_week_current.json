@@ -1,6 +1,6 @@
 {
   "schema_version": "1.1.0",
-  "generated_at": "2026-12-01T16:57:35-08:00",
+  "generated_at": "2026-12-02T22:05:59-08:00",
   "timezone": "America/Los_Angeles",
   "week": {
     "start_date": "2026-11-30",
@@ -12,16 +12,16 @@
     "description": "Citywide opening_date is the earliest non-canceled scheduled Date across enabled Seattle theaters after collapsing variants to parent film identity. A film is a member when week_start <= opening_date <= week_end (Pacific Monday–Sunday). Current showtimes join visibility metadata only. opening_type is soft QA classification (theatrical/repertory/event/limited) and does not affect membership."
   },
   "stats": {
-    "entry_count": 39,
+    "entry_count": 45,
     "low_confidence_count": 0,
     "override_applied_count": 0,
     "earliest_opening_date": "2026-11-30",
     "latest_opening_date": "2026-12-06",
     "opening_type_counts": {
-      "repertory": 8,
-      "limited": 10,
+      "repertory": 9,
+      "limited": 11,
       "event": 6,
-      "theatrical": 15
+      "theatrical": 19
     }
   },
   "entries": [
@@ -35,7 +35,7 @@
         "the-beacon"
       ],
       "theater_count_on_opening_date": 1,
-      "visible_showtime_count": 2,
+      "visible_showtime_count": 0,
       "engagement_days": 2,
       "historical_screening_count": 2,
       "opening_type": "repertory",
@@ -66,9 +66,9 @@
         "the-beacon"
       ],
       "theater_count_on_opening_date": 1,
-      "visible_showtime_count": 8,
-      "engagement_days": 4,
-      "historical_screening_count": 4,
+      "visible_showtime_count": 4,
+      "engagement_days": 3,
+      "historical_screening_count": 3,
       "opening_type": "repertory",
       "confidence": "high",
       "evidence": {
@@ -76,7 +76,7 @@
         "variant_showtime_film_keys": [
           "sansho-the-bailiff"
         ],
-        "distinct_scheduled_dates": 4,
+        "distinct_scheduled_dates": 3,
         "bootstrap_theater_ids": [],
         "mature_theater_ids": [
           "the-beacon"
@@ -97,7 +97,7 @@
         "siff-cinema-uptown"
       ],
       "theater_count_on_opening_date": 1,
-      "visible_showtime_count": 2,
+      "visible_showtime_count": 0,
       "engagement_days": 1,
       "historical_screening_count": 1,
       "opening_type": "limited",
@@ -338,7 +338,7 @@
     {
       "showtime_film_key": "above-the-below",
       "parent_film_key": "above-the-below",
-      "film_id": null,
+      "film_id": "tmdb:1198746",
       "film_title": "Above the Below",
       "opening_date": "2026-12-03",
       "theaters_on_opening_date": [
@@ -353,7 +353,7 @@
       "opening_type": "theatrical",
       "confidence": "high",
       "evidence": {
-        "identity_method": "showtime_film_key",
+        "identity_method": "film_id",
         "variant_showtime_film_keys": [
           "above-the-below"
         ],
@@ -721,12 +721,13 @@
       "opening_date": "2026-12-03",
       "theaters_on_opening_date": [
         "amc-alderwood-mall-16",
+        "amc-pacific-place-11",
         "amc-southcenter-16"
       ],
-      "theater_count_on_opening_date": 2,
-      "visible_showtime_count": 24,
+      "theater_count_on_opening_date": 3,
+      "visible_showtime_count": 26,
       "engagement_days": 7,
-      "historical_screening_count": 12,
+      "historical_screening_count": 13,
       "opening_type": "theatrical",
       "confidence": "high",
       "evidence": {
@@ -738,6 +739,7 @@
         "bootstrap_theater_ids": [],
         "mature_theater_ids": [
           "amc-alderwood-mall-16",
+          "amc-pacific-place-11",
           "amc-southcenter-16"
         ],
         "sources": [
@@ -782,7 +784,7 @@
     {
       "showtime_film_key": "eetha",
       "parent_film_key": "eetha",
-      "film_id": null,
+      "film_id": "tmdb:1489396",
       "film_title": "Eetha",
       "opening_date": "2026-12-04",
       "theaters_on_opening_date": [
@@ -795,7 +797,7 @@
       "opening_type": "theatrical",
       "confidence": "high",
       "evidence": {
-        "identity_method": "showtime_film_key",
+        "identity_method": "film_id",
         "variant_showtime_film_keys": [
           "eetha"
         ],
@@ -806,6 +808,99 @@
         ],
         "sources": [
           "amc"
+        ]
+      },
+      "override": null
+    },
+    {
+      "showtime_film_key": "maatrubhumi-may-war-rest-in-peace",
+      "parent_film_key": "maatrubhumi-may-war-rest-in-peace",
+      "film_id": null,
+      "film_title": "Maatrubhumi: May War Rest in Peace",
+      "opening_date": "2026-12-04",
+      "theaters_on_opening_date": [
+        "amc-southcenter-16"
+      ],
+      "theater_count_on_opening_date": 1,
+      "visible_showtime_count": 8,
+      "engagement_days": 4,
+      "historical_screening_count": 4,
+      "opening_type": "theatrical",
+      "confidence": "high",
+      "evidence": {
+        "identity_method": "showtime_film_key",
+        "variant_showtime_film_keys": [
+          "maatrubhumi-may-war-rest-in-peace"
+        ],
+        "distinct_scheduled_dates": 4,
+        "bootstrap_theater_ids": [],
+        "mature_theater_ids": [
+          "amc-southcenter-16"
+        ],
+        "sources": [
+          "amc"
+        ]
+      },
+      "override": null
+    },
+    {
+      "showtime_film_key": "many-many-happy-returns",
+      "parent_film_key": "many-many-happy-returns",
+      "film_id": null,
+      "film_title": "Many Many Happy Returns",
+      "opening_date": "2026-12-04",
+      "theaters_on_opening_date": [
+        "amc-factoria-8"
+      ],
+      "theater_count_on_opening_date": 1,
+      "visible_showtime_count": 18,
+      "engagement_days": 6,
+      "historical_screening_count": 9,
+      "opening_type": "theatrical",
+      "confidence": "high",
+      "evidence": {
+        "identity_method": "showtime_film_key",
+        "variant_showtime_film_keys": [
+          "many-many-happy-returns"
+        ],
+        "distinct_scheduled_dates": 6,
+        "bootstrap_theater_ids": [],
+        "mature_theater_ids": [
+          "amc-factoria-8"
+        ],
+        "sources": [
+          "amc"
+        ]
+      },
+      "override": null
+    },
+    {
+      "showtime_film_key": "minotaur",
+      "parent_film_key": "minotaur",
+      "film_id": null,
+      "film_title": "Minotaur",
+      "opening_date": "2026-12-04",
+      "theaters_on_opening_date": [
+        "siff-cinema-uptown"
+      ],
+      "theater_count_on_opening_date": 1,
+      "visible_showtime_count": 30,
+      "engagement_days": 7,
+      "historical_screening_count": 15,
+      "opening_type": "theatrical",
+      "confidence": "high",
+      "evidence": {
+        "identity_method": "showtime_film_key",
+        "variant_showtime_film_keys": [
+          "minotaur"
+        ],
+        "distinct_scheduled_dates": 7,
+        "bootstrap_theater_ids": [],
+        "mature_theater_ids": [
+          "siff-cinema-uptown"
+        ],
+        "sources": [
+          "siff"
         ]
       },
       "override": null
@@ -837,6 +932,68 @@
         ],
         "sources": [
           "siff"
+        ]
+      },
+      "override": null
+    },
+    {
+      "showtime_film_key": "ray-gunn",
+      "parent_film_key": "ray-gunn",
+      "film_id": null,
+      "film_title": "Ray Gunn",
+      "opening_date": "2026-12-04",
+      "theaters_on_opening_date": [
+        "anderson-school-theater"
+      ],
+      "theater_count_on_opening_date": 1,
+      "visible_showtime_count": 32,
+      "engagement_days": 7,
+      "historical_screening_count": 16,
+      "opening_type": "theatrical",
+      "confidence": "high",
+      "evidence": {
+        "identity_method": "showtime_film_key",
+        "variant_showtime_film_keys": [
+          "ray-gunn"
+        ],
+        "distinct_scheduled_dates": 7,
+        "bootstrap_theater_ids": [],
+        "mature_theater_ids": [
+          "anderson-school-theater"
+        ],
+        "sources": [
+          "anderson_school"
+        ]
+      },
+      "override": null
+    },
+    {
+      "showtime_film_key": "scrooged",
+      "parent_film_key": "scrooged",
+      "film_id": null,
+      "film_title": "Scrooged",
+      "opening_date": "2026-12-04",
+      "theaters_on_opening_date": [
+        "central-cinema"
+      ],
+      "theater_count_on_opening_date": 1,
+      "visible_showtime_count": 2,
+      "engagement_days": 1,
+      "historical_screening_count": 1,
+      "opening_type": "limited",
+      "confidence": "high",
+      "evidence": {
+        "identity_method": "showtime_film_key",
+        "variant_showtime_film_keys": [
+          "scrooged"
+        ],
+        "distinct_scheduled_dates": 1,
+        "bootstrap_theater_ids": [],
+        "mature_theater_ids": [
+          "central-cinema"
+        ],
+        "sources": [
+          "central_cinema"
         ]
       },
       "override": null
@@ -907,6 +1064,39 @@
         ],
         "sources": [
           "beacon"
+        ]
+      },
+      "override": null
+    },
+    {
+      "showtime_film_key": "muppet-christmas-carol",
+      "parent_film_key": "muppet-christmas-carol",
+      "film_id": "tmdb:10437",
+      "film_title": "The Muppet Christmas Carol",
+      "opening_date": "2026-12-04",
+      "theaters_on_opening_date": [
+        "central-cinema"
+      ],
+      "theater_count_on_opening_date": 1,
+      "visible_showtime_count": 8,
+      "engagement_days": 3,
+      "historical_screening_count": 4,
+      "opening_type": "repertory",
+      "confidence": "high",
+      "evidence": {
+        "identity_method": "film_id",
+        "variant_showtime_film_keys": [
+          "muppet-christmas-carol"
+        ],
+        "distinct_scheduled_dates": 3,
+        "bootstrap_theater_ids": [],
+        "mature_theater_ids": [
+          "central-cinema",
+          "siff-cinema-uptown"
+        ],
+        "sources": [
+          "central_cinema",
+          "siff"
         ]
       },
       "override": null
@@ -1085,9 +1275,9 @@
         "amc-southcenter-16"
       ],
       "theater_count_on_opening_date": 2,
-      "visible_showtime_count": 8,
-      "engagement_days": 2,
-      "historical_screening_count": 4,
+      "visible_showtime_count": 12,
+      "engagement_days": 3,
+      "historical_screening_count": 6,
       "opening_type": "theatrical",
       "confidence": "high",
       "evidence": {
@@ -1095,7 +1285,7 @@
         "variant_showtime_film_keys": [
           "dr-seuss-how-the-grinch-stole-christmas"
         ],
-        "distinct_scheduled_dates": 2,
+        "distinct_scheduled_dates": 3,
         "bootstrap_theater_ids": [],
         "mature_theater_ids": [
           "amc-alderwood-mall-16",

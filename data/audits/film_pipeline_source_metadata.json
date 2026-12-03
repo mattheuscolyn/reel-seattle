@@ -1,48 +1,48 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-01T17:04:23-08:00",
+  "generated_at": "2026-12-02T22:11:50-08:00",
   "audit_kind": "film_pipeline_source_metadata",
   "logs_dir": "data/daily_logs",
   "sources": {
     "amc": {
       "status": "ok",
-      "latest_log": "data/daily_logs/2026-12-02_amc.json",
-      "generated_at": "2026-12-01T16:52:40-08:00",
-      "record_count": 8203,
+      "latest_log": "data/daily_logs/2026-12-03_amc.json",
+      "generated_at": "2026-12-02T22:01:23-08:00",
+      "record_count": 8409,
       "malformed_record_count": 0,
       "warning_count": 0,
       "error_count": 0,
-      "source_identity_count": 88,
-      "eligible_feature_count": 74,
+      "source_identity_count": 95,
+      "eligible_feature_count": 81,
       "title": {
-        "with_title": 88,
+        "with_title": 95,
         "missing": 0
       },
       "runtime": {
-        "eligible_features_with_runtime": 74,
+        "eligible_features_with_runtime": 81,
         "eligible_features_missing_runtime": 0,
         "missing_feature_samples": []
       },
       "release_year": {
         "strategy": "source_catalog_join",
         "eligible_features_with_year": 0,
-        "eligible_features_missing_year": 74,
+        "eligible_features_missing_year": 81,
         "missing_feature_samples": [
           "Avengers: Doomsday",
           "Clayface",
+          "Forgotten Island",
           "Disney's Hexed",
+          "PAW Patrol: The Dino Movie",
           "The Cat in the Hat",
           "Dune: Part Three",
           "The Hunger Games: Sunrise on the Reaping",
           "Violent Night 2",
-          "Jumanji: Open World",
-          "Werwulf",
-          "Focker In-Law"
+          "Jumanji: Open World"
         ]
       },
       "cleanup": {
         "adapter_cleaned_identity_count": 0,
-        "matcher_cleaned_identity_count": 20,
+        "matcher_cleaned_identity_count": 22,
         "adapter_cleanup_samples": [],
         "matcher_cleanup_samples": [
           {
@@ -123,7 +123,7 @@
       },
       "entity_kind_counts": {
         "broadcast_event": 10,
-        "feature_film": 74,
+        "feature_film": 81,
         "live_event": 2,
         "mystery_screening": 2
       },
@@ -161,12 +161,44 @@
           ]
         },
         {
+          "source_identity_key": "id:71470",
+          "source_title": "Forgotten Island",
+          "adapter_identity_title": null,
+          "matcher_title": "Forgotten Island",
+          "program_series": null,
+          "runtime_min": 109,
+          "release_year": null,
+          "eligibility": "eligible",
+          "entity_kind": "feature_film",
+          "adapter_cleanup": false,
+          "matcher_cleanup": false,
+          "normalization_rules": [
+            "normalized_source_fallback"
+          ]
+        },
+        {
           "source_identity_key": "id:72478",
           "source_title": "Disney's Hexed",
           "adapter_identity_title": null,
           "matcher_title": "Disney's Hexed",
           "program_series": null,
           "runtime_min": 110,
+          "release_year": null,
+          "eligibility": "eligible",
+          "entity_kind": "feature_film",
+          "adapter_cleanup": false,
+          "matcher_cleanup": false,
+          "normalization_rules": [
+            "normalized_source_fallback"
+          ]
+        },
+        {
+          "source_identity_key": "id:76344",
+          "source_title": "PAW Patrol: The Dino Movie",
+          "adapter_identity_title": null,
+          "matcher_title": "PAW Patrol: The Dino Movie",
+          "program_series": null,
+          "runtime_min": 88,
           "release_year": null,
           "eligibility": "eligible",
           "entity_kind": "feature_film",
@@ -263,6 +295,22 @@
           "matcher_title": "Werwulf",
           "program_series": null,
           "runtime_min": 120,
+          "release_year": null,
+          "eligibility": "eligible",
+          "entity_kind": "feature_film",
+          "adapter_cleanup": false,
+          "matcher_cleanup": false,
+          "normalization_rules": [
+            "normalized_source_fallback"
+          ]
+        },
+        {
+          "source_identity_key": "id:79467",
+          "source_title": "The Angry Birds Movie 3",
+          "adapter_identity_title": null,
+          "matcher_title": "The Angry Birds Movie 3",
+          "program_series": null,
+          "runtime_min": 98,
           "release_year": null,
           "eligibility": "eligible",
           "entity_kind": "feature_film",
@@ -1058,22 +1106,6 @@
           ]
         },
         {
-          "source_identity_key": "id:85078",
-          "source_title": "Scrooged",
-          "adapter_identity_title": null,
-          "matcher_title": "Scrooged",
-          "program_series": null,
-          "runtime_min": 101,
-          "release_year": null,
-          "eligibility": "eligible",
-          "entity_kind": "feature_film",
-          "adapter_cleanup": false,
-          "matcher_cleanup": false,
-          "normalization_rules": [
-            "normalized_source_fallback"
-          ]
-        },
-        {
           "source_identity_key": "id:85107",
           "source_title": "Andre Rieu's 2026 Christmas Concert: Let it Snow!",
           "adapter_identity_title": null,
@@ -1331,6 +1363,22 @@
           ]
         },
         {
+          "source_identity_key": "id:85551",
+          "source_title": "Many Many Happy Returns",
+          "adapter_identity_title": null,
+          "matcher_title": "Many Many Happy Returns",
+          "program_series": null,
+          "runtime_min": 135,
+          "release_year": null,
+          "eligibility": "eligible",
+          "entity_kind": "feature_film",
+          "adapter_cleanup": false,
+          "matcher_cleanup": false,
+          "normalization_rules": [
+            "normalized_source_fallback"
+          ]
+        },
+        {
           "source_identity_key": "id:85554",
           "source_title": "Alias Rukmini",
           "adapter_identity_title": null,
@@ -1459,6 +1507,22 @@
           ]
         },
         {
+          "source_identity_key": "id:85659",
+          "source_title": "Mars Attacks! - 30th Anniversary",
+          "adapter_identity_title": null,
+          "matcher_title": "Mars Attacks!",
+          "program_series": null,
+          "runtime_min": 106,
+          "release_year": null,
+          "eligibility": "eligible",
+          "entity_kind": "feature_film",
+          "adapter_cleanup": false,
+          "matcher_cleanup": true,
+          "normalization_rules": [
+            "presentation_segment"
+          ]
+        },
+        {
           "source_identity_key": "id:85660",
           "source_title": "Crunchyroll Anime Nights Sneak Peek - December '26",
           "adapter_identity_title": null,
@@ -1537,25 +1601,73 @@
           "normalization_rules": [
             "normalized_source_fallback"
           ]
+        },
+        {
+          "source_identity_key": "id:85703",
+          "source_title": "Maatrubhumi: May War Rest in Peace",
+          "adapter_identity_title": null,
+          "matcher_title": "Maatrubhumi: May War Rest in Peace",
+          "program_series": null,
+          "runtime_min": 155,
+          "release_year": null,
+          "eligibility": "eligible",
+          "entity_kind": "feature_film",
+          "adapter_cleanup": false,
+          "matcher_cleanup": false,
+          "normalization_rules": [
+            "normalized_source_fallback"
+          ]
+        },
+        {
+          "source_identity_key": "id:85752",
+          "source_title": "Godzilla Minus Zero/Minus Color",
+          "adapter_identity_title": null,
+          "matcher_title": "Godzilla Minus Zero/Minus Color",
+          "program_series": null,
+          "runtime_min": 135,
+          "release_year": null,
+          "eligibility": "eligible",
+          "entity_kind": "feature_film",
+          "adapter_cleanup": false,
+          "matcher_cleanup": false,
+          "normalization_rules": [
+            "normalized_source_fallback"
+          ]
+        },
+        {
+          "source_identity_key": "id:85777",
+          "source_title": "The Angry Birds Movie 3: Sensory Friendly Screening",
+          "adapter_identity_title": null,
+          "matcher_title": "The Angry Birds Movie 3",
+          "program_series": null,
+          "runtime_min": 98,
+          "release_year": null,
+          "eligibility": "eligible",
+          "entity_kind": "feature_film",
+          "adapter_cleanup": false,
+          "matcher_cleanup": true,
+          "normalization_rules": [
+            "presentation_segment"
+          ]
         }
       ]
     },
     "siff": {
       "status": "ok",
-      "latest_log": "data/daily_logs/2026-12-02_siff.json",
-      "generated_at": "2026-12-01T16:51:47-08:00",
-      "record_count": 226,
+      "latest_log": "data/daily_logs/2026-12-03_siff.json",
+      "generated_at": "2026-12-02T22:00:31-08:00",
+      "record_count": 216,
       "malformed_record_count": 0,
-      "warning_count": 14,
+      "warning_count": 7,
       "error_count": 0,
-      "source_identity_count": 33,
-      "eligible_feature_count": 32,
+      "source_identity_count": 32,
+      "eligible_feature_count": 31,
       "title": {
-        "with_title": 33,
+        "with_title": 32,
         "missing": 0
       },
       "runtime": {
-        "eligible_features_with_runtime": 31,
+        "eligible_features_with_runtime": 30,
         "eligible_features_missing_runtime": 1,
         "missing_feature_samples": [
           "The Debut"
@@ -1563,13 +1675,13 @@
       },
       "release_year": {
         "strategy": "source_page_metadata",
-        "eligible_features_with_year": 32,
+        "eligible_features_with_year": 31,
         "eligible_features_missing_year": 0,
         "missing_feature_samples": []
       },
       "cleanup": {
         "adapter_cleaned_identity_count": 10,
-        "matcher_cleaned_identity_count": 13,
+        "matcher_cleaned_identity_count": 12,
         "adapter_cleanup_samples": [
           {
             "source_title": "Holiday Favorites: Fiddler on the Roof Sing-along",
@@ -1618,13 +1730,6 @@
             "matcher_title": "Cameron Winter at Carnegie Hall",
             "rules": [
               "format_or_accessibility_paren"
-            ]
-          },
-          {
-            "source_title": "The Musical w/ Director Q&A",
-            "matcher_title": "The Musical w/ Director",
-            "rules": [
-              "presentation_trailing_atoms"
             ]
           },
           {
@@ -1683,6 +1788,14 @@
               "program_series:siff-movie-club",
               "format_or_accessibility_paren"
             ]
+          },
+          {
+            "source_title": "SIFF Movie Club: Midnight (35mm)",
+            "matcher_title": "Midnight",
+            "rules": [
+              "program_series:siff-movie-club",
+              "format_or_accessibility_paren"
+            ]
           }
         ]
       },
@@ -1732,7 +1845,7 @@
         ]
       },
       "entity_kind_counts": {
-        "feature_film": 32,
+        "feature_film": 31,
         "multi_feature_program": 1
       },
       "identities": [
@@ -1958,22 +2071,6 @@
           "matcher_cleanup": false,
           "normalization_rules": [
             "normalized_source_fallback"
-          ]
-        },
-        {
-          "source_identity_key": "id:cinema/in-theaters/the-musical-w/-director-qanda",
-          "source_title": "The Musical w/ Director Q&A",
-          "adapter_identity_title": null,
-          "matcher_title": "The Musical w/ Director",
-          "program_series": null,
-          "runtime_min": 84,
-          "release_year": 2026,
-          "eligibility": "eligible",
-          "entity_kind": "feature_film",
-          "adapter_cleanup": false,
-          "matcher_cleanup": true,
-          "normalization_rules": [
-            "presentation_trailing_atoms"
           ]
         },
         {
@@ -2271,9 +2368,9 @@
     },
     "beacon": {
       "status": "ok",
-      "latest_log": "data/daily_logs/2026-12-02_beacon.json",
-      "generated_at": "2026-12-01T16:51:47-08:00",
-      "record_count": 60,
+      "latest_log": "data/daily_logs/2026-12-03_beacon.json",
+      "generated_at": "2026-12-02T22:00:31-08:00",
+      "record_count": 57,
       "malformed_record_count": 0,
       "warning_count": 0,
       "error_count": 0,
@@ -2900,20 +2997,20 @@
     },
     "nwff": {
       "status": "ok",
-      "latest_log": "data/daily_logs/2026-12-02_nwff.json",
-      "generated_at": "2026-12-01T16:49:34-08:00",
-      "record_count": 88,
+      "latest_log": "data/daily_logs/2026-12-03_nwff.json",
+      "generated_at": "2026-12-02T21:59:16-08:00",
+      "record_count": 86,
       "malformed_record_count": 0,
       "warning_count": 0,
       "error_count": 0,
-      "source_identity_count": 31,
-      "eligible_feature_count": 29,
+      "source_identity_count": 30,
+      "eligible_feature_count": 28,
       "title": {
-        "with_title": 31,
+        "with_title": 30,
         "missing": 0
       },
       "runtime": {
-        "eligible_features_with_runtime": 28,
+        "eligible_features_with_runtime": 27,
         "eligible_features_missing_runtime": 1,
         "missing_feature_samples": [
           "Tr*nny Jackass"
@@ -2921,7 +3018,7 @@
       },
       "release_year": {
         "strategy": "source_page_when_published",
-        "eligible_features_with_year": 27,
+        "eligible_features_with_year": 26,
         "eligible_features_missing_year": 2,
         "missing_feature_samples": [
           "23rd Annual Animation Show of Shows",
@@ -3093,7 +3190,7 @@
         ]
       },
       "entity_kind_counts": {
-        "feature_film": 29,
+        "feature_film": 28,
         "shorts_program": 2
       },
       "identities": [
@@ -3167,7 +3264,7 @@
           "adapter_identity_title": null,
           "matcher_title": "Castration Movie 3⁄5 Year of the Hyaena",
           "program_series": null,
-          "runtime_min": 360,
+          "runtime_min": 311,
           "release_year": 2026,
           "eligibility": "eligible",
           "entity_kind": "feature_film",
@@ -3234,22 +3331,6 @@
           "program_series": null,
           "runtime_min": 99,
           "release_year": 1976,
-          "eligibility": "eligible",
-          "entity_kind": "feature_film",
-          "adapter_cleanup": false,
-          "matcher_cleanup": false,
-          "normalization_rules": [
-            "normalized_source_fallback"
-          ]
-        },
-        {
-          "source_identity_key": "id:seattle-lgbtq-center-presents-we-were-here",
-          "source_title": "Seattle LGBTQ+ Center Presents: We Were Here",
-          "adapter_identity_title": null,
-          "matcher_title": "Seattle LGBTQ+ Center Presents: We Were Here",
-          "program_series": null,
-          "runtime_min": 90,
-          "release_year": 2011,
           "eligibility": "eligible",
           "entity_kind": "feature_film",
           "adapter_cleanup": false,
@@ -3598,8 +3679,8 @@
     },
     "central_cinema": {
       "status": "ok",
-      "latest_log": "data/daily_logs/2026-12-02_central_cinema.json",
-      "generated_at": "2026-12-01T16:49:56-08:00",
+      "latest_log": "data/daily_logs/2026-12-03_central_cinema.json",
+      "generated_at": "2026-12-02T21:59:38-08:00",
       "record_count": 5,
       "malformed_record_count": 0,
       "warning_count": 0,
@@ -3620,8 +3701,8 @@
         "eligible_features_with_year": 0,
         "eligible_features_missing_year": 3,
         "missing_feature_samples": [
-          "Best Pancakes in the County",
-          "Big Trouble in Little China",
+          "Scrooged",
+          "The Muppet Christmas Carol",
           "The Room"
         ]
       },
@@ -3641,38 +3722,6 @@
       },
       "identities": [
         {
-          "source_identity_key": "id:best-pancakes-in-the-county",
-          "source_title": "Best Pancakes in the County",
-          "adapter_identity_title": null,
-          "matcher_title": "Best Pancakes in the County",
-          "program_series": null,
-          "runtime_min": 98,
-          "release_year": null,
-          "eligibility": "eligible",
-          "entity_kind": "feature_film",
-          "adapter_cleanup": false,
-          "matcher_cleanup": false,
-          "normalization_rules": [
-            "normalized_source_fallback"
-          ]
-        },
-        {
-          "source_identity_key": "id:big-trouble-in-little-china",
-          "source_title": "Big Trouble in Little China",
-          "adapter_identity_title": null,
-          "matcher_title": "Big Trouble in Little China",
-          "program_series": null,
-          "runtime_min": 100,
-          "release_year": null,
-          "eligibility": "eligible",
-          "entity_kind": "feature_film",
-          "adapter_cleanup": false,
-          "matcher_cleanup": false,
-          "normalization_rules": [
-            "normalized_source_fallback"
-          ]
-        },
-        {
           "source_identity_key": "id:cartoon-happy-hour",
           "source_title": "Cartoon Happy Hour",
           "adapter_identity_title": null,
@@ -3682,6 +3731,38 @@
           "release_year": null,
           "eligibility": "non_film",
           "entity_kind": "unknown_program",
+          "adapter_cleanup": false,
+          "matcher_cleanup": false,
+          "normalization_rules": [
+            "normalized_source_fallback"
+          ]
+        },
+        {
+          "source_identity_key": "id:scrooged",
+          "source_title": "Scrooged",
+          "adapter_identity_title": null,
+          "matcher_title": "Scrooged",
+          "program_series": null,
+          "runtime_min": 101,
+          "release_year": null,
+          "eligibility": "eligible",
+          "entity_kind": "feature_film",
+          "adapter_cleanup": false,
+          "matcher_cleanup": false,
+          "normalization_rules": [
+            "normalized_source_fallback"
+          ]
+        },
+        {
+          "source_identity_key": "id:the-muppet-christmas-carol",
+          "source_title": "The Muppet Christmas Carol",
+          "adapter_identity_title": null,
+          "matcher_title": "The Muppet Christmas Carol",
+          "program_series": null,
+          "runtime_min": 86,
+          "release_year": null,
+          "eligibility": "eligible",
+          "entity_kind": "feature_film",
           "adapter_cleanup": false,
           "matcher_cleanup": false,
           "normalization_rules": [
@@ -3708,26 +3789,26 @@
     },
     "grand_illusion": {
       "status": "ok",
-      "latest_log": "data/daily_logs/2026-12-02_grand_illusion.json",
-      "generated_at": "2026-12-01T16:51:45-08:00",
-      "record_count": 19,
+      "latest_log": "data/daily_logs/2026-12-03_grand_illusion.json",
+      "generated_at": "2026-12-02T22:00:28-08:00",
+      "record_count": 18,
       "malformed_record_count": 0,
       "warning_count": 0,
       "error_count": 1,
-      "source_identity_count": 11,
-      "eligible_feature_count": 11,
+      "source_identity_count": 10,
+      "eligible_feature_count": 10,
       "title": {
-        "with_title": 11,
+        "with_title": 10,
         "missing": 0
       },
       "runtime": {
-        "eligible_features_with_runtime": 11,
+        "eligible_features_with_runtime": 10,
         "eligible_features_missing_runtime": 0,
         "missing_feature_samples": []
       },
       "release_year": {
         "strategy": "source_page_when_published",
-        "eligible_features_with_year": 10,
+        "eligible_features_with_year": 9,
         "eligible_features_missing_year": 1,
         "missing_feature_samples": [
           "Miami Vice: The Director’s Final Cut – New 4K Restoration"
@@ -3780,25 +3861,9 @@
         "samples": []
       },
       "entity_kind_counts": {
-        "feature_film": 11
+        "feature_film": 10
       },
       "identities": [
-        {
-          "source_identity_key": "id:best-pancakes-in-the-county",
-          "source_title": "Best Pancakes in the County",
-          "adapter_identity_title": null,
-          "matcher_title": "Best Pancakes in the County",
-          "program_series": null,
-          "runtime_min": 98,
-          "release_year": 2026,
-          "eligibility": "eligible",
-          "entity_kind": "feature_film",
-          "adapter_cleanup": false,
-          "matcher_cleanup": false,
-          "normalization_rules": [
-            "normalized_source_fallback"
-          ]
-        },
         {
           "source_identity_key": "id:fargo-in-35mm",
           "source_title": "Fargo in 35mm",
@@ -3963,9 +4028,9 @@
     },
     "tasveer": {
       "status": "ok",
-      "latest_log": "data/daily_logs/2026-12-02_tasveer.json",
-      "generated_at": "2026-12-01T16:51:46-08:00",
-      "record_count": 34,
+      "latest_log": "data/daily_logs/2026-12-03_tasveer.json",
+      "generated_at": "2026-12-02T22:00:29-08:00",
+      "record_count": 32,
       "malformed_record_count": 0,
       "warning_count": 0,
       "error_count": 0,
@@ -4131,35 +4196,42 @@
     },
     "anderson_school": {
       "status": "ok",
-      "latest_log": "data/daily_logs/2026-12-02_anderson_school.json",
-      "generated_at": "2026-12-01T16:51:47-08:00",
-      "record_count": 4,
+      "latest_log": "data/daily_logs/2026-12-03_anderson_school.json",
+      "generated_at": "2026-12-02T22:00:30-08:00",
+      "record_count": 18,
       "malformed_record_count": 0,
       "warning_count": 0,
       "error_count": 0,
-      "source_identity_count": 1,
-      "eligible_feature_count": 1,
+      "source_identity_count": 3,
+      "eligible_feature_count": 3,
       "title": {
-        "with_title": 1,
+        "with_title": 3,
         "missing": 0
       },
       "runtime": {
-        "eligible_features_with_runtime": 1,
+        "eligible_features_with_runtime": 3,
         "eligible_features_missing_runtime": 0,
         "missing_feature_samples": []
       },
       "release_year": {
         "strategy": "not_exposed_by_listing",
         "eligible_features_with_year": 0,
-        "eligible_features_missing_year": 1,
+        "eligible_features_missing_year": 3,
         "missing_feature_samples": [
-          "The Hunger Games: Sunrise on the Reaping"
+          "The Hunger Games: Sunrise on the Reaping",
+          "Ray Gunn",
+          "Ray Gunn OCAP"
         ]
       },
       "cleanup": {
-        "adapter_cleaned_identity_count": 0,
+        "adapter_cleaned_identity_count": 1,
         "matcher_cleaned_identity_count": 0,
-        "adapter_cleanup_samples": [],
+        "adapter_cleanup_samples": [
+          {
+            "source_title": "Ray Gunn OCAP",
+            "identity_title": "Ray Gunn"
+          }
+        ],
         "matcher_cleanup_samples": []
       },
       "series": {
@@ -4167,7 +4239,7 @@
         "samples": []
       },
       "entity_kind_counts": {
-        "feature_film": 1
+        "feature_film": 3
       },
       "identities": [
         {
@@ -4181,6 +4253,38 @@
           "eligibility": "eligible",
           "entity_kind": "feature_film",
           "adapter_cleanup": false,
+          "matcher_cleanup": false,
+          "normalization_rules": [
+            "normalized_source_fallback"
+          ]
+        },
+        {
+          "source_identity_key": "id:ST00003330",
+          "source_title": "Ray Gunn",
+          "adapter_identity_title": null,
+          "matcher_title": "Ray Gunn",
+          "program_series": null,
+          "runtime_min": 119,
+          "release_year": null,
+          "eligibility": "eligible",
+          "entity_kind": "feature_film",
+          "adapter_cleanup": false,
+          "matcher_cleanup": false,
+          "normalization_rules": [
+            "normalized_source_fallback"
+          ]
+        },
+        {
+          "source_identity_key": "id:ST00003332",
+          "source_title": "Ray Gunn OCAP",
+          "adapter_identity_title": "Ray Gunn",
+          "matcher_title": "Ray Gunn OCAP",
+          "program_series": null,
+          "runtime_min": 119,
+          "release_year": null,
+          "eligibility": "eligible",
+          "entity_kind": "feature_film",
+          "adapter_cleanup": true,
           "matcher_cleanup": false,
           "normalization_rules": [
             "normalized_source_fallback"
@@ -4428,33 +4532,32 @@
     },
     "majestic_bay": {
       "status": "ok",
-      "latest_log": "data/daily_logs/2026-12-02_majestic_bay.json",
-      "generated_at": "2026-12-01T16:51:47-08:00",
-      "record_count": 97,
+      "latest_log": "data/daily_logs/2026-12-03_majestic_bay.json",
+      "generated_at": "2026-12-02T22:00:31-08:00",
+      "record_count": 91,
       "malformed_record_count": 0,
       "warning_count": 0,
       "error_count": 0,
-      "source_identity_count": 10,
-      "eligible_feature_count": 10,
+      "source_identity_count": 9,
+      "eligible_feature_count": 9,
       "title": {
-        "with_title": 10,
+        "with_title": 9,
         "missing": 0
       },
       "runtime": {
-        "eligible_features_with_runtime": 10,
+        "eligible_features_with_runtime": 9,
         "eligible_features_missing_runtime": 0,
         "missing_feature_samples": []
       },
       "release_year": {
         "strategy": "not_exposed_by_listing",
         "eligible_features_with_year": 0,
-        "eligible_features_missing_year": 10,
+        "eligible_features_missing_year": 9,
         "missing_feature_samples": [
           "Wildwood",
           "You Can See Everything",
           "Hexed",
           "The Hunger Games: Sunrise on the Reaping",
-          "Star Trek: First Contact",
           "Dune",
           "Dune: Part Three",
           "Avengers: Doomsday",
@@ -4473,7 +4576,7 @@
         "samples": []
       },
       "entity_kind_counts": {
-        "feature_film": 10
+        "feature_film": 9
       },
       "identities": [
         {
@@ -4531,22 +4634,6 @@
           "matcher_title": "The Hunger Games: Sunrise on the Reaping",
           "program_series": null,
           "runtime_min": 158,
-          "release_year": null,
-          "eligibility": "eligible",
-          "entity_kind": "feature_film",
-          "adapter_cleanup": false,
-          "matcher_cleanup": false,
-          "normalization_rules": [
-            "normalized_source_fallback"
-          ]
-        },
-        {
-          "source_identity_key": "id:0000001793",
-          "source_title": "Star Trek: First Contact",
-          "adapter_identity_title": null,
-          "matcher_title": "Star Trek: First Contact",
-          "program_series": null,
-          "runtime_min": 111,
           "release_year": null,
           "eligibility": "eligible",
           "entity_kind": "feature_film",
