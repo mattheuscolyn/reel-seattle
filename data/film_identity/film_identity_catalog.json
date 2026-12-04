@@ -1,7 +1,7 @@
 {
   "films": [
     {
-      "auto_confirm_blocked_reason": "below_auto_threshold",
+      "auto_confirm_blocked_reason": null,
       "candidates": [
         {
           "director": "Joe Russo",
@@ -11,7 +11,7 @@
           "poster_path": "/jzPwsojjFStf5lR5Nm07w2hH56G.jpg",
           "release_year": 2026,
           "runtime_min": 165,
-          "score": 0.8129,
+          "score": 1.0,
           "search_query": "Avengers: Doomsday",
           "search_query_reason": "normalized_title",
           "search_year_used": null,
@@ -24,8 +24,8 @@
                 "weight": 0.2
               },
               "runtime": {
-                "kind": "miss",
-                "matched": false,
+                "kind": "match",
+                "matched": true,
                 "weight": 0.15
               },
               "title_exact": {
@@ -53,17 +53,17 @@
             "event_year_relaxed": true,
             "external_id_exact": false,
             "hard_conflict": false,
-            "matched_weight": 0.65,
+            "matched_weight": 0.8,
             "original_title_exact": false,
             "popularity": 43.7441,
             "runtime_compatible_max": 3,
             "runtime_conflict": false,
             "runtime_conflict_min": 25,
-            "runtime_delta_minutes": 14,
-            "runtime_near": false,
+            "runtime_delta_minutes": 0,
+            "runtime_near": true,
             "runtime_soft": false,
             "runtime_soft_max": 12,
-            "runtime_status": "miss",
+            "runtime_status": "match",
             "search_query": "Avengers: Doomsday",
             "search_query_reason": "normalized_title",
             "search_year_used": null,
@@ -80,7 +80,6 @@
           "tmdb_id": 1003596,
           "warnings": [
             "year_evidence_absent",
-            "runtime_mismatch",
             "missing_year_supported_by_other_evidence"
           ]
         }
@@ -92,13 +91,13 @@
       "directors_raw": "Anthony Russo, Joe Russo",
       "eligibility": "eligible",
       "entity_kind": "feature_film",
-      "film_id": "source:amc:70533",
+      "film_id": "tmdb:1003596",
       "first_observed_at": null,
-      "identity_type": "source",
+      "identity_type": "tmdb",
       "last_observed_at": null,
-      "match_confidence": 0.8129,
-      "match_method": "fallback",
-      "match_status": "review_required",
+      "match_confidence": 1.0,
+      "match_method": "automatic",
+      "match_status": "confirmed_automatic",
       "normalized_title": "Avengers: Doomsday",
       "presentation_labels": [],
       "provenance": {
@@ -111,7 +110,7 @@
           }
         ]
       },
-      "runtime_min": 151,
+      "runtime_min": 165,
       "signals": {
         "available_weight": 0.8,
         "contributions": {
@@ -121,8 +120,8 @@
             "weight": 0.2
           },
           "runtime": {
-            "kind": "miss",
-            "matched": false,
+            "kind": "match",
+            "matched": true,
             "weight": 0.15
           },
           "title_exact": {
@@ -150,17 +149,17 @@
         "event_year_relaxed": true,
         "external_id_exact": false,
         "hard_conflict": false,
-        "matched_weight": 0.65,
+        "matched_weight": 0.8,
         "original_title_exact": false,
         "popularity": 43.7441,
         "runtime_compatible_max": 3,
         "runtime_conflict": false,
         "runtime_conflict_min": 25,
-        "runtime_delta_minutes": 14,
-        "runtime_near": false,
+        "runtime_delta_minutes": 0,
+        "runtime_near": true,
         "runtime_soft": false,
         "runtime_soft_max": 12,
-        "runtime_status": "miss",
+        "runtime_status": "match",
         "search_query": "Avengers: Doomsday",
         "search_query_reason": "normalized_title",
         "search_year_used": null,
@@ -181,237 +180,13 @@
           "source_title": "Avengers: Doomsday"
         }
       ],
-      "tmdb_id": null,
+      "tmdb_id": 1003596,
       "tmdb_original_title": null,
       "tmdb_overview_excerpt": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered.",
       "tmdb_poster_path": "/jzPwsojjFStf5lR5Nm07w2hH56G.jpg",
       "tmdb_release_year": 2026,
       "tmdb_runtime_min": 165,
       "tmdb_title": "Avengers: Doomsday",
-      "top_candidate_margin": null,
-      "warnings": [
-        "year_evidence_absent",
-        "runtime_mismatch",
-        "missing_year_supported_by_other_evidence"
-      ],
-      "year_hint": 2026,
-      "year_interpretation": {
-        "alternate_search_title": null,
-        "anniversary_year_derived": false,
-        "anniversary_years": null,
-        "applied_alias": null,
-        "applied_alias_id": null,
-        "applied_rules": [
-          "normalized_source_fallback"
-        ],
-        "base_title": "Avengers: Doomsday",
-        "canonical_year_candidate": null,
-        "event_labels": [],
-        "event_phrase": null,
-        "event_year": null,
-        "event_year_not_canonical": false,
-        "format_tags": [],
-        "presentation_labels": [],
-        "product_year": 2026,
-        "product_year_weak": true,
-        "program_series": null,
-        "removed_phrases": [],
-        "scoring_year": 2026,
-        "search_abbreviation": null,
-        "search_year": null,
-        "title_years": [],
-        "warnings": [
-          "product_year_weak_evidence"
-        ],
-        "year_confidence": "product",
-        "year_evidence": "derived_or_explicit",
-        "year_mismatch_relaxed": true
-      }
-    },
-    {
-      "auto_confirm_blocked_reason": null,
-      "candidates": [
-        {
-          "director": "James Watkins",
-          "original_title": null,
-          "overview_excerpt": "Matt Hagen's meteoric rise from Gotham street kid to Hollywood leading man is tragically cut short when a local crime boss's actions leave him horribly disfigured. Abandoned by his team and with nothing left, Matt seeks…",
-          "popularity": 27.5631,
-          "poster_path": "/5jCpQnWPikggmQZoDp1eAi6BI6w.jpg",
-          "release_year": 2026,
-          "runtime_min": 108,
-          "score": 1.0,
-          "search_query": "Clayface",
-          "search_query_reason": "normalized_title",
-          "search_year_used": null,
-          "signals": {
-            "available_weight": 0.8,
-            "contributions": {
-              "director": {
-                "kind": "match",
-                "matched": true,
-                "weight": 0.2
-              },
-              "runtime": {
-                "kind": "match",
-                "matched": true,
-                "weight": 0.15
-              },
-              "title_exact": {
-                "kind": "match",
-                "matched": true,
-                "weight": 0.45
-              },
-              "year": {
-                "kind": "absent",
-                "matched": false,
-                "weight": 0.0
-              }
-            },
-            "director_candidate_normalized": [
-              "james watkins"
-            ],
-            "director_conflict": false,
-            "director_overlap": true,
-            "director_source_normalized": [
-              "james watkins"
-            ],
-            "director_status": "match",
-            "director_weak_overlap": false,
-            "event_year_relaxed": true,
-            "external_id_exact": false,
-            "hard_conflict": false,
-            "matched_weight": 0.8,
-            "original_title_exact": false,
-            "popularity": 27.5631,
-            "runtime_compatible_max": 3,
-            "runtime_conflict": false,
-            "runtime_conflict_min": 25,
-            "runtime_delta_minutes": 0,
-            "runtime_near": true,
-            "runtime_soft": false,
-            "runtime_soft_max": 12,
-            "runtime_status": "match",
-            "search_query": "Clayface",
-            "search_query_reason": "normalized_title",
-            "search_year_used": null,
-            "title_conflict": false,
-            "title_exact": true,
-            "title_prefix_equivalence": false,
-            "year_conflict": false,
-            "year_evidence": "uncertain_rerelease_restoration",
-            "year_exact": false,
-            "year_near": false,
-            "year_status": "unavailable"
-          },
-          "title": "Clayface",
-          "tmdb_id": 1400940,
-          "warnings": [
-            "year_evidence_absent",
-            "missing_year_supported_by_other_evidence"
-          ]
-        }
-      ],
-      "directors_normalized": [
-        "james watkins"
-      ],
-      "directors_raw": "James Watkins",
-      "eligibility": "eligible",
-      "entity_kind": "feature_film",
-      "film_id": "tmdb:1400940",
-      "first_observed_at": null,
-      "identity_type": "tmdb",
-      "last_observed_at": null,
-      "match_confidence": 1.0,
-      "match_method": "automatic",
-      "match_status": "confirmed_automatic",
-      "normalized_title": "Clayface",
-      "presentation_labels": [],
-      "provenance": {
-        "source_identity_key": "amc|id|71218",
-        "tmdb_search_queries": [
-          {
-            "reason": "normalized_title",
-            "title": "Clayface",
-            "year": null
-          }
-        ]
-      },
-      "runtime_min": 108,
-      "signals": {
-        "available_weight": 0.8,
-        "contributions": {
-          "director": {
-            "kind": "match",
-            "matched": true,
-            "weight": 0.2
-          },
-          "runtime": {
-            "kind": "match",
-            "matched": true,
-            "weight": 0.15
-          },
-          "title_exact": {
-            "kind": "match",
-            "matched": true,
-            "weight": 0.45
-          },
-          "year": {
-            "kind": "absent",
-            "matched": false,
-            "weight": 0.0
-          }
-        },
-        "director_candidate_normalized": [
-          "james watkins"
-        ],
-        "director_conflict": false,
-        "director_overlap": true,
-        "director_source_normalized": [
-          "james watkins"
-        ],
-        "director_status": "match",
-        "director_weak_overlap": false,
-        "event_year_relaxed": true,
-        "external_id_exact": false,
-        "hard_conflict": false,
-        "matched_weight": 0.8,
-        "original_title_exact": false,
-        "popularity": 27.5631,
-        "runtime_compatible_max": 3,
-        "runtime_conflict": false,
-        "runtime_conflict_min": 25,
-        "runtime_delta_minutes": 0,
-        "runtime_near": true,
-        "runtime_soft": false,
-        "runtime_soft_max": 12,
-        "runtime_status": "match",
-        "search_query": "Clayface",
-        "search_query_reason": "normalized_title",
-        "search_year_used": null,
-        "title_conflict": false,
-        "title_exact": true,
-        "title_prefix_equivalence": false,
-        "year_conflict": false,
-        "year_evidence": "uncertain_rerelease_restoration",
-        "year_exact": false,
-        "year_near": false,
-        "year_status": "unavailable"
-      },
-      "source_identities": [
-        {
-          "showtime_film_key": "clayface",
-          "source": "amc",
-          "source_film_id": "71218",
-          "source_title": "Clayface"
-        }
-      ],
-      "tmdb_id": 1400940,
-      "tmdb_original_title": null,
-      "tmdb_overview_excerpt": "Matt Hagen's meteoric rise from Gotham street kid to Hollywood leading man is tragically cut short when a local crime boss's actions leave him horribly disfigured. Abandoned by his team and with nothing left, Matt seeks…",
-      "tmdb_poster_path": "/5jCpQnWPikggmQZoDp1eAi6BI6w.jpg",
-      "tmdb_release_year": 2026,
-      "tmdb_runtime_min": 108,
-      "tmdb_title": "Clayface",
       "top_candidate_margin": null,
       "warnings": [
         "product_year_weak_evidence",
@@ -428,7 +203,7 @@
         "applied_rules": [
           "normalized_source_fallback"
         ],
-        "base_title": "Clayface",
+        "base_title": "Avengers: Doomsday",
         "canonical_year_candidate": null,
         "event_labels": [],
         "event_phrase": null,
@@ -3393,8 +3168,13 @@
           "search_query_reason": "normalized_title",
           "search_year_used": null,
           "signals": {
-            "available_weight": 0.6,
+            "available_weight": 0.8,
             "contributions": {
+              "director": {
+                "kind": "match",
+                "matched": true,
+                "weight": 0.2
+              },
               "runtime": {
                 "kind": "match",
                 "matched": true,
@@ -3415,14 +3195,16 @@
               "john rice"
             ],
             "director_conflict": false,
-            "director_overlap": false,
-            "director_source_normalized": [],
-            "director_status": "unavailable",
+            "director_overlap": true,
+            "director_source_normalized": [
+              "john rice"
+            ],
+            "director_status": "match",
             "director_weak_overlap": false,
-            "event_year_relaxed": false,
+            "event_year_relaxed": true,
             "external_id_exact": false,
             "hard_conflict": false,
-            "matched_weight": 0.6,
+            "matched_weight": 0.8,
             "original_title_exact": false,
             "popularity": 13.9314,
             "runtime_compatible_max": 3,
@@ -3440,7 +3222,7 @@
             "title_exact": true,
             "title_prefix_equivalence": false,
             "year_conflict": false,
-            "year_evidence": "missing",
+            "year_evidence": "uncertain_rerelease_restoration",
             "year_exact": false,
             "year_near": false,
             "year_status": "unavailable"
@@ -3449,8 +3231,7 @@
           "tmdb_id": 1300926,
           "warnings": [
             "year_evidence_absent",
-            "missing_year_supported_by_other_evidence",
-            "director_unavailable"
+            "missing_year_supported_by_other_evidence"
           ]
         },
         {
@@ -3461,13 +3242,18 @@
           "poster_path": "/iOH0fEFtV9z9rZp9zmBFGGeWicv.jpg",
           "release_year": 2016,
           "runtime_min": 97,
-          "score": 0.2501,
+          "score": 0.1876,
           "search_query": "The Angry Birds Movie 3",
           "search_query_reason": "normalized_title",
           "search_year_used": null,
           "signals": {
-            "available_weight": 0.6,
+            "available_weight": 0.8,
             "contributions": {
+              "director": {
+                "kind": "conflict",
+                "matched": false,
+                "weight": 0.2
+              },
               "runtime": {
                 "kind": "match",
                 "matched": true,
@@ -3487,12 +3273,14 @@
             "director_candidate_normalized": [
               "clay kaytis"
             ],
-            "director_conflict": false,
+            "director_conflict": true,
             "director_overlap": false,
-            "director_source_normalized": [],
-            "director_status": "unavailable",
+            "director_source_normalized": [
+              "john rice"
+            ],
+            "director_status": "conflict",
             "director_weak_overlap": false,
-            "event_year_relaxed": false,
+            "event_year_relaxed": true,
             "external_id_exact": false,
             "hard_conflict": true,
             "matched_weight": 0.15,
@@ -3513,7 +3301,7 @@
             "title_exact": false,
             "title_prefix_equivalence": false,
             "year_conflict": false,
-            "year_evidence": "missing",
+            "year_evidence": "uncertain_rerelease_restoration",
             "year_exact": false,
             "year_near": false,
             "year_status": "unavailable"
@@ -3523,12 +3311,14 @@
           "warnings": [
             "title_conflict",
             "year_evidence_absent",
-            "director_unavailable"
+            "director_conflict"
           ]
         }
       ],
-      "directors_normalized": [],
-      "directors_raw": null,
+      "directors_normalized": [
+        "john rice"
+      ],
+      "directors_raw": "JOHN RICE",
       "eligibility": "eligible",
       "entity_kind": "feature_film",
       "film_id": "tmdb:1300926",
@@ -3552,8 +3342,13 @@
       },
       "runtime_min": 98,
       "signals": {
-        "available_weight": 0.6,
+        "available_weight": 0.8,
         "contributions": {
+          "director": {
+            "kind": "match",
+            "matched": true,
+            "weight": 0.2
+          },
           "runtime": {
             "kind": "match",
             "matched": true,
@@ -3574,14 +3369,16 @@
           "john rice"
         ],
         "director_conflict": false,
-        "director_overlap": false,
-        "director_source_normalized": [],
-        "director_status": "unavailable",
+        "director_overlap": true,
+        "director_source_normalized": [
+          "john rice"
+        ],
+        "director_status": "match",
         "director_weak_overlap": false,
-        "event_year_relaxed": false,
+        "event_year_relaxed": true,
         "external_id_exact": false,
         "hard_conflict": false,
-        "matched_weight": 0.6,
+        "matched_weight": 0.8,
         "original_title_exact": false,
         "popularity": 13.9314,
         "runtime_compatible_max": 3,
@@ -3599,7 +3396,7 @@
         "title_exact": true,
         "title_prefix_equivalence": false,
         "year_conflict": false,
-        "year_evidence": "missing",
+        "year_evidence": "uncertain_rerelease_restoration",
         "year_exact": false,
         "year_near": false,
         "year_status": "unavailable"
@@ -3619,13 +3416,13 @@
       "tmdb_release_year": 2026,
       "tmdb_runtime_min": 96,
       "tmdb_title": "The Angry Birds Movie 3",
-      "top_candidate_margin": 0.7499,
+      "top_candidate_margin": 0.8124,
       "warnings": [
+        "product_year_weak_evidence",
         "year_evidence_absent",
-        "missing_year_supported_by_other_evidence",
-        "director_unavailable"
+        "missing_year_supported_by_other_evidence"
       ],
-      "year_hint": null,
+      "year_hint": 2026,
       "year_interpretation": {
         "alternate_search_title": null,
         "anniversary_year_derived": false,
@@ -3643,18 +3440,20 @@
         "event_year_not_canonical": false,
         "format_tags": [],
         "presentation_labels": [],
-        "product_year": null,
-        "product_year_weak": false,
+        "product_year": 2026,
+        "product_year_weak": true,
         "program_series": null,
         "removed_phrases": [],
-        "scoring_year": null,
+        "scoring_year": 2026,
         "search_abbreviation": null,
         "search_year": null,
         "title_years": [],
-        "warnings": [],
-        "year_confidence": "none",
-        "year_evidence": "missing",
-        "year_mismatch_relaxed": false
+        "warnings": [
+          "product_year_weak_evidence"
+        ],
+        "year_confidence": "product",
+        "year_evidence": "derived_or_explicit",
+        "year_mismatch_relaxed": true
       }
     },
     {
@@ -7379,81 +7178,6 @@
         ],
         "year_confidence": "none",
         "year_evidence": "uncertain_rerelease_restoration",
-        "year_mismatch_relaxed": true
-      }
-    },
-    {
-      "auto_confirm_blocked_reason": null,
-      "candidates": [],
-      "directors_normalized": [],
-      "directors_raw": null,
-      "eligibility": "eligible",
-      "entity_kind": "feature_film",
-      "film_id": "source:amc:82877",
-      "first_observed_at": null,
-      "identity_type": "source",
-      "last_observed_at": null,
-      "match_confidence": null,
-      "match_method": "fallback",
-      "match_status": "unmatched",
-      "normalized_title": "Nmixx (Episode 1: Zero Frontier) Finale Live Viewing",
-      "presentation_labels": [],
-      "provenance": {
-        "source_identity_key": "amc|id|82877",
-        "tmdb_search_queries": [
-          {
-            "reason": "normalized_title",
-            "title": "Nmixx (Episode 1: Zero Frontier) Finale Live Viewing",
-            "year": null
-          }
-        ]
-      },
-      "runtime_min": 210,
-      "signals": null,
-      "source_identities": [
-        {
-          "showtime_film_key": "nmixx-episode-1-zero-frontier-finale-live-viewing",
-          "source": "amc",
-          "source_film_id": "82877",
-          "source_title": "NMIXX (EPISODE 1: ZERO FRONTIER) FINALE LIVE VIEWING"
-        }
-      ],
-      "tmdb_id": null,
-      "top_candidate_margin": null,
-      "warnings": [
-        "product_year_weak_evidence"
-      ],
-      "year_hint": 2026,
-      "year_interpretation": {
-        "alternate_search_title": null,
-        "anniversary_year_derived": false,
-        "anniversary_years": null,
-        "applied_alias": null,
-        "applied_alias_id": null,
-        "applied_rules": [
-          "normalized_source_fallback"
-        ],
-        "base_title": "Nmixx (Episode 1: Zero Frontier) Finale Live Viewing",
-        "canonical_year_candidate": null,
-        "event_labels": [],
-        "event_phrase": null,
-        "event_year": null,
-        "event_year_not_canonical": false,
-        "format_tags": [],
-        "presentation_labels": [],
-        "product_year": 2026,
-        "product_year_weak": true,
-        "program_series": null,
-        "removed_phrases": [],
-        "scoring_year": 2026,
-        "search_abbreviation": null,
-        "search_year": null,
-        "title_years": [],
-        "warnings": [
-          "product_year_weak_evidence"
-        ],
-        "year_confidence": "product",
-        "year_evidence": "derived_or_explicit",
         "year_mismatch_relaxed": true
       }
     },
@@ -12451,233 +12175,6 @@
       }
     },
     {
-      "auto_confirm_blocked_reason": "weak_title_only_match",
-      "candidates": [
-        {
-          "director": "Tharun Bhascker",
-          "original_title": "ఈNఈ Repeat",
-          "overview_excerpt": "A close-knit group of friends embark on another unforgettable journey, where old memories, new adventures, and unexpected twists test their friendship.",
-          "popularity": 2.1584,
-          "poster_path": "/yVIJDYaLHEheY1A3ofd0fBCOPHu.jpg",
-          "release_year": 2026,
-          "runtime_min": 155,
-          "score": 0.5625,
-          "search_query": "ENE Repeat",
-          "search_query_reason": "normalized_title",
-          "search_year_used": null,
-          "signals": {
-            "available_weight": 0.8,
-            "contributions": {
-              "director": {
-                "kind": "conflict",
-                "matched": false,
-                "weight": 0.2
-              },
-              "runtime": {
-                "kind": "miss",
-                "matched": false,
-                "weight": 0.15
-              },
-              "title_exact": {
-                "kind": "match",
-                "matched": true,
-                "weight": 0.45
-              },
-              "year": {
-                "kind": "absent",
-                "matched": false,
-                "weight": 0.0
-              }
-            },
-            "director_candidate_normalized": [
-              "tharun bhascker"
-            ],
-            "director_conflict": true,
-            "director_overlap": false,
-            "director_source_normalized": [
-              "tharun bhascker dhaassyam"
-            ],
-            "director_status": "conflict",
-            "director_weak_overlap": false,
-            "event_year_relaxed": true,
-            "external_id_exact": false,
-            "hard_conflict": false,
-            "matched_weight": 0.45,
-            "original_title_exact": false,
-            "popularity": 2.1584,
-            "runtime_compatible_max": 3,
-            "runtime_conflict": false,
-            "runtime_conflict_min": 25,
-            "runtime_delta_minutes": 14,
-            "runtime_near": false,
-            "runtime_soft": false,
-            "runtime_soft_max": 12,
-            "runtime_status": "miss",
-            "search_query": "ENE Repeat",
-            "search_query_reason": "normalized_title",
-            "search_year_used": null,
-            "title_conflict": false,
-            "title_exact": true,
-            "title_prefix_equivalence": false,
-            "year_conflict": false,
-            "year_evidence": "uncertain_rerelease_restoration",
-            "year_exact": false,
-            "year_near": false,
-            "year_status": "unavailable"
-          },
-          "title": "ENE Repeat",
-          "tmdb_id": 1505644,
-          "warnings": [
-            "year_evidence_absent",
-            "runtime_mismatch",
-            "director_conflict",
-            "weak_title_only_match"
-          ]
-        }
-      ],
-      "directors_normalized": [
-        "tharun bhascker dhaassyam"
-      ],
-      "directors_raw": "THARUN BHASCKER DHAASSYAM",
-      "eligibility": "eligible",
-      "entity_kind": "feature_film",
-      "film_id": "source:amc:84334",
-      "first_observed_at": null,
-      "identity_type": "source",
-      "last_observed_at": null,
-      "match_confidence": 0.5625,
-      "match_method": "fallback",
-      "match_status": "review_required",
-      "normalized_title": "ENE Repeat",
-      "presentation_labels": [],
-      "provenance": {
-        "source_identity_key": "amc|id|84334",
-        "tmdb_search_queries": [
-          {
-            "reason": "normalized_title",
-            "title": "ENE Repeat",
-            "year": null
-          }
-        ]
-      },
-      "runtime_min": 169,
-      "signals": {
-        "available_weight": 0.8,
-        "contributions": {
-          "director": {
-            "kind": "conflict",
-            "matched": false,
-            "weight": 0.2
-          },
-          "runtime": {
-            "kind": "miss",
-            "matched": false,
-            "weight": 0.15
-          },
-          "title_exact": {
-            "kind": "match",
-            "matched": true,
-            "weight": 0.45
-          },
-          "year": {
-            "kind": "absent",
-            "matched": false,
-            "weight": 0.0
-          }
-        },
-        "director_candidate_normalized": [
-          "tharun bhascker"
-        ],
-        "director_conflict": true,
-        "director_overlap": false,
-        "director_source_normalized": [
-          "tharun bhascker dhaassyam"
-        ],
-        "director_status": "conflict",
-        "director_weak_overlap": false,
-        "event_year_relaxed": true,
-        "external_id_exact": false,
-        "hard_conflict": false,
-        "matched_weight": 0.45,
-        "original_title_exact": false,
-        "popularity": 2.1584,
-        "runtime_compatible_max": 3,
-        "runtime_conflict": false,
-        "runtime_conflict_min": 25,
-        "runtime_delta_minutes": 14,
-        "runtime_near": false,
-        "runtime_soft": false,
-        "runtime_soft_max": 12,
-        "runtime_status": "miss",
-        "search_query": "ENE Repeat",
-        "search_query_reason": "normalized_title",
-        "search_year_used": null,
-        "title_conflict": false,
-        "title_exact": true,
-        "title_prefix_equivalence": false,
-        "year_conflict": false,
-        "year_evidence": "uncertain_rerelease_restoration",
-        "year_exact": false,
-        "year_near": false,
-        "year_status": "unavailable"
-      },
-      "source_identities": [
-        {
-          "showtime_film_key": "ene-repeat",
-          "source": "amc",
-          "source_film_id": "84334",
-          "source_title": "ENE Repeat"
-        }
-      ],
-      "tmdb_id": null,
-      "tmdb_original_title": "ఈNఈ Repeat",
-      "tmdb_overview_excerpt": "A close-knit group of friends embark on another unforgettable journey, where old memories, new adventures, and unexpected twists test their friendship.",
-      "tmdb_poster_path": "/yVIJDYaLHEheY1A3ofd0fBCOPHu.jpg",
-      "tmdb_release_year": 2026,
-      "tmdb_runtime_min": 155,
-      "tmdb_title": "ENE Repeat",
-      "top_candidate_margin": null,
-      "warnings": [
-        "year_evidence_absent",
-        "runtime_mismatch",
-        "director_conflict",
-        "weak_title_only_match"
-      ],
-      "year_hint": 2026,
-      "year_interpretation": {
-        "alternate_search_title": null,
-        "anniversary_year_derived": false,
-        "anniversary_years": null,
-        "applied_alias": null,
-        "applied_alias_id": null,
-        "applied_rules": [
-          "normalized_source_fallback"
-        ],
-        "base_title": "ENE Repeat",
-        "canonical_year_candidate": null,
-        "event_labels": [],
-        "event_phrase": null,
-        "event_year": null,
-        "event_year_not_canonical": false,
-        "format_tags": [],
-        "presentation_labels": [],
-        "product_year": 2026,
-        "product_year_weak": true,
-        "program_series": null,
-        "removed_phrases": [],
-        "scoring_year": 2026,
-        "search_abbreviation": null,
-        "search_year": null,
-        "title_years": [],
-        "warnings": [
-          "product_year_weak_evidence"
-        ],
-        "year_confidence": "product",
-        "year_evidence": "derived_or_explicit",
-        "year_mismatch_relaxed": true
-      }
-    },
-    {
       "auto_confirm_blocked_reason": null,
       "candidates": [],
       "directors_normalized": [
@@ -14971,230 +14468,6 @@
       "auto_confirm_blocked_reason": null,
       "candidates": [
         {
-          "director": "Pedro Almodóvar",
-          "original_title": "Amarga Navidad",
-          "overview_excerpt": "During a long December holiday weekend, a woman, whose mother has recently died, throws herself into work as a form of escape. Her relentless pace is interrupted when a panic attack forces her to take a break.",
-          "popularity": 5.2405,
-          "poster_path": "/kiPGcHX0YT49nrab76G0bqw3gHW.jpg",
-          "release_year": 2026,
-          "runtime_min": 111,
-          "score": 1.0,
-          "search_query": "Bitter Christmas",
-          "search_query_reason": "normalized_title",
-          "search_year_used": null,
-          "signals": {
-            "available_weight": 0.8,
-            "contributions": {
-              "director": {
-                "kind": "match",
-                "matched": true,
-                "weight": 0.2
-              },
-              "runtime": {
-                "kind": "match",
-                "matched": true,
-                "weight": 0.15
-              },
-              "title_exact": {
-                "kind": "match",
-                "matched": true,
-                "weight": 0.45
-              },
-              "year": {
-                "kind": "absent",
-                "matched": false,
-                "weight": 0.0
-              }
-            },
-            "director_candidate_normalized": [
-              "pedro almodovar"
-            ],
-            "director_conflict": false,
-            "director_overlap": true,
-            "director_source_normalized": [
-              "pedro almodovar"
-            ],
-            "director_status": "match",
-            "director_weak_overlap": false,
-            "event_year_relaxed": true,
-            "external_id_exact": false,
-            "hard_conflict": false,
-            "matched_weight": 0.8,
-            "original_title_exact": false,
-            "popularity": 5.2405,
-            "runtime_compatible_max": 3,
-            "runtime_conflict": false,
-            "runtime_conflict_min": 25,
-            "runtime_delta_minutes": 0,
-            "runtime_near": true,
-            "runtime_soft": false,
-            "runtime_soft_max": 12,
-            "runtime_status": "match",
-            "search_query": "Bitter Christmas",
-            "search_query_reason": "normalized_title",
-            "search_year_used": null,
-            "title_conflict": false,
-            "title_exact": true,
-            "title_prefix_equivalence": false,
-            "year_conflict": false,
-            "year_evidence": "uncertain_rerelease_restoration",
-            "year_exact": false,
-            "year_near": false,
-            "year_status": "unavailable"
-          },
-          "title": "Bitter Christmas",
-          "tmdb_id": 1088548,
-          "warnings": [
-            "year_evidence_absent",
-            "missing_year_supported_by_other_evidence"
-          ]
-        }
-      ],
-      "directors_normalized": [
-        "pedro almodovar"
-      ],
-      "directors_raw": "Pedro Almodovar",
-      "eligibility": "eligible",
-      "entity_kind": "feature_film",
-      "film_id": "tmdb:1088548",
-      "first_observed_at": null,
-      "identity_type": "tmdb",
-      "last_observed_at": null,
-      "match_confidence": 1.0,
-      "match_method": "automatic",
-      "match_status": "confirmed_automatic",
-      "normalized_title": "Bitter Christmas",
-      "presentation_labels": [],
-      "provenance": {
-        "source_identity_key": "amc|id|84564",
-        "tmdb_search_queries": [
-          {
-            "reason": "normalized_title",
-            "title": "Bitter Christmas",
-            "year": null
-          }
-        ]
-      },
-      "runtime_min": 111,
-      "signals": {
-        "available_weight": 0.8,
-        "contributions": {
-          "director": {
-            "kind": "match",
-            "matched": true,
-            "weight": 0.2
-          },
-          "runtime": {
-            "kind": "match",
-            "matched": true,
-            "weight": 0.15
-          },
-          "title_exact": {
-            "kind": "match",
-            "matched": true,
-            "weight": 0.45
-          },
-          "year": {
-            "kind": "absent",
-            "matched": false,
-            "weight": 0.0
-          }
-        },
-        "director_candidate_normalized": [
-          "pedro almodovar"
-        ],
-        "director_conflict": false,
-        "director_overlap": true,
-        "director_source_normalized": [
-          "pedro almodovar"
-        ],
-        "director_status": "match",
-        "director_weak_overlap": false,
-        "event_year_relaxed": true,
-        "external_id_exact": false,
-        "hard_conflict": false,
-        "matched_weight": 0.8,
-        "original_title_exact": false,
-        "popularity": 5.2405,
-        "runtime_compatible_max": 3,
-        "runtime_conflict": false,
-        "runtime_conflict_min": 25,
-        "runtime_delta_minutes": 0,
-        "runtime_near": true,
-        "runtime_soft": false,
-        "runtime_soft_max": 12,
-        "runtime_status": "match",
-        "search_query": "Bitter Christmas",
-        "search_query_reason": "normalized_title",
-        "search_year_used": null,
-        "title_conflict": false,
-        "title_exact": true,
-        "title_prefix_equivalence": false,
-        "year_conflict": false,
-        "year_evidence": "uncertain_rerelease_restoration",
-        "year_exact": false,
-        "year_near": false,
-        "year_status": "unavailable"
-      },
-      "source_identities": [
-        {
-          "showtime_film_key": "bitter-christmas",
-          "source": "amc",
-          "source_film_id": "84564",
-          "source_title": "Bitter Christmas"
-        }
-      ],
-      "tmdb_id": 1088548,
-      "tmdb_original_title": "Amarga Navidad",
-      "tmdb_overview_excerpt": "During a long December holiday weekend, a woman, whose mother has recently died, throws herself into work as a form of escape. Her relentless pace is interrupted when a panic attack forces her to take a break.",
-      "tmdb_poster_path": "/kiPGcHX0YT49nrab76G0bqw3gHW.jpg",
-      "tmdb_release_year": 2026,
-      "tmdb_runtime_min": 111,
-      "tmdb_title": "Bitter Christmas",
-      "top_candidate_margin": null,
-      "warnings": [
-        "product_year_weak_evidence",
-        "year_evidence_absent",
-        "missing_year_supported_by_other_evidence"
-      ],
-      "year_hint": 2026,
-      "year_interpretation": {
-        "alternate_search_title": null,
-        "anniversary_year_derived": false,
-        "anniversary_years": null,
-        "applied_alias": null,
-        "applied_alias_id": null,
-        "applied_rules": [
-          "normalized_source_fallback"
-        ],
-        "base_title": "Bitter Christmas",
-        "canonical_year_candidate": null,
-        "event_labels": [],
-        "event_phrase": null,
-        "event_year": null,
-        "event_year_not_canonical": false,
-        "format_tags": [],
-        "presentation_labels": [],
-        "product_year": 2026,
-        "product_year_weak": true,
-        "program_series": null,
-        "removed_phrases": [],
-        "scoring_year": 2026,
-        "search_abbreviation": null,
-        "search_year": null,
-        "title_years": [],
-        "warnings": [
-          "product_year_weak_evidence"
-        ],
-        "year_confidence": "product",
-        "year_evidence": "derived_or_explicit",
-        "year_mismatch_relaxed": true
-      }
-    },
-    {
-      "auto_confirm_blocked_reason": null,
-      "candidates": [
-        {
           "director": "Andy Morahan",
           "original_title": null,
           "overview_excerpt": "A stunning delve into George Michael's 1988 Faith Tour, as shot live at the famous Palais Omnisports de Paris-Bercy. This exclusive footage, assembled from a 14-camera shoot captured on 35mm over two nights (30–31 May 1…",
@@ -15419,7 +14692,7 @@
       }
     },
     {
-      "auto_confirm_blocked_reason": "below_auto_threshold",
+      "auto_confirm_blocked_reason": null,
       "candidates": [
         {
           "director": "Simon Stone",
@@ -15429,7 +14702,7 @@
           "poster_path": "/kohUtEueIVyDXC30MaOdi36aAwn.jpg",
           "release_year": 2026,
           "runtime_min": 111,
-          "score": 0.9167,
+          "score": 1.0,
           "search_query": "Elsinore",
           "search_query_reason": "normalized_title",
           "search_year_used": null,
@@ -15442,10 +14715,8 @@
                 "weight": 0.2
               },
               "runtime": {
-                "delta_minutes": 7,
-                "kind": "soft",
+                "kind": "match",
                 "matched": true,
-                "soft_weight": 0.0833,
                 "weight": 0.15
               },
               "title_exact": {
@@ -15472,17 +14743,17 @@
             "event_year_relaxed": true,
             "external_id_exact": false,
             "hard_conflict": false,
-            "matched_weight": 0.7333,
+            "matched_weight": 0.8,
             "original_title_exact": false,
             "popularity": 5.6624,
             "runtime_compatible_max": 3,
             "runtime_conflict": false,
             "runtime_conflict_min": 25,
-            "runtime_delta_minutes": 7,
-            "runtime_near": false,
-            "runtime_soft": true,
+            "runtime_delta_minutes": 0,
+            "runtime_near": true,
+            "runtime_soft": false,
             "runtime_soft_max": 12,
-            "runtime_status": "soft",
+            "runtime_status": "match",
             "search_query": "Elsinore",
             "search_query_reason": "normalized_title",
             "search_year_used": null,
@@ -15499,7 +14770,6 @@
           "tmdb_id": 1599230,
           "warnings": [
             "year_evidence_absent",
-            "runtime_soft_penalty",
             "missing_year_supported_by_other_evidence"
           ]
         },
@@ -15692,7 +14962,7 @@
             "runtime_compatible_max": 3,
             "runtime_conflict": true,
             "runtime_conflict_min": 25,
-            "runtime_delta_minutes": 66,
+            "runtime_delta_minutes": 59,
             "runtime_near": false,
             "runtime_soft": false,
             "runtime_soft_max": 12,
@@ -15773,7 +15043,7 @@
             "runtime_compatible_max": 3,
             "runtime_conflict": true,
             "runtime_conflict_min": 25,
-            "runtime_delta_minutes": 31,
+            "runtime_delta_minutes": 38,
             "runtime_near": false,
             "runtime_soft": false,
             "runtime_soft_max": 12,
@@ -15921,7 +15191,7 @@
             "runtime_compatible_max": 3,
             "runtime_conflict": true,
             "runtime_conflict_min": 25,
-            "runtime_delta_minutes": 89,
+            "runtime_delta_minutes": 96,
             "runtime_near": false,
             "runtime_soft": false,
             "runtime_soft_max": 12,
@@ -16002,7 +15272,7 @@
             "runtime_compatible_max": 3,
             "runtime_conflict": true,
             "runtime_conflict_min": 25,
-            "runtime_delta_minutes": 44,
+            "runtime_delta_minutes": 51,
             "runtime_near": false,
             "runtime_soft": false,
             "runtime_soft_max": 12,
@@ -16035,13 +15305,13 @@
       "directors_raw": "SIMON STONE",
       "eligibility": "eligible",
       "entity_kind": "feature_film",
-      "film_id": "source:amc:84636",
+      "film_id": "tmdb:1599230",
       "first_observed_at": null,
-      "identity_type": "source",
+      "identity_type": "tmdb",
       "last_observed_at": null,
-      "match_confidence": 0.9167,
-      "match_method": "fallback",
-      "match_status": "review_required",
+      "match_confidence": 1.0,
+      "match_method": "automatic",
+      "match_status": "confirmed_automatic",
       "normalized_title": "Elsinore",
       "presentation_labels": [],
       "provenance": {
@@ -16054,7 +15324,7 @@
           }
         ]
       },
-      "runtime_min": 104,
+      "runtime_min": 111,
       "signals": {
         "available_weight": 0.8,
         "contributions": {
@@ -16064,10 +15334,8 @@
             "weight": 0.2
           },
           "runtime": {
-            "delta_minutes": 7,
-            "kind": "soft",
+            "kind": "match",
             "matched": true,
-            "soft_weight": 0.0833,
             "weight": 0.15
           },
           "title_exact": {
@@ -16094,17 +15362,17 @@
         "event_year_relaxed": true,
         "external_id_exact": false,
         "hard_conflict": false,
-        "matched_weight": 0.7333,
+        "matched_weight": 0.8,
         "original_title_exact": false,
         "popularity": 5.6624,
         "runtime_compatible_max": 3,
         "runtime_conflict": false,
         "runtime_conflict_min": 25,
-        "runtime_delta_minutes": 7,
-        "runtime_near": false,
-        "runtime_soft": true,
+        "runtime_delta_minutes": 0,
+        "runtime_near": true,
+        "runtime_soft": false,
         "runtime_soft_max": 12,
-        "runtime_status": "soft",
+        "runtime_status": "match",
         "search_query": "Elsinore",
         "search_query_reason": "normalized_title",
         "search_year_used": null,
@@ -16125,17 +15393,17 @@
           "source_title": "Elsinore"
         }
       ],
-      "tmdb_id": null,
+      "tmdb_id": 1599230,
       "tmdb_original_title": null,
       "tmdb_overview_excerpt": "The deeply emotional and inspirational true story of Ian Charleson, a gifted actor whose greatest challenge becomes his greatest triumph. Facing his own mortality with unflinching honesty, wit, and grace, Charleson deli…",
       "tmdb_poster_path": "/kohUtEueIVyDXC30MaOdi36aAwn.jpg",
       "tmdb_release_year": 2026,
       "tmdb_runtime_min": 111,
       "tmdb_title": "Elsinore",
-      "top_candidate_margin": 0.9167,
+      "top_candidate_margin": 1.0,
       "warnings": [
+        "product_year_weak_evidence",
         "year_evidence_absent",
-        "runtime_soft_penalty",
         "missing_year_supported_by_other_evidence"
       ],
       "year_hint": 2026,
@@ -17225,7 +16493,7 @@
           "poster_path": "/8KTcbsdz2PcyA58puJMA3CUnZeA.jpg",
           "release_year": 2026,
           "runtime_min": 119,
-          "score": 1.0,
+          "score": 0.9584,
           "search_query": "Josephine",
           "search_query_reason": "normalized_title",
           "search_year_used": null,
@@ -17238,8 +16506,10 @@
                 "weight": 0.2
               },
               "runtime": {
-                "kind": "match",
+                "delta_minutes": 5,
+                "kind": "soft",
                 "matched": true,
+                "soft_weight": 0.1167,
                 "weight": 0.15
               },
               "title_exact": {
@@ -17266,17 +16536,17 @@
             "event_year_relaxed": true,
             "external_id_exact": false,
             "hard_conflict": false,
-            "matched_weight": 0.8,
+            "matched_weight": 0.7667,
             "original_title_exact": false,
             "popularity": 3.691,
             "runtime_compatible_max": 3,
             "runtime_conflict": false,
             "runtime_conflict_min": 25,
-            "runtime_delta_minutes": 0,
-            "runtime_near": true,
-            "runtime_soft": false,
+            "runtime_delta_minutes": 5,
+            "runtime_near": false,
+            "runtime_soft": true,
             "runtime_soft_max": 12,
-            "runtime_status": "match",
+            "runtime_status": "soft",
             "search_query": "Josephine",
             "search_query_reason": "normalized_title",
             "search_year_used": null,
@@ -17293,6 +16563,7 @@
           "tmdb_id": 1299329,
           "warnings": [
             "year_evidence_absent",
+            "runtime_soft_penalty",
             "missing_year_supported_by_other_evidence"
           ]
         },
@@ -17552,7 +16823,7 @@
             "runtime_compatible_max": 3,
             "runtime_conflict": true,
             "runtime_conflict_min": 25,
-            "runtime_delta_minutes": 31,
+            "runtime_delta_minutes": 26,
             "runtime_near": false,
             "runtime_soft": false,
             "runtime_soft_max": 12,
@@ -17633,7 +16904,7 @@
             "runtime_compatible_max": 3,
             "runtime_conflict": false,
             "runtime_conflict_min": 25,
-            "runtime_delta_minutes": 18,
+            "runtime_delta_minutes": 13,
             "runtime_near": false,
             "runtime_soft": false,
             "runtime_soft_max": 12,
@@ -17680,7 +16951,7 @@
                 "weight": 0.2
               },
               "runtime": {
-                "kind": "conflict",
+                "kind": "miss",
                 "matched": false,
                 "weight": 0.15
               },
@@ -17707,18 +16978,18 @@
             "director_weak_overlap": false,
             "event_year_relaxed": true,
             "external_id_exact": false,
-            "hard_conflict": true,
+            "hard_conflict": false,
             "matched_weight": 0.45,
             "original_title_exact": false,
             "popularity": 0.9545,
             "runtime_compatible_max": 3,
-            "runtime_conflict": true,
+            "runtime_conflict": false,
             "runtime_conflict_min": 25,
-            "runtime_delta_minutes": 29,
+            "runtime_delta_minutes": 24,
             "runtime_near": false,
             "runtime_soft": false,
             "runtime_soft_max": 12,
-            "runtime_status": "conflict",
+            "runtime_status": "miss",
             "search_query": "Josephine",
             "search_query_reason": "normalized_title",
             "search_year_used": null,
@@ -17735,7 +17006,7 @@
           "tmdb_id": 816706,
           "warnings": [
             "year_evidence_absent",
-            "runtime_conflict",
+            "runtime_mismatch",
             "director_conflict",
             "weak_title_only_match"
           ]
@@ -17795,7 +17066,7 @@
             "runtime_compatible_max": 3,
             "runtime_conflict": true,
             "runtime_conflict_min": 25,
-            "runtime_delta_minutes": 113,
+            "runtime_delta_minutes": 108,
             "runtime_near": false,
             "runtime_soft": false,
             "runtime_soft_max": 12,
@@ -17828,13 +17099,13 @@
       "directors_raw": "BETH DE ARAUJO",
       "eligibility": "eligible",
       "entity_kind": "feature_film",
-      "film_id": "tmdb:1299329",
+      "film_id": "source:amc:84880",
       "first_observed_at": null,
-      "identity_type": "tmdb",
+      "identity_type": "source",
       "last_observed_at": null,
-      "match_confidence": 1.0,
-      "match_method": "automatic",
-      "match_status": "confirmed_automatic",
+      "match_confidence": 0.9584,
+      "match_method": "fallback",
+      "match_status": "review_required",
       "normalized_title": "Josephine",
       "presentation_labels": [],
       "provenance": {
@@ -17847,7 +17118,7 @@
           }
         ]
       },
-      "runtime_min": 119,
+      "runtime_min": 114,
       "signals": {
         "available_weight": 0.8,
         "contributions": {
@@ -17857,8 +17128,10 @@
             "weight": 0.2
           },
           "runtime": {
-            "kind": "match",
+            "delta_minutes": 5,
+            "kind": "soft",
             "matched": true,
+            "soft_weight": 0.1167,
             "weight": 0.15
           },
           "title_exact": {
@@ -17885,17 +17158,17 @@
         "event_year_relaxed": true,
         "external_id_exact": false,
         "hard_conflict": false,
-        "matched_weight": 0.8,
+        "matched_weight": 0.7667,
         "original_title_exact": false,
         "popularity": 3.691,
         "runtime_compatible_max": 3,
         "runtime_conflict": false,
         "runtime_conflict_min": 25,
-        "runtime_delta_minutes": 0,
-        "runtime_near": true,
-        "runtime_soft": false,
+        "runtime_delta_minutes": 5,
+        "runtime_near": false,
+        "runtime_soft": true,
         "runtime_soft_max": 12,
-        "runtime_status": "match",
+        "runtime_status": "soft",
         "search_query": "Josephine",
         "search_query_reason": "normalized_title",
         "search_year_used": null,
@@ -17916,17 +17189,17 @@
           "source_title": "Josephine"
         }
       ],
-      "tmdb_id": 1299329,
+      "tmdb_id": null,
       "tmdb_original_title": null,
       "tmdb_overview_excerpt": "After eight-year-old Josephine accidentally witnesses a brutal assault, she begins acting out violently to protect herself. This emotional trauma leads to conflicts between her parents as they search for justice and a w…",
       "tmdb_poster_path": "/8KTcbsdz2PcyA58puJMA3CUnZeA.jpg",
       "tmdb_release_year": 2026,
       "tmdb_runtime_min": 119,
       "tmdb_title": "Josephine",
-      "top_candidate_margin": 0.25,
+      "top_candidate_margin": 0.2084,
       "warnings": [
-        "product_year_weak_evidence",
         "year_evidence_absent",
+        "runtime_soft_penalty",
         "missing_year_supported_by_other_evidence"
       ],
       "year_hint": 2026,
@@ -21937,230 +21210,6 @@
       "auto_confirm_blocked_reason": null,
       "candidates": [
         {
-          "director": "Sooraj Barjatya",
-          "original_title": "ये प्रेम मोल लिया",
-          "overview_excerpt": "A heartfelt romantic family drama about two best friends whose close bond slowly turns into love. But one lie creates misunderstandings and conflicts, putting their relationship and family bonds to the test. The story e…",
-          "popularity": 5.7947,
-          "poster_path": "/kUxkvh6GMZL4AHNgNDty68yTnwQ.jpg",
-          "release_year": 2026,
-          "runtime_min": 173,
-          "score": 1.0,
-          "search_query": "Yeh Prem Mol Liya",
-          "search_query_reason": "normalized_title",
-          "search_year_used": null,
-          "signals": {
-            "available_weight": 0.8,
-            "contributions": {
-              "director": {
-                "kind": "match",
-                "matched": true,
-                "weight": 0.2
-              },
-              "runtime": {
-                "kind": "match",
-                "matched": true,
-                "weight": 0.15
-              },
-              "title_exact": {
-                "kind": "match",
-                "matched": true,
-                "weight": 0.45
-              },
-              "year": {
-                "kind": "absent",
-                "matched": false,
-                "weight": 0.0
-              }
-            },
-            "director_candidate_normalized": [
-              "sooraj barjatya"
-            ],
-            "director_conflict": false,
-            "director_overlap": true,
-            "director_source_normalized": [
-              "sooraj barjatya"
-            ],
-            "director_status": "match",
-            "director_weak_overlap": false,
-            "event_year_relaxed": true,
-            "external_id_exact": false,
-            "hard_conflict": false,
-            "matched_weight": 0.8,
-            "original_title_exact": false,
-            "popularity": 5.7947,
-            "runtime_compatible_max": 3,
-            "runtime_conflict": false,
-            "runtime_conflict_min": 25,
-            "runtime_delta_minutes": 0,
-            "runtime_near": true,
-            "runtime_soft": false,
-            "runtime_soft_max": 12,
-            "runtime_status": "match",
-            "search_query": "Yeh Prem Mol Liya",
-            "search_query_reason": "normalized_title",
-            "search_year_used": null,
-            "title_conflict": false,
-            "title_exact": true,
-            "title_prefix_equivalence": false,
-            "year_conflict": false,
-            "year_evidence": "uncertain_rerelease_restoration",
-            "year_exact": false,
-            "year_near": false,
-            "year_status": "unavailable"
-          },
-          "title": "Yeh Prem Mol Liya",
-          "tmdb_id": 1209723,
-          "warnings": [
-            "year_evidence_absent",
-            "missing_year_supported_by_other_evidence"
-          ]
-        }
-      ],
-      "directors_normalized": [
-        "sooraj barjatya"
-      ],
-      "directors_raw": "SOORAJ BARJATYA",
-      "eligibility": "eligible",
-      "entity_kind": "feature_film",
-      "film_id": "tmdb:1209723",
-      "first_observed_at": null,
-      "identity_type": "tmdb",
-      "last_observed_at": null,
-      "match_confidence": 1.0,
-      "match_method": "automatic",
-      "match_status": "confirmed_automatic",
-      "normalized_title": "Yeh Prem Mol Liya",
-      "presentation_labels": [],
-      "provenance": {
-        "source_identity_key": "amc|id|85304",
-        "tmdb_search_queries": [
-          {
-            "reason": "normalized_title",
-            "title": "Yeh Prem Mol Liya",
-            "year": null
-          }
-        ]
-      },
-      "runtime_min": 173,
-      "signals": {
-        "available_weight": 0.8,
-        "contributions": {
-          "director": {
-            "kind": "match",
-            "matched": true,
-            "weight": 0.2
-          },
-          "runtime": {
-            "kind": "match",
-            "matched": true,
-            "weight": 0.15
-          },
-          "title_exact": {
-            "kind": "match",
-            "matched": true,
-            "weight": 0.45
-          },
-          "year": {
-            "kind": "absent",
-            "matched": false,
-            "weight": 0.0
-          }
-        },
-        "director_candidate_normalized": [
-          "sooraj barjatya"
-        ],
-        "director_conflict": false,
-        "director_overlap": true,
-        "director_source_normalized": [
-          "sooraj barjatya"
-        ],
-        "director_status": "match",
-        "director_weak_overlap": false,
-        "event_year_relaxed": true,
-        "external_id_exact": false,
-        "hard_conflict": false,
-        "matched_weight": 0.8,
-        "original_title_exact": false,
-        "popularity": 5.7947,
-        "runtime_compatible_max": 3,
-        "runtime_conflict": false,
-        "runtime_conflict_min": 25,
-        "runtime_delta_minutes": 0,
-        "runtime_near": true,
-        "runtime_soft": false,
-        "runtime_soft_max": 12,
-        "runtime_status": "match",
-        "search_query": "Yeh Prem Mol Liya",
-        "search_query_reason": "normalized_title",
-        "search_year_used": null,
-        "title_conflict": false,
-        "title_exact": true,
-        "title_prefix_equivalence": false,
-        "year_conflict": false,
-        "year_evidence": "uncertain_rerelease_restoration",
-        "year_exact": false,
-        "year_near": false,
-        "year_status": "unavailable"
-      },
-      "source_identities": [
-        {
-          "showtime_film_key": "yeh-prem-mol-liya",
-          "source": "amc",
-          "source_film_id": "85304",
-          "source_title": "Yeh Prem Mol Liya"
-        }
-      ],
-      "tmdb_id": 1209723,
-      "tmdb_original_title": "ये प्रेम मोल लिया",
-      "tmdb_overview_excerpt": "A heartfelt romantic family drama about two best friends whose close bond slowly turns into love. But one lie creates misunderstandings and conflicts, putting their relationship and family bonds to the test. The story e…",
-      "tmdb_poster_path": "/kUxkvh6GMZL4AHNgNDty68yTnwQ.jpg",
-      "tmdb_release_year": 2026,
-      "tmdb_runtime_min": 173,
-      "tmdb_title": "Yeh Prem Mol Liya",
-      "top_candidate_margin": null,
-      "warnings": [
-        "product_year_weak_evidence",
-        "year_evidence_absent",
-        "missing_year_supported_by_other_evidence"
-      ],
-      "year_hint": 2026,
-      "year_interpretation": {
-        "alternate_search_title": null,
-        "anniversary_year_derived": false,
-        "anniversary_years": null,
-        "applied_alias": null,
-        "applied_alias_id": null,
-        "applied_rules": [
-          "normalized_source_fallback"
-        ],
-        "base_title": "Yeh Prem Mol Liya",
-        "canonical_year_candidate": null,
-        "event_labels": [],
-        "event_phrase": null,
-        "event_year": null,
-        "event_year_not_canonical": false,
-        "format_tags": [],
-        "presentation_labels": [],
-        "product_year": 2026,
-        "product_year_weak": true,
-        "program_series": null,
-        "removed_phrases": [],
-        "scoring_year": 2026,
-        "search_abbreviation": null,
-        "search_year": null,
-        "title_years": [],
-        "warnings": [
-          "product_year_weak_evidence"
-        ],
-        "year_confidence": "product",
-        "year_evidence": "derived_or_explicit",
-        "year_mismatch_relaxed": true
-      }
-    },
-    {
-      "auto_confirm_blocked_reason": null,
-      "candidates": [
-        {
           "director": "Cathy Yan",
           "original_title": null,
           "overview_excerpt": "Set against the glittering excess of Art Basel Miami, a desperate gallery owner conspires to pass off an accidental corpse as the centerpiece of her debut show.",
@@ -24950,7 +23999,7 @@
       }
     },
     {
-      "auto_confirm_blocked_reason": "weak_title_only_match",
+      "auto_confirm_blocked_reason": "below_auto_threshold",
       "candidates": [
         {
           "director": "Ahammed Khabeer",
@@ -24960,13 +24009,18 @@
           "poster_path": "/pvkFU4eZcJdxnWnUX8uIcPFKmfV.jpg",
           "release_year": 2026,
           "runtime_min": 159,
-          "score": 0.75,
+          "score": 0.8125,
           "search_query": "Many Many Happy Returns",
           "search_query_reason": "normalized_title",
           "search_year_used": null,
           "signals": {
-            "available_weight": 0.6,
+            "available_weight": 0.8,
             "contributions": {
+              "director": {
+                "kind": "match",
+                "matched": true,
+                "weight": 0.2
+              },
               "runtime": {
                 "kind": "miss",
                 "matched": false,
@@ -24987,14 +24041,16 @@
               "ahammed khabeer"
             ],
             "director_conflict": false,
-            "director_overlap": false,
-            "director_source_normalized": [],
-            "director_status": "unavailable",
+            "director_overlap": true,
+            "director_source_normalized": [
+              "ahammed khabeer"
+            ],
+            "director_status": "match",
             "director_weak_overlap": false,
-            "event_year_relaxed": false,
+            "event_year_relaxed": true,
             "external_id_exact": false,
             "hard_conflict": false,
-            "matched_weight": 0.45,
+            "matched_weight": 0.65,
             "original_title_exact": false,
             "popularity": 1.1999,
             "runtime_compatible_max": 3,
@@ -25012,7 +24068,7 @@
             "title_exact": true,
             "title_prefix_equivalence": false,
             "year_conflict": false,
-            "year_evidence": "missing",
+            "year_evidence": "uncertain_rerelease_restoration",
             "year_exact": false,
             "year_near": false,
             "year_status": "unavailable"
@@ -25022,8 +24078,7 @@
           "warnings": [
             "year_evidence_absent",
             "runtime_mismatch",
-            "weak_title_only_match",
-            "director_unavailable"
+            "missing_year_supported_by_other_evidence"
           ]
         },
         {
@@ -25039,8 +24094,13 @@
           "search_query_reason": "normalized_title",
           "search_year_used": null,
           "signals": {
-            "available_weight": 0.6,
+            "available_weight": 0.8,
             "contributions": {
+              "director": {
+                "kind": "conflict",
+                "matched": false,
+                "weight": 0.2
+              },
               "runtime": {
                 "kind": "conflict",
                 "matched": false,
@@ -25060,12 +24120,14 @@
             "director_candidate_normalized": [
               "steven hilliard stern"
             ],
-            "director_conflict": false,
+            "director_conflict": true,
             "director_overlap": false,
-            "director_source_normalized": [],
-            "director_status": "unavailable",
+            "director_source_normalized": [
+              "ahammed khabeer"
+            ],
+            "director_status": "conflict",
             "director_weak_overlap": false,
-            "event_year_relaxed": false,
+            "event_year_relaxed": true,
             "external_id_exact": false,
             "hard_conflict": true,
             "matched_weight": 0.0,
@@ -25086,7 +24148,7 @@
             "title_exact": false,
             "title_prefix_equivalence": false,
             "year_conflict": false,
-            "year_evidence": "missing",
+            "year_evidence": "uncertain_rerelease_restoration",
             "year_exact": false,
             "year_near": false,
             "year_status": "unavailable"
@@ -25097,7 +24159,7 @@
             "title_conflict",
             "year_evidence_absent",
             "runtime_conflict",
-            "director_unavailable"
+            "director_conflict"
           ]
         },
         {
@@ -25113,8 +24175,13 @@
           "search_query_reason": "normalized_title",
           "search_year_used": null,
           "signals": {
-            "available_weight": 0.6,
+            "available_weight": 0.8,
             "contributions": {
+              "director": {
+                "kind": "conflict",
+                "matched": false,
+                "weight": 0.2
+              },
               "runtime": {
                 "kind": "conflict",
                 "matched": false,
@@ -25134,12 +24201,14 @@
             "director_candidate_normalized": [
               "toshihiro tenma"
             ],
-            "director_conflict": false,
+            "director_conflict": true,
             "director_overlap": false,
-            "director_source_normalized": [],
-            "director_status": "unavailable",
+            "director_source_normalized": [
+              "ahammed khabeer"
+            ],
+            "director_status": "conflict",
             "director_weak_overlap": false,
-            "event_year_relaxed": false,
+            "event_year_relaxed": true,
             "external_id_exact": false,
             "hard_conflict": true,
             "matched_weight": 0.0,
@@ -25160,7 +24229,7 @@
             "title_exact": false,
             "title_prefix_equivalence": false,
             "year_conflict": false,
-            "year_evidence": "missing",
+            "year_evidence": "uncertain_rerelease_restoration",
             "year_exact": false,
             "year_near": false,
             "year_status": "unavailable"
@@ -25171,7 +24240,7 @@
             "title_conflict",
             "year_evidence_absent",
             "runtime_conflict",
-            "director_unavailable"
+            "director_conflict"
           ]
         },
         {
@@ -25187,8 +24256,13 @@
           "search_query_reason": "normalized_title",
           "search_year_used": null,
           "signals": {
-            "available_weight": 0.6,
+            "available_weight": 0.8,
             "contributions": {
+              "director": {
+                "kind": "conflict",
+                "matched": false,
+                "weight": 0.2
+              },
               "runtime": {
                 "kind": "conflict",
                 "matched": false,
@@ -25208,12 +24282,14 @@
             "director_candidate_normalized": [
               "marjut rimminen"
             ],
-            "director_conflict": false,
+            "director_conflict": true,
             "director_overlap": false,
-            "director_source_normalized": [],
-            "director_status": "unavailable",
+            "director_source_normalized": [
+              "ahammed khabeer"
+            ],
+            "director_status": "conflict",
             "director_weak_overlap": false,
-            "event_year_relaxed": false,
+            "event_year_relaxed": true,
             "external_id_exact": false,
             "hard_conflict": true,
             "matched_weight": 0.0,
@@ -25234,7 +24310,7 @@
             "title_exact": false,
             "title_prefix_equivalence": false,
             "year_conflict": false,
-            "year_evidence": "missing",
+            "year_evidence": "uncertain_rerelease_restoration",
             "year_exact": false,
             "year_near": false,
             "year_status": "unavailable"
@@ -25245,7 +24321,7 @@
             "title_conflict",
             "year_evidence_absent",
             "runtime_conflict",
-            "director_unavailable"
+            "director_conflict"
           ]
         },
         {
@@ -25261,8 +24337,13 @@
           "search_query_reason": "normalized_title",
           "search_year_used": null,
           "signals": {
-            "available_weight": 0.6,
+            "available_weight": 0.8,
             "contributions": {
+              "director": {
+                "kind": "conflict",
+                "matched": false,
+                "weight": 0.2
+              },
               "runtime": {
                 "kind": "conflict",
                 "matched": false,
@@ -25282,12 +24363,14 @@
             "director_candidate_normalized": [
               "norman z mcleod"
             ],
-            "director_conflict": false,
+            "director_conflict": true,
             "director_overlap": false,
-            "director_source_normalized": [],
-            "director_status": "unavailable",
+            "director_source_normalized": [
+              "ahammed khabeer"
+            ],
+            "director_status": "conflict",
             "director_weak_overlap": false,
-            "event_year_relaxed": false,
+            "event_year_relaxed": true,
             "external_id_exact": false,
             "hard_conflict": true,
             "matched_weight": 0.0,
@@ -25308,7 +24391,7 @@
             "title_exact": false,
             "title_prefix_equivalence": false,
             "year_conflict": false,
-            "year_evidence": "missing",
+            "year_evidence": "uncertain_rerelease_restoration",
             "year_exact": false,
             "year_near": false,
             "year_status": "unavailable"
@@ -25319,7 +24402,7 @@
             "title_conflict",
             "year_evidence_absent",
             "runtime_conflict",
-            "director_unavailable"
+            "director_conflict"
           ]
         },
         {
@@ -25351,10 +24434,12 @@
             "director_candidate_normalized": [],
             "director_conflict": false,
             "director_overlap": false,
-            "director_source_normalized": [],
+            "director_source_normalized": [
+              "ahammed khabeer"
+            ],
             "director_status": "unavailable",
             "director_weak_overlap": false,
-            "event_year_relaxed": false,
+            "event_year_relaxed": true,
             "external_id_exact": false,
             "hard_conflict": true,
             "matched_weight": 0.0,
@@ -25375,7 +24460,7 @@
             "title_exact": false,
             "title_prefix_equivalence": false,
             "year_conflict": false,
-            "year_evidence": "missing",
+            "year_evidence": "uncertain_rerelease_restoration",
             "year_exact": false,
             "year_near": false,
             "year_status": "unavailable"
@@ -25384,8 +24469,7 @@
           "tmdb_id": 571025,
           "warnings": [
             "title_conflict",
-            "year_evidence_absent",
-            "director_unavailable"
+            "year_evidence_absent"
           ]
         },
         {
@@ -25417,10 +24501,12 @@
             "director_candidate_normalized": [],
             "director_conflict": false,
             "director_overlap": false,
-            "director_source_normalized": [],
+            "director_source_normalized": [
+              "ahammed khabeer"
+            ],
             "director_status": "unavailable",
             "director_weak_overlap": false,
-            "event_year_relaxed": false,
+            "event_year_relaxed": true,
             "external_id_exact": false,
             "hard_conflict": true,
             "matched_weight": 0.0,
@@ -25441,7 +24527,7 @@
             "title_exact": false,
             "title_prefix_equivalence": false,
             "year_conflict": false,
-            "year_evidence": "missing",
+            "year_evidence": "uncertain_rerelease_restoration",
             "year_exact": false,
             "year_near": false,
             "year_status": "unavailable"
@@ -25450,8 +24536,7 @@
           "tmdb_id": 924848,
           "warnings": [
             "title_conflict",
-            "year_evidence_absent",
-            "director_unavailable"
+            "year_evidence_absent"
           ]
         },
         {
@@ -25483,10 +24568,12 @@
             "director_candidate_normalized": [],
             "director_conflict": false,
             "director_overlap": false,
-            "director_source_normalized": [],
+            "director_source_normalized": [
+              "ahammed khabeer"
+            ],
             "director_status": "unavailable",
             "director_weak_overlap": false,
-            "event_year_relaxed": false,
+            "event_year_relaxed": true,
             "external_id_exact": false,
             "hard_conflict": true,
             "matched_weight": 0.0,
@@ -25507,7 +24594,7 @@
             "title_exact": false,
             "title_prefix_equivalence": false,
             "year_conflict": false,
-            "year_evidence": "missing",
+            "year_evidence": "uncertain_rerelease_restoration",
             "year_exact": false,
             "year_near": false,
             "year_status": "unavailable"
@@ -25516,20 +24603,21 @@
           "tmdb_id": 1372036,
           "warnings": [
             "title_conflict",
-            "year_evidence_absent",
-            "director_unavailable"
+            "year_evidence_absent"
           ]
         }
       ],
-      "directors_normalized": [],
-      "directors_raw": null,
+      "directors_normalized": [
+        "ahammed khabeer"
+      ],
+      "directors_raw": "AHAMMED KHABEER",
       "eligibility": "eligible",
       "entity_kind": "feature_film",
       "film_id": "source:amc:85551",
       "first_observed_at": null,
       "identity_type": "source",
       "last_observed_at": null,
-      "match_confidence": 0.75,
+      "match_confidence": 0.8125,
       "match_method": "fallback",
       "match_status": "review_required",
       "normalized_title": "Many Many Happy Returns",
@@ -25546,8 +24634,13 @@
       },
       "runtime_min": 135,
       "signals": {
-        "available_weight": 0.6,
+        "available_weight": 0.8,
         "contributions": {
+          "director": {
+            "kind": "match",
+            "matched": true,
+            "weight": 0.2
+          },
           "runtime": {
             "kind": "miss",
             "matched": false,
@@ -25568,14 +24661,16 @@
           "ahammed khabeer"
         ],
         "director_conflict": false,
-        "director_overlap": false,
-        "director_source_normalized": [],
-        "director_status": "unavailable",
+        "director_overlap": true,
+        "director_source_normalized": [
+          "ahammed khabeer"
+        ],
+        "director_status": "match",
         "director_weak_overlap": false,
-        "event_year_relaxed": false,
+        "event_year_relaxed": true,
         "external_id_exact": false,
         "hard_conflict": false,
-        "matched_weight": 0.45,
+        "matched_weight": 0.65,
         "original_title_exact": false,
         "popularity": 1.1999,
         "runtime_compatible_max": 3,
@@ -25593,7 +24688,7 @@
         "title_exact": true,
         "title_prefix_equivalence": false,
         "year_conflict": false,
-        "year_evidence": "missing",
+        "year_evidence": "uncertain_rerelease_restoration",
         "year_exact": false,
         "year_near": false,
         "year_status": "unavailable"
@@ -25613,14 +24708,13 @@
       "tmdb_release_year": 2026,
       "tmdb_runtime_min": 159,
       "tmdb_title": "Many Many Happy Returns",
-      "top_candidate_margin": 0.75,
+      "top_candidate_margin": 0.8125,
       "warnings": [
         "year_evidence_absent",
         "runtime_mismatch",
-        "weak_title_only_match",
-        "director_unavailable"
+        "missing_year_supported_by_other_evidence"
       ],
-      "year_hint": null,
+      "year_hint": 2026,
       "year_interpretation": {
         "alternate_search_title": null,
         "anniversary_year_derived": false,
@@ -25638,18 +24732,20 @@
         "event_year_not_canonical": false,
         "format_tags": [],
         "presentation_labels": [],
-        "product_year": null,
-        "product_year_weak": false,
+        "product_year": 2026,
+        "product_year_weak": true,
         "program_series": null,
         "removed_phrases": [],
-        "scoring_year": null,
+        "scoring_year": 2026,
         "search_abbreviation": null,
         "search_year": null,
         "title_years": [],
-        "warnings": [],
-        "year_confidence": "none",
-        "year_evidence": "missing",
-        "year_mismatch_relaxed": false
+        "warnings": [
+          "product_year_weak_evidence"
+        ],
+        "year_confidence": "product",
+        "year_evidence": "derived_or_explicit",
+        "year_mismatch_relaxed": true
       }
     },
     {
@@ -26163,7 +25259,7 @@
             "runtime_compatible_max": 3,
             "runtime_conflict": false,
             "runtime_conflict_min": 25,
-            "runtime_delta_minutes": 1,
+            "runtime_delta_minutes": 0,
             "runtime_near": true,
             "runtime_soft": false,
             "runtime_soft_max": 12,
@@ -26234,7 +25330,7 @@
             "runtime_compatible_max": 3,
             "runtime_conflict": false,
             "runtime_conflict_min": 25,
-            "runtime_delta_minutes": 19,
+            "runtime_delta_minutes": 20,
             "runtime_near": false,
             "runtime_soft": false,
             "runtime_soft_max": 12,
@@ -26284,7 +25380,7 @@
           }
         ]
       },
-      "runtime_min": 156,
+      "runtime_min": 157,
       "signals": {
         "available_weight": 0.6,
         "contributions": {
@@ -26321,7 +25417,7 @@
         "runtime_compatible_max": 3,
         "runtime_conflict": false,
         "runtime_conflict_min": 25,
-        "runtime_delta_minutes": 1,
+        "runtime_delta_minutes": 0,
         "runtime_near": true,
         "runtime_soft": false,
         "runtime_soft_max": 12,
@@ -26448,231 +25544,6 @@
           "normalized_source_fallback"
         ],
         "base_title": "Prince 3121 Las Vegas Live",
-        "canonical_year_candidate": null,
-        "event_labels": [],
-        "event_phrase": null,
-        "event_year": null,
-        "event_year_not_canonical": false,
-        "format_tags": [],
-        "presentation_labels": [],
-        "product_year": 2026,
-        "product_year_weak": true,
-        "program_series": null,
-        "removed_phrases": [],
-        "scoring_year": 2026,
-        "search_abbreviation": null,
-        "search_year": null,
-        "title_years": [],
-        "warnings": [
-          "product_year_weak_evidence"
-        ],
-        "year_confidence": "product",
-        "year_evidence": "derived_or_explicit",
-        "year_mismatch_relaxed": true
-      }
-    },
-    {
-      "auto_confirm_blocked_reason": "hard_conflict",
-      "candidates": [
-        {
-          "director": "Abhijith Joseph",
-          "original_title": "കോസ്മിക് സാംസൺ",
-          "overview_excerpt": "The ordinary life of an aspiring filmmaker working as a pizza delivery guy takes an extraordinary turn when mysterious forces unlock hidden superpowers within, pulling him into a secret fantasy world and launching him o…",
-          "popularity": 2.0787,
-          "poster_path": "/bLZt3m1itByeC8PubRkRQ3Lmqey.jpg",
-          "release_year": 2026,
-          "runtime_min": 123,
-          "score": 0.8125,
-          "search_query": "Cosmic Samson",
-          "search_query_reason": "normalized_title",
-          "search_year_used": null,
-          "signals": {
-            "available_weight": 0.8,
-            "contributions": {
-              "director": {
-                "kind": "match",
-                "matched": true,
-                "weight": 0.2
-              },
-              "runtime": {
-                "kind": "conflict",
-                "matched": false,
-                "weight": 0.15
-              },
-              "title_exact": {
-                "kind": "match",
-                "matched": true,
-                "weight": 0.45
-              },
-              "year": {
-                "kind": "absent",
-                "matched": false,
-                "weight": 0.0
-              }
-            },
-            "director_candidate_normalized": [
-              "abhijith joseph"
-            ],
-            "director_conflict": false,
-            "director_overlap": true,
-            "director_source_normalized": [
-              "abhijith joseph"
-            ],
-            "director_status": "match",
-            "director_weak_overlap": false,
-            "event_year_relaxed": true,
-            "external_id_exact": false,
-            "hard_conflict": true,
-            "matched_weight": 0.65,
-            "original_title_exact": false,
-            "popularity": 2.0787,
-            "runtime_compatible_max": 3,
-            "runtime_conflict": true,
-            "runtime_conflict_min": 25,
-            "runtime_delta_minutes": 34,
-            "runtime_near": false,
-            "runtime_soft": false,
-            "runtime_soft_max": 12,
-            "runtime_status": "conflict",
-            "search_query": "Cosmic Samson",
-            "search_query_reason": "normalized_title",
-            "search_year_used": null,
-            "title_conflict": false,
-            "title_exact": true,
-            "title_prefix_equivalence": false,
-            "year_conflict": false,
-            "year_evidence": "uncertain_rerelease_restoration",
-            "year_exact": false,
-            "year_near": false,
-            "year_status": "unavailable"
-          },
-          "title": "Cosmic Samson",
-          "tmdb_id": 1179380,
-          "warnings": [
-            "year_evidence_absent",
-            "runtime_conflict",
-            "missing_year_supported_by_other_evidence"
-          ]
-        }
-      ],
-      "directors_normalized": [
-        "abhijith joseph"
-      ],
-      "directors_raw": "ABHIJITH JOSEPH",
-      "eligibility": "eligible",
-      "entity_kind": "feature_film",
-      "film_id": "source:amc:85598",
-      "first_observed_at": null,
-      "identity_type": "source",
-      "last_observed_at": null,
-      "match_confidence": 0.8125,
-      "match_method": "fallback",
-      "match_status": "review_required",
-      "normalized_title": "Cosmic Samson",
-      "presentation_labels": [],
-      "provenance": {
-        "source_identity_key": "amc|id|85598",
-        "tmdb_search_queries": [
-          {
-            "reason": "normalized_title",
-            "title": "Cosmic Samson",
-            "year": null
-          }
-        ]
-      },
-      "runtime_min": 157,
-      "signals": {
-        "available_weight": 0.8,
-        "contributions": {
-          "director": {
-            "kind": "match",
-            "matched": true,
-            "weight": 0.2
-          },
-          "runtime": {
-            "kind": "conflict",
-            "matched": false,
-            "weight": 0.15
-          },
-          "title_exact": {
-            "kind": "match",
-            "matched": true,
-            "weight": 0.45
-          },
-          "year": {
-            "kind": "absent",
-            "matched": false,
-            "weight": 0.0
-          }
-        },
-        "director_candidate_normalized": [
-          "abhijith joseph"
-        ],
-        "director_conflict": false,
-        "director_overlap": true,
-        "director_source_normalized": [
-          "abhijith joseph"
-        ],
-        "director_status": "match",
-        "director_weak_overlap": false,
-        "event_year_relaxed": true,
-        "external_id_exact": false,
-        "hard_conflict": true,
-        "matched_weight": 0.65,
-        "original_title_exact": false,
-        "popularity": 2.0787,
-        "runtime_compatible_max": 3,
-        "runtime_conflict": true,
-        "runtime_conflict_min": 25,
-        "runtime_delta_minutes": 34,
-        "runtime_near": false,
-        "runtime_soft": false,
-        "runtime_soft_max": 12,
-        "runtime_status": "conflict",
-        "search_query": "Cosmic Samson",
-        "search_query_reason": "normalized_title",
-        "search_year_used": null,
-        "title_conflict": false,
-        "title_exact": true,
-        "title_prefix_equivalence": false,
-        "year_conflict": false,
-        "year_evidence": "uncertain_rerelease_restoration",
-        "year_exact": false,
-        "year_near": false,
-        "year_status": "unavailable"
-      },
-      "source_identities": [
-        {
-          "showtime_film_key": "cosmic-samson",
-          "source": "amc",
-          "source_film_id": "85598",
-          "source_title": "Cosmic Samson"
-        }
-      ],
-      "tmdb_id": null,
-      "tmdb_original_title": "കോസ്മിക് സാംസൺ",
-      "tmdb_overview_excerpt": "The ordinary life of an aspiring filmmaker working as a pizza delivery guy takes an extraordinary turn when mysterious forces unlock hidden superpowers within, pulling him into a secret fantasy world and launching him o…",
-      "tmdb_poster_path": "/bLZt3m1itByeC8PubRkRQ3Lmqey.jpg",
-      "tmdb_release_year": 2026,
-      "tmdb_runtime_min": 123,
-      "tmdb_title": "Cosmic Samson",
-      "top_candidate_margin": null,
-      "warnings": [
-        "year_evidence_absent",
-        "runtime_conflict",
-        "missing_year_supported_by_other_evidence"
-      ],
-      "year_hint": 2026,
-      "year_interpretation": {
-        "alternate_search_title": null,
-        "anniversary_year_derived": false,
-        "anniversary_years": null,
-        "applied_alias": null,
-        "applied_alias_id": null,
-        "applied_rules": [
-          "normalized_source_fallback"
-        ],
-        "base_title": "Cosmic Samson",
         "canonical_year_candidate": null,
         "event_labels": [],
         "event_phrase": null,
@@ -27245,11 +26116,6 @@
                 "kind": "match",
                 "matched": true,
                 "weight": 0.45
-              },
-              "year": {
-                "kind": "absent",
-                "matched": false,
-                "weight": 0.0
               }
             },
             "director_candidate_normalized": [
@@ -27260,7 +26126,7 @@
             "director_source_normalized": [],
             "director_status": "unavailable",
             "director_weak_overlap": false,
-            "event_year_relaxed": false,
+            "event_year_relaxed": true,
             "external_id_exact": false,
             "hard_conflict": false,
             "matched_weight": 0.6,
@@ -27281,7 +26147,7 @@
             "title_exact": true,
             "title_prefix_equivalence": false,
             "year_conflict": false,
-            "year_evidence": "missing",
+            "year_evidence": "uncertain_rerelease_restoration",
             "year_exact": false,
             "year_near": false,
             "year_status": "unavailable"
@@ -27289,9 +26155,7 @@
           "title": "Mars Attacks!",
           "tmdb_id": 75,
           "warnings": [
-            "year_evidence_absent",
-            "missing_year_supported_by_other_evidence",
-            "director_unavailable"
+            "missing_year_supported_by_other_evidence"
           ]
         },
         {
@@ -27302,12 +26166,12 @@
           "poster_path": "/aJO5PMnntvWKUazEf3gF9ObFxXZ.jpg",
           "release_year": 1965,
           "runtime_min": 79,
-          "score": 0.0,
+          "score": 0.1667,
           "search_query": "Mars Attacks!",
           "search_query_reason": "normalized_title",
           "search_year_used": null,
           "signals": {
-            "available_weight": 0.6,
+            "available_weight": 0.72,
             "contributions": {
               "runtime": {
                 "kind": "conflict",
@@ -27320,9 +26184,9 @@
                 "weight": 0.45
               },
               "year": {
-                "kind": "absent",
-                "matched": false,
-                "weight": 0.0
+                "kind": "near",
+                "matched": true,
+                "weight": 0.12
               }
             },
             "director_candidate_normalized": [
@@ -27333,10 +26197,10 @@
             "director_source_normalized": [],
             "director_status": "unavailable",
             "director_weak_overlap": false,
-            "event_year_relaxed": false,
+            "event_year_relaxed": true,
             "external_id_exact": false,
             "hard_conflict": true,
-            "matched_weight": 0.0,
+            "matched_weight": 0.12,
             "original_title_exact": false,
             "popularity": 1.1857,
             "runtime_compatible_max": 3,
@@ -27354,18 +26218,17 @@
             "title_exact": false,
             "title_prefix_equivalence": false,
             "year_conflict": false,
-            "year_evidence": "missing",
+            "year_evidence": "compatible",
             "year_exact": false,
-            "year_near": false,
-            "year_status": "unavailable"
+            "year_near": true,
+            "year_status": "near"
           },
           "title": "Frankenstein Meets the Space Monster",
           "tmdb_id": 3166,
           "warnings": [
             "title_conflict",
-            "year_evidence_absent",
-            "runtime_conflict",
-            "director_unavailable"
+            "year_proximity",
+            "runtime_conflict"
           ]
         },
         {
@@ -27392,11 +26255,6 @@
                 "kind": "conflict",
                 "matched": false,
                 "weight": 0.45
-              },
-              "year": {
-                "kind": "absent",
-                "matched": false,
-                "weight": 0.0
               }
             },
             "director_candidate_normalized": [
@@ -27407,7 +26265,7 @@
             "director_source_normalized": [],
             "director_status": "unavailable",
             "director_weak_overlap": false,
-            "event_year_relaxed": false,
+            "event_year_relaxed": true,
             "external_id_exact": false,
             "hard_conflict": true,
             "matched_weight": 0.0,
@@ -27428,7 +26286,7 @@
             "title_exact": false,
             "title_prefix_equivalence": false,
             "year_conflict": false,
-            "year_evidence": "missing",
+            "year_evidence": "uncertain_rerelease_restoration",
             "year_exact": false,
             "year_near": false,
             "year_status": "unavailable"
@@ -27437,9 +26295,7 @@
           "tmdb_id": 406045,
           "warnings": [
             "title_conflict",
-            "year_evidence_absent",
-            "runtime_conflict",
-            "director_unavailable"
+            "runtime_conflict"
           ]
         }
       ],
@@ -27463,6 +26319,11 @@
         "source_identity_key": "amc|id|85659",
         "tmdb_search_queries": [
           {
+            "reason": "normalized_title_year",
+            "title": "Mars Attacks!",
+            "year": 1966
+          },
+          {
             "reason": "normalized_title",
             "title": "Mars Attacks!",
             "year": null
@@ -27482,11 +26343,6 @@
             "kind": "match",
             "matched": true,
             "weight": 0.45
-          },
-          "year": {
-            "kind": "absent",
-            "matched": false,
-            "weight": 0.0
           }
         },
         "director_candidate_normalized": [
@@ -27497,7 +26353,7 @@
         "director_source_normalized": [],
         "director_status": "unavailable",
         "director_weak_overlap": false,
-        "event_year_relaxed": false,
+        "event_year_relaxed": true,
         "external_id_exact": false,
         "hard_conflict": false,
         "matched_weight": 0.6,
@@ -27518,7 +26374,7 @@
         "title_exact": true,
         "title_prefix_equivalence": false,
         "year_conflict": false,
-        "year_evidence": "missing",
+        "year_evidence": "uncertain_rerelease_restoration",
         "year_exact": false,
         "year_near": false,
         "year_status": "unavailable"
@@ -27538,16 +26394,16 @@
       "tmdb_release_year": 1996,
       "tmdb_runtime_min": 106,
       "tmdb_title": "Mars Attacks!",
-      "top_candidate_margin": 1.0,
+      "top_candidate_margin": 0.8333,
       "warnings": [
-        "year_evidence_absent",
-        "missing_year_supported_by_other_evidence",
-        "director_unavailable"
+        "event_year_not_canonical",
+        "anniversary_year_derived",
+        "missing_year_supported_by_other_evidence"
       ],
-      "year_hint": null,
+      "year_hint": 1966,
       "year_interpretation": {
         "alternate_search_title": null,
-        "anniversary_year_derived": false,
+        "anniversary_year_derived": true,
         "anniversary_years": 30,
         "applied_alias": null,
         "applied_alias_id": null,
@@ -27555,32 +26411,35 @@
           "presentation_segment"
         ],
         "base_title": "Mars Attacks!",
-        "canonical_year_candidate": null,
+        "canonical_year_candidate": 1966,
         "event_labels": [
           "30th Anniversary"
         ],
         "event_phrase": null,
-        "event_year": null,
-        "event_year_not_canonical": false,
+        "event_year": 1996,
+        "event_year_not_canonical": true,
         "format_tags": [],
         "presentation_labels": [
           "anniversary",
           "30th anniversary"
         ],
-        "product_year": null,
+        "product_year": 1996,
         "product_year_weak": false,
         "program_series": null,
         "removed_phrases": [
           "30th Anniversary"
         ],
-        "scoring_year": null,
+        "scoring_year": 1966,
         "search_abbreviation": null,
-        "search_year": null,
+        "search_year": 1966,
         "title_years": [],
-        "warnings": [],
-        "year_confidence": "none",
-        "year_evidence": "missing",
-        "year_mismatch_relaxed": false
+        "warnings": [
+          "event_year_not_canonical",
+          "anniversary_year_derived"
+        ],
+        "year_confidence": "derived",
+        "year_evidence": "derived_or_explicit",
+        "year_mismatch_relaxed": true
       }
     },
     {
@@ -28881,8 +27740,13 @@
           "search_query_reason": "normalized_title",
           "search_year_used": null,
           "signals": {
-            "available_weight": 0.6,
+            "available_weight": 0.8,
             "contributions": {
+              "director": {
+                "kind": "match",
+                "matched": true,
+                "weight": 0.2
+              },
               "runtime": {
                 "kind": "match",
                 "matched": true,
@@ -28903,14 +27767,16 @@
               "apoorva lakhia"
             ],
             "director_conflict": false,
-            "director_overlap": false,
-            "director_source_normalized": [],
-            "director_status": "unavailable",
+            "director_overlap": true,
+            "director_source_normalized": [
+              "apoorva lakhia"
+            ],
+            "director_status": "match",
             "director_weak_overlap": false,
-            "event_year_relaxed": false,
+            "event_year_relaxed": true,
             "external_id_exact": false,
             "hard_conflict": false,
-            "matched_weight": 0.6,
+            "matched_weight": 0.8,
             "original_title_exact": false,
             "popularity": 3.5764,
             "runtime_compatible_max": 3,
@@ -28928,7 +27794,7 @@
             "title_exact": true,
             "title_prefix_equivalence": false,
             "year_conflict": false,
-            "year_evidence": "missing",
+            "year_evidence": "uncertain_rerelease_restoration",
             "year_exact": false,
             "year_near": false,
             "year_status": "unavailable"
@@ -28937,13 +27803,14 @@
           "tmdb_id": 1475768,
           "warnings": [
             "year_evidence_absent",
-            "missing_year_supported_by_other_evidence",
-            "director_unavailable"
+            "missing_year_supported_by_other_evidence"
           ]
         }
       ],
-      "directors_normalized": [],
-      "directors_raw": null,
+      "directors_normalized": [
+        "apoorva lakhia"
+      ],
+      "directors_raw": "APOORVA LAKHIA",
       "eligibility": "eligible",
       "entity_kind": "feature_film",
       "film_id": "tmdb:1475768",
@@ -28967,8 +27834,13 @@
       },
       "runtime_min": 155,
       "signals": {
-        "available_weight": 0.6,
+        "available_weight": 0.8,
         "contributions": {
+          "director": {
+            "kind": "match",
+            "matched": true,
+            "weight": 0.2
+          },
           "runtime": {
             "kind": "match",
             "matched": true,
@@ -28989,14 +27861,16 @@
           "apoorva lakhia"
         ],
         "director_conflict": false,
-        "director_overlap": false,
-        "director_source_normalized": [],
-        "director_status": "unavailable",
+        "director_overlap": true,
+        "director_source_normalized": [
+          "apoorva lakhia"
+        ],
+        "director_status": "match",
         "director_weak_overlap": false,
-        "event_year_relaxed": false,
+        "event_year_relaxed": true,
         "external_id_exact": false,
         "hard_conflict": false,
-        "matched_weight": 0.6,
+        "matched_weight": 0.8,
         "original_title_exact": false,
         "popularity": 3.5764,
         "runtime_compatible_max": 3,
@@ -29014,7 +27888,7 @@
         "title_exact": true,
         "title_prefix_equivalence": false,
         "year_conflict": false,
-        "year_evidence": "missing",
+        "year_evidence": "uncertain_rerelease_restoration",
         "year_exact": false,
         "year_near": false,
         "year_status": "unavailable"
@@ -29036,11 +27910,11 @@
       "tmdb_title": "Maatrubhumi:  May War Rest in Peace",
       "top_candidate_margin": null,
       "warnings": [
+        "product_year_weak_evidence",
         "year_evidence_absent",
-        "missing_year_supported_by_other_evidence",
-        "director_unavailable"
+        "missing_year_supported_by_other_evidence"
       ],
-      "year_hint": null,
+      "year_hint": 2026,
       "year_interpretation": {
         "alternate_search_title": null,
         "anniversary_year_derived": false,
@@ -29058,18 +27932,20 @@
         "event_year_not_canonical": false,
         "format_tags": [],
         "presentation_labels": [],
-        "product_year": null,
-        "product_year_weak": false,
+        "product_year": 2026,
+        "product_year_weak": true,
         "program_series": null,
         "removed_phrases": [],
-        "scoring_year": null,
+        "scoring_year": 2026,
         "search_abbreviation": null,
         "search_year": null,
         "title_years": [],
-        "warnings": [],
-        "year_confidence": "none",
-        "year_evidence": "missing",
-        "year_mismatch_relaxed": false
+        "warnings": [
+          "product_year_weak_evidence"
+        ],
+        "year_confidence": "product",
+        "year_evidence": "derived_or_explicit",
+        "year_mismatch_relaxed": true
       }
     },
     {
@@ -29114,7 +27990,7 @@
             "director_source_normalized": [],
             "director_status": "unavailable",
             "director_weak_overlap": false,
-            "event_year_relaxed": false,
+            "event_year_relaxed": true,
             "external_id_exact": false,
             "hard_conflict": true,
             "matched_weight": 0.15,
@@ -29135,7 +28011,7 @@
             "title_exact": false,
             "title_prefix_equivalence": false,
             "year_conflict": false,
-            "year_evidence": "missing",
+            "year_evidence": "uncertain_rerelease_restoration",
             "year_exact": false,
             "year_near": false,
             "year_status": "unavailable"
@@ -29189,7 +28065,7 @@
             "director_source_normalized": [],
             "director_status": "unavailable",
             "director_weak_overlap": false,
-            "event_year_relaxed": false,
+            "event_year_relaxed": true,
             "external_id_exact": false,
             "hard_conflict": true,
             "matched_weight": 0.0333,
@@ -29210,7 +28086,7 @@
             "title_exact": false,
             "title_prefix_equivalence": false,
             "year_conflict": false,
-            "year_evidence": "missing",
+            "year_evidence": "uncertain_rerelease_restoration",
             "year_exact": false,
             "year_near": false,
             "year_status": "unavailable"
@@ -29276,7 +28152,7 @@
         "director_source_normalized": [],
         "director_status": "unavailable",
         "director_weak_overlap": false,
-        "event_year_relaxed": false,
+        "event_year_relaxed": true,
         "external_id_exact": false,
         "hard_conflict": true,
         "matched_weight": 0.15,
@@ -29297,7 +28173,7 @@
         "title_exact": false,
         "title_prefix_equivalence": false,
         "year_conflict": false,
-        "year_evidence": "missing",
+        "year_evidence": "uncertain_rerelease_restoration",
         "year_exact": false,
         "year_near": false,
         "year_status": "unavailable"
@@ -29317,7 +28193,7 @@
         "year_evidence_absent",
         "director_unavailable"
       ],
-      "year_hint": null,
+      "year_hint": 2026,
       "year_interpretation": {
         "alternate_search_title": null,
         "anniversary_year_derived": false,
@@ -29335,18 +28211,20 @@
         "event_year_not_canonical": false,
         "format_tags": [],
         "presentation_labels": [],
-        "product_year": null,
-        "product_year_weak": false,
+        "product_year": 2026,
+        "product_year_weak": true,
         "program_series": null,
         "removed_phrases": [],
-        "scoring_year": null,
+        "scoring_year": 2026,
         "search_abbreviation": null,
         "search_year": null,
         "title_years": [],
-        "warnings": [],
-        "year_confidence": "none",
-        "year_evidence": "missing",
-        "year_mismatch_relaxed": false
+        "warnings": [
+          "product_year_weak_evidence"
+        ],
+        "year_confidence": "product",
+        "year_evidence": "derived_or_explicit",
+        "year_mismatch_relaxed": true
       }
     },
     {
@@ -30243,6 +29121,420 @@
           "normalized_source_fallback"
         ],
         "base_title": "Ray Gunn OCAP",
+        "canonical_year_candidate": null,
+        "event_labels": [],
+        "event_phrase": null,
+        "event_year": null,
+        "event_year_not_canonical": false,
+        "format_tags": [],
+        "presentation_labels": [],
+        "product_year": null,
+        "product_year_weak": false,
+        "program_series": null,
+        "removed_phrases": [],
+        "scoring_year": null,
+        "search_abbreviation": null,
+        "search_year": null,
+        "title_years": [],
+        "warnings": [],
+        "year_confidence": "none",
+        "year_evidence": "missing",
+        "year_mismatch_relaxed": false
+      }
+    },
+    {
+      "auto_confirm_blocked_reason": null,
+      "candidates": [
+        {
+          "director": "Joe Russo",
+          "original_title": null,
+          "overview_excerpt": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered.",
+          "popularity": 43.7441,
+          "poster_path": "/jzPwsojjFStf5lR5Nm07w2hH56G.jpg",
+          "release_year": 2026,
+          "runtime_min": 165,
+          "score": 1.0,
+          "search_query": "Avengers: Doomsday",
+          "search_query_reason": "normalized_title",
+          "search_year_used": null,
+          "signals": {
+            "available_weight": 0.6,
+            "contributions": {
+              "runtime": {
+                "kind": "match",
+                "matched": true,
+                "weight": 0.15
+              },
+              "title_exact": {
+                "kind": "match",
+                "matched": true,
+                "weight": 0.45
+              },
+              "year": {
+                "kind": "absent",
+                "matched": false,
+                "weight": 0.0
+              }
+            },
+            "director_candidate_normalized": [
+              "joe russo"
+            ],
+            "director_conflict": false,
+            "director_overlap": false,
+            "director_source_normalized": [],
+            "director_status": "unavailable",
+            "director_weak_overlap": false,
+            "event_year_relaxed": false,
+            "external_id_exact": false,
+            "hard_conflict": false,
+            "matched_weight": 0.6,
+            "original_title_exact": false,
+            "popularity": 43.7441,
+            "runtime_compatible_max": 3,
+            "runtime_conflict": false,
+            "runtime_conflict_min": 25,
+            "runtime_delta_minutes": 0,
+            "runtime_near": true,
+            "runtime_soft": false,
+            "runtime_soft_max": 12,
+            "runtime_status": "match",
+            "search_query": "Avengers: Doomsday",
+            "search_query_reason": "normalized_title",
+            "search_year_used": null,
+            "title_conflict": false,
+            "title_exact": true,
+            "title_prefix_equivalence": false,
+            "year_conflict": false,
+            "year_evidence": "missing",
+            "year_exact": false,
+            "year_near": false,
+            "year_status": "unavailable"
+          },
+          "title": "Avengers: Doomsday",
+          "tmdb_id": 1003596,
+          "warnings": [
+            "year_evidence_absent",
+            "missing_year_supported_by_other_evidence",
+            "director_unavailable"
+          ]
+        }
+      ],
+      "directors_normalized": [],
+      "directors_raw": null,
+      "eligibility": "eligible",
+      "entity_kind": "feature_film",
+      "film_id": "tmdb:1003596",
+      "first_observed_at": null,
+      "identity_type": "tmdb",
+      "last_observed_at": null,
+      "match_confidence": 1.0,
+      "match_method": "automatic",
+      "match_status": "confirmed_automatic",
+      "normalized_title": "Avengers: Doomsday",
+      "presentation_labels": [],
+      "provenance": {
+        "source_identity_key": "anderson_school|id|ST00003334",
+        "tmdb_search_queries": [
+          {
+            "reason": "normalized_title",
+            "title": "Avengers: Doomsday",
+            "year": null
+          }
+        ]
+      },
+      "runtime_min": 165,
+      "signals": {
+        "available_weight": 0.6,
+        "contributions": {
+          "runtime": {
+            "kind": "match",
+            "matched": true,
+            "weight": 0.15
+          },
+          "title_exact": {
+            "kind": "match",
+            "matched": true,
+            "weight": 0.45
+          },
+          "year": {
+            "kind": "absent",
+            "matched": false,
+            "weight": 0.0
+          }
+        },
+        "director_candidate_normalized": [
+          "joe russo"
+        ],
+        "director_conflict": false,
+        "director_overlap": false,
+        "director_source_normalized": [],
+        "director_status": "unavailable",
+        "director_weak_overlap": false,
+        "event_year_relaxed": false,
+        "external_id_exact": false,
+        "hard_conflict": false,
+        "matched_weight": 0.6,
+        "original_title_exact": false,
+        "popularity": 43.7441,
+        "runtime_compatible_max": 3,
+        "runtime_conflict": false,
+        "runtime_conflict_min": 25,
+        "runtime_delta_minutes": 0,
+        "runtime_near": true,
+        "runtime_soft": false,
+        "runtime_soft_max": 12,
+        "runtime_status": "match",
+        "search_query": "Avengers: Doomsday",
+        "search_query_reason": "normalized_title",
+        "search_year_used": null,
+        "title_conflict": false,
+        "title_exact": true,
+        "title_prefix_equivalence": false,
+        "year_conflict": false,
+        "year_evidence": "missing",
+        "year_exact": false,
+        "year_near": false,
+        "year_status": "unavailable"
+      },
+      "source_identities": [
+        {
+          "showtime_film_key": "avengers-doomsday",
+          "source": "anderson_school",
+          "source_film_id": "ST00003334",
+          "source_title": "Avengers: Doomsday"
+        }
+      ],
+      "tmdb_id": 1003596,
+      "tmdb_original_title": null,
+      "tmdb_overview_excerpt": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered.",
+      "tmdb_poster_path": "/jzPwsojjFStf5lR5Nm07w2hH56G.jpg",
+      "tmdb_release_year": 2026,
+      "tmdb_runtime_min": 165,
+      "tmdb_title": "Avengers: Doomsday",
+      "top_candidate_margin": null,
+      "warnings": [
+        "year_evidence_absent",
+        "missing_year_supported_by_other_evidence",
+        "director_unavailable"
+      ],
+      "year_hint": null,
+      "year_interpretation": {
+        "alternate_search_title": null,
+        "anniversary_year_derived": false,
+        "anniversary_years": null,
+        "applied_alias": null,
+        "applied_alias_id": null,
+        "applied_rules": [
+          "normalized_source_fallback"
+        ],
+        "base_title": "Avengers: Doomsday",
+        "canonical_year_candidate": null,
+        "event_labels": [],
+        "event_phrase": null,
+        "event_year": null,
+        "event_year_not_canonical": false,
+        "format_tags": [],
+        "presentation_labels": [],
+        "product_year": null,
+        "product_year_weak": false,
+        "program_series": null,
+        "removed_phrases": [],
+        "scoring_year": null,
+        "search_abbreviation": null,
+        "search_year": null,
+        "title_years": [],
+        "warnings": [],
+        "year_confidence": "none",
+        "year_evidence": "missing",
+        "year_mismatch_relaxed": false
+      }
+    },
+    {
+      "auto_confirm_blocked_reason": null,
+      "candidates": [
+        {
+          "director": "Joe Russo",
+          "original_title": null,
+          "overview_excerpt": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered.",
+          "popularity": 43.7441,
+          "poster_path": "/jzPwsojjFStf5lR5Nm07w2hH56G.jpg",
+          "release_year": 2026,
+          "runtime_min": 165,
+          "score": 1.0,
+          "search_query": "Avengers: Doomsday",
+          "search_query_reason": "normalized_title",
+          "search_year_used": null,
+          "signals": {
+            "available_weight": 0.6,
+            "contributions": {
+              "runtime": {
+                "kind": "match",
+                "matched": true,
+                "weight": 0.15
+              },
+              "title_exact": {
+                "kind": "match",
+                "matched": true,
+                "weight": 0.45
+              },
+              "year": {
+                "kind": "absent",
+                "matched": false,
+                "weight": 0.0
+              }
+            },
+            "director_candidate_normalized": [
+              "joe russo"
+            ],
+            "director_conflict": false,
+            "director_overlap": false,
+            "director_source_normalized": [],
+            "director_status": "unavailable",
+            "director_weak_overlap": false,
+            "event_year_relaxed": false,
+            "external_id_exact": false,
+            "hard_conflict": false,
+            "matched_weight": 0.6,
+            "original_title_exact": false,
+            "popularity": 43.7441,
+            "runtime_compatible_max": 3,
+            "runtime_conflict": false,
+            "runtime_conflict_min": 25,
+            "runtime_delta_minutes": 0,
+            "runtime_near": true,
+            "runtime_soft": false,
+            "runtime_soft_max": 12,
+            "runtime_status": "match",
+            "search_query": "Avengers: Doomsday",
+            "search_query_reason": "normalized_title",
+            "search_year_used": null,
+            "title_conflict": false,
+            "title_exact": true,
+            "title_prefix_equivalence": false,
+            "year_conflict": false,
+            "year_evidence": "missing",
+            "year_exact": false,
+            "year_near": false,
+            "year_status": "unavailable"
+          },
+          "title": "Avengers: Doomsday",
+          "tmdb_id": 1003596,
+          "warnings": [
+            "year_evidence_absent",
+            "missing_year_supported_by_other_evidence",
+            "director_unavailable"
+          ]
+        }
+      ],
+      "directors_normalized": [],
+      "directors_raw": null,
+      "eligibility": "eligible",
+      "entity_kind": "feature_film",
+      "film_id": "tmdb:1003596",
+      "first_observed_at": null,
+      "identity_type": "tmdb",
+      "last_observed_at": null,
+      "match_confidence": 1.0,
+      "match_method": "automatic",
+      "match_status": "confirmed_automatic",
+      "normalized_title": "Avengers: Doomsday",
+      "presentation_labels": [],
+      "provenance": {
+        "source_identity_key": "anderson_school|id|ST00003336",
+        "tmdb_search_queries": [
+          {
+            "reason": "normalized_title",
+            "title": "Avengers: Doomsday",
+            "year": null
+          }
+        ]
+      },
+      "runtime_min": 165,
+      "signals": {
+        "available_weight": 0.6,
+        "contributions": {
+          "runtime": {
+            "kind": "match",
+            "matched": true,
+            "weight": 0.15
+          },
+          "title_exact": {
+            "kind": "match",
+            "matched": true,
+            "weight": 0.45
+          },
+          "year": {
+            "kind": "absent",
+            "matched": false,
+            "weight": 0.0
+          }
+        },
+        "director_candidate_normalized": [
+          "joe russo"
+        ],
+        "director_conflict": false,
+        "director_overlap": false,
+        "director_source_normalized": [],
+        "director_status": "unavailable",
+        "director_weak_overlap": false,
+        "event_year_relaxed": false,
+        "external_id_exact": false,
+        "hard_conflict": false,
+        "matched_weight": 0.6,
+        "original_title_exact": false,
+        "popularity": 43.7441,
+        "runtime_compatible_max": 3,
+        "runtime_conflict": false,
+        "runtime_conflict_min": 25,
+        "runtime_delta_minutes": 0,
+        "runtime_near": true,
+        "runtime_soft": false,
+        "runtime_soft_max": 12,
+        "runtime_status": "match",
+        "search_query": "Avengers: Doomsday",
+        "search_query_reason": "normalized_title",
+        "search_year_used": null,
+        "title_conflict": false,
+        "title_exact": true,
+        "title_prefix_equivalence": false,
+        "year_conflict": false,
+        "year_evidence": "missing",
+        "year_exact": false,
+        "year_near": false,
+        "year_status": "unavailable"
+      },
+      "source_identities": [
+        {
+          "showtime_film_key": "avengers-doomsday",
+          "source": "anderson_school",
+          "source_film_id": "ST00003336",
+          "source_title": "Avengers: Doomsday OCAP"
+        }
+      ],
+      "tmdb_id": 1003596,
+      "tmdb_original_title": null,
+      "tmdb_overview_excerpt": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered.",
+      "tmdb_poster_path": "/jzPwsojjFStf5lR5Nm07w2hH56G.jpg",
+      "tmdb_release_year": 2026,
+      "tmdb_runtime_min": 165,
+      "tmdb_title": "Avengers: Doomsday",
+      "top_candidate_margin": null,
+      "warnings": [
+        "year_evidence_absent",
+        "missing_year_supported_by_other_evidence",
+        "director_unavailable"
+      ],
+      "year_hint": null,
+      "year_interpretation": {
+        "alternate_search_title": null,
+        "anniversary_year_derived": false,
+        "anniversary_years": null,
+        "applied_alias": null,
+        "applied_alias_id": null,
+        "applied_rules": [
+          "normalized_source_fallback"
+        ],
+        "base_title": "Avengers: Doomsday OCAP",
         "canonical_year_candidate": null,
         "event_labels": [],
         "event_phrase": null,
@@ -33788,16 +33080,16 @@
           "director": "Lynne Ramsay",
           "original_title": null,
           "overview_excerpt": "After her boyfriend commits suicide, a young woman attempts to use the unpublished manuscript of a novel and a sum of money he left behind to reinvent her life.",
-          "popularity": 1.2258,
+          "popularity": 1.0871,
           "poster_path": "/kKGUF97v8a62MtSKM0V6fqDxGTS.jpg",
           "release_year": 2002,
           "runtime_min": 97,
           "score": 1.0,
           "search_query": "Morvern Callar",
-          "search_query_reason": "normalized_title",
-          "search_year_used": null,
+          "search_query_reason": "normalized_title_year",
+          "search_year_used": 2002,
           "signals": {
-            "available_weight": 0.6,
+            "available_weight": 0.9,
             "contributions": {
               "runtime": {
                 "kind": "match",
@@ -33810,9 +33102,9 @@
                 "weight": 0.45
               },
               "year": {
-                "kind": "absent",
-                "matched": false,
-                "weight": 0.0
+                "kind": "match",
+                "matched": true,
+                "weight": 0.3
               }
             },
             "director_candidate_normalized": [
@@ -33826,9 +33118,9 @@
             "event_year_relaxed": false,
             "external_id_exact": false,
             "hard_conflict": false,
-            "matched_weight": 0.6,
+            "matched_weight": 0.9,
             "original_title_exact": false,
-            "popularity": 1.2258,
+            "popularity": 1.0871,
             "runtime_compatible_max": 3,
             "runtime_conflict": false,
             "runtime_conflict_min": 25,
@@ -33838,24 +33130,20 @@
             "runtime_soft_max": 12,
             "runtime_status": "match",
             "search_query": "Morvern Callar",
-            "search_query_reason": "normalized_title",
-            "search_year_used": null,
+            "search_query_reason": "normalized_title_year",
+            "search_year_used": 2002,
             "title_conflict": false,
             "title_exact": true,
             "title_prefix_equivalence": false,
             "year_conflict": false,
-            "year_evidence": "missing",
-            "year_exact": false,
+            "year_evidence": "compatible",
+            "year_exact": true,
             "year_near": false,
-            "year_status": "unavailable"
+            "year_status": "match"
           },
           "title": "Morvern Callar",
           "tmdb_id": 18602,
-          "warnings": [
-            "year_evidence_absent",
-            "missing_year_supported_by_other_evidence",
-            "director_unavailable"
-          ]
+          "warnings": []
         }
       ],
       "directors_normalized": [],
@@ -33875,15 +33163,15 @@
         "source_identity_key": "beacon|id|morvern-callar",
         "tmdb_search_queries": [
           {
-            "reason": "normalized_title",
+            "reason": "normalized_title_year",
             "title": "Morvern Callar",
-            "year": null
+            "year": 2002
           }
         ]
       },
       "runtime_min": 97,
       "signals": {
-        "available_weight": 0.6,
+        "available_weight": 0.9,
         "contributions": {
           "runtime": {
             "kind": "match",
@@ -33896,9 +33184,9 @@
             "weight": 0.45
           },
           "year": {
-            "kind": "absent",
-            "matched": false,
-            "weight": 0.0
+            "kind": "match",
+            "matched": true,
+            "weight": 0.3
           }
         },
         "director_candidate_normalized": [
@@ -33912,9 +33200,9 @@
         "event_year_relaxed": false,
         "external_id_exact": false,
         "hard_conflict": false,
-        "matched_weight": 0.6,
+        "matched_weight": 0.9,
         "original_title_exact": false,
-        "popularity": 1.2258,
+        "popularity": 1.0871,
         "runtime_compatible_max": 3,
         "runtime_conflict": false,
         "runtime_conflict_min": 25,
@@ -33924,16 +33212,16 @@
         "runtime_soft_max": 12,
         "runtime_status": "match",
         "search_query": "Morvern Callar",
-        "search_query_reason": "normalized_title",
-        "search_year_used": null,
+        "search_query_reason": "normalized_title_year",
+        "search_year_used": 2002,
         "title_conflict": false,
         "title_exact": true,
         "title_prefix_equivalence": false,
         "year_conflict": false,
-        "year_evidence": "missing",
-        "year_exact": false,
+        "year_evidence": "compatible",
+        "year_exact": true,
         "year_near": false,
-        "year_status": "unavailable"
+        "year_status": "match"
       },
       "source_identities": [
         {
@@ -33951,12 +33239,8 @@
       "tmdb_runtime_min": 97,
       "tmdb_title": "Morvern Callar",
       "top_candidate_margin": null,
-      "warnings": [
-        "year_evidence_absent",
-        "missing_year_supported_by_other_evidence",
-        "director_unavailable"
-      ],
-      "year_hint": null,
+      "warnings": [],
+      "year_hint": 2002,
       "year_interpretation": {
         "alternate_search_title": null,
         "anniversary_year_derived": false,
@@ -33967,7 +33251,7 @@
           "normalized_source_fallback"
         ],
         "base_title": "Morvern Callar",
-        "canonical_year_candidate": null,
+        "canonical_year_candidate": 2002,
         "event_labels": [],
         "event_phrase": null,
         "event_year": null,
@@ -33978,13 +33262,13 @@
         "product_year_weak": false,
         "program_series": null,
         "removed_phrases": [],
-        "scoring_year": null,
+        "scoring_year": 2002,
         "search_abbreviation": null,
-        "search_year": null,
+        "search_year": 2002,
         "title_years": [],
         "warnings": [],
-        "year_confidence": "none",
-        "year_evidence": "missing",
+        "year_confidence": "explicit",
+        "year_evidence": "derived_or_explicit",
         "year_mismatch_relaxed": false
       }
     },
@@ -36818,420 +36102,6 @@
         "warnings": [],
         "year_confidence": "explicit",
         "year_evidence": "derived_or_explicit",
-        "year_mismatch_relaxed": false
-      }
-    },
-    {
-      "auto_confirm_blocked_reason": null,
-      "candidates": [
-        {
-          "director": "Ken Sanzel",
-          "original_title": null,
-          "overview_excerpt": "Over the course of one explosive night, a small-town diner becomes the epicenter of a deadly standoff involving rogue federal agents, a fast-talking con man with a dangerous past, and a waitress harboring secrets of her…",
-          "popularity": 46.6299,
-          "poster_path": "/wXVYDQl2ENk3NhT1ETS4C8cAEOC.jpg",
-          "release_year": 2026,
-          "runtime_min": 98,
-          "score": 1.0,
-          "search_query": "Best Pancakes in the County",
-          "search_query_reason": "normalized_title",
-          "search_year_used": null,
-          "signals": {
-            "available_weight": 0.6,
-            "contributions": {
-              "runtime": {
-                "kind": "match",
-                "matched": true,
-                "weight": 0.15
-              },
-              "title_exact": {
-                "kind": "match",
-                "matched": true,
-                "weight": 0.45
-              },
-              "year": {
-                "kind": "absent",
-                "matched": false,
-                "weight": 0.0
-              }
-            },
-            "director_candidate_normalized": [
-              "ken sanzel"
-            ],
-            "director_conflict": false,
-            "director_overlap": false,
-            "director_source_normalized": [],
-            "director_status": "unavailable",
-            "director_weak_overlap": false,
-            "event_year_relaxed": false,
-            "external_id_exact": false,
-            "hard_conflict": false,
-            "matched_weight": 0.6,
-            "original_title_exact": false,
-            "popularity": 46.6299,
-            "runtime_compatible_max": 3,
-            "runtime_conflict": false,
-            "runtime_conflict_min": 25,
-            "runtime_delta_minutes": 0,
-            "runtime_near": true,
-            "runtime_soft": false,
-            "runtime_soft_max": 12,
-            "runtime_status": "match",
-            "search_query": "Best Pancakes in the County",
-            "search_query_reason": "normalized_title",
-            "search_year_used": null,
-            "title_conflict": false,
-            "title_exact": true,
-            "title_prefix_equivalence": false,
-            "year_conflict": false,
-            "year_evidence": "missing",
-            "year_exact": false,
-            "year_near": false,
-            "year_status": "unavailable"
-          },
-          "title": "Best Pancakes in the County",
-          "tmdb_id": 1615596,
-          "warnings": [
-            "year_evidence_absent",
-            "missing_year_supported_by_other_evidence",
-            "director_unavailable"
-          ]
-        }
-      ],
-      "directors_normalized": [],
-      "directors_raw": null,
-      "eligibility": "eligible",
-      "entity_kind": "feature_film",
-      "film_id": "tmdb:1615596",
-      "first_observed_at": null,
-      "identity_type": "tmdb",
-      "last_observed_at": null,
-      "match_confidence": 1.0,
-      "match_method": "automatic",
-      "match_status": "confirmed_automatic",
-      "normalized_title": "Best Pancakes in the County",
-      "presentation_labels": [],
-      "provenance": {
-        "source_identity_key": "central_cinema|id|best-pancakes-in-the-county",
-        "tmdb_search_queries": [
-          {
-            "reason": "normalized_title",
-            "title": "Best Pancakes in the County",
-            "year": null
-          }
-        ]
-      },
-      "runtime_min": 98,
-      "signals": {
-        "available_weight": 0.6,
-        "contributions": {
-          "runtime": {
-            "kind": "match",
-            "matched": true,
-            "weight": 0.15
-          },
-          "title_exact": {
-            "kind": "match",
-            "matched": true,
-            "weight": 0.45
-          },
-          "year": {
-            "kind": "absent",
-            "matched": false,
-            "weight": 0.0
-          }
-        },
-        "director_candidate_normalized": [
-          "ken sanzel"
-        ],
-        "director_conflict": false,
-        "director_overlap": false,
-        "director_source_normalized": [],
-        "director_status": "unavailable",
-        "director_weak_overlap": false,
-        "event_year_relaxed": false,
-        "external_id_exact": false,
-        "hard_conflict": false,
-        "matched_weight": 0.6,
-        "original_title_exact": false,
-        "popularity": 46.6299,
-        "runtime_compatible_max": 3,
-        "runtime_conflict": false,
-        "runtime_conflict_min": 25,
-        "runtime_delta_minutes": 0,
-        "runtime_near": true,
-        "runtime_soft": false,
-        "runtime_soft_max": 12,
-        "runtime_status": "match",
-        "search_query": "Best Pancakes in the County",
-        "search_query_reason": "normalized_title",
-        "search_year_used": null,
-        "title_conflict": false,
-        "title_exact": true,
-        "title_prefix_equivalence": false,
-        "year_conflict": false,
-        "year_evidence": "missing",
-        "year_exact": false,
-        "year_near": false,
-        "year_status": "unavailable"
-      },
-      "source_identities": [
-        {
-          "showtime_film_key": "best-pancakes-in-the-county",
-          "source": "central_cinema",
-          "source_film_id": "best-pancakes-in-the-county",
-          "source_title": "Best Pancakes in the County"
-        }
-      ],
-      "tmdb_id": 1615596,
-      "tmdb_original_title": null,
-      "tmdb_overview_excerpt": "Over the course of one explosive night, a small-town diner becomes the epicenter of a deadly standoff involving rogue federal agents, a fast-talking con man with a dangerous past, and a waitress harboring secrets of her…",
-      "tmdb_poster_path": "/wXVYDQl2ENk3NhT1ETS4C8cAEOC.jpg",
-      "tmdb_release_year": 2026,
-      "tmdb_runtime_min": 98,
-      "tmdb_title": "Best Pancakes in the County",
-      "top_candidate_margin": null,
-      "warnings": [
-        "year_evidence_absent",
-        "missing_year_supported_by_other_evidence",
-        "director_unavailable"
-      ],
-      "year_hint": null,
-      "year_interpretation": {
-        "alternate_search_title": null,
-        "anniversary_year_derived": false,
-        "anniversary_years": null,
-        "applied_alias": null,
-        "applied_alias_id": null,
-        "applied_rules": [
-          "normalized_source_fallback"
-        ],
-        "base_title": "Best Pancakes in the County",
-        "canonical_year_candidate": null,
-        "event_labels": [],
-        "event_phrase": null,
-        "event_year": null,
-        "event_year_not_canonical": false,
-        "format_tags": [],
-        "presentation_labels": [],
-        "product_year": null,
-        "product_year_weak": false,
-        "program_series": null,
-        "removed_phrases": [],
-        "scoring_year": null,
-        "search_abbreviation": null,
-        "search_year": null,
-        "title_years": [],
-        "warnings": [],
-        "year_confidence": "none",
-        "year_evidence": "missing",
-        "year_mismatch_relaxed": false
-      }
-    },
-    {
-      "auto_confirm_blocked_reason": null,
-      "candidates": [
-        {
-          "director": "John Carpenter",
-          "original_title": null,
-          "overview_excerpt": "Truck driver Jack Burton gets embroiled in a supernatural battle when his best friend Wang Chi's green-eyed fiancée is kidnapped by henchmen of the sorcerer Lo Pan, who must marry a girl with green eyes in order to retu…",
-          "popularity": 6.0876,
-          "poster_path": "/gI2Qs1yTTj3NcESJyttCkbmJ4k9.jpg",
-          "release_year": 1986,
-          "runtime_min": 100,
-          "score": 1.0,
-          "search_query": "Big Trouble in Little China",
-          "search_query_reason": "normalized_title",
-          "search_year_used": null,
-          "signals": {
-            "available_weight": 0.6,
-            "contributions": {
-              "runtime": {
-                "kind": "match",
-                "matched": true,
-                "weight": 0.15
-              },
-              "title_exact": {
-                "kind": "match",
-                "matched": true,
-                "weight": 0.45
-              },
-              "year": {
-                "kind": "absent",
-                "matched": false,
-                "weight": 0.0
-              }
-            },
-            "director_candidate_normalized": [
-              "john carpenter"
-            ],
-            "director_conflict": false,
-            "director_overlap": false,
-            "director_source_normalized": [],
-            "director_status": "unavailable",
-            "director_weak_overlap": false,
-            "event_year_relaxed": false,
-            "external_id_exact": false,
-            "hard_conflict": false,
-            "matched_weight": 0.6,
-            "original_title_exact": false,
-            "popularity": 6.0876,
-            "runtime_compatible_max": 3,
-            "runtime_conflict": false,
-            "runtime_conflict_min": 25,
-            "runtime_delta_minutes": 0,
-            "runtime_near": true,
-            "runtime_soft": false,
-            "runtime_soft_max": 12,
-            "runtime_status": "match",
-            "search_query": "Big Trouble in Little China",
-            "search_query_reason": "normalized_title",
-            "search_year_used": null,
-            "title_conflict": false,
-            "title_exact": true,
-            "title_prefix_equivalence": false,
-            "year_conflict": false,
-            "year_evidence": "missing",
-            "year_exact": false,
-            "year_near": false,
-            "year_status": "unavailable"
-          },
-          "title": "Big Trouble in Little China",
-          "tmdb_id": 6978,
-          "warnings": [
-            "year_evidence_absent",
-            "missing_year_supported_by_other_evidence",
-            "director_unavailable"
-          ]
-        }
-      ],
-      "directors_normalized": [],
-      "directors_raw": null,
-      "eligibility": "eligible",
-      "entity_kind": "feature_film",
-      "film_id": "tmdb:6978",
-      "first_observed_at": null,
-      "identity_type": "tmdb",
-      "last_observed_at": null,
-      "match_confidence": 1.0,
-      "match_method": "automatic",
-      "match_status": "confirmed_automatic",
-      "normalized_title": "Big Trouble in Little China",
-      "presentation_labels": [],
-      "provenance": {
-        "source_identity_key": "central_cinema|id|big-trouble-in-little-china",
-        "tmdb_search_queries": [
-          {
-            "reason": "normalized_title",
-            "title": "Big Trouble in Little China",
-            "year": null
-          }
-        ]
-      },
-      "runtime_min": 100,
-      "signals": {
-        "available_weight": 0.6,
-        "contributions": {
-          "runtime": {
-            "kind": "match",
-            "matched": true,
-            "weight": 0.15
-          },
-          "title_exact": {
-            "kind": "match",
-            "matched": true,
-            "weight": 0.45
-          },
-          "year": {
-            "kind": "absent",
-            "matched": false,
-            "weight": 0.0
-          }
-        },
-        "director_candidate_normalized": [
-          "john carpenter"
-        ],
-        "director_conflict": false,
-        "director_overlap": false,
-        "director_source_normalized": [],
-        "director_status": "unavailable",
-        "director_weak_overlap": false,
-        "event_year_relaxed": false,
-        "external_id_exact": false,
-        "hard_conflict": false,
-        "matched_weight": 0.6,
-        "original_title_exact": false,
-        "popularity": 6.0876,
-        "runtime_compatible_max": 3,
-        "runtime_conflict": false,
-        "runtime_conflict_min": 25,
-        "runtime_delta_minutes": 0,
-        "runtime_near": true,
-        "runtime_soft": false,
-        "runtime_soft_max": 12,
-        "runtime_status": "match",
-        "search_query": "Big Trouble in Little China",
-        "search_query_reason": "normalized_title",
-        "search_year_used": null,
-        "title_conflict": false,
-        "title_exact": true,
-        "title_prefix_equivalence": false,
-        "year_conflict": false,
-        "year_evidence": "missing",
-        "year_exact": false,
-        "year_near": false,
-        "year_status": "unavailable"
-      },
-      "source_identities": [
-        {
-          "showtime_film_key": "big-trouble-in-little-china",
-          "source": "central_cinema",
-          "source_film_id": "big-trouble-in-little-china",
-          "source_title": "Big Trouble in Little China"
-        }
-      ],
-      "tmdb_id": 6978,
-      "tmdb_original_title": null,
-      "tmdb_overview_excerpt": "Truck driver Jack Burton gets embroiled in a supernatural battle when his best friend Wang Chi's green-eyed fiancée is kidnapped by henchmen of the sorcerer Lo Pan, who must marry a girl with green eyes in order to retu…",
-      "tmdb_poster_path": "/gI2Qs1yTTj3NcESJyttCkbmJ4k9.jpg",
-      "tmdb_release_year": 1986,
-      "tmdb_runtime_min": 100,
-      "tmdb_title": "Big Trouble in Little China",
-      "top_candidate_margin": null,
-      "warnings": [
-        "year_evidence_absent",
-        "missing_year_supported_by_other_evidence",
-        "director_unavailable"
-      ],
-      "year_hint": null,
-      "year_interpretation": {
-        "alternate_search_title": null,
-        "anniversary_year_derived": false,
-        "anniversary_years": null,
-        "applied_alias": null,
-        "applied_alias_id": null,
-        "applied_rules": [
-          "normalized_source_fallback"
-        ],
-        "base_title": "Big Trouble in Little China",
-        "canonical_year_candidate": null,
-        "event_labels": [],
-        "event_phrase": null,
-        "event_year": null,
-        "event_year_not_canonical": false,
-        "format_tags": [],
-        "presentation_labels": [],
-        "product_year": null,
-        "product_year_weak": false,
-        "program_series": null,
-        "removed_phrases": [],
-        "scoring_year": null,
-        "search_abbreviation": null,
-        "search_year": null,
-        "title_years": [],
-        "warnings": [],
-        "year_confidence": "none",
-        "year_evidence": "missing",
         "year_mismatch_relaxed": false
       }
     },
@@ -41138,285 +40008,6 @@
       }
     },
     {
-      "auto_confirm_blocked_reason": null,
-      "candidates": [
-        {
-          "director": "Jonathan Frakes",
-          "original_title": null,
-          "overview_excerpt": "The Borg, a relentless race of cyborgs, are on a direct course for Earth. Violating orders to stay away from the battle, Captain Picard and the crew of the newly-commissioned USS Enterprise E pursue the Borg back in tim…",
-          "popularity": 8.7171,
-          "poster_path": "/kYsoZC7BWVYOs2B7P1l6yck7hEG.jpg",
-          "release_year": 1996,
-          "runtime_min": 111,
-          "score": 1.0,
-          "search_query": "Star Trek: First Contact",
-          "search_query_reason": "normalized_title",
-          "search_year_used": null,
-          "signals": {
-            "available_weight": 0.6,
-            "contributions": {
-              "runtime": {
-                "kind": "match",
-                "matched": true,
-                "weight": 0.15
-              },
-              "title_exact": {
-                "kind": "match",
-                "matched": true,
-                "weight": 0.45
-              },
-              "year": {
-                "kind": "absent",
-                "matched": false,
-                "weight": 0.0
-              }
-            },
-            "director_candidate_normalized": [
-              "jonathan frakes"
-            ],
-            "director_conflict": false,
-            "director_overlap": false,
-            "director_source_normalized": [],
-            "director_status": "unavailable",
-            "director_weak_overlap": false,
-            "event_year_relaxed": false,
-            "external_id_exact": false,
-            "hard_conflict": false,
-            "matched_weight": 0.6,
-            "original_title_exact": false,
-            "popularity": 8.7171,
-            "runtime_compatible_max": 3,
-            "runtime_conflict": false,
-            "runtime_conflict_min": 25,
-            "runtime_delta_minutes": 0,
-            "runtime_near": true,
-            "runtime_soft": false,
-            "runtime_soft_max": 12,
-            "runtime_status": "match",
-            "search_query": "Star Trek: First Contact",
-            "search_query_reason": "normalized_title",
-            "search_year_used": null,
-            "title_conflict": false,
-            "title_exact": true,
-            "title_prefix_equivalence": false,
-            "year_conflict": false,
-            "year_evidence": "missing",
-            "year_exact": false,
-            "year_near": false,
-            "year_status": "unavailable"
-          },
-          "title": "Star Trek: First Contact",
-          "tmdb_id": 199,
-          "warnings": [
-            "year_evidence_absent",
-            "missing_year_supported_by_other_evidence",
-            "director_unavailable"
-          ]
-        },
-        {
-          "director": null,
-          "original_title": null,
-          "overview_excerpt": "The Making of Star Trek: First Contact was a 25-minute television documentary which aired on the HBO television channel in the US in 1996. This film was also broadcast in the UK as Star Trek Beyond First Contact and was…",
-          "popularity": 0.2119,
-          "poster_path": null,
-          "release_year": 1996,
-          "runtime_min": 29,
-          "score": 0.0,
-          "search_query": "Star Trek: First Contact",
-          "search_query_reason": "normalized_title",
-          "search_year_used": null,
-          "signals": {
-            "available_weight": 0.6,
-            "contributions": {
-              "runtime": {
-                "kind": "conflict",
-                "matched": false,
-                "weight": 0.15
-              },
-              "title_exact": {
-                "kind": "conflict",
-                "matched": false,
-                "weight": 0.45
-              },
-              "year": {
-                "kind": "absent",
-                "matched": false,
-                "weight": 0.0
-              }
-            },
-            "director_candidate_normalized": [],
-            "director_conflict": false,
-            "director_overlap": false,
-            "director_source_normalized": [],
-            "director_status": "unavailable",
-            "director_weak_overlap": false,
-            "event_year_relaxed": false,
-            "external_id_exact": false,
-            "hard_conflict": true,
-            "matched_weight": 0.0,
-            "original_title_exact": false,
-            "popularity": 0.2119,
-            "runtime_compatible_max": 3,
-            "runtime_conflict": true,
-            "runtime_conflict_min": 25,
-            "runtime_delta_minutes": 82,
-            "runtime_near": false,
-            "runtime_soft": false,
-            "runtime_soft_max": 12,
-            "runtime_status": "conflict",
-            "search_query": "Star Trek: First Contact",
-            "search_query_reason": "normalized_title",
-            "search_year_used": null,
-            "title_conflict": true,
-            "title_exact": false,
-            "title_prefix_equivalence": false,
-            "year_conflict": false,
-            "year_evidence": "missing",
-            "year_exact": false,
-            "year_near": false,
-            "year_status": "unavailable"
-          },
-          "title": "The Making of Star Trek: First Contact",
-          "tmdb_id": 1285581,
-          "warnings": [
-            "title_conflict",
-            "year_evidence_absent",
-            "runtime_conflict",
-            "director_unavailable"
-          ]
-        }
-      ],
-      "directors_normalized": [],
-      "directors_raw": null,
-      "eligibility": "eligible",
-      "entity_kind": "feature_film",
-      "film_id": "tmdb:199",
-      "first_observed_at": null,
-      "identity_type": "tmdb",
-      "last_observed_at": null,
-      "match_confidence": 1.0,
-      "match_method": "automatic",
-      "match_status": "confirmed_automatic",
-      "normalized_title": "Star Trek: First Contact",
-      "presentation_labels": [],
-      "provenance": {
-        "source_identity_key": "majestic_bay|id|0000001793",
-        "tmdb_search_queries": [
-          {
-            "reason": "normalized_title",
-            "title": "Star Trek: First Contact",
-            "year": null
-          }
-        ]
-      },
-      "runtime_min": 111,
-      "signals": {
-        "available_weight": 0.6,
-        "contributions": {
-          "runtime": {
-            "kind": "match",
-            "matched": true,
-            "weight": 0.15
-          },
-          "title_exact": {
-            "kind": "match",
-            "matched": true,
-            "weight": 0.45
-          },
-          "year": {
-            "kind": "absent",
-            "matched": false,
-            "weight": 0.0
-          }
-        },
-        "director_candidate_normalized": [
-          "jonathan frakes"
-        ],
-        "director_conflict": false,
-        "director_overlap": false,
-        "director_source_normalized": [],
-        "director_status": "unavailable",
-        "director_weak_overlap": false,
-        "event_year_relaxed": false,
-        "external_id_exact": false,
-        "hard_conflict": false,
-        "matched_weight": 0.6,
-        "original_title_exact": false,
-        "popularity": 8.7171,
-        "runtime_compatible_max": 3,
-        "runtime_conflict": false,
-        "runtime_conflict_min": 25,
-        "runtime_delta_minutes": 0,
-        "runtime_near": true,
-        "runtime_soft": false,
-        "runtime_soft_max": 12,
-        "runtime_status": "match",
-        "search_query": "Star Trek: First Contact",
-        "search_query_reason": "normalized_title",
-        "search_year_used": null,
-        "title_conflict": false,
-        "title_exact": true,
-        "title_prefix_equivalence": false,
-        "year_conflict": false,
-        "year_evidence": "missing",
-        "year_exact": false,
-        "year_near": false,
-        "year_status": "unavailable"
-      },
-      "source_identities": [
-        {
-          "showtime_film_key": "star-trek-first-contact",
-          "source": "majestic_bay",
-          "source_film_id": "0000001793",
-          "source_title": "Star Trek: First Contact"
-        }
-      ],
-      "tmdb_id": 199,
-      "tmdb_original_title": null,
-      "tmdb_overview_excerpt": "The Borg, a relentless race of cyborgs, are on a direct course for Earth. Violating orders to stay away from the battle, Captain Picard and the crew of the newly-commissioned USS Enterprise E pursue the Borg back in tim…",
-      "tmdb_poster_path": "/kYsoZC7BWVYOs2B7P1l6yck7hEG.jpg",
-      "tmdb_release_year": 1996,
-      "tmdb_runtime_min": 111,
-      "tmdb_title": "Star Trek: First Contact",
-      "top_candidate_margin": 1.0,
-      "warnings": [
-        "year_evidence_absent",
-        "missing_year_supported_by_other_evidence",
-        "director_unavailable"
-      ],
-      "year_hint": null,
-      "year_interpretation": {
-        "alternate_search_title": null,
-        "anniversary_year_derived": false,
-        "anniversary_years": null,
-        "applied_alias": null,
-        "applied_alias_id": null,
-        "applied_rules": [
-          "normalized_source_fallback"
-        ],
-        "base_title": "Star Trek: First Contact",
-        "canonical_year_candidate": null,
-        "event_labels": [],
-        "event_phrase": null,
-        "event_year": null,
-        "event_year_not_canonical": false,
-        "format_tags": [],
-        "presentation_labels": [],
-        "product_year": null,
-        "product_year_weak": false,
-        "program_series": null,
-        "removed_phrases": [],
-        "scoring_year": null,
-        "search_abbreviation": null,
-        "search_year": null,
-        "title_years": [],
-        "warnings": [],
-        "year_confidence": "none",
-        "year_evidence": "missing",
-        "year_mismatch_relaxed": false
-      }
-    },
-    {
       "auto_confirm_blocked_reason": "same_title_remake_ambiguity",
       "candidates": [
         {
@@ -42332,7 +40923,7 @@
       }
     },
     {
-      "auto_confirm_blocked_reason": "weak_title_only_match",
+      "auto_confirm_blocked_reason": null,
       "candidates": [
         {
           "director": "Joe Russo",
@@ -42342,7 +40933,7 @@
           "poster_path": "/jzPwsojjFStf5lR5Nm07w2hH56G.jpg",
           "release_year": 2026,
           "runtime_min": 165,
-          "score": 0.75,
+          "score": 1.0,
           "search_query": "Avengers: Doomsday",
           "search_query_reason": "normalized_title",
           "search_year_used": null,
@@ -42350,8 +40941,8 @@
             "available_weight": 0.6,
             "contributions": {
               "runtime": {
-                "kind": "miss",
-                "matched": false,
+                "kind": "match",
+                "matched": true,
                 "weight": 0.15
               },
               "title_exact": {
@@ -42376,17 +40967,17 @@
             "event_year_relaxed": false,
             "external_id_exact": false,
             "hard_conflict": false,
-            "matched_weight": 0.45,
+            "matched_weight": 0.6,
             "original_title_exact": false,
             "popularity": 43.7441,
             "runtime_compatible_max": 3,
             "runtime_conflict": false,
             "runtime_conflict_min": 25,
-            "runtime_delta_minutes": 14,
-            "runtime_near": false,
+            "runtime_delta_minutes": 0,
+            "runtime_near": true,
             "runtime_soft": false,
             "runtime_soft_max": 12,
-            "runtime_status": "miss",
+            "runtime_status": "match",
             "search_query": "Avengers: Doomsday",
             "search_query_reason": "normalized_title",
             "search_year_used": null,
@@ -42403,8 +40994,7 @@
           "tmdb_id": 1003596,
           "warnings": [
             "year_evidence_absent",
-            "runtime_mismatch",
-            "weak_title_only_match",
+            "missing_year_supported_by_other_evidence",
             "director_unavailable"
           ]
         }
@@ -42413,13 +41003,13 @@
       "directors_raw": null,
       "eligibility": "eligible",
       "entity_kind": "feature_film",
-      "film_id": "source:majestic_bay:0000001814",
+      "film_id": "tmdb:1003596",
       "first_observed_at": null,
-      "identity_type": "source",
+      "identity_type": "tmdb",
       "last_observed_at": null,
-      "match_confidence": 0.75,
-      "match_method": "fallback",
-      "match_status": "review_required",
+      "match_confidence": 1.0,
+      "match_method": "automatic",
+      "match_status": "confirmed_automatic",
       "normalized_title": "Avengers: Doomsday",
       "presentation_labels": [],
       "provenance": {
@@ -42432,13 +41022,13 @@
           }
         ]
       },
-      "runtime_min": 151,
+      "runtime_min": 165,
       "signals": {
         "available_weight": 0.6,
         "contributions": {
           "runtime": {
-            "kind": "miss",
-            "matched": false,
+            "kind": "match",
+            "matched": true,
             "weight": 0.15
           },
           "title_exact": {
@@ -42463,17 +41053,17 @@
         "event_year_relaxed": false,
         "external_id_exact": false,
         "hard_conflict": false,
-        "matched_weight": 0.45,
+        "matched_weight": 0.6,
         "original_title_exact": false,
         "popularity": 43.7441,
         "runtime_compatible_max": 3,
         "runtime_conflict": false,
         "runtime_conflict_min": 25,
-        "runtime_delta_minutes": 14,
-        "runtime_near": false,
+        "runtime_delta_minutes": 0,
+        "runtime_near": true,
         "runtime_soft": false,
         "runtime_soft_max": 12,
-        "runtime_status": "miss",
+        "runtime_status": "match",
         "search_query": "Avengers: Doomsday",
         "search_query_reason": "normalized_title",
         "search_year_used": null,
@@ -42494,7 +41084,7 @@
           "source_title": "Avengers: Doomsday"
         }
       ],
-      "tmdb_id": null,
+      "tmdb_id": 1003596,
       "tmdb_original_title": null,
       "tmdb_overview_excerpt": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered.",
       "tmdb_poster_path": "/jzPwsojjFStf5lR5Nm07w2hH56G.jpg",
@@ -42504,8 +41094,7 @@
       "top_candidate_margin": null,
       "warnings": [
         "year_evidence_absent",
-        "runtime_mismatch",
-        "weak_title_only_match",
+        "missing_year_supported_by_other_evidence",
         "director_unavailable"
       ],
       "year_hint": null,
@@ -45211,82 +43800,6 @@
         "scoring_year": 1976,
         "search_abbreviation": null,
         "search_year": 1976,
-        "title_years": [],
-        "warnings": [],
-        "year_confidence": "explicit",
-        "year_evidence": "derived_or_explicit",
-        "year_mismatch_relaxed": false
-      }
-    },
-    {
-      "auto_confirm_blocked_reason": null,
-      "candidates": [],
-      "directors_normalized": [],
-      "directors_raw": null,
-      "eligibility": "eligible",
-      "entity_kind": "feature_film",
-      "film_id": "source:nwff:seattle-lgbtq-center-presents-we-were-here",
-      "first_observed_at": null,
-      "identity_type": "source",
-      "last_observed_at": null,
-      "match_confidence": null,
-      "match_method": "fallback",
-      "match_status": "unmatched",
-      "normalized_title": "Seattle LGBTQ+ Center Presents: We Were Here",
-      "presentation_labels": [],
-      "provenance": {
-        "source_identity_key": "nwff|id|seattle-lgbtq-center-presents-we-were-here",
-        "tmdb_search_queries": [
-          {
-            "reason": "normalized_title_year",
-            "title": "Seattle LGBTQ+ Center Presents: We Were Here",
-            "year": 2011
-          },
-          {
-            "reason": "normalized_title",
-            "title": "Seattle LGBTQ+ Center Presents: We Were Here",
-            "year": null
-          }
-        ]
-      },
-      "runtime_min": 90,
-      "signals": null,
-      "source_identities": [
-        {
-          "showtime_film_key": "seattle-lgbtq-center-presents-we-were-here",
-          "source": "nwff",
-          "source_film_id": "seattle-lgbtq-center-presents-we-were-here",
-          "source_title": "Seattle LGBTQ+ Center Presents: We Were Here"
-        }
-      ],
-      "tmdb_id": null,
-      "top_candidate_margin": null,
-      "warnings": [],
-      "year_hint": 2011,
-      "year_interpretation": {
-        "alternate_search_title": null,
-        "anniversary_year_derived": false,
-        "anniversary_years": null,
-        "applied_alias": null,
-        "applied_alias_id": null,
-        "applied_rules": [
-          "normalized_source_fallback"
-        ],
-        "base_title": "Seattle LGBTQ+ Center Presents: We Were Here",
-        "canonical_year_candidate": 2011,
-        "event_labels": [],
-        "event_phrase": null,
-        "event_year": null,
-        "event_year_not_canonical": false,
-        "format_tags": [],
-        "presentation_labels": [],
-        "product_year": null,
-        "product_year_weak": false,
-        "program_series": null,
-        "removed_phrases": [],
-        "scoring_year": 2011,
-        "search_abbreviation": null,
-        "search_year": 2011,
         "title_years": [],
         "warnings": [],
         "year_confidence": "explicit",
@@ -51215,7 +49728,7 @@
           "poster_path": "/kohUtEueIVyDXC30MaOdi36aAwn.jpg",
           "release_year": 2026,
           "runtime_min": 111,
-          "score": 0.9259,
+          "score": 1.0,
           "search_query": "Elsinore",
           "search_query_reason": "normalized_title_year",
           "search_year_used": 2026,
@@ -51223,10 +49736,8 @@
             "available_weight": 0.9,
             "contributions": {
               "runtime": {
-                "delta_minutes": 7,
-                "kind": "soft",
+                "kind": "match",
                 "matched": true,
-                "soft_weight": 0.0833,
                 "weight": 0.15
               },
               "title_exact": {
@@ -51251,17 +49762,17 @@
             "event_year_relaxed": false,
             "external_id_exact": false,
             "hard_conflict": false,
-            "matched_weight": 0.8333,
+            "matched_weight": 0.9,
             "original_title_exact": false,
             "popularity": 5.6624,
             "runtime_compatible_max": 3,
             "runtime_conflict": false,
             "runtime_conflict_min": 25,
-            "runtime_delta_minutes": 7,
-            "runtime_near": false,
-            "runtime_soft": true,
+            "runtime_delta_minutes": 0,
+            "runtime_near": true,
+            "runtime_soft": false,
             "runtime_soft_max": 12,
-            "runtime_status": "soft",
+            "runtime_status": "match",
             "search_query": "Elsinore",
             "search_query_reason": "normalized_title_year",
             "search_year_used": 2026,
@@ -51276,9 +49787,7 @@
           },
           "title": "Elsinore",
           "tmdb_id": 1599230,
-          "warnings": [
-            "runtime_soft_penalty"
-          ]
+          "warnings": []
         }
       ],
       "directors_normalized": [],
@@ -51289,7 +49798,7 @@
       "first_observed_at": null,
       "identity_type": "tmdb",
       "last_observed_at": null,
-      "match_confidence": 0.9259,
+      "match_confidence": 1.0,
       "match_method": "automatic",
       "match_status": "confirmed_automatic",
       "normalized_title": "Elsinore",
@@ -51304,15 +49813,13 @@
           }
         ]
       },
-      "runtime_min": 104,
+      "runtime_min": 111,
       "signals": {
         "available_weight": 0.9,
         "contributions": {
           "runtime": {
-            "delta_minutes": 7,
-            "kind": "soft",
+            "kind": "match",
             "matched": true,
-            "soft_weight": 0.0833,
             "weight": 0.15
           },
           "title_exact": {
@@ -51337,17 +49844,17 @@
         "event_year_relaxed": false,
         "external_id_exact": false,
         "hard_conflict": false,
-        "matched_weight": 0.8333,
+        "matched_weight": 0.9,
         "original_title_exact": false,
         "popularity": 5.6624,
         "runtime_compatible_max": 3,
         "runtime_conflict": false,
         "runtime_conflict_min": 25,
-        "runtime_delta_minutes": 7,
-        "runtime_near": false,
-        "runtime_soft": true,
+        "runtime_delta_minutes": 0,
+        "runtime_near": true,
+        "runtime_soft": false,
         "runtime_soft_max": 12,
-        "runtime_status": "soft",
+        "runtime_status": "match",
         "search_query": "Elsinore",
         "search_query_reason": "normalized_title_year",
         "search_year_used": 2026,
@@ -51376,9 +49883,7 @@
       "tmdb_runtime_min": 111,
       "tmdb_title": "Elsinore",
       "top_candidate_margin": null,
-      "warnings": [
-        "runtime_soft_penalty"
-      ],
+      "warnings": [],
       "year_hint": 2026,
       "year_interpretation": {
         "alternate_search_title": null,
@@ -54153,90 +52658,6 @@
         "product_year_weak": false,
         "program_series": null,
         "removed_phrases": [],
-        "scoring_year": 2026,
-        "search_abbreviation": null,
-        "search_year": 2026,
-        "title_years": [],
-        "warnings": [],
-        "year_confidence": "explicit",
-        "year_evidence": "derived_or_explicit",
-        "year_mismatch_relaxed": false
-      }
-    },
-    {
-      "auto_confirm_blocked_reason": null,
-      "candidates": [],
-      "directors_normalized": [],
-      "directors_raw": null,
-      "eligibility": "eligible",
-      "entity_kind": "feature_film",
-      "film_id": "source:siff:cinema/in-theaters/the-musical-w/-director-qanda",
-      "first_observed_at": null,
-      "identity_type": "source",
-      "last_observed_at": null,
-      "match_confidence": null,
-      "match_method": "fallback",
-      "match_status": "unmatched",
-      "normalized_title": "The Musical w/ Director",
-      "presentation_labels": [
-        "q&a"
-      ],
-      "provenance": {
-        "source_identity_key": "siff|id|cinema/in-theaters/the-musical-w/-director-qanda",
-        "tmdb_search_queries": [
-          {
-            "reason": "normalized_title_year",
-            "title": "The Musical w/ Director",
-            "year": 2026
-          },
-          {
-            "reason": "normalized_title",
-            "title": "The Musical w/ Director",
-            "year": null
-          }
-        ]
-      },
-      "runtime_min": 84,
-      "signals": null,
-      "source_identities": [
-        {
-          "showtime_film_key": "musical-w-director-q-a",
-          "source": "siff",
-          "source_film_id": "cinema/in-theaters/the-musical-w/-director-qanda",
-          "source_title": "The Musical w/ Director Q&A"
-        }
-      ],
-      "tmdb_id": null,
-      "top_candidate_margin": null,
-      "warnings": [],
-      "year_hint": 2026,
-      "year_interpretation": {
-        "alternate_search_title": null,
-        "anniversary_year_derived": false,
-        "anniversary_years": null,
-        "applied_alias": null,
-        "applied_alias_id": null,
-        "applied_rules": [
-          "presentation_trailing_atoms"
-        ],
-        "base_title": "The Musical w/ Director",
-        "canonical_year_candidate": 2026,
-        "event_labels": [
-          "Q&A"
-        ],
-        "event_phrase": null,
-        "event_year": null,
-        "event_year_not_canonical": false,
-        "format_tags": [],
-        "presentation_labels": [
-          "q&a"
-        ],
-        "product_year": null,
-        "product_year_weak": false,
-        "program_series": null,
-        "removed_phrases": [
-          "Q&A"
-        ],
         "scoring_year": 2026,
         "search_abbreviation": null,
         "search_year": 2026,
@@ -58826,8 +57247,6 @@
         "35mm"
       ],
       "provenance": {
-        "identity_title_candidate": "Beavis and Butt-Head Do America",
-        "raw_search_title": "Beavis and Butt-Head Do America",
         "source_identity_key": "siff|id|programs-and-events/the-open-road/beavis-and-butt-head-do-america",
         "tmdb_search_queries": [
           {
@@ -58907,9 +57326,7 @@
       "tmdb_runtime_min": 81,
       "tmdb_title": "Beavis and Butt-Head Do America",
       "top_candidate_margin": null,
-      "warnings": [
-        "used_collection_identity_title_candidate"
-      ],
+      "warnings": [],
       "year_hint": 1996,
       "year_interpretation": {
         "alternate_search_title": null,
@@ -58942,207 +57359,6 @@
         "search_abbreviation": null,
         "search_year": 1996,
         "title_years": [],
-        "warnings": [],
-        "year_confidence": "explicit",
-        "year_evidence": "derived_or_explicit",
-        "year_mismatch_relaxed": false
-      }
-    },
-    {
-      "auto_confirm_blocked_reason": null,
-      "candidates": [
-        {
-          "director": "Daniel Sharp",
-          "original_title": null,
-          "overview_excerpt": "In the winter of 1976, a small plane carrying millions of dollars’ worth of marijuana crashed into a remote lake in Yosemite National Park. A group of young climbers from the legendary Camp 4 community then crossed the …",
-          "popularity": 0.3288,
-          "poster_path": "/p2ojbUfJipO3ZIOaSAyM0MSvqPa.jpg",
-          "release_year": 2026,
-          "runtime_min": 96,
-          "score": 1.0,
-          "search_query": "High Ground",
-          "search_query_reason": "normalized_title_year",
-          "search_year_used": 2026,
-          "signals": {
-            "available_weight": 0.9,
-            "contributions": {
-              "runtime": {
-                "kind": "match",
-                "matched": true,
-                "weight": 0.15
-              },
-              "title_exact": {
-                "kind": "match",
-                "matched": true,
-                "weight": 0.45
-              },
-              "year": {
-                "kind": "match",
-                "matched": true,
-                "weight": 0.3
-              }
-            },
-            "director_candidate_normalized": [
-              "daniel sharp"
-            ],
-            "director_conflict": false,
-            "director_overlap": false,
-            "director_source_normalized": [],
-            "director_status": "unavailable",
-            "director_weak_overlap": false,
-            "event_year_relaxed": false,
-            "external_id_exact": false,
-            "hard_conflict": false,
-            "matched_weight": 0.9,
-            "original_title_exact": false,
-            "popularity": 0.3288,
-            "runtime_compatible_max": 3,
-            "runtime_conflict": false,
-            "runtime_conflict_min": 25,
-            "runtime_delta_minutes": 0,
-            "runtime_near": true,
-            "runtime_soft": false,
-            "runtime_soft_max": 12,
-            "runtime_status": "match",
-            "search_query": "High Ground",
-            "search_query_reason": "normalized_title_year",
-            "search_year_used": 2026,
-            "title_conflict": false,
-            "title_exact": true,
-            "title_prefix_equivalence": false,
-            "year_conflict": false,
-            "year_evidence": "compatible",
-            "year_exact": true,
-            "year_near": false,
-            "year_status": "match"
-          },
-          "title": "High Ground",
-          "tmdb_id": 1766349,
-          "warnings": []
-        }
-      ],
-      "directors_normalized": [],
-      "directors_raw": null,
-      "eligibility": "eligible",
-      "entity_kind": "feature_film",
-      "film_id": "tmdb:1766349",
-      "first_observed_at": null,
-      "identity_type": "tmdb",
-      "last_observed_at": null,
-      "match_confidence": 1.0,
-      "match_method": "automatic",
-      "match_status": "confirmed_automatic",
-      "normalized_title": "High Ground",
-      "presentation_labels": [],
-      "provenance": {
-        "source_identity_key": "tasveer|id|165669",
-        "tmdb_search_queries": [
-          {
-            "reason": "normalized_title_year",
-            "title": "High Ground",
-            "year": 2026
-          }
-        ]
-      },
-      "runtime_min": 96,
-      "signals": {
-        "available_weight": 0.9,
-        "contributions": {
-          "runtime": {
-            "kind": "match",
-            "matched": true,
-            "weight": 0.15
-          },
-          "title_exact": {
-            "kind": "match",
-            "matched": true,
-            "weight": 0.45
-          },
-          "year": {
-            "kind": "match",
-            "matched": true,
-            "weight": 0.3
-          }
-        },
-        "director_candidate_normalized": [
-          "daniel sharp"
-        ],
-        "director_conflict": false,
-        "director_overlap": false,
-        "director_source_normalized": [],
-        "director_status": "unavailable",
-        "director_weak_overlap": false,
-        "event_year_relaxed": false,
-        "external_id_exact": false,
-        "hard_conflict": false,
-        "matched_weight": 0.9,
-        "original_title_exact": false,
-        "popularity": 0.3288,
-        "runtime_compatible_max": 3,
-        "runtime_conflict": false,
-        "runtime_conflict_min": 25,
-        "runtime_delta_minutes": 0,
-        "runtime_near": true,
-        "runtime_soft": false,
-        "runtime_soft_max": 12,
-        "runtime_status": "match",
-        "search_query": "High Ground",
-        "search_query_reason": "normalized_title_year",
-        "search_year_used": 2026,
-        "title_conflict": false,
-        "title_exact": true,
-        "title_prefix_equivalence": false,
-        "year_conflict": false,
-        "year_evidence": "compatible",
-        "year_exact": true,
-        "year_near": false,
-        "year_status": "match"
-      },
-      "source_identities": [
-        {
-          "showtime_film_key": "high-ground",
-          "source": "tasveer",
-          "source_film_id": "165669",
-          "source_title": "High Ground (2026, USA, English)"
-        }
-      ],
-      "tmdb_id": 1766349,
-      "tmdb_original_title": null,
-      "tmdb_overview_excerpt": "In the winter of 1976, a small plane carrying millions of dollars’ worth of marijuana crashed into a remote lake in Yosemite National Park. A group of young climbers from the legendary Camp 4 community then crossed the …",
-      "tmdb_poster_path": "/p2ojbUfJipO3ZIOaSAyM0MSvqPa.jpg",
-      "tmdb_release_year": 2026,
-      "tmdb_runtime_min": 96,
-      "tmdb_title": "High Ground",
-      "top_candidate_margin": null,
-      "warnings": [],
-      "year_hint": 2026,
-      "year_interpretation": {
-        "alternate_search_title": null,
-        "anniversary_year_derived": false,
-        "anniversary_years": null,
-        "applied_alias": null,
-        "applied_alias_id": null,
-        "applied_rules": [
-          "normalized_source_fallback"
-        ],
-        "base_title": "High Ground (2026, USA, English)",
-        "canonical_year_candidate": 2026,
-        "event_labels": [],
-        "event_phrase": null,
-        "event_year": null,
-        "event_year_not_canonical": false,
-        "format_tags": [],
-        "presentation_labels": [],
-        "product_year": null,
-        "product_year_weak": false,
-        "program_series": null,
-        "removed_phrases": [],
-        "scoring_year": 2026,
-        "search_abbreviation": null,
-        "search_year": 2026,
-        "title_years": [
-          2026
-        ],
         "warnings": [],
         "year_confidence": "explicit",
         "year_evidence": "derived_or_explicit",
@@ -59856,7 +58072,7 @@
           "poster_path": "/8KTcbsdz2PcyA58puJMA3CUnZeA.jpg",
           "release_year": 2026,
           "runtime_min": 119,
-          "score": 1.0,
+          "score": 0.9631,
           "search_query": "Josephine",
           "search_query_reason": "normalized_title_year",
           "search_year_used": 2026,
@@ -59864,8 +58080,10 @@
             "available_weight": 0.9,
             "contributions": {
               "runtime": {
-                "kind": "match",
+                "delta_minutes": 5,
+                "kind": "soft",
                 "matched": true,
+                "soft_weight": 0.1167,
                 "weight": 0.15
               },
               "title_exact": {
@@ -59890,17 +58108,17 @@
             "event_year_relaxed": false,
             "external_id_exact": false,
             "hard_conflict": false,
-            "matched_weight": 0.9,
+            "matched_weight": 0.8667,
             "original_title_exact": false,
             "popularity": 8.4508,
             "runtime_compatible_max": 3,
             "runtime_conflict": false,
             "runtime_conflict_min": 25,
-            "runtime_delta_minutes": 0,
-            "runtime_near": true,
-            "runtime_soft": false,
+            "runtime_delta_minutes": 5,
+            "runtime_near": false,
+            "runtime_soft": true,
             "runtime_soft_max": 12,
-            "runtime_status": "match",
+            "runtime_status": "soft",
             "search_query": "Josephine",
             "search_query_reason": "normalized_title_year",
             "search_year_used": 2026,
@@ -59915,7 +58133,9 @@
           },
           "title": "Josephine",
           "tmdb_id": 1299329,
-          "warnings": []
+          "warnings": [
+            "runtime_soft_penalty"
+          ]
         },
         {
           "director": "Billy Wilder",
@@ -59925,7 +58145,7 @@
           "poster_path": "/hVIKyTK13AvOGv7ICmJjK44DTzp.jpg",
           "release_year": 1959,
           "runtime_min": 123,
-          "score": 0.1482,
+          "score": 0.0556,
           "search_query": "Josephine",
           "search_query_reason": "normalized_title_year",
           "search_year_used": 2026,
@@ -59933,10 +58153,10 @@
             "available_weight": 0.9,
             "contributions": {
               "runtime": {
-                "delta_minutes": 4,
+                "delta_minutes": 9,
                 "kind": "soft",
                 "matched": true,
-                "soft_weight": 0.1333,
+                "soft_weight": 0.05,
                 "weight": 0.15
               },
               "title_exact": {
@@ -59961,13 +58181,13 @@
             "event_year_relaxed": false,
             "external_id_exact": false,
             "hard_conflict": true,
-            "matched_weight": 0.1333,
+            "matched_weight": 0.05,
             "original_title_exact": false,
             "popularity": 8.5605,
             "runtime_compatible_max": 3,
             "runtime_conflict": false,
             "runtime_conflict_min": 25,
-            "runtime_delta_minutes": 4,
+            "runtime_delta_minutes": 9,
             "runtime_near": false,
             "runtime_soft": true,
             "runtime_soft_max": 12,
@@ -60000,7 +58220,7 @@
           "poster_path": "/jtxhyGaYhurH6KsjvP1jV3dDypz.jpg",
           "release_year": 1967,
           "runtime_min": 126,
-          "score": 0.0926,
+          "score": 0.0,
           "search_query": "Josephine",
           "search_query_reason": "normalized_title_year",
           "search_year_used": 2026,
@@ -60008,10 +58228,10 @@
             "available_weight": 0.9,
             "contributions": {
               "runtime": {
-                "delta_minutes": 7,
+                "delta_minutes": 12,
                 "kind": "soft",
                 "matched": true,
-                "soft_weight": 0.0833,
+                "soft_weight": 0.0,
                 "weight": 0.15
               },
               "title_exact": {
@@ -60036,13 +58256,13 @@
             "event_year_relaxed": false,
             "external_id_exact": false,
             "hard_conflict": true,
-            "matched_weight": 0.0833,
+            "matched_weight": 0.0,
             "original_title_exact": false,
             "popularity": 4.1353,
             "runtime_compatible_max": 3,
             "runtime_conflict": false,
             "runtime_conflict_min": 25,
-            "runtime_delta_minutes": 7,
+            "runtime_delta_minutes": 12,
             "runtime_near": false,
             "runtime_soft": true,
             "runtime_soft_max": 12,
@@ -60143,7 +58363,7 @@
       "first_observed_at": null,
       "identity_type": "tmdb",
       "last_observed_at": null,
-      "match_confidence": 1.0,
+      "match_confidence": 0.9631,
       "match_method": "automatic",
       "match_status": "confirmed_automatic",
       "normalized_title": "Josephine",
@@ -60158,13 +58378,15 @@
           }
         ]
       },
-      "runtime_min": 119,
+      "runtime_min": 114,
       "signals": {
         "available_weight": 0.9,
         "contributions": {
           "runtime": {
-            "kind": "match",
+            "delta_minutes": 5,
+            "kind": "soft",
             "matched": true,
+            "soft_weight": 0.1167,
             "weight": 0.15
           },
           "title_exact": {
@@ -60189,17 +58411,17 @@
         "event_year_relaxed": false,
         "external_id_exact": false,
         "hard_conflict": false,
-        "matched_weight": 0.9,
+        "matched_weight": 0.8667,
         "original_title_exact": false,
         "popularity": 8.4508,
         "runtime_compatible_max": 3,
         "runtime_conflict": false,
         "runtime_conflict_min": 25,
-        "runtime_delta_minutes": 0,
-        "runtime_near": true,
-        "runtime_soft": false,
+        "runtime_delta_minutes": 5,
+        "runtime_near": false,
+        "runtime_soft": true,
         "runtime_soft_max": 12,
-        "runtime_status": "match",
+        "runtime_status": "soft",
         "search_query": "Josephine",
         "search_query_reason": "normalized_title_year",
         "search_year_used": 2026,
@@ -60227,8 +58449,10 @@
       "tmdb_release_year": 2026,
       "tmdb_runtime_min": 119,
       "tmdb_title": "Josephine",
-      "top_candidate_margin": 0.8518,
-      "warnings": [],
+      "top_candidate_margin": 0.9075,
+      "warnings": [
+        "runtime_soft_penalty"
+      ],
       "year_hint": 2026,
       "year_interpretation": {
         "alternate_search_title": null,
@@ -60262,8 +58486,213 @@
         "year_evidence": "derived_or_explicit",
         "year_mismatch_relaxed": false
       }
+    },
+    {
+      "auto_confirm_blocked_reason": "hard_conflict",
+      "candidates": [
+        {
+          "director": "Mike Cheslik",
+          "original_title": null,
+          "overview_excerpt": "In the 19th century, a drunken applejack salesman must go from zero to hero and become North America's greatest fur trapper by defeating hundreds of beavers.",
+          "popularity": 3.3809,
+          "poster_path": "/jBg64OA2QEWL0zaOFMoAGipeGjJ.jpg",
+          "release_year": 2024,
+          "runtime_min": 108,
+          "score": 0.6667,
+          "search_query": "Hundreds Of Beavers",
+          "search_query_reason": "normalized_title_year",
+          "search_year_used": 2022,
+          "signals": {
+            "available_weight": 0.9,
+            "contributions": {
+              "runtime": {
+                "kind": "match",
+                "matched": true,
+                "weight": 0.15
+              },
+              "title_exact": {
+                "kind": "match",
+                "matched": true,
+                "weight": 0.45
+              },
+              "year": {
+                "kind": "conflict",
+                "matched": false,
+                "weight": 0.3
+              }
+            },
+            "director_candidate_normalized": [
+              "mike cheslik"
+            ],
+            "director_conflict": false,
+            "director_overlap": false,
+            "director_source_normalized": [],
+            "director_status": "unavailable",
+            "director_weak_overlap": false,
+            "event_year_relaxed": false,
+            "external_id_exact": false,
+            "hard_conflict": true,
+            "matched_weight": 0.6,
+            "original_title_exact": false,
+            "popularity": 3.3809,
+            "runtime_compatible_max": 3,
+            "runtime_conflict": false,
+            "runtime_conflict_min": 25,
+            "runtime_delta_minutes": 0,
+            "runtime_near": true,
+            "runtime_soft": false,
+            "runtime_soft_max": 12,
+            "runtime_status": "match",
+            "search_query": "Hundreds Of Beavers",
+            "search_query_reason": "normalized_title_year",
+            "search_year_used": 2022,
+            "title_conflict": false,
+            "title_exact": true,
+            "title_prefix_equivalence": false,
+            "year_conflict": true,
+            "year_evidence": "conflict",
+            "year_exact": false,
+            "year_near": false,
+            "year_status": "conflict"
+          },
+          "title": "Hundreds of Beavers",
+          "tmdb_id": 1019939,
+          "warnings": [
+            "year_conflict"
+          ]
+        }
+      ],
+      "directors_normalized": [],
+      "directors_raw": null,
+      "eligibility": "eligible",
+      "entity_kind": "feature_film",
+      "film_id": "source:tasveer:168653",
+      "first_observed_at": null,
+      "identity_type": "source",
+      "last_observed_at": null,
+      "match_confidence": 0.6667,
+      "match_method": "fallback",
+      "match_status": "review_required",
+      "normalized_title": "Hundreds Of Beavers",
+      "presentation_labels": [],
+      "provenance": {
+        "source_identity_key": "tasveer|id|168653",
+        "tmdb_search_queries": [
+          {
+            "reason": "normalized_title_year",
+            "title": "Hundreds Of Beavers",
+            "year": 2022
+          }
+        ]
+      },
+      "runtime_min": 108,
+      "signals": {
+        "available_weight": 0.9,
+        "contributions": {
+          "runtime": {
+            "kind": "match",
+            "matched": true,
+            "weight": 0.15
+          },
+          "title_exact": {
+            "kind": "match",
+            "matched": true,
+            "weight": 0.45
+          },
+          "year": {
+            "kind": "conflict",
+            "matched": false,
+            "weight": 0.3
+          }
+        },
+        "director_candidate_normalized": [
+          "mike cheslik"
+        ],
+        "director_conflict": false,
+        "director_overlap": false,
+        "director_source_normalized": [],
+        "director_status": "unavailable",
+        "director_weak_overlap": false,
+        "event_year_relaxed": false,
+        "external_id_exact": false,
+        "hard_conflict": true,
+        "matched_weight": 0.6,
+        "original_title_exact": false,
+        "popularity": 3.3809,
+        "runtime_compatible_max": 3,
+        "runtime_conflict": false,
+        "runtime_conflict_min": 25,
+        "runtime_delta_minutes": 0,
+        "runtime_near": true,
+        "runtime_soft": false,
+        "runtime_soft_max": 12,
+        "runtime_status": "match",
+        "search_query": "Hundreds Of Beavers",
+        "search_query_reason": "normalized_title_year",
+        "search_year_used": 2022,
+        "title_conflict": false,
+        "title_exact": true,
+        "title_prefix_equivalence": false,
+        "year_conflict": true,
+        "year_evidence": "conflict",
+        "year_exact": false,
+        "year_near": false,
+        "year_status": "conflict"
+      },
+      "source_identities": [
+        {
+          "showtime_film_key": "hundreds-of-beavers",
+          "source": "tasveer",
+          "source_film_id": "168653",
+          "source_title": "Hundreds Of Beavers (2022, US, English)"
+        }
+      ],
+      "tmdb_id": null,
+      "tmdb_original_title": null,
+      "tmdb_overview_excerpt": "In the 19th century, a drunken applejack salesman must go from zero to hero and become North America's greatest fur trapper by defeating hundreds of beavers.",
+      "tmdb_poster_path": "/jBg64OA2QEWL0zaOFMoAGipeGjJ.jpg",
+      "tmdb_release_year": 2024,
+      "tmdb_runtime_min": 108,
+      "tmdb_title": "Hundreds of Beavers",
+      "top_candidate_margin": null,
+      "warnings": [
+        "year_conflict"
+      ],
+      "year_hint": 2022,
+      "year_interpretation": {
+        "alternate_search_title": null,
+        "anniversary_year_derived": false,
+        "anniversary_years": null,
+        "applied_alias": null,
+        "applied_alias_id": null,
+        "applied_rules": [
+          "normalized_source_fallback"
+        ],
+        "base_title": "Hundreds Of Beavers (2022, US, English)",
+        "canonical_year_candidate": 2022,
+        "event_labels": [],
+        "event_phrase": null,
+        "event_year": null,
+        "event_year_not_canonical": false,
+        "format_tags": [],
+        "presentation_labels": [],
+        "product_year": null,
+        "product_year_weak": false,
+        "program_series": null,
+        "removed_phrases": [],
+        "scoring_year": 2022,
+        "search_abbreviation": null,
+        "search_year": 2022,
+        "title_years": [
+          2022
+        ],
+        "warnings": [],
+        "year_confidence": "explicit",
+        "year_evidence": "derived_or_explicit",
+        "year_mismatch_relaxed": false
+      }
     }
   ],
-  "generated_at": "2026-12-03T08:24:25+00:00",
+  "generated_at": "2026-12-04T15:28:57+00:00",
   "schema_version": "1.0.0"
 }
