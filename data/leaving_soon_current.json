@@ -1,0 +1,1094 @@
+{
+  "schema_version": "1.2.0",
+  "generated_at": "2026-12-05T07:06:53-08:00",
+  "source": "amc",
+  "model_version": "amc_remaining_run_survival_v1",
+  "published": true,
+  "skipped_reason": null,
+  "window": {
+    "start_date": "2026-12-05",
+    "end_date": "2027-07-08"
+  },
+  "method": {
+    "name": "amc_remaining_run_survival_v1",
+    "description": "Frozen daily discrete-time logistic remaining-run model. The 7-day probability uses the September 2026 calibration layer. Public copy is bucketed with presentation-safe AMC departure timing; raw probabilities and remaining-day medians stay internal.",
+    "evaluated_precision": 0.925,
+    "evaluated_recall": 0.715,
+    "evaluated_coverage": 0.715,
+    "evaluation_note": "Held-out backtest of amc_remaining_run_survival_v1. The validation 95% 7-day operating point held at about 92.5% test precision; the 90% point did not. Those figures describe the original v1 backtest, not the September 2026 7-day recalibration. Production use does not mean the model is final. Ship-gate remains promising_continue. Last Chance may show an approximate date. Ordinary Leaving Soon uses a two-week horizon. Presentation dates use observation_date + median_remaining_days, lower-bounded by max_show_date; weak segments stay horizon-only. No formal percentage confidence is published.",
+    "model_version": "amc_remaining_run_survival_v1",
+    "last_chance_threshold": 0.829244726757645,
+    "leaving_soon_threshold": 0.8129915288528309,
+    "calibration_version": "amc_remaining_run_survival_v1_calibration_2026_09",
+    "fourteen_day_calibration": "unchanged_v1_platt"
+  },
+  "stats": {
+    "candidate_film_count": 35,
+    "flagged_film_count": 24,
+    "last_chance_count": 8,
+    "leaving_soon_count": 16
+  },
+  "items": [
+    {
+      "film_key": "forgotten-island",
+      "film_title": "Forgotten Island",
+      "risk_level": "high",
+      "reason": "This theatrical run looks likely to end this week.",
+      "leaving_soon_bucket": "last_chance",
+      "model_version": "amc_remaining_run_survival_v1",
+      "source_film_id": "71470",
+      "run_id": "71470#01",
+      "run_type": "probable_normal_first_run",
+      "sort_rank": 1,
+      "visible_show_date_count": 1,
+      "min_show_date": "2026-12-06",
+      "max_show_date": "2026-12-06",
+      "total_visible_showtimes": 1,
+      "total_visible_theaters": 1,
+      "theaters": [
+        {
+          "theater_id": "amc-southcenter-16",
+          "theater_name": "AMC Southcenter 16"
+        }
+      ],
+      "show_dates": [
+        "2026-12-06"
+      ],
+      "has_primetime": false,
+      "has_weekend_show": true,
+      "poster_url": "https://amc-theatres-res.cloudinary.com/v1782224198/amc-cdn/content/general/yogoy3nb7hwcrzsjzapd.jpg",
+      "runtime_min": 109,
+      "prediction_as_of": "2026-12-05",
+      "predicted_end_date": "2026-12-07",
+      "timing_confidence": "high",
+      "timing_mode": "likely_around",
+      "prediction_scope": "amc"
+    },
+    {
+      "film_key": "you-can-see-everything",
+      "film_title": "You Can See Everything",
+      "risk_level": "high",
+      "reason": "This theatrical run looks likely to end this week.",
+      "leaving_soon_bucket": "last_chance",
+      "model_version": "amc_remaining_run_survival_v1",
+      "source_film_id": "85142",
+      "run_id": "85142#01",
+      "run_type": "probable_normal_first_run",
+      "sort_rank": 2,
+      "visible_show_date_count": 5,
+      "min_show_date": "2026-12-05",
+      "max_show_date": "2026-12-09",
+      "total_visible_showtimes": 5,
+      "total_visible_theaters": 1,
+      "theaters": [
+        {
+          "theater_id": "amc-pacific-place-11",
+          "theater_name": "AMC Pacific Place 11"
+        }
+      ],
+      "show_dates": [
+        "2026-12-05",
+        "2026-12-06",
+        "2026-12-07",
+        "2026-12-08",
+        "2026-12-09"
+      ],
+      "has_primetime": true,
+      "has_weekend_show": true,
+      "poster_url": "https://amc-theatres-res.cloudinary.com/v1791395444/amc-cdn/content/general/yh2ptsttbvmhjdg5hwni.jpg",
+      "runtime_min": 174,
+      "prediction_as_of": "2026-12-05",
+      "predicted_end_date": "2026-12-09",
+      "timing_confidence": "high",
+      "timing_mode": "likely_around",
+      "prediction_scope": "amc"
+    },
+    {
+      "film_key": "josephine",
+      "film_title": "Josephine",
+      "risk_level": "high",
+      "reason": "This theatrical run looks likely to end this week.",
+      "leaving_soon_bucket": "last_chance",
+      "model_version": "amc_remaining_run_survival_v1",
+      "source_film_id": "84880",
+      "run_id": "84880#01",
+      "run_type": "probable_normal_first_run",
+      "sort_rank": 3,
+      "visible_show_date_count": 5,
+      "min_show_date": "2026-12-05",
+      "max_show_date": "2026-12-09",
+      "total_visible_showtimes": 17,
+      "total_visible_theaters": 1,
+      "theaters": [
+        {
+          "theater_id": "amc-pacific-place-11",
+          "theater_name": "AMC Pacific Place 11"
+        }
+      ],
+      "show_dates": [
+        "2026-12-05",
+        "2026-12-06",
+        "2026-12-07",
+        "2026-12-08",
+        "2026-12-09"
+      ],
+      "has_primetime": true,
+      "has_weekend_show": true,
+      "poster_url": "https://amc-theatres-res.cloudinary.com/v1794345733/amc-cdn/content/general/cwuffvm57va0k1zy70md.jpg",
+      "runtime_min": 114,
+      "prediction_as_of": "2026-12-05",
+      "predicted_end_date": "2026-12-09",
+      "timing_confidence": "high",
+      "timing_mode": "likely_around",
+      "prediction_scope": "amc"
+    },
+    {
+      "film_key": "godzilla-minus-zero",
+      "film_title": "Godzilla Minus Zero",
+      "risk_level": "high",
+      "reason": "This theatrical run looks likely to end this week.",
+      "leaving_soon_bucket": "last_chance",
+      "model_version": "amc_remaining_run_survival_v1",
+      "source_film_id": "82570",
+      "run_id": "82570#01",
+      "run_type": "probable_normal_first_run",
+      "sort_rank": 4,
+      "visible_show_date_count": 5,
+      "min_show_date": "2026-12-05",
+      "max_show_date": "2026-12-09",
+      "total_visible_showtimes": 18,
+      "total_visible_theaters": 2,
+      "theaters": [
+        {
+          "theater_id": "amc-alderwood-mall-16",
+          "theater_name": "AMC Alderwood Mall 16"
+        },
+        {
+          "theater_id": "amc-southcenter-16",
+          "theater_name": "AMC Southcenter 16"
+        }
+      ],
+      "show_dates": [
+        "2026-12-05",
+        "2026-12-06",
+        "2026-12-07",
+        "2026-12-08",
+        "2026-12-09"
+      ],
+      "has_primetime": true,
+      "has_weekend_show": true,
+      "poster_url": "https://amc-theatres-res.cloudinary.com/v1793726956/amc-cdn/content/general/db4oeu0yqlt8jtmvyi3y.jpg",
+      "runtime_min": 135,
+      "prediction_as_of": "2026-12-05",
+      "predicted_end_date": "2026-12-09",
+      "timing_confidence": "high",
+      "timing_mode": "likely_around",
+      "prediction_scope": "amc"
+    },
+    {
+      "film_key": "cat-in-the-hat",
+      "film_title": "The Cat in the Hat",
+      "risk_level": "high",
+      "reason": "This theatrical run looks likely to end this week.",
+      "leaving_soon_bucket": "last_chance",
+      "model_version": "amc_remaining_run_survival_v1",
+      "source_film_id": "76536",
+      "run_id": "76536#01",
+      "run_type": "probable_normal_first_run",
+      "sort_rank": 5,
+      "visible_show_date_count": 5,
+      "min_show_date": "2026-12-05",
+      "max_show_date": "2026-12-09",
+      "total_visible_showtimes": 11,
+      "total_visible_theaters": 2,
+      "theaters": [
+        {
+          "theater_id": "amc-alderwood-mall-16",
+          "theater_name": "AMC Alderwood Mall 16"
+        },
+        {
+          "theater_id": "amc-southcenter-16",
+          "theater_name": "AMC Southcenter 16"
+        }
+      ],
+      "show_dates": [
+        "2026-12-05",
+        "2026-12-06",
+        "2026-12-07",
+        "2026-12-08",
+        "2026-12-09"
+      ],
+      "has_primetime": false,
+      "has_weekend_show": true,
+      "poster_url": "https://amc-theatres-res.cloudinary.com/v1780943194/amc-cdn/content/general/ovgupups5nyy7iotypqz.jpg",
+      "runtime_min": 114,
+      "prediction_as_of": "2026-12-05",
+      "predicted_end_date": "2026-12-09",
+      "timing_confidence": "high",
+      "timing_mode": "likely_around",
+      "prediction_scope": "amc"
+    },
+    {
+      "film_key": "gallerist",
+      "film_title": "The Gallerist",
+      "risk_level": "high",
+      "reason": "This theatrical run looks likely to end this week.",
+      "leaving_soon_bucket": "last_chance",
+      "model_version": "amc_remaining_run_survival_v1",
+      "source_film_id": "85318",
+      "run_id": "85318#01",
+      "run_type": "probable_normal_first_run",
+      "sort_rank": 6,
+      "visible_show_date_count": 5,
+      "min_show_date": "2026-12-05",
+      "max_show_date": "2026-12-09",
+      "total_visible_showtimes": 9,
+      "total_visible_theaters": 1,
+      "theaters": [
+        {
+          "theater_id": "amc-alderwood-mall-16",
+          "theater_name": "AMC Alderwood Mall 16"
+        }
+      ],
+      "show_dates": [
+        "2026-12-05",
+        "2026-12-06",
+        "2026-12-07",
+        "2026-12-08",
+        "2026-12-09"
+      ],
+      "has_primetime": true,
+      "has_weekend_show": true,
+      "poster_url": "https://amc-theatres-res.cloudinary.com/v1794863702/amc-cdn/content/general/w1872mwdsg6mngjkyrzb.jpg",
+      "runtime_min": 94,
+      "prediction_as_of": "2026-12-05",
+      "predicted_end_date": "2026-12-09",
+      "timing_confidence": "high",
+      "timing_mode": "likely_around",
+      "prediction_scope": "amc"
+    },
+    {
+      "film_key": "hershey",
+      "film_title": "Hershey",
+      "risk_level": "high",
+      "reason": "This theatrical run looks likely to end this week.",
+      "leaving_soon_bucket": "last_chance",
+      "model_version": "amc_remaining_run_survival_v1",
+      "source_film_id": "83726",
+      "run_id": "83726#01",
+      "run_type": "probable_normal_first_run",
+      "sort_rank": 7,
+      "visible_show_date_count": 5,
+      "min_show_date": "2026-12-05",
+      "max_show_date": "2026-12-09",
+      "total_visible_showtimes": 41,
+      "total_visible_theaters": 4,
+      "theaters": [
+        {
+          "theater_id": "amc-alderwood-mall-16",
+          "theater_name": "AMC Alderwood Mall 16"
+        },
+        {
+          "theater_id": "amc-kent-station-14",
+          "theater_name": "AMC Kent Station 14"
+        },
+        {
+          "theater_id": "amc-southcenter-16",
+          "theater_name": "AMC Southcenter 16"
+        },
+        {
+          "theater_id": "amc-woodinville-12",
+          "theater_name": "AMC Woodinville 12"
+        }
+      ],
+      "show_dates": [
+        "2026-12-05",
+        "2026-12-06",
+        "2026-12-07",
+        "2026-12-08",
+        "2026-12-09"
+      ],
+      "has_primetime": true,
+      "has_weekend_show": true,
+      "poster_url": "https://amc-theatres-res.cloudinary.com/v1784258201/amc-cdn/content/general/h84y2bonfryzgobvwmcu.jpg",
+      "runtime_min": 110,
+      "prediction_as_of": "2026-12-05",
+      "predicted_end_date": null,
+      "timing_confidence": "low",
+      "timing_mode": "horizon_only",
+      "prediction_scope": "amc"
+    },
+    {
+      "film_key": "ramayana",
+      "film_title": "Ramayana",
+      "risk_level": "high",
+      "reason": "This theatrical run looks likely to end this week.",
+      "leaving_soon_bucket": "last_chance",
+      "model_version": "amc_remaining_run_survival_v1",
+      "source_film_id": "84991",
+      "run_id": "84991#01",
+      "run_type": "probable_normal_first_run",
+      "sort_rank": 8,
+      "visible_show_date_count": 5,
+      "min_show_date": "2026-12-05",
+      "max_show_date": "2026-12-09",
+      "total_visible_showtimes": 5,
+      "total_visible_theaters": 1,
+      "theaters": [
+        {
+          "theater_id": "amc-alderwood-mall-16",
+          "theater_name": "AMC Alderwood Mall 16"
+        }
+      ],
+      "show_dates": [
+        "2026-12-05",
+        "2026-12-06",
+        "2026-12-07",
+        "2026-12-08",
+        "2026-12-09"
+      ],
+      "has_primetime": true,
+      "has_weekend_show": true,
+      "poster_url": "https://amc-theatres-res.cloudinary.com/v1793808154/amc-cdn/content/general/vbu72j3oodvcfrpuagjn.jpg",
+      "runtime_min": 195,
+      "prediction_as_of": "2026-12-05",
+      "predicted_end_date": "2026-12-09",
+      "timing_confidence": "high",
+      "timing_mode": "likely_around",
+      "prediction_scope": "amc"
+    },
+    {
+      "film_key": "alias-rukmini",
+      "film_title": "Alias Rukmini",
+      "risk_level": "elevated",
+      "reason": "This theatrical run may be winding down soon.",
+      "leaving_soon_bucket": "leaving_soon",
+      "model_version": "amc_remaining_run_survival_v1",
+      "source_film_id": "85554",
+      "run_id": "85554#01",
+      "run_type": "probable_normal_first_run",
+      "sort_rank": 9,
+      "visible_show_date_count": 5,
+      "min_show_date": "2026-12-05",
+      "max_show_date": "2026-12-09",
+      "total_visible_showtimes": 5,
+      "total_visible_theaters": 1,
+      "theaters": [
+        {
+          "theater_id": "amc-southcenter-16",
+          "theater_name": "AMC Southcenter 16"
+        }
+      ],
+      "show_dates": [
+        "2026-12-05",
+        "2026-12-06",
+        "2026-12-07",
+        "2026-12-08",
+        "2026-12-09"
+      ],
+      "has_primetime": true,
+      "has_weekend_show": true,
+      "poster_url": "https://amc-theatres-res.cloudinary.com/v1793387253/amc-cdn/content/general/uqcg7ytaqoooqxm2lkuv.jpg",
+      "runtime_min": 145,
+      "prediction_as_of": "2026-12-05",
+      "predicted_end_date": null,
+      "timing_confidence": "low",
+      "timing_mode": "horizon_only",
+      "prediction_scope": "amc"
+    },
+    {
+      "film_key": "eetha",
+      "film_title": "Eetha",
+      "risk_level": "elevated",
+      "reason": "This theatrical run may be winding down soon.",
+      "leaving_soon_bucket": "leaving_soon",
+      "model_version": "amc_remaining_run_survival_v1",
+      "source_film_id": "85606",
+      "run_id": "85606#01",
+      "run_type": "probable_normal_first_run",
+      "sort_rank": 10,
+      "visible_show_date_count": 5,
+      "min_show_date": "2026-12-05",
+      "max_show_date": "2026-12-09",
+      "total_visible_showtimes": 5,
+      "total_visible_theaters": 1,
+      "theaters": [
+        {
+          "theater_id": "amc-alderwood-mall-16",
+          "theater_name": "AMC Alderwood Mall 16"
+        }
+      ],
+      "show_dates": [
+        "2026-12-05",
+        "2026-12-06",
+        "2026-12-07",
+        "2026-12-08",
+        "2026-12-09"
+      ],
+      "has_primetime": true,
+      "has_weekend_show": true,
+      "poster_url": "https://amc-theatres-res.cloudinary.com/v1793897291/amc-cdn/content/general/roo8dl92jklf9qsptfry.png",
+      "runtime_min": 150,
+      "prediction_as_of": "2026-12-05",
+      "predicted_end_date": null,
+      "timing_confidence": "low",
+      "timing_mode": "horizon_only",
+      "prediction_scope": "amc"
+    },
+    {
+      "film_key": "many-many-happy-returns",
+      "film_title": "Many Many Happy Returns",
+      "risk_level": "elevated",
+      "reason": "This theatrical run may be winding down soon.",
+      "leaving_soon_bucket": "leaving_soon",
+      "model_version": "amc_remaining_run_survival_v1",
+      "source_film_id": "85551",
+      "run_id": "85551#01",
+      "run_type": "probable_normal_first_run",
+      "sort_rank": 11,
+      "visible_show_date_count": 5,
+      "min_show_date": "2026-12-05",
+      "max_show_date": "2026-12-09",
+      "total_visible_showtimes": 7,
+      "total_visible_theaters": 1,
+      "theaters": [
+        {
+          "theater_id": "amc-factoria-8",
+          "theater_name": "AMC Factoria 8"
+        }
+      ],
+      "show_dates": [
+        "2026-12-05",
+        "2026-12-06",
+        "2026-12-07",
+        "2026-12-08",
+        "2026-12-09"
+      ],
+      "has_primetime": true,
+      "has_weekend_show": true,
+      "poster_url": null,
+      "runtime_min": 135,
+      "prediction_as_of": "2026-12-05",
+      "predicted_end_date": null,
+      "timing_confidence": "low",
+      "timing_mode": "horizon_only",
+      "prediction_scope": "amc"
+    },
+    {
+      "film_key": "paper-tiger",
+      "film_title": "Paper Tiger",
+      "risk_level": "elevated",
+      "reason": "This theatrical run may be winding down soon.",
+      "leaving_soon_bucket": "leaving_soon",
+      "model_version": "amc_remaining_run_survival_v1",
+      "source_film_id": "84308",
+      "run_id": "84308#01",
+      "run_type": "probable_normal_first_run",
+      "sort_rank": 12,
+      "visible_show_date_count": 5,
+      "min_show_date": "2026-12-05",
+      "max_show_date": "2026-12-09",
+      "total_visible_showtimes": 28,
+      "total_visible_theaters": 4,
+      "theaters": [
+        {
+          "theater_id": "amc-alderwood-mall-16",
+          "theater_name": "AMC Alderwood Mall 16"
+        },
+        {
+          "theater_id": "amc-kent-station-14",
+          "theater_name": "AMC Kent Station 14"
+        },
+        {
+          "theater_id": "amc-pacific-place-11",
+          "theater_name": "AMC Pacific Place 11"
+        },
+        {
+          "theater_id": "amc-woodinville-12",
+          "theater_name": "AMC Woodinville 12"
+        }
+      ],
+      "show_dates": [
+        "2026-12-05",
+        "2026-12-06",
+        "2026-12-07",
+        "2026-12-08",
+        "2026-12-09"
+      ],
+      "has_primetime": true,
+      "has_weekend_show": true,
+      "poster_url": "https://amc-theatres-res.cloudinary.com/v1790182887/amc-cdn/content/general/vhvtg0cuifl2lwrfi458.jpg",
+      "runtime_min": 114,
+      "prediction_as_of": "2026-12-05",
+      "predicted_end_date": null,
+      "timing_confidence": "low",
+      "timing_mode": "horizon_only",
+      "prediction_scope": "amc"
+    },
+    {
+      "film_key": "maatrubhumi-may-war-rest-in-peace",
+      "film_title": "Maatrubhumi: May War Rest in Peace",
+      "risk_level": "elevated",
+      "reason": "This theatrical run may be winding down soon.",
+      "leaving_soon_bucket": "leaving_soon",
+      "model_version": "amc_remaining_run_survival_v1",
+      "source_film_id": "85703",
+      "run_id": "85703#01",
+      "run_type": "probable_normal_first_run",
+      "sort_rank": 13,
+      "visible_show_date_count": 3,
+      "min_show_date": "2026-12-05",
+      "max_show_date": "2026-12-09",
+      "total_visible_showtimes": 3,
+      "total_visible_theaters": 1,
+      "theaters": [
+        {
+          "theater_id": "amc-southcenter-16",
+          "theater_name": "AMC Southcenter 16"
+        }
+      ],
+      "show_dates": [
+        "2026-12-05",
+        "2026-12-07",
+        "2026-12-09"
+      ],
+      "has_primetime": true,
+      "has_weekend_show": true,
+      "poster_url": "https://amc-theatres-res.cloudinary.com/v1795522239/amc-cdn/production/2/movies/85700/85703/Poster/395944R1.jpg",
+      "runtime_min": 155,
+      "prediction_as_of": "2026-12-05",
+      "predicted_end_date": null,
+      "timing_confidence": "low",
+      "timing_mode": "horizon_only",
+      "prediction_scope": "amc"
+    },
+    {
+      "film_key": "flavia-girl-detective",
+      "film_title": "Flavia Girl Detective",
+      "risk_level": "elevated",
+      "reason": "This theatrical run may be winding down soon.",
+      "leaving_soon_bucket": "leaving_soon",
+      "model_version": "amc_remaining_run_survival_v1",
+      "source_film_id": "84118",
+      "run_id": "84118#01",
+      "run_type": "probable_normal_first_run",
+      "sort_rank": 14,
+      "visible_show_date_count": 6,
+      "min_show_date": "2026-12-05",
+      "max_show_date": "2026-12-10",
+      "total_visible_showtimes": 16,
+      "total_visible_theaters": 3,
+      "theaters": [
+        {
+          "theater_id": "amc-alderwood-mall-16",
+          "theater_name": "AMC Alderwood Mall 16"
+        },
+        {
+          "theater_id": "amc-kent-station-14",
+          "theater_name": "AMC Kent Station 14"
+        },
+        {
+          "theater_id": "amc-southcenter-16",
+          "theater_name": "AMC Southcenter 16"
+        }
+      ],
+      "show_dates": [
+        "2026-12-05",
+        "2026-12-06",
+        "2026-12-07",
+        "2026-12-08",
+        "2026-12-09",
+        "2026-12-10"
+      ],
+      "has_primetime": true,
+      "has_weekend_show": true,
+      "poster_url": "https://amc-theatres-res.cloudinary.com/v1794863654/amc-cdn/content/general/sfahvvxultrykwi3fqxp.jpg",
+      "runtime_min": 97,
+      "prediction_as_of": "2026-12-05",
+      "predicted_end_date": null,
+      "timing_confidence": "low",
+      "timing_mode": "horizon_only",
+      "prediction_scope": "amc"
+    },
+    {
+      "film_key": "club-kid",
+      "film_title": "Club Kid",
+      "risk_level": "elevated",
+      "reason": "This theatrical run may be winding down soon.",
+      "leaving_soon_bucket": "leaving_soon",
+      "model_version": "amc_remaining_run_survival_v1",
+      "source_film_id": "84493",
+      "run_id": "84493#01",
+      "run_type": "probable_normal_first_run",
+      "sort_rank": 15,
+      "visible_show_date_count": 5,
+      "min_show_date": "2026-12-05",
+      "max_show_date": "2026-12-09",
+      "total_visible_showtimes": 33,
+      "total_visible_theaters": 4,
+      "theaters": [
+        {
+          "theater_id": "amc-factoria-8",
+          "theater_name": "AMC Factoria 8"
+        },
+        {
+          "theater_id": "amc-kent-station-14",
+          "theater_name": "AMC Kent Station 14"
+        },
+        {
+          "theater_id": "amc-pacific-place-11",
+          "theater_name": "AMC Pacific Place 11"
+        },
+        {
+          "theater_id": "amc-woodinville-12",
+          "theater_name": "AMC Woodinville 12"
+        }
+      ],
+      "show_dates": [
+        "2026-12-05",
+        "2026-12-06",
+        "2026-12-07",
+        "2026-12-08",
+        "2026-12-09"
+      ],
+      "has_primetime": true,
+      "has_weekend_show": true,
+      "poster_url": "https://amc-theatres-res.cloudinary.com/v1792184696/amc-cdn/content/general/yywszrdsfqblklmtmt2z.jpg",
+      "runtime_min": 122,
+      "prediction_as_of": "2026-12-05",
+      "predicted_end_date": null,
+      "timing_confidence": "low",
+      "timing_mode": "horizon_only",
+      "prediction_scope": "amc"
+    },
+    {
+      "film_key": "above-the-below",
+      "film_title": "Above the Below",
+      "risk_level": "elevated",
+      "reason": "This theatrical run may be winding down soon.",
+      "leaving_soon_bucket": "leaving_soon",
+      "model_version": "amc_remaining_run_survival_v1",
+      "source_film_id": "83952",
+      "run_id": "83952#01",
+      "run_type": "probable_normal_first_run",
+      "sort_rank": 16,
+      "visible_show_date_count": 5,
+      "min_show_date": "2026-12-05",
+      "max_show_date": "2026-12-09",
+      "total_visible_showtimes": 21,
+      "total_visible_theaters": 3,
+      "theaters": [
+        {
+          "theater_id": "amc-kent-station-14",
+          "theater_name": "AMC Kent Station 14"
+        },
+        {
+          "theater_id": "amc-southcenter-16",
+          "theater_name": "AMC Southcenter 16"
+        },
+        {
+          "theater_id": "amc-woodinville-12",
+          "theater_name": "AMC Woodinville 12"
+        }
+      ],
+      "show_dates": [
+        "2026-12-05",
+        "2026-12-06",
+        "2026-12-07",
+        "2026-12-08",
+        "2026-12-09"
+      ],
+      "has_primetime": true,
+      "has_weekend_show": true,
+      "poster_url": "https://amc-theatres-res.cloudinary.com/v1793996216/amc-cdn/content/general/dg8msaorrhg3suxaxsep.jpg",
+      "runtime_min": 87,
+      "prediction_as_of": "2026-12-05",
+      "predicted_end_date": null,
+      "timing_confidence": "low",
+      "timing_mode": "horizon_only",
+      "prediction_scope": "amc"
+    },
+    {
+      "film_key": "november-1963",
+      "film_title": "November 1963",
+      "risk_level": "elevated",
+      "reason": "This theatrical run may be winding down soon.",
+      "leaving_soon_bucket": "leaving_soon",
+      "model_version": "amc_remaining_run_survival_v1",
+      "source_film_id": "83683",
+      "run_id": "83683#01",
+      "run_type": "probable_normal_first_run",
+      "sort_rank": 17,
+      "visible_show_date_count": 5,
+      "min_show_date": "2026-12-05",
+      "max_show_date": "2026-12-09",
+      "total_visible_showtimes": 33,
+      "total_visible_theaters": 3,
+      "theaters": [
+        {
+          "theater_id": "amc-kent-station-14",
+          "theater_name": "AMC Kent Station 14"
+        },
+        {
+          "theater_id": "amc-southcenter-16",
+          "theater_name": "AMC Southcenter 16"
+        },
+        {
+          "theater_id": "amc-woodinville-12",
+          "theater_name": "AMC Woodinville 12"
+        }
+      ],
+      "show_dates": [
+        "2026-12-05",
+        "2026-12-06",
+        "2026-12-07",
+        "2026-12-08",
+        "2026-12-09"
+      ],
+      "has_primetime": true,
+      "has_weekend_show": true,
+      "poster_url": "https://amc-theatres-res.cloudinary.com/v1792541312/amc-cdn/content/general/my0xtluqlnfqqwgry9mc.jpg",
+      "runtime_min": 120,
+      "prediction_as_of": "2026-12-05",
+      "predicted_end_date": null,
+      "timing_confidence": "low",
+      "timing_mode": "horizon_only",
+      "prediction_scope": "amc"
+    },
+    {
+      "film_key": "vrushakarma",
+      "film_title": "Vrushakarma",
+      "risk_level": "elevated",
+      "reason": "This theatrical run may be winding down soon.",
+      "leaving_soon_bucket": "leaving_soon",
+      "model_version": "amc_remaining_run_survival_v1",
+      "source_film_id": "85556",
+      "run_id": "85556#01",
+      "run_type": "probable_normal_first_run",
+      "sort_rank": 18,
+      "visible_show_date_count": 5,
+      "min_show_date": "2026-12-05",
+      "max_show_date": "2026-12-09",
+      "total_visible_showtimes": 13,
+      "total_visible_theaters": 3,
+      "theaters": [
+        {
+          "theater_id": "amc-alderwood-mall-16",
+          "theater_name": "AMC Alderwood Mall 16"
+        },
+        {
+          "theater_id": "amc-pacific-place-11",
+          "theater_name": "AMC Pacific Place 11"
+        },
+        {
+          "theater_id": "amc-southcenter-16",
+          "theater_name": "AMC Southcenter 16"
+        }
+      ],
+      "show_dates": [
+        "2026-12-05",
+        "2026-12-06",
+        "2026-12-07",
+        "2026-12-08",
+        "2026-12-09"
+      ],
+      "has_primetime": true,
+      "has_weekend_show": true,
+      "poster_url": "https://amc-theatres-res.cloudinary.com/v1795867758/amc-cdn/production/2/movies/85600/85556/Poster/406647R1.jpg",
+      "runtime_min": 165,
+      "prediction_as_of": "2026-12-05",
+      "predicted_end_date": null,
+      "timing_confidence": "low",
+      "timing_mode": "horizon_only",
+      "prediction_scope": "amc"
+    },
+    {
+      "film_key": "bad-santa",
+      "film_title": "Bad Santa",
+      "risk_level": "elevated",
+      "reason": "This theatrical run may be winding down soon.",
+      "leaving_soon_bucket": "leaving_soon",
+      "model_version": "amc_remaining_run_survival_v1",
+      "source_film_id": "85076",
+      "run_id": "85076#01",
+      "run_type": "probable_normal_first_run",
+      "sort_rank": 19,
+      "visible_show_date_count": 1,
+      "min_show_date": "2026-12-15",
+      "max_show_date": "2026-12-15",
+      "total_visible_showtimes": 2,
+      "total_visible_theaters": 2,
+      "theaters": [
+        {
+          "theater_id": "amc-alderwood-mall-16",
+          "theater_name": "AMC Alderwood Mall 16"
+        },
+        {
+          "theater_id": "amc-southcenter-16",
+          "theater_name": "AMC Southcenter 16"
+        }
+      ],
+      "show_dates": [
+        "2026-12-15"
+      ],
+      "has_primetime": false,
+      "has_weekend_show": false,
+      "poster_url": "https://amc-theatres-res.cloudinary.com/v1793898244/amc-cdn/content/general/kvfufu3guwwj35wxjx4w.jpg",
+      "runtime_min": 93,
+      "prediction_as_of": "2026-12-05",
+      "predicted_end_date": null,
+      "timing_confidence": "low",
+      "timing_mode": "horizon_only",
+      "prediction_scope": "amc"
+    },
+    {
+      "film_key": "further-mis-adventures-of-cliff-booth",
+      "film_title": "The Further Mis-Adventures Of Cliff Booth",
+      "risk_level": "elevated",
+      "reason": "This theatrical run may be winding down soon.",
+      "leaving_soon_bucket": "leaving_soon",
+      "model_version": "amc_remaining_run_survival_v1",
+      "source_film_id": "84204",
+      "run_id": "84204#01",
+      "run_type": "probable_normal_first_run",
+      "sort_rank": 20,
+      "visible_show_date_count": 5,
+      "min_show_date": "2026-12-05",
+      "max_show_date": "2026-12-09",
+      "total_visible_showtimes": 60,
+      "total_visible_theaters": 3,
+      "theaters": [
+        {
+          "theater_id": "amc-alderwood-mall-16",
+          "theater_name": "AMC Alderwood Mall 16"
+        },
+        {
+          "theater_id": "amc-kent-station-14",
+          "theater_name": "AMC Kent Station 14"
+        },
+        {
+          "theater_id": "amc-southcenter-16",
+          "theater_name": "AMC Southcenter 16"
+        }
+      ],
+      "show_dates": [
+        "2026-12-05",
+        "2026-12-06",
+        "2026-12-07",
+        "2026-12-08",
+        "2026-12-09"
+      ],
+      "has_primetime": true,
+      "has_weekend_show": true,
+      "poster_url": "https://amc-theatres-res.cloudinary.com/v1793636899/amc-cdn/content/general/ank3slm42zlxeg4hkl8f.jpg",
+      "runtime_min": 145,
+      "prediction_as_of": "2026-12-05",
+      "predicted_end_date": null,
+      "timing_confidence": "low",
+      "timing_mode": "horizon_only",
+      "prediction_scope": "amc"
+    },
+    {
+      "film_key": "ebenezer",
+      "film_title": "Ebenezer",
+      "risk_level": "elevated",
+      "reason": "This theatrical run may be winding down soon.",
+      "leaving_soon_bucket": "leaving_soon",
+      "model_version": "amc_remaining_run_survival_v1",
+      "source_film_id": "81938",
+      "run_id": "81938#01",
+      "run_type": "probable_normal_first_run",
+      "sort_rank": 21,
+      "visible_show_date_count": 5,
+      "min_show_date": "2026-12-05",
+      "max_show_date": "2026-12-09",
+      "total_visible_showtimes": 77,
+      "total_visible_theaters": 4,
+      "theaters": [
+        {
+          "theater_id": "amc-alderwood-mall-16",
+          "theater_name": "AMC Alderwood Mall 16"
+        },
+        {
+          "theater_id": "amc-kent-station-14",
+          "theater_name": "AMC Kent Station 14"
+        },
+        {
+          "theater_id": "amc-southcenter-16",
+          "theater_name": "AMC Southcenter 16"
+        },
+        {
+          "theater_id": "amc-woodinville-12",
+          "theater_name": "AMC Woodinville 12"
+        }
+      ],
+      "show_dates": [
+        "2026-12-05",
+        "2026-12-06",
+        "2026-12-07",
+        "2026-12-08",
+        "2026-12-09"
+      ],
+      "has_primetime": true,
+      "has_weekend_show": true,
+      "poster_url": "https://amc-theatres-res.cloudinary.com/v1793224194/amc-cdn/content/general/gsr70dphtqj4zwtrzltn.jpg",
+      "runtime_min": 120,
+      "prediction_as_of": "2026-12-05",
+      "predicted_end_date": null,
+      "timing_confidence": "low",
+      "timing_mode": "horizon_only",
+      "prediction_scope": "amc"
+    },
+    {
+      "film_key": "wildwood",
+      "film_title": "Wildwood",
+      "risk_level": "elevated",
+      "reason": "This theatrical run may be winding down soon.",
+      "leaving_soon_bucket": "leaving_soon",
+      "model_version": "amc_remaining_run_survival_v1",
+      "source_film_id": "82629",
+      "run_id": "82629#01",
+      "run_type": "probable_normal_first_run",
+      "sort_rank": 22,
+      "visible_show_date_count": 5,
+      "min_show_date": "2026-12-05",
+      "max_show_date": "2026-12-09",
+      "total_visible_showtimes": 71,
+      "total_visible_theaters": 6,
+      "theaters": [
+        {
+          "theater_id": "amc-alderwood-mall-16",
+          "theater_name": "AMC Alderwood Mall 16"
+        },
+        {
+          "theater_id": "amc-factoria-8",
+          "theater_name": "AMC Factoria 8"
+        },
+        {
+          "theater_id": "amc-kent-station-14",
+          "theater_name": "AMC Kent Station 14"
+        },
+        {
+          "theater_id": "amc-oak-tree-6",
+          "theater_name": "AMC Oak Tree 6"
+        },
+        {
+          "theater_id": "amc-pacific-place-11",
+          "theater_name": "AMC Pacific Place 11"
+        },
+        {
+          "theater_id": "amc-southcenter-16",
+          "theater_name": "AMC Southcenter 16"
+        }
+      ],
+      "show_dates": [
+        "2026-12-05",
+        "2026-12-06",
+        "2026-12-07",
+        "2026-12-08",
+        "2026-12-09"
+      ],
+      "has_primetime": true,
+      "has_weekend_show": true,
+      "poster_url": "https://amc-theatres-res.cloudinary.com/v1789748857/amc-cdn/content/general/owp4qmiqo9j92aghstjc.jpg",
+      "runtime_min": 130,
+      "prediction_as_of": "2026-12-05",
+      "predicted_end_date": null,
+      "timing_confidence": "low",
+      "timing_mode": "horizon_only",
+      "prediction_scope": "amc"
+    },
+    {
+      "film_key": "elsinore",
+      "film_title": "Elsinore",
+      "risk_level": "elevated",
+      "reason": "This theatrical run may be winding down soon.",
+      "leaving_soon_bucket": "leaving_soon",
+      "model_version": "amc_remaining_run_survival_v1",
+      "source_film_id": "84636",
+      "run_id": "84636#01",
+      "run_type": "probable_normal_first_run",
+      "sort_rank": 23,
+      "visible_show_date_count": 5,
+      "min_show_date": "2026-12-05",
+      "max_show_date": "2026-12-09",
+      "total_visible_showtimes": 66,
+      "total_visible_theaters": 4,
+      "theaters": [
+        {
+          "theater_id": "amc-alderwood-mall-16",
+          "theater_name": "AMC Alderwood Mall 16"
+        },
+        {
+          "theater_id": "amc-pacific-place-11",
+          "theater_name": "AMC Pacific Place 11"
+        },
+        {
+          "theater_id": "amc-southcenter-16",
+          "theater_name": "AMC Southcenter 16"
+        },
+        {
+          "theater_id": "amc-woodinville-12",
+          "theater_name": "AMC Woodinville 12"
+        }
+      ],
+      "show_dates": [
+        "2026-12-05",
+        "2026-12-06",
+        "2026-12-07",
+        "2026-12-08",
+        "2026-12-09"
+      ],
+      "has_primetime": true,
+      "has_weekend_show": true,
+      "poster_url": "https://amc-theatres-res.cloudinary.com/v1791917597/amc-cdn/content/general/uvxf4xxr0zglwtw3g1ds.jpg",
+      "runtime_min": 104,
+      "prediction_as_of": "2026-12-05",
+      "predicted_end_date": null,
+      "timing_confidence": "low",
+      "timing_mode": "horizon_only",
+      "prediction_scope": "amc"
+    },
+    {
+      "film_key": "polar-express",
+      "film_title": "The Polar Express",
+      "risk_level": "elevated",
+      "reason": "This theatrical run may be winding down soon.",
+      "leaving_soon_bucket": "leaving_soon",
+      "model_version": "amc_remaining_run_survival_v1",
+      "source_film_id": "85073",
+      "run_id": "85073#01",
+      "run_type": "probable_normal_first_run",
+      "sort_rank": 24,
+      "visible_show_date_count": 2,
+      "min_show_date": "2026-12-05",
+      "max_show_date": "2026-12-16",
+      "total_visible_showtimes": 4,
+      "total_visible_theaters": 2,
+      "theaters": [
+        {
+          "theater_id": "amc-alderwood-mall-16",
+          "theater_name": "AMC Alderwood Mall 16"
+        },
+        {
+          "theater_id": "amc-southcenter-16",
+          "theater_name": "AMC Southcenter 16"
+        }
+      ],
+      "show_dates": [
+        "2026-12-05",
+        "2026-12-16"
+      ],
+      "has_primetime": false,
+      "has_weekend_show": true,
+      "poster_url": "https://amc-theatres-res.cloudinary.com/v1793898402/amc-cdn/content/general/wrjavegugvlr7s8tjoda.jpg",
+      "runtime_min": 100,
+      "prediction_as_of": "2026-12-05",
+      "predicted_end_date": null,
+      "timing_confidence": "low",
+      "timing_mode": "horizon_only",
+      "prediction_scope": "amc"
+    }
+  ],
+  "calibration_version": "amc_remaining_run_survival_v1_calibration_2026_09"
+}
