@@ -1,43 +1,43 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-03T22:55:18-08:00",
+  "generated_at": "2026-12-05T07:14:15-08:00",
   "audit_kind": "film_pipeline_source_metadata",
   "logs_dir": "data/daily_logs",
   "sources": {
     "amc": {
       "status": "ok",
-      "latest_log": "data/daily_logs/2026-12-04_amc.json",
-      "generated_at": "2026-12-03T22:42:14-08:00",
-      "record_count": 8134,
+      "latest_log": "data/daily_logs/2026-12-05_amc.json",
+      "generated_at": "2026-12-05T07:01:14-08:00",
+      "record_count": 7499,
       "malformed_record_count": 0,
       "warning_count": 0,
       "error_count": 0,
-      "source_identity_count": 89,
-      "eligible_feature_count": 75,
+      "source_identity_count": 84,
+      "eligible_feature_count": 70,
       "title": {
-        "with_title": 89,
+        "with_title": 84,
         "missing": 0
       },
       "runtime": {
-        "eligible_features_with_runtime": 75,
+        "eligible_features_with_runtime": 70,
         "eligible_features_missing_runtime": 0,
         "missing_feature_samples": []
       },
       "release_year": {
         "strategy": "source_catalog_join",
         "eligible_features_with_year": 0,
-        "eligible_features_missing_year": 75,
+        "eligible_features_missing_year": 70,
         "missing_feature_samples": [
           "Avengers: Doomsday",
           "Forgotten Island",
           "Disney's Hexed",
-          "PAW Patrol: The Dino Movie",
           "The Cat in the Hat",
           "Dune: Part Three",
           "The Hunger Games: Sunrise on the Reaping",
           "Violent Night 2",
           "Jumanji: Open World",
-          "Werwulf"
+          "Werwulf",
+          "The Angry Birds Movie 3"
         ]
       },
       "cleanup": {
@@ -123,7 +123,7 @@
       },
       "entity_kind_counts": {
         "broadcast_event": 10,
-        "feature_film": 75,
+        "feature_film": 70,
         "live_event": 2,
         "mystery_screening": 2
       },
@@ -167,22 +167,6 @@
           "matcher_title": "Disney's Hexed",
           "program_series": null,
           "runtime_min": 110,
-          "release_year": null,
-          "eligibility": "eligible",
-          "entity_kind": "feature_film",
-          "adapter_cleanup": false,
-          "matcher_cleanup": false,
-          "normalization_rules": [
-            "normalized_source_fallback"
-          ]
-        },
-        {
-          "source_identity_key": "id:76344",
-          "source_title": "PAW Patrol: The Dino Movie",
-          "adapter_identity_title": null,
-          "matcher_title": "PAW Patrol: The Dino Movie",
-          "program_series": null,
-          "runtime_min": 88,
           "release_year": null,
           "eligibility": "eligible",
           "entity_kind": "feature_film",
@@ -337,38 +321,6 @@
           ]
         },
         {
-          "source_identity_key": "id:80290",
-          "source_title": "How to Rob a Bank",
-          "adapter_identity_title": null,
-          "matcher_title": "How to Rob a Bank",
-          "program_series": null,
-          "runtime_min": 122,
-          "release_year": null,
-          "eligibility": "eligible",
-          "entity_kind": "feature_film",
-          "adapter_cleanup": false,
-          "matcher_cleanup": false,
-          "normalization_rules": [
-            "normalized_source_fallback"
-          ]
-        },
-        {
-          "source_identity_key": "id:81847",
-          "source_title": "Ghost Soldier",
-          "adapter_identity_title": null,
-          "matcher_title": "Ghost Soldier",
-          "program_series": null,
-          "runtime_min": 90,
-          "release_year": null,
-          "eligibility": "eligible",
-          "entity_kind": "feature_film",
-          "adapter_cleanup": false,
-          "matcher_cleanup": false,
-          "normalization_rules": [
-            "normalized_source_fallback"
-          ]
-        },
-        {
           "source_identity_key": "id:81938",
           "source_title": "Ebenezer",
           "adapter_identity_title": null,
@@ -462,22 +414,6 @@
           "matcher_cleanup": true,
           "normalization_rules": [
             "presentation_trailing_atoms"
-          ]
-        },
-        {
-          "source_identity_key": "id:82937",
-          "source_title": "Wild Horse Nine",
-          "adapter_identity_title": null,
-          "matcher_title": "Wild Horse Nine",
-          "program_series": null,
-          "runtime_min": 118,
-          "release_year": null,
-          "eligibility": "eligible",
-          "entity_kind": "feature_film",
-          "adapter_cleanup": false,
-          "matcher_cleanup": false,
-          "normalization_rules": [
-            "normalized_source_fallback"
           ]
         },
         {
@@ -759,22 +695,6 @@
           "matcher_title": "Paper Tiger",
           "program_series": null,
           "runtime_min": 114,
-          "release_year": null,
-          "eligibility": "eligible",
-          "entity_kind": "feature_film",
-          "adapter_cleanup": false,
-          "matcher_cleanup": false,
-          "normalization_rules": [
-            "normalized_source_fallback"
-          ]
-        },
-        {
-          "source_identity_key": "id:84366",
-          "source_title": "La Bola Negra",
-          "adapter_identity_title": null,
-          "matcher_title": "La Bola Negra",
-          "program_series": null,
-          "runtime_min": 159,
           "release_year": null,
           "eligibility": "eligible",
           "entity_kind": "feature_film",
@@ -1558,20 +1478,20 @@
     },
     "siff": {
       "status": "ok",
-      "latest_log": "data/daily_logs/2026-12-04_siff.json",
-      "generated_at": "2026-12-03T22:41:22-08:00",
-      "record_count": 207,
+      "latest_log": "data/daily_logs/2026-12-05_siff.json",
+      "generated_at": "2026-12-05T07:00:35-08:00",
+      "record_count": 200,
       "malformed_record_count": 0,
-      "warning_count": 8,
+      "warning_count": 7,
       "error_count": 0,
-      "source_identity_count": 30,
-      "eligible_feature_count": 29,
+      "source_identity_count": 33,
+      "eligible_feature_count": 32,
       "title": {
-        "with_title": 30,
+        "with_title": 33,
         "missing": 0
       },
       "runtime": {
-        "eligible_features_with_runtime": 28,
+        "eligible_features_with_runtime": 31,
         "eligible_features_missing_runtime": 1,
         "missing_feature_samples": [
           "The Debut"
@@ -1579,13 +1499,13 @@
       },
       "release_year": {
         "strategy": "source_page_metadata",
-        "eligible_features_with_year": 29,
+        "eligible_features_with_year": 32,
         "eligible_features_missing_year": 0,
         "missing_feature_samples": []
       },
       "cleanup": {
-        "adapter_cleaned_identity_count": 9,
-        "matcher_cleaned_identity_count": 11,
+        "adapter_cleaned_identity_count": 12,
+        "matcher_cleaned_identity_count": 12,
         "adapter_cleanup_samples": [
           {
             "source_title": "Holiday Favorites: Fiddler on the Roof Sing-along",
@@ -1594,6 +1514,18 @@
           {
             "source_title": "Holiday Favorites: The Muppet Christmas Carol",
             "identity_title": "The Muppet Christmas Carol"
+          },
+          {
+            "source_title": "SIFF Book Club: Carol",
+            "identity_title": "Carol"
+          },
+          {
+            "source_title": "SIFF Book Club: Orlando",
+            "identity_title": "Orlando"
+          },
+          {
+            "source_title": "SIFF Book Club: The Outsiders (35mm)",
+            "identity_title": "The Outsiders (35mm)"
           },
           {
             "source_title": "SIFF Book Club: Twilight (35mm)",
@@ -1614,14 +1546,6 @@
           {
             "source_title": "SIFF Movie Club: Mary and Max (35mm)",
             "identity_title": "Mary and Max (35mm)"
-          },
-          {
-            "source_title": "SIFF Movie Club: Midnight (35mm)",
-            "identity_title": "Midnight (35mm)"
-          },
-          {
-            "source_title": "SIFF Movie Club: The Love Witch (35mm)",
-            "identity_title": "The Love Witch (35mm)"
           }
         ],
         "matcher_cleanup_samples": [
@@ -1651,6 +1575,13 @@
             "matcher_title": "Moulin Rouge! New Year’s Eve",
             "rules": [
               "presentation_trailing_atoms"
+            ]
+          },
+          {
+            "source_title": "SIFF Book Club: The Outsiders (35mm)",
+            "matcher_title": "SIFF Book Club: The Outsiders",
+            "rules": [
+              "format_or_accessibility_paren"
             ]
           },
           {
@@ -1688,19 +1619,11 @@
               "program_series:siff-movie-club",
               "format_or_accessibility_paren"
             ]
-          },
-          {
-            "source_title": "SIFF Movie Club: Midnight (35mm)",
-            "matcher_title": "Midnight",
-            "rules": [
-              "program_series:siff-movie-club",
-              "format_or_accessibility_paren"
-            ]
           }
         ]
       },
       "series": {
-        "identity_count": 14,
+        "identity_count": 17,
         "samples": [
           {
             "source_title": "Community Screening: Singin’ In the Rain",
@@ -1719,6 +1642,18 @@
             "program_series": "Holiday Favorites"
           },
           {
+            "source_title": "SIFF Book Club: Carol",
+            "program_series": "SIFF Book Club"
+          },
+          {
+            "source_title": "SIFF Book Club: Orlando",
+            "program_series": "SIFF Book Club"
+          },
+          {
+            "source_title": "SIFF Book Club: The Outsiders (35mm)",
+            "program_series": "SIFF Book Club"
+          },
+          {
             "source_title": "SIFF Book Club: Twilight (35mm)",
             "program_series": "SIFF Book Club"
           },
@@ -1729,23 +1664,11 @@
           {
             "source_title": "SIFF Movie Club: Damnation",
             "program_series": "SIFF Movie Club"
-          },
-          {
-            "source_title": "SIFF Movie Club: Days of Heaven",
-            "program_series": "SIFF Movie Club"
-          },
-          {
-            "source_title": "SIFF Movie Club: Mary and Max (35mm)",
-            "program_series": "SIFF Movie Club"
-          },
-          {
-            "source_title": "SIFF Movie Club: Midnight (35mm)",
-            "program_series": "SIFF Movie Club"
           }
         ]
       },
       "entity_kind_counts": {
-        "feature_film": 29,
+        "feature_film": 32,
         "multi_feature_program": 1
       },
       "identities": [
@@ -2070,6 +1993,54 @@
           ]
         },
         {
+          "source_identity_key": "id:programs-and-events/siff-book-club/carol",
+          "source_title": "SIFF Book Club: Carol",
+          "adapter_identity_title": "Carol",
+          "matcher_title": "SIFF Book Club: Carol",
+          "program_series": "SIFF Book Club",
+          "runtime_min": 118,
+          "release_year": 2015,
+          "eligibility": "eligible",
+          "entity_kind": "feature_film",
+          "adapter_cleanup": true,
+          "matcher_cleanup": false,
+          "normalization_rules": [
+            "normalized_source_fallback"
+          ]
+        },
+        {
+          "source_identity_key": "id:programs-and-events/siff-book-club/orlando",
+          "source_title": "SIFF Book Club: Orlando",
+          "adapter_identity_title": "Orlando",
+          "matcher_title": "SIFF Book Club: Orlando",
+          "program_series": "SIFF Book Club",
+          "runtime_min": 94,
+          "release_year": 1992,
+          "eligibility": "eligible",
+          "entity_kind": "feature_film",
+          "adapter_cleanup": true,
+          "matcher_cleanup": false,
+          "normalization_rules": [
+            "normalized_source_fallback"
+          ]
+        },
+        {
+          "source_identity_key": "id:programs-and-events/siff-book-club/the-outsiders",
+          "source_title": "SIFF Book Club: The Outsiders (35mm)",
+          "adapter_identity_title": "The Outsiders (35mm)",
+          "matcher_title": "SIFF Book Club: The Outsiders",
+          "program_series": "SIFF Book Club",
+          "runtime_min": 114,
+          "release_year": 1983,
+          "eligibility": "eligible",
+          "entity_kind": "feature_film",
+          "adapter_cleanup": true,
+          "matcher_cleanup": true,
+          "normalization_rules": [
+            "format_or_accessibility_paren"
+          ]
+        },
+        {
           "source_identity_key": "id:programs-and-events/siff-book-club/twilight",
           "source_title": "SIFF Book Club: Twilight (35mm)",
           "adapter_identity_title": "Twilight (35mm)",
@@ -2236,20 +2207,20 @@
     },
     "beacon": {
       "status": "ok",
-      "latest_log": "data/daily_logs/2026-12-04_beacon.json",
-      "generated_at": "2026-12-03T22:41:22-08:00",
-      "record_count": 55,
+      "latest_log": "data/daily_logs/2026-12-05_beacon.json",
+      "generated_at": "2026-12-05T07:00:35-08:00",
+      "record_count": 53,
       "malformed_record_count": 0,
       "warning_count": 0,
       "error_count": 0,
       "source_identity_count": 33,
-      "eligible_feature_count": 30,
+      "eligible_feature_count": 31,
       "title": {
         "with_title": 33,
         "missing": 0
       },
       "runtime": {
-        "eligible_features_with_runtime": 29,
+        "eligible_features_with_runtime": 30,
         "eligible_features_missing_runtime": 1,
         "missing_feature_samples": [
           "?????? CINEMA"
@@ -2257,7 +2228,7 @@
       },
       "release_year": {
         "strategy": "source_page_when_published",
-        "eligible_features_with_year": 27,
+        "eligible_features_with_year": 28,
         "eligible_features_missing_year": 3,
         "missing_feature_samples": [
           "?????? CINEMA",
@@ -2266,15 +2237,26 @@
         ]
       },
       "cleanup": {
-        "adapter_cleaned_identity_count": 1,
-        "matcher_cleaned_identity_count": 1,
+        "adapter_cleaned_identity_count": 2,
+        "matcher_cleaned_identity_count": 2,
         "adapter_cleanup_samples": [
+          {
+            "source_title": "SECS FEST PRESENTS MARQUIS",
+            "identity_title": "MARQUIS"
+          },
           {
             "source_title": "TV PARTY: THE BOX OF DELIGHTS",
             "identity_title": "THE BOX OF DELIGHTS"
           }
         ],
         "matcher_cleanup_samples": [
+          {
+            "source_title": "SECS FEST PRESENTS MARQUIS",
+            "matcher_title": "Marquis",
+            "rules": [
+              "program_series:secs-fest-presents"
+            ]
+          },
           {
             "source_title": "TV PARTY: THE BOX OF DELIGHTS",
             "matcher_title": "The Box Of Delights",
@@ -2285,8 +2267,12 @@
         ]
       },
       "series": {
-        "identity_count": 1,
+        "identity_count": 2,
         "samples": [
+          {
+            "source_title": "SECS FEST PRESENTS MARQUIS",
+            "program_series": "Secs Fest Presents"
+          },
           {
             "source_title": "TV PARTY: THE BOX OF DELIGHTS",
             "program_series": "TV PARTY"
@@ -2294,8 +2280,7 @@
         ]
       },
       "entity_kind_counts": {
-        "composite_event": 1,
-        "feature_film": 30,
+        "feature_film": 31,
         "multi_feature_program": 1,
         "mystery_screening": 1
       },
@@ -2701,6 +2686,22 @@
           ]
         },
         {
+          "source_identity_key": "id:secs-fest-presents-marquis",
+          "source_title": "SECS FEST PRESENTS MARQUIS",
+          "adapter_identity_title": "MARQUIS",
+          "matcher_title": "Marquis",
+          "program_series": "Secs Fest Presents",
+          "runtime_min": 83,
+          "release_year": 1989,
+          "eligibility": "eligible",
+          "entity_kind": "feature_film",
+          "adapter_cleanup": true,
+          "matcher_cleanup": true,
+          "normalization_rules": [
+            "program_series:secs-fest-presents"
+          ]
+        },
+        {
           "source_identity_key": "id:the-apartment",
           "source_title": "THE APARTMENT",
           "adapter_identity_title": null,
@@ -2797,22 +2798,6 @@
           ]
         },
         {
-          "source_identity_key": "id:under-an-olive-tree-the-resistance-of-beita",
-          "source_title": "UNDER AN OLIVE TREE + THE RESISTANCE OF BEITA",
-          "adapter_identity_title": null,
-          "matcher_title": "Under An Olive Tree + The Resistance Of Beita",
-          "program_series": null,
-          "runtime_min": 120,
-          "release_year": null,
-          "eligibility": "non_film",
-          "entity_kind": "composite_event",
-          "adapter_cleanup": false,
-          "matcher_cleanup": false,
-          "normalization_rules": [
-            "normalized_source_fallback"
-          ]
-        },
-        {
           "source_identity_key": "id:vhs-ber-alles-presents",
           "source_title": "VHS ÜBER ALLES PRESENTS",
           "adapter_identity_title": null,
@@ -2832,20 +2817,20 @@
     },
     "nwff": {
       "status": "ok",
-      "latest_log": "data/daily_logs/2026-12-04_nwff.json",
-      "generated_at": "2026-12-03T22:40:12-08:00",
-      "record_count": 83,
+      "latest_log": "data/daily_logs/2026-12-05_nwff.json",
+      "generated_at": "2026-12-05T06:59:04-08:00",
+      "record_count": 88,
       "malformed_record_count": 0,
       "warning_count": 0,
       "error_count": 0,
-      "source_identity_count": 29,
-      "eligible_feature_count": 27,
+      "source_identity_count": 30,
+      "eligible_feature_count": 28,
       "title": {
-        "with_title": 29,
+        "with_title": 30,
         "missing": 0
       },
       "runtime": {
-        "eligible_features_with_runtime": 26,
+        "eligible_features_with_runtime": 27,
         "eligible_features_missing_runtime": 1,
         "missing_feature_samples": [
           "Tr*nny Jackass"
@@ -2853,7 +2838,7 @@
       },
       "release_year": {
         "strategy": "source_page_when_published",
-        "eligible_features_with_year": 25,
+        "eligible_features_with_year": 26,
         "eligible_features_missing_year": 2,
         "missing_feature_samples": [
           "23rd Annual Animation Show of Shows",
@@ -3025,7 +3010,7 @@
         ]
       },
       "entity_kind_counts": {
-        "feature_film": 27,
+        "feature_film": 28,
         "shorts_program": 2
       },
       "identities": [
@@ -3105,6 +3090,22 @@
           "entity_kind": "feature_film",
           "adapter_cleanup": false,
           "matcher_cleanup": true,
+          "normalization_rules": [
+            "normalized_source_fallback"
+          ]
+        },
+        {
+          "source_identity_key": "id:cruising-2",
+          "source_title": "Cruising",
+          "adapter_identity_title": null,
+          "matcher_title": "Cruising",
+          "program_series": null,
+          "runtime_min": 102,
+          "release_year": 1980,
+          "eligibility": "eligible",
+          "entity_kind": "feature_film",
+          "adapter_cleanup": false,
+          "matcher_cleanup": false,
           "normalization_rules": [
             "normalized_source_fallback"
           ]
@@ -3498,9 +3499,9 @@
     },
     "central_cinema": {
       "status": "ok",
-      "latest_log": "data/daily_logs/2026-12-04_central_cinema.json",
-      "generated_at": "2026-12-03T22:40:33-08:00",
-      "record_count": 6,
+      "latest_log": "data/daily_logs/2026-12-05_central_cinema.json",
+      "generated_at": "2026-12-05T06:59:23-08:00",
+      "record_count": 9,
       "malformed_record_count": 0,
       "warning_count": 0,
       "error_count": 0,
@@ -3574,8 +3575,8 @@
     },
     "grand_illusion": {
       "status": "ok",
-      "latest_log": "data/daily_logs/2026-12-04_grand_illusion.json",
-      "generated_at": "2026-12-03T22:41:18-08:00",
+      "latest_log": "data/daily_logs/2026-12-05_grand_illusion.json",
+      "generated_at": "2026-12-05T07:00:32-08:00",
       "record_count": 18,
       "malformed_record_count": 0,
       "warning_count": 0,
@@ -3813,9 +3814,9 @@
     },
     "tasveer": {
       "status": "ok",
-      "latest_log": "data/daily_logs/2026-12-04_tasveer.json",
-      "generated_at": "2026-12-03T22:41:19-08:00",
-      "record_count": 30,
+      "latest_log": "data/daily_logs/2026-12-05_tasveer.json",
+      "generated_at": "2026-12-05T07:00:33-08:00",
+      "record_count": 26,
       "malformed_record_count": 0,
       "warning_count": 0,
       "error_count": 0,
@@ -3961,9 +3962,9 @@
     },
     "anderson_school": {
       "status": "ok",
-      "latest_log": "data/daily_logs/2026-12-04_anderson_school.json",
-      "generated_at": "2026-12-03T22:41:22-08:00",
-      "record_count": 56,
+      "latest_log": "data/daily_logs/2026-12-05_anderson_school.json",
+      "generated_at": "2026-12-05T07:00:34-08:00",
+      "record_count": 54,
       "malformed_record_count": 0,
       "warning_count": 0,
       "error_count": 0,
@@ -4318,9 +4319,9 @@
     },
     "majestic_bay": {
       "status": "ok",
-      "latest_log": "data/daily_logs/2026-12-04_majestic_bay.json",
-      "generated_at": "2026-12-03T22:41:22-08:00",
-      "record_count": 93,
+      "latest_log": "data/daily_logs/2026-12-05_majestic_bay.json",
+      "generated_at": "2026-12-05T07:00:35-08:00",
+      "record_count": 87,
       "malformed_record_count": 0,
       "warning_count": 0,
       "error_count": 0,
