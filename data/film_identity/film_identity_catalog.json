@@ -1,7 +1,7 @@
 {
   "films": [
     {
-      "auto_confirm_blocked_reason": null,
+      "auto_confirm_blocked_reason": "below_auto_threshold",
       "candidates": [
         {
           "director": "Joe Russo",
@@ -11,7 +11,7 @@
           "poster_path": "/jzPwsojjFStf5lR5Nm07w2hH56G.jpg",
           "release_year": 2026,
           "runtime_min": 165,
-          "score": 1.0,
+          "score": 0.8129,
           "search_query": "Avengers: Doomsday",
           "search_query_reason": "normalized_title",
           "search_year_used": null,
@@ -24,8 +24,8 @@
                 "weight": 0.2
               },
               "runtime": {
-                "kind": "match",
-                "matched": true,
+                "kind": "miss",
+                "matched": false,
                 "weight": 0.15
               },
               "title_exact": {
@@ -53,17 +53,17 @@
             "event_year_relaxed": true,
             "external_id_exact": false,
             "hard_conflict": false,
-            "matched_weight": 0.8,
+            "matched_weight": 0.65,
             "original_title_exact": false,
             "popularity": 43.7441,
             "runtime_compatible_max": 3,
             "runtime_conflict": false,
             "runtime_conflict_min": 25,
-            "runtime_delta_minutes": 0,
-            "runtime_near": true,
+            "runtime_delta_minutes": 14,
+            "runtime_near": false,
             "runtime_soft": false,
             "runtime_soft_max": 12,
-            "runtime_status": "match",
+            "runtime_status": "miss",
             "search_query": "Avengers: Doomsday",
             "search_query_reason": "normalized_title",
             "search_year_used": null,
@@ -80,6 +80,7 @@
           "tmdb_id": 1003596,
           "warnings": [
             "year_evidence_absent",
+            "runtime_mismatch",
             "missing_year_supported_by_other_evidence"
           ]
         }
@@ -91,13 +92,13 @@
       "directors_raw": "Anthony Russo, Joe Russo",
       "eligibility": "eligible",
       "entity_kind": "feature_film",
-      "film_id": "tmdb:1003596",
+      "film_id": "source:amc:70533",
       "first_observed_at": null,
-      "identity_type": "tmdb",
+      "identity_type": "source",
       "last_observed_at": null,
-      "match_confidence": 1.0,
-      "match_method": "automatic",
-      "match_status": "confirmed_automatic",
+      "match_confidence": 0.8129,
+      "match_method": "fallback",
+      "match_status": "review_required",
       "normalized_title": "Avengers: Doomsday",
       "presentation_labels": [],
       "provenance": {
@@ -110,7 +111,7 @@
           }
         ]
       },
-      "runtime_min": 165,
+      "runtime_min": 151,
       "signals": {
         "available_weight": 0.8,
         "contributions": {
@@ -120,8 +121,8 @@
             "weight": 0.2
           },
           "runtime": {
-            "kind": "match",
-            "matched": true,
+            "kind": "miss",
+            "matched": false,
             "weight": 0.15
           },
           "title_exact": {
@@ -149,17 +150,17 @@
         "event_year_relaxed": true,
         "external_id_exact": false,
         "hard_conflict": false,
-        "matched_weight": 0.8,
+        "matched_weight": 0.65,
         "original_title_exact": false,
         "popularity": 43.7441,
         "runtime_compatible_max": 3,
         "runtime_conflict": false,
         "runtime_conflict_min": 25,
-        "runtime_delta_minutes": 0,
-        "runtime_near": true,
+        "runtime_delta_minutes": 14,
+        "runtime_near": false,
         "runtime_soft": false,
         "runtime_soft_max": 12,
-        "runtime_status": "match",
+        "runtime_status": "miss",
         "search_query": "Avengers: Doomsday",
         "search_query_reason": "normalized_title",
         "search_year_used": null,
@@ -180,7 +181,7 @@
           "source_title": "Avengers: Doomsday"
         }
       ],
-      "tmdb_id": 1003596,
+      "tmdb_id": null,
       "tmdb_original_title": null,
       "tmdb_overview_excerpt": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered.",
       "tmdb_poster_path": "/jzPwsojjFStf5lR5Nm07w2hH56G.jpg",
@@ -189,8 +190,8 @@
       "tmdb_title": "Avengers: Doomsday",
       "top_candidate_margin": null,
       "warnings": [
-        "product_year_weak_evidence",
         "year_evidence_absent",
+        "runtime_mismatch",
         "missing_year_supported_by_other_evidence"
       ],
       "year_hint": 2026,
@@ -7305,79 +7306,6 @@
         "year_confidence": "product",
         "year_evidence": "derived_or_explicit",
         "year_mismatch_relaxed": true
-      }
-    },
-    {
-      "auto_confirm_blocked_reason": null,
-      "candidates": [],
-      "directors_normalized": [
-        "darko tresnjak"
-      ],
-      "directors_raw": "DARKO TRESNJAK",
-      "eligibility": "non_film",
-      "entity_kind": "broadcast_event",
-      "film_id": "source:amc:83930",
-      "first_observed_at": null,
-      "identity_type": "source",
-      "last_observed_at": null,
-      "match_confidence": null,
-      "match_method": "none",
-      "match_status": "non_film",
-      "normalized_title": "MET Opera: Samson et Dalila",
-      "presentation_labels": [],
-      "provenance": {
-        "source_identity_key": "amc|id|83930"
-      },
-      "runtime_min": 234,
-      "signals": null,
-      "source_identities": [
-        {
-          "showtime_film_key": "met-opera-samson-et-dalila-2026",
-          "source": "amc",
-          "source_film_id": "83930",
-          "source_title": "MET Opera: Samson et Dalila (2026)"
-        }
-      ],
-      "tmdb_id": null,
-      "top_candidate_margin": null,
-      "warnings": [
-        "live_or_broadcast_event",
-        "program_entity_not_tmdb_movie"
-      ],
-      "year_hint": 2026,
-      "year_interpretation": {
-        "alternate_search_title": null,
-        "anniversary_year_derived": false,
-        "anniversary_years": null,
-        "applied_alias": null,
-        "applied_alias_id": null,
-        "applied_rules": [
-          "film_year_paren"
-        ],
-        "base_title": "MET Opera: Samson et Dalila",
-        "canonical_year_candidate": 2026,
-        "event_labels": [],
-        "event_phrase": null,
-        "event_year": null,
-        "event_year_not_canonical": false,
-        "format_tags": [],
-        "presentation_labels": [],
-        "product_year": 2026,
-        "product_year_weak": false,
-        "program_series": null,
-        "removed_phrases": [
-          "(2026)"
-        ],
-        "scoring_year": 2026,
-        "search_abbreviation": null,
-        "search_year": 2026,
-        "title_years": [
-          2026
-        ],
-        "warnings": [],
-        "year_confidence": "title",
-        "year_evidence": "derived_or_explicit",
-        "year_mismatch_relaxed": false
       }
     },
     {
@@ -27271,7 +27199,7 @@
       }
     },
     {
-      "auto_confirm_blocked_reason": null,
+      "auto_confirm_blocked_reason": "weak_title_only_match",
       "candidates": [
         {
           "director": "Joe Russo",
@@ -27281,7 +27209,7 @@
           "poster_path": "/jzPwsojjFStf5lR5Nm07w2hH56G.jpg",
           "release_year": 2026,
           "runtime_min": 165,
-          "score": 1.0,
+          "score": 0.75,
           "search_query": "Avengers: Doomsday",
           "search_query_reason": "normalized_title",
           "search_year_used": null,
@@ -27289,8 +27217,8 @@
             "available_weight": 0.6,
             "contributions": {
               "runtime": {
-                "kind": "match",
-                "matched": true,
+                "kind": "miss",
+                "matched": false,
                 "weight": 0.15
               },
               "title_exact": {
@@ -27315,17 +27243,17 @@
             "event_year_relaxed": false,
             "external_id_exact": false,
             "hard_conflict": false,
-            "matched_weight": 0.6,
+            "matched_weight": 0.45,
             "original_title_exact": false,
             "popularity": 43.7441,
             "runtime_compatible_max": 3,
             "runtime_conflict": false,
             "runtime_conflict_min": 25,
-            "runtime_delta_minutes": 0,
-            "runtime_near": true,
+            "runtime_delta_minutes": 14,
+            "runtime_near": false,
             "runtime_soft": false,
             "runtime_soft_max": 12,
-            "runtime_status": "match",
+            "runtime_status": "miss",
             "search_query": "Avengers: Doomsday",
             "search_query_reason": "normalized_title",
             "search_year_used": null,
@@ -27342,7 +27270,8 @@
           "tmdb_id": 1003596,
           "warnings": [
             "year_evidence_absent",
-            "missing_year_supported_by_other_evidence",
+            "runtime_mismatch",
+            "weak_title_only_match",
             "director_unavailable"
           ]
         }
@@ -27351,13 +27280,13 @@
       "directors_raw": null,
       "eligibility": "eligible",
       "entity_kind": "feature_film",
-      "film_id": "tmdb:1003596",
+      "film_id": "source:anderson_school:ST00003334",
       "first_observed_at": null,
-      "identity_type": "tmdb",
+      "identity_type": "source",
       "last_observed_at": null,
-      "match_confidence": 1.0,
-      "match_method": "automatic",
-      "match_status": "confirmed_automatic",
+      "match_confidence": 0.75,
+      "match_method": "fallback",
+      "match_status": "review_required",
       "normalized_title": "Avengers: Doomsday",
       "presentation_labels": [],
       "provenance": {
@@ -27370,13 +27299,13 @@
           }
         ]
       },
-      "runtime_min": 165,
+      "runtime_min": 151,
       "signals": {
         "available_weight": 0.6,
         "contributions": {
           "runtime": {
-            "kind": "match",
-            "matched": true,
+            "kind": "miss",
+            "matched": false,
             "weight": 0.15
           },
           "title_exact": {
@@ -27401,17 +27330,17 @@
         "event_year_relaxed": false,
         "external_id_exact": false,
         "hard_conflict": false,
-        "matched_weight": 0.6,
+        "matched_weight": 0.45,
         "original_title_exact": false,
         "popularity": 43.7441,
         "runtime_compatible_max": 3,
         "runtime_conflict": false,
         "runtime_conflict_min": 25,
-        "runtime_delta_minutes": 0,
-        "runtime_near": true,
+        "runtime_delta_minutes": 14,
+        "runtime_near": false,
         "runtime_soft": false,
         "runtime_soft_max": 12,
-        "runtime_status": "match",
+        "runtime_status": "miss",
         "search_query": "Avengers: Doomsday",
         "search_query_reason": "normalized_title",
         "search_year_used": null,
@@ -27432,7 +27361,7 @@
           "source_title": "Avengers: Doomsday"
         }
       ],
-      "tmdb_id": 1003596,
+      "tmdb_id": null,
       "tmdb_original_title": null,
       "tmdb_overview_excerpt": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered.",
       "tmdb_poster_path": "/jzPwsojjFStf5lR5Nm07w2hH56G.jpg",
@@ -27442,7 +27371,8 @@
       "top_candidate_margin": null,
       "warnings": [
         "year_evidence_absent",
-        "missing_year_supported_by_other_evidence",
+        "runtime_mismatch",
+        "weak_title_only_match",
         "director_unavailable"
       ],
       "year_hint": null,
@@ -27478,7 +27408,7 @@
       }
     },
     {
-      "auto_confirm_blocked_reason": null,
+      "auto_confirm_blocked_reason": "weak_title_only_match",
       "candidates": [
         {
           "director": "Joe Russo",
@@ -27488,7 +27418,7 @@
           "poster_path": "/jzPwsojjFStf5lR5Nm07w2hH56G.jpg",
           "release_year": 2026,
           "runtime_min": 165,
-          "score": 1.0,
+          "score": 0.75,
           "search_query": "Avengers: Doomsday",
           "search_query_reason": "normalized_title",
           "search_year_used": null,
@@ -27496,8 +27426,8 @@
             "available_weight": 0.6,
             "contributions": {
               "runtime": {
-                "kind": "match",
-                "matched": true,
+                "kind": "miss",
+                "matched": false,
                 "weight": 0.15
               },
               "title_exact": {
@@ -27522,17 +27452,17 @@
             "event_year_relaxed": false,
             "external_id_exact": false,
             "hard_conflict": false,
-            "matched_weight": 0.6,
+            "matched_weight": 0.45,
             "original_title_exact": false,
             "popularity": 43.7441,
             "runtime_compatible_max": 3,
             "runtime_conflict": false,
             "runtime_conflict_min": 25,
-            "runtime_delta_minutes": 0,
-            "runtime_near": true,
+            "runtime_delta_minutes": 14,
+            "runtime_near": false,
             "runtime_soft": false,
             "runtime_soft_max": 12,
-            "runtime_status": "match",
+            "runtime_status": "miss",
             "search_query": "Avengers: Doomsday",
             "search_query_reason": "normalized_title",
             "search_year_used": null,
@@ -27549,7 +27479,8 @@
           "tmdb_id": 1003596,
           "warnings": [
             "year_evidence_absent",
-            "missing_year_supported_by_other_evidence",
+            "runtime_mismatch",
+            "weak_title_only_match",
             "director_unavailable"
           ]
         }
@@ -27558,13 +27489,13 @@
       "directors_raw": null,
       "eligibility": "eligible",
       "entity_kind": "feature_film",
-      "film_id": "tmdb:1003596",
+      "film_id": "source:anderson_school:ST00003336",
       "first_observed_at": null,
-      "identity_type": "tmdb",
+      "identity_type": "source",
       "last_observed_at": null,
-      "match_confidence": 1.0,
-      "match_method": "automatic",
-      "match_status": "confirmed_automatic",
+      "match_confidence": 0.75,
+      "match_method": "fallback",
+      "match_status": "review_required",
       "normalized_title": "Avengers: Doomsday",
       "presentation_labels": [],
       "provenance": {
@@ -27577,13 +27508,13 @@
           }
         ]
       },
-      "runtime_min": 165,
+      "runtime_min": 151,
       "signals": {
         "available_weight": 0.6,
         "contributions": {
           "runtime": {
-            "kind": "match",
-            "matched": true,
+            "kind": "miss",
+            "matched": false,
             "weight": 0.15
           },
           "title_exact": {
@@ -27608,17 +27539,17 @@
         "event_year_relaxed": false,
         "external_id_exact": false,
         "hard_conflict": false,
-        "matched_weight": 0.6,
+        "matched_weight": 0.45,
         "original_title_exact": false,
         "popularity": 43.7441,
         "runtime_compatible_max": 3,
         "runtime_conflict": false,
         "runtime_conflict_min": 25,
-        "runtime_delta_minutes": 0,
-        "runtime_near": true,
+        "runtime_delta_minutes": 14,
+        "runtime_near": false,
         "runtime_soft": false,
         "runtime_soft_max": 12,
-        "runtime_status": "match",
+        "runtime_status": "miss",
         "search_query": "Avengers: Doomsday",
         "search_query_reason": "normalized_title",
         "search_year_used": null,
@@ -27639,7 +27570,7 @@
           "source_title": "Avengers: Doomsday OCAP"
         }
       ],
-      "tmdb_id": 1003596,
+      "tmdb_id": null,
       "tmdb_original_title": null,
       "tmdb_overview_excerpt": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered.",
       "tmdb_poster_path": "/jzPwsojjFStf5lR5Nm07w2hH56G.jpg",
@@ -27649,7 +27580,8 @@
       "top_candidate_margin": null,
       "warnings": [
         "year_evidence_absent",
-        "missing_year_supported_by_other_evidence",
+        "runtime_mismatch",
+        "weak_title_only_match",
         "director_unavailable"
       ],
       "year_hint": null,
@@ -33587,205 +33519,6 @@
       "auto_confirm_blocked_reason": null,
       "candidates": [
         {
-          "director": "Gregg Araki",
-          "original_title": null,
-          "overview_excerpt": "Two HIV-positive young men — a semi-employed film critic and a hot hustler — tear off on a cross-country crime spree.",
-          "popularity": 3.1651,
-          "poster_path": "/4tqdQcKkZGn4qQy9bWWu1fEM6z2.jpg",
-          "release_year": 1992,
-          "runtime_min": 85,
-          "score": 1.0,
-          "search_query": "The Living End",
-          "search_query_reason": "normalized_title_year",
-          "search_year_used": 1992,
-          "signals": {
-            "available_weight": 0.9,
-            "contributions": {
-              "runtime": {
-                "kind": "match",
-                "matched": true,
-                "weight": 0.15
-              },
-              "title_exact": {
-                "kind": "match",
-                "matched": true,
-                "weight": 0.45
-              },
-              "year": {
-                "kind": "match",
-                "matched": true,
-                "weight": 0.3
-              }
-            },
-            "director_candidate_normalized": [
-              "gregg araki"
-            ],
-            "director_conflict": false,
-            "director_overlap": false,
-            "director_source_normalized": [],
-            "director_status": "unavailable",
-            "director_weak_overlap": false,
-            "event_year_relaxed": false,
-            "external_id_exact": false,
-            "hard_conflict": false,
-            "matched_weight": 0.9,
-            "original_title_exact": false,
-            "popularity": 3.1651,
-            "runtime_compatible_max": 3,
-            "runtime_conflict": false,
-            "runtime_conflict_min": 25,
-            "runtime_delta_minutes": 1,
-            "runtime_near": true,
-            "runtime_soft": false,
-            "runtime_soft_max": 12,
-            "runtime_status": "match",
-            "search_query": "The Living End",
-            "search_query_reason": "normalized_title_year",
-            "search_year_used": 1992,
-            "title_conflict": false,
-            "title_exact": true,
-            "title_prefix_equivalence": false,
-            "year_conflict": false,
-            "year_evidence": "compatible",
-            "year_exact": true,
-            "year_near": false,
-            "year_status": "match"
-          },
-          "title": "The Living End",
-          "tmdb_id": 33247,
-          "warnings": []
-        }
-      ],
-      "directors_normalized": [],
-      "directors_raw": null,
-      "eligibility": "eligible",
-      "entity_kind": "feature_film",
-      "film_id": "tmdb:33247",
-      "first_observed_at": null,
-      "identity_type": "tmdb",
-      "last_observed_at": null,
-      "match_confidence": 1.0,
-      "match_method": "automatic",
-      "match_status": "confirmed_automatic",
-      "normalized_title": "The Living End",
-      "presentation_labels": [],
-      "provenance": {
-        "source_identity_key": "beacon|id|the-living-end",
-        "tmdb_search_queries": [
-          {
-            "reason": "normalized_title_year",
-            "title": "The Living End",
-            "year": 1992
-          }
-        ]
-      },
-      "runtime_min": 84,
-      "signals": {
-        "available_weight": 0.9,
-        "contributions": {
-          "runtime": {
-            "kind": "match",
-            "matched": true,
-            "weight": 0.15
-          },
-          "title_exact": {
-            "kind": "match",
-            "matched": true,
-            "weight": 0.45
-          },
-          "year": {
-            "kind": "match",
-            "matched": true,
-            "weight": 0.3
-          }
-        },
-        "director_candidate_normalized": [
-          "gregg araki"
-        ],
-        "director_conflict": false,
-        "director_overlap": false,
-        "director_source_normalized": [],
-        "director_status": "unavailable",
-        "director_weak_overlap": false,
-        "event_year_relaxed": false,
-        "external_id_exact": false,
-        "hard_conflict": false,
-        "matched_weight": 0.9,
-        "original_title_exact": false,
-        "popularity": 3.1651,
-        "runtime_compatible_max": 3,
-        "runtime_conflict": false,
-        "runtime_conflict_min": 25,
-        "runtime_delta_minutes": 1,
-        "runtime_near": true,
-        "runtime_soft": false,
-        "runtime_soft_max": 12,
-        "runtime_status": "match",
-        "search_query": "The Living End",
-        "search_query_reason": "normalized_title_year",
-        "search_year_used": 1992,
-        "title_conflict": false,
-        "title_exact": true,
-        "title_prefix_equivalence": false,
-        "year_conflict": false,
-        "year_evidence": "compatible",
-        "year_exact": true,
-        "year_near": false,
-        "year_status": "match"
-      },
-      "source_identities": [
-        {
-          "showtime_film_key": "living-end",
-          "source": "beacon",
-          "source_film_id": "the-living-end",
-          "source_title": "THE LIVING END"
-        }
-      ],
-      "tmdb_id": 33247,
-      "tmdb_original_title": null,
-      "tmdb_overview_excerpt": "Two HIV-positive young men — a semi-employed film critic and a hot hustler — tear off on a cross-country crime spree.",
-      "tmdb_poster_path": "/4tqdQcKkZGn4qQy9bWWu1fEM6z2.jpg",
-      "tmdb_release_year": 1992,
-      "tmdb_runtime_min": 85,
-      "tmdb_title": "The Living End",
-      "top_candidate_margin": null,
-      "warnings": [],
-      "year_hint": 1992,
-      "year_interpretation": {
-        "alternate_search_title": null,
-        "anniversary_year_derived": false,
-        "anniversary_years": null,
-        "applied_alias": null,
-        "applied_alias_id": null,
-        "applied_rules": [
-          "normalized_source_fallback"
-        ],
-        "base_title": "The Living End",
-        "canonical_year_candidate": 1992,
-        "event_labels": [],
-        "event_phrase": null,
-        "event_year": null,
-        "event_year_not_canonical": false,
-        "format_tags": [],
-        "presentation_labels": [],
-        "product_year": null,
-        "product_year_weak": false,
-        "program_series": null,
-        "removed_phrases": [],
-        "scoring_year": 1992,
-        "search_abbreviation": null,
-        "search_year": 1992,
-        "title_years": [],
-        "warnings": [],
-        "year_confidence": "explicit",
-        "year_evidence": "derived_or_explicit",
-        "year_mismatch_relaxed": false
-      }
-    },
-    {
-      "auto_confirm_blocked_reason": null,
-      "candidates": [
-        {
           "director": "Preston Sturges",
           "original_title": null,
           "overview_excerpt": "A New York inventor, Tom Jeffers, needs cash to develop his big idea, so his adoring wife, Gerry, decides to raise it by divorcing him and marrying an eccentric Florida millionaire, J. D. Hackensacker III.",
@@ -38802,7 +38535,7 @@
       }
     },
     {
-      "auto_confirm_blocked_reason": null,
+      "auto_confirm_blocked_reason": "weak_title_only_match",
       "candidates": [
         {
           "director": "Joe Russo",
@@ -38812,7 +38545,7 @@
           "poster_path": "/jzPwsojjFStf5lR5Nm07w2hH56G.jpg",
           "release_year": 2026,
           "runtime_min": 165,
-          "score": 1.0,
+          "score": 0.75,
           "search_query": "Avengers: Doomsday",
           "search_query_reason": "normalized_title",
           "search_year_used": null,
@@ -38820,8 +38553,8 @@
             "available_weight": 0.6,
             "contributions": {
               "runtime": {
-                "kind": "match",
-                "matched": true,
+                "kind": "miss",
+                "matched": false,
                 "weight": 0.15
               },
               "title_exact": {
@@ -38846,17 +38579,17 @@
             "event_year_relaxed": false,
             "external_id_exact": false,
             "hard_conflict": false,
-            "matched_weight": 0.6,
+            "matched_weight": 0.45,
             "original_title_exact": false,
             "popularity": 43.7441,
             "runtime_compatible_max": 3,
             "runtime_conflict": false,
             "runtime_conflict_min": 25,
-            "runtime_delta_minutes": 0,
-            "runtime_near": true,
+            "runtime_delta_minutes": 14,
+            "runtime_near": false,
             "runtime_soft": false,
             "runtime_soft_max": 12,
-            "runtime_status": "match",
+            "runtime_status": "miss",
             "search_query": "Avengers: Doomsday",
             "search_query_reason": "normalized_title",
             "search_year_used": null,
@@ -38873,7 +38606,8 @@
           "tmdb_id": 1003596,
           "warnings": [
             "year_evidence_absent",
-            "missing_year_supported_by_other_evidence",
+            "runtime_mismatch",
+            "weak_title_only_match",
             "director_unavailable"
           ]
         }
@@ -38882,13 +38616,13 @@
       "directors_raw": null,
       "eligibility": "eligible",
       "entity_kind": "feature_film",
-      "film_id": "tmdb:1003596",
+      "film_id": "source:majestic_bay:0000001814",
       "first_observed_at": null,
-      "identity_type": "tmdb",
+      "identity_type": "source",
       "last_observed_at": null,
-      "match_confidence": 1.0,
-      "match_method": "automatic",
-      "match_status": "confirmed_automatic",
+      "match_confidence": 0.75,
+      "match_method": "fallback",
+      "match_status": "review_required",
       "normalized_title": "Avengers: Doomsday",
       "presentation_labels": [],
       "provenance": {
@@ -38901,13 +38635,13 @@
           }
         ]
       },
-      "runtime_min": 165,
+      "runtime_min": 151,
       "signals": {
         "available_weight": 0.6,
         "contributions": {
           "runtime": {
-            "kind": "match",
-            "matched": true,
+            "kind": "miss",
+            "matched": false,
             "weight": 0.15
           },
           "title_exact": {
@@ -38932,17 +38666,17 @@
         "event_year_relaxed": false,
         "external_id_exact": false,
         "hard_conflict": false,
-        "matched_weight": 0.6,
+        "matched_weight": 0.45,
         "original_title_exact": false,
         "popularity": 43.7441,
         "runtime_compatible_max": 3,
         "runtime_conflict": false,
         "runtime_conflict_min": 25,
-        "runtime_delta_minutes": 0,
-        "runtime_near": true,
+        "runtime_delta_minutes": 14,
+        "runtime_near": false,
         "runtime_soft": false,
         "runtime_soft_max": 12,
-        "runtime_status": "match",
+        "runtime_status": "miss",
         "search_query": "Avengers: Doomsday",
         "search_query_reason": "normalized_title",
         "search_year_used": null,
@@ -38963,7 +38697,7 @@
           "source_title": "Avengers: Doomsday"
         }
       ],
-      "tmdb_id": 1003596,
+      "tmdb_id": null,
       "tmdb_original_title": null,
       "tmdb_overview_excerpt": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered.",
       "tmdb_poster_path": "/jzPwsojjFStf5lR5Nm07w2hH56G.jpg",
@@ -38973,7 +38707,8 @@
       "top_candidate_margin": null,
       "warnings": [
         "year_evidence_absent",
-        "missing_year_supported_by_other_evidence",
+        "runtime_mismatch",
+        "weak_title_only_match",
         "director_unavailable"
       ],
       "year_hint": null,
@@ -40101,669 +39836,6 @@
         "scoring_year": 1980,
         "search_abbreviation": null,
         "search_year": 1980,
-        "title_years": [],
-        "warnings": [],
-        "year_confidence": "explicit",
-        "year_evidence": "derived_or_explicit",
-        "year_mismatch_relaxed": false
-      }
-    },
-    {
-      "auto_confirm_blocked_reason": null,
-      "candidates": [
-        {
-          "director": "Todd Haynes",
-          "original_title": null,
-          "overview_excerpt": "In 1950s New York, a department-store clerk who dreams of a better life falls for an older, married woman.",
-          "popularity": 6.4286,
-          "poster_path": "/cJeled7EyPdur6TnCA5GYg0UVna.jpg",
-          "release_year": 2015,
-          "runtime_min": 118,
-          "score": 1.0,
-          "search_query": "Carol",
-          "search_query_reason": "normalized_title_year",
-          "search_year_used": 2015,
-          "signals": {
-            "available_weight": 0.9,
-            "contributions": {
-              "runtime": {
-                "kind": "match",
-                "matched": true,
-                "weight": 0.15
-              },
-              "title_exact": {
-                "kind": "match",
-                "matched": true,
-                "weight": 0.45
-              },
-              "year": {
-                "kind": "match",
-                "matched": true,
-                "weight": 0.3
-              }
-            },
-            "director_candidate_normalized": [
-              "todd haynes"
-            ],
-            "director_conflict": false,
-            "director_overlap": false,
-            "director_source_normalized": [],
-            "director_status": "unavailable",
-            "director_weak_overlap": false,
-            "event_year_relaxed": false,
-            "external_id_exact": false,
-            "hard_conflict": false,
-            "matched_weight": 0.9,
-            "original_title_exact": false,
-            "popularity": 6.4286,
-            "runtime_compatible_max": 3,
-            "runtime_conflict": false,
-            "runtime_conflict_min": 25,
-            "runtime_delta_minutes": 0,
-            "runtime_near": true,
-            "runtime_soft": false,
-            "runtime_soft_max": 12,
-            "runtime_status": "match",
-            "search_query": "Carol",
-            "search_query_reason": "normalized_title_year",
-            "search_year_used": 2015,
-            "title_conflict": false,
-            "title_exact": true,
-            "title_prefix_equivalence": false,
-            "year_conflict": false,
-            "year_evidence": "compatible",
-            "year_exact": true,
-            "year_near": false,
-            "year_status": "match"
-          },
-          "title": "Carol",
-          "tmdb_id": 258480,
-          "warnings": []
-        },
-        {
-          "director": null,
-          "original_title": null,
-          "overview_excerpt": null,
-          "popularity": 0.1761,
-          "poster_path": "/glOs3eQ9VM4eFkCk5HhQnk9wWcz.jpg",
-          "release_year": 2015,
-          "runtime_min": null,
-          "score": 0.4,
-          "search_query": "Carol",
-          "search_query_reason": "normalized_title_year",
-          "search_year_used": 2015,
-          "signals": {
-            "available_weight": 0.75,
-            "contributions": {
-              "title_exact": {
-                "kind": "conflict",
-                "matched": false,
-                "weight": 0.45
-              },
-              "year": {
-                "kind": "match",
-                "matched": true,
-                "weight": 0.3
-              }
-            },
-            "director_candidate_normalized": [],
-            "director_conflict": false,
-            "director_overlap": false,
-            "director_source_normalized": [],
-            "director_status": "unavailable",
-            "director_weak_overlap": false,
-            "event_year_relaxed": false,
-            "external_id_exact": false,
-            "hard_conflict": true,
-            "matched_weight": 0.3,
-            "original_title_exact": false,
-            "popularity": 0.1761,
-            "runtime_compatible_max": 3,
-            "runtime_conflict": false,
-            "runtime_conflict_min": 25,
-            "runtime_delta_minutes": null,
-            "runtime_near": false,
-            "runtime_soft": false,
-            "runtime_soft_max": 12,
-            "runtime_status": "unavailable",
-            "search_query": "Carol",
-            "search_query_reason": "normalized_title_year",
-            "search_year_used": 2015,
-            "title_conflict": true,
-            "title_exact": false,
-            "title_prefix_equivalence": false,
-            "year_conflict": false,
-            "year_evidence": "compatible",
-            "year_exact": true,
-            "year_near": false,
-            "year_status": "match"
-          },
-          "title": "Ana Carolina - Dois Quartos Multishow Ao Vivo",
-          "tmdb_id": 148974,
-          "warnings": [
-            "title_conflict"
-          ]
-        },
-        {
-          "director": null,
-          "original_title": null,
-          "overview_excerpt": "A documentary about Caroll Spinney who has been Sesame Street's Big Bird and Oscar the Grouch since 1969. At 78-years-old, he has no intention of stopping.",
-          "popularity": 1.0095,
-          "poster_path": "/h3s3DLKPOtbafzSb5OuebMKFKYY.jpg",
-          "release_year": 2015,
-          "runtime_min": null,
-          "score": 0.4,
-          "search_query": "Carol",
-          "search_query_reason": "normalized_title_year",
-          "search_year_used": 2015,
-          "signals": {
-            "available_weight": 0.75,
-            "contributions": {
-              "title_exact": {
-                "kind": "conflict",
-                "matched": false,
-                "weight": 0.45
-              },
-              "year": {
-                "kind": "match",
-                "matched": true,
-                "weight": 0.3
-              }
-            },
-            "director_candidate_normalized": [],
-            "director_conflict": false,
-            "director_overlap": false,
-            "director_source_normalized": [],
-            "director_status": "unavailable",
-            "director_weak_overlap": false,
-            "event_year_relaxed": false,
-            "external_id_exact": false,
-            "hard_conflict": true,
-            "matched_weight": 0.3,
-            "original_title_exact": false,
-            "popularity": 1.0095,
-            "runtime_compatible_max": 3,
-            "runtime_conflict": false,
-            "runtime_conflict_min": 25,
-            "runtime_delta_minutes": null,
-            "runtime_near": false,
-            "runtime_soft": false,
-            "runtime_soft_max": 12,
-            "runtime_status": "unavailable",
-            "search_query": "Carol",
-            "search_query_reason": "normalized_title_year",
-            "search_year_used": 2015,
-            "title_conflict": true,
-            "title_exact": false,
-            "title_prefix_equivalence": false,
-            "year_conflict": false,
-            "year_evidence": "compatible",
-            "year_exact": true,
-            "year_near": false,
-            "year_status": "match"
-          },
-          "title": "I Am Big Bird: The Caroll Spinney Story",
-          "tmdb_id": 266619,
-          "warnings": [
-            "title_conflict"
-          ]
-        },
-        {
-          "director": null,
-          "original_title": null,
-          "overview_excerpt": "On January 24, 2014, Carole King was honored as the 2014 MusiCares Person of the Year. At a gala event in Los Angeles, Carole and a cast of superstar guests performed some of the quintessential songs from her renowned a…",
-          "popularity": 0.7547,
-          "poster_path": "/maFlc7croAie3MCbiFWecEDGfNZ.jpg",
-          "release_year": 2015,
-          "runtime_min": null,
-          "score": 0.4,
-          "search_query": "Carol",
-          "search_query_reason": "normalized_title_year",
-          "search_year_used": 2015,
-          "signals": {
-            "available_weight": 0.75,
-            "contributions": {
-              "title_exact": {
-                "kind": "conflict",
-                "matched": false,
-                "weight": 0.45
-              },
-              "year": {
-                "kind": "match",
-                "matched": true,
-                "weight": 0.3
-              }
-            },
-            "director_candidate_normalized": [],
-            "director_conflict": false,
-            "director_overlap": false,
-            "director_source_normalized": [],
-            "director_status": "unavailable",
-            "director_weak_overlap": false,
-            "event_year_relaxed": false,
-            "external_id_exact": false,
-            "hard_conflict": true,
-            "matched_weight": 0.3,
-            "original_title_exact": false,
-            "popularity": 0.7547,
-            "runtime_compatible_max": 3,
-            "runtime_conflict": false,
-            "runtime_conflict_min": 25,
-            "runtime_delta_minutes": null,
-            "runtime_near": false,
-            "runtime_soft": false,
-            "runtime_soft_max": 12,
-            "runtime_status": "unavailable",
-            "search_query": "Carol",
-            "search_query_reason": "normalized_title_year",
-            "search_year_used": 2015,
-            "title_conflict": true,
-            "title_exact": false,
-            "title_prefix_equivalence": false,
-            "year_conflict": false,
-            "year_evidence": "compatible",
-            "year_exact": true,
-            "year_near": false,
-            "year_status": "match"
-          },
-          "title": "A MusiCares Tribute to Carole King",
-          "tmdb_id": 353598,
-          "warnings": [
-            "title_conflict"
-          ]
-        },
-        {
-          "director": null,
-          "original_title": null,
-          "overview_excerpt": "Caroline dreams of a life filled with adventure. Then one day, while living with her healer Granny and troublesome cat Mus, Caroline gets her chance. While looking through her granny's healing potions, Caroline stumbles…",
-          "popularity": 0.4967,
-          "poster_path": "/ymLBzy5m9PgBkk3O2ViUkbCg0hE.jpg",
-          "release_year": 2015,
-          "runtime_min": null,
-          "score": 0.4,
-          "search_query": "Carol",
-          "search_query_reason": "normalized_title_year",
-          "search_year_used": 2015,
-          "signals": {
-            "available_weight": 0.75,
-            "contributions": {
-              "title_exact": {
-                "kind": "conflict",
-                "matched": false,
-                "weight": 0.45
-              },
-              "year": {
-                "kind": "match",
-                "matched": true,
-                "weight": 0.3
-              }
-            },
-            "director_candidate_normalized": [],
-            "director_conflict": false,
-            "director_overlap": false,
-            "director_source_normalized": [],
-            "director_status": "unavailable",
-            "director_weak_overlap": false,
-            "event_year_relaxed": false,
-            "external_id_exact": false,
-            "hard_conflict": true,
-            "matched_weight": 0.3,
-            "original_title_exact": false,
-            "popularity": 0.4967,
-            "runtime_compatible_max": 3,
-            "runtime_conflict": false,
-            "runtime_conflict_min": 25,
-            "runtime_delta_minutes": null,
-            "runtime_near": false,
-            "runtime_soft": false,
-            "runtime_soft_max": 12,
-            "runtime_status": "unavailable",
-            "search_query": "Carol",
-            "search_query_reason": "normalized_title_year",
-            "search_year_used": 2015,
-            "title_conflict": true,
-            "title_exact": false,
-            "title_prefix_equivalence": false,
-            "year_conflict": false,
-            "year_evidence": "compatible",
-            "year_exact": true,
-            "year_near": false,
-            "year_status": "match"
-          },
-          "title": "Caroline and the Magic Potion",
-          "tmdb_id": 360289,
-          "warnings": [
-            "title_conflict"
-          ]
-        },
-        {
-          "director": null,
-          "original_title": null,
-          "overview_excerpt": null,
-          "popularity": 0.6034,
-          "poster_path": "/uuEotS26TNiEq54xCps1sOLnPlW.jpg",
-          "release_year": 2015,
-          "runtime_min": null,
-          "score": 0.4,
-          "search_query": "Carol",
-          "search_query_reason": "normalized_title_year",
-          "search_year_used": 2015,
-          "signals": {
-            "available_weight": 0.75,
-            "contributions": {
-              "title_exact": {
-                "kind": "conflict",
-                "matched": false,
-                "weight": 0.45
-              },
-              "year": {
-                "kind": "match",
-                "matched": true,
-                "weight": 0.3
-              }
-            },
-            "director_candidate_normalized": [],
-            "director_conflict": false,
-            "director_overlap": false,
-            "director_source_normalized": [],
-            "director_status": "unavailable",
-            "director_weak_overlap": false,
-            "event_year_relaxed": false,
-            "external_id_exact": false,
-            "hard_conflict": true,
-            "matched_weight": 0.3,
-            "original_title_exact": false,
-            "popularity": 0.6034,
-            "runtime_compatible_max": 3,
-            "runtime_conflict": false,
-            "runtime_conflict_min": 25,
-            "runtime_delta_minutes": null,
-            "runtime_near": false,
-            "runtime_soft": false,
-            "runtime_soft_max": 12,
-            "runtime_status": "unavailable",
-            "search_query": "Carol",
-            "search_query_reason": "normalized_title_year",
-            "search_year_used": 2015,
-            "title_conflict": true,
-            "title_exact": false,
-            "title_prefix_equivalence": false,
-            "year_conflict": false,
-            "year_evidence": "compatible",
-            "year_exact": true,
-            "year_near": false,
-            "year_status": "match"
-          },
-          "title": "Ana Carolina - #AC Ao Vivo",
-          "tmdb_id": 361461,
-          "warnings": [
-            "title_conflict"
-          ]
-        },
-        {
-          "director": "Don Spencer",
-          "original_title": null,
-          "overview_excerpt": "It's a winter wonderland on Sodor! Diesel gets a visit from some 'ghostly' Christmas engines, while Kevin enjoys playing in the snow until he's snowed under. Thomas and Cranky drop an important Christmas package and Hen…",
-          "popularity": 0.5416,
-          "poster_path": "/zgI02mmRQnjfdDQrA4XepHgZB9Z.jpg",
-          "release_year": 2015,
-          "runtime_min": 54,
-          "score": 0.3333,
-          "search_query": "Carol",
-          "search_query_reason": "normalized_title_year",
-          "search_year_used": 2015,
-          "signals": {
-            "available_weight": 0.9,
-            "contributions": {
-              "runtime": {
-                "kind": "conflict",
-                "matched": false,
-                "weight": 0.15
-              },
-              "title_exact": {
-                "kind": "conflict",
-                "matched": false,
-                "weight": 0.45
-              },
-              "year": {
-                "kind": "match",
-                "matched": true,
-                "weight": 0.3
-              }
-            },
-            "director_candidate_normalized": [
-              "don spencer"
-            ],
-            "director_conflict": false,
-            "director_overlap": false,
-            "director_source_normalized": [],
-            "director_status": "unavailable",
-            "director_weak_overlap": false,
-            "event_year_relaxed": false,
-            "external_id_exact": false,
-            "hard_conflict": true,
-            "matched_weight": 0.3,
-            "original_title_exact": false,
-            "popularity": 0.5416,
-            "runtime_compatible_max": 3,
-            "runtime_conflict": true,
-            "runtime_conflict_min": 25,
-            "runtime_delta_minutes": 64,
-            "runtime_near": false,
-            "runtime_soft": false,
-            "runtime_soft_max": 12,
-            "runtime_status": "conflict",
-            "search_query": "Carol",
-            "search_query_reason": "normalized_title_year",
-            "search_year_used": 2015,
-            "title_conflict": true,
-            "title_exact": false,
-            "title_prefix_equivalence": false,
-            "year_conflict": false,
-            "year_evidence": "compatible",
-            "year_exact": true,
-            "year_near": false,
-            "year_status": "match"
-          },
-          "title": "Thomas & Friends: Thomas' Christmas Carol",
-          "tmdb_id": 364572,
-          "warnings": [
-            "title_conflict",
-            "runtime_conflict"
-          ]
-        },
-        {
-          "director": "Anthony D.P. Mann",
-          "original_title": null,
-          "overview_excerpt": "When the miserly Ebeneezer Scrooge receives ghostly visitations one fateful Christmas Eve, he is shown the error of his ways.",
-          "popularity": 0.1847,
-          "poster_path": "/yJCVeGsktW6Vbu6DYlPVZWDTwvH.jpg",
-          "release_year": 2015,
-          "runtime_min": 59,
-          "score": 0.3333,
-          "search_query": "Carol",
-          "search_query_reason": "normalized_title_year",
-          "search_year_used": 2015,
-          "signals": {
-            "available_weight": 0.9,
-            "contributions": {
-              "runtime": {
-                "kind": "conflict",
-                "matched": false,
-                "weight": 0.15
-              },
-              "title_exact": {
-                "kind": "conflict",
-                "matched": false,
-                "weight": 0.45
-              },
-              "year": {
-                "kind": "match",
-                "matched": true,
-                "weight": 0.3
-              }
-            },
-            "director_candidate_normalized": [
-              "anthony d p mann"
-            ],
-            "director_conflict": false,
-            "director_overlap": false,
-            "director_source_normalized": [],
-            "director_status": "unavailable",
-            "director_weak_overlap": false,
-            "event_year_relaxed": false,
-            "external_id_exact": false,
-            "hard_conflict": true,
-            "matched_weight": 0.3,
-            "original_title_exact": false,
-            "popularity": 0.1847,
-            "runtime_compatible_max": 3,
-            "runtime_conflict": true,
-            "runtime_conflict_min": 25,
-            "runtime_delta_minutes": 59,
-            "runtime_near": false,
-            "runtime_soft": false,
-            "runtime_soft_max": 12,
-            "runtime_status": "conflict",
-            "search_query": "Carol",
-            "search_query_reason": "normalized_title_year",
-            "search_year_used": 2015,
-            "title_conflict": true,
-            "title_exact": false,
-            "title_prefix_equivalence": false,
-            "year_conflict": false,
-            "year_evidence": "compatible",
-            "year_exact": true,
-            "year_near": false,
-            "year_status": "match"
-          },
-          "title": "A Christmas Carol",
-          "tmdb_id": 426471,
-          "warnings": [
-            "title_conflict",
-            "runtime_conflict"
-          ]
-        }
-      ],
-      "directors_normalized": [],
-      "directors_raw": null,
-      "eligibility": "eligible",
-      "entity_kind": "feature_film",
-      "film_id": "tmdb:258480",
-      "first_observed_at": null,
-      "identity_type": "tmdb",
-      "last_observed_at": null,
-      "match_confidence": 1.0,
-      "match_method": "automatic",
-      "match_status": "confirmed_automatic",
-      "normalized_title": "Carol",
-      "presentation_labels": [],
-      "provenance": {
-        "source_identity_key": "nwff|id|carol",
-        "tmdb_search_queries": [
-          {
-            "reason": "normalized_title_year",
-            "title": "Carol",
-            "year": 2015
-          }
-        ]
-      },
-      "runtime_min": 118,
-      "signals": {
-        "available_weight": 0.9,
-        "contributions": {
-          "runtime": {
-            "kind": "match",
-            "matched": true,
-            "weight": 0.15
-          },
-          "title_exact": {
-            "kind": "match",
-            "matched": true,
-            "weight": 0.45
-          },
-          "year": {
-            "kind": "match",
-            "matched": true,
-            "weight": 0.3
-          }
-        },
-        "director_candidate_normalized": [
-          "todd haynes"
-        ],
-        "director_conflict": false,
-        "director_overlap": false,
-        "director_source_normalized": [],
-        "director_status": "unavailable",
-        "director_weak_overlap": false,
-        "event_year_relaxed": false,
-        "external_id_exact": false,
-        "hard_conflict": false,
-        "matched_weight": 0.9,
-        "original_title_exact": false,
-        "popularity": 6.4286,
-        "runtime_compatible_max": 3,
-        "runtime_conflict": false,
-        "runtime_conflict_min": 25,
-        "runtime_delta_minutes": 0,
-        "runtime_near": true,
-        "runtime_soft": false,
-        "runtime_soft_max": 12,
-        "runtime_status": "match",
-        "search_query": "Carol",
-        "search_query_reason": "normalized_title_year",
-        "search_year_used": 2015,
-        "title_conflict": false,
-        "title_exact": true,
-        "title_prefix_equivalence": false,
-        "year_conflict": false,
-        "year_evidence": "compatible",
-        "year_exact": true,
-        "year_near": false,
-        "year_status": "match"
-      },
-      "source_identities": [
-        {
-          "showtime_film_key": "carol",
-          "source": "nwff",
-          "source_film_id": "carol",
-          "source_title": "Carol"
-        }
-      ],
-      "tmdb_id": 258480,
-      "tmdb_original_title": null,
-      "tmdb_overview_excerpt": "In 1950s New York, a department-store clerk who dreams of a better life falls for an older, married woman.",
-      "tmdb_poster_path": "/cJeled7EyPdur6TnCA5GYg0UVna.jpg",
-      "tmdb_release_year": 2015,
-      "tmdb_runtime_min": 118,
-      "tmdb_title": "Carol",
-      "top_candidate_margin": 0.6,
-      "warnings": [],
-      "year_hint": 2015,
-      "year_interpretation": {
-        "alternate_search_title": null,
-        "anniversary_year_derived": false,
-        "anniversary_years": null,
-        "applied_alias": null,
-        "applied_alias_id": null,
-        "applied_rules": [
-          "normalized_source_fallback"
-        ],
-        "base_title": "Carol",
-        "canonical_year_candidate": 2015,
-        "event_labels": [],
-        "event_phrase": null,
-        "event_year": null,
-        "event_year_not_canonical": false,
-        "format_tags": [],
-        "presentation_labels": [],
-        "product_year": null,
-        "product_year_weak": false,
-        "program_series": null,
-        "removed_phrases": [],
-        "scoring_year": 2015,
-        "search_abbreviation": null,
-        "search_year": 2015,
         "title_years": [],
         "warnings": [],
         "year_confidence": "explicit",
@@ -55511,309 +54583,15 @@
       "auto_confirm_blocked_reason": null,
       "candidates": [
         {
-          "director": "Jordan Firstman",
+          "director": "Sam Pollard",
           "original_title": null,
-          "overview_excerpt": "A hard-partying New York City club promoter sees his whirlwind lifestyle upended by the arrival of the 10-year-old son he never knew he had.",
-          "popularity": 9.9504,
-          "poster_path": "/o1qMU0ZB5XDX8IXJFFu3AkhOqjh.jpg",
+          "overview_excerpt": "Through never-before-seen archival footage and first-hand accounts of those who knew him best, the film traces Archbishop Desmond Tutu’s rise as the voice of the oppressed, guided by faith, hope and an understanding of …",
+          "popularity": 0.5322,
+          "poster_path": "/tAKSVQcntHHEpwoE1hsmuQxelQe.jpg",
           "release_year": 2026,
-          "runtime_min": 126,
-          "score": 0.9815,
-          "search_query": "Club Kid",
-          "search_query_reason": "normalized_title_year",
-          "search_year_used": 2026,
-          "signals": {
-            "available_weight": 0.9,
-            "contributions": {
-              "runtime": {
-                "delta_minutes": 4,
-                "kind": "soft",
-                "matched": true,
-                "soft_weight": 0.1333,
-                "weight": 0.15
-              },
-              "title_exact": {
-                "kind": "match",
-                "matched": true,
-                "weight": 0.45
-              },
-              "year": {
-                "kind": "match",
-                "matched": true,
-                "weight": 0.3
-              }
-            },
-            "director_candidate_normalized": [
-              "jordan firstman"
-            ],
-            "director_conflict": false,
-            "director_overlap": false,
-            "director_source_normalized": [],
-            "director_status": "unavailable",
-            "director_weak_overlap": false,
-            "event_year_relaxed": false,
-            "external_id_exact": false,
-            "hard_conflict": false,
-            "matched_weight": 0.8833,
-            "original_title_exact": false,
-            "popularity": 9.9504,
-            "runtime_compatible_max": 3,
-            "runtime_conflict": false,
-            "runtime_conflict_min": 25,
-            "runtime_delta_minutes": 4,
-            "runtime_near": false,
-            "runtime_soft": true,
-            "runtime_soft_max": 12,
-            "runtime_status": "soft",
-            "search_query": "Club Kid",
-            "search_query_reason": "normalized_title_year",
-            "search_year_used": 2026,
-            "title_conflict": false,
-            "title_exact": true,
-            "title_prefix_equivalence": false,
-            "year_conflict": false,
-            "year_evidence": "compatible",
-            "year_exact": true,
-            "year_near": false,
-            "year_status": "match"
-          },
-          "title": "Club Kid",
-          "tmdb_id": 1585239,
-          "warnings": [
-            "runtime_soft_penalty"
-          ]
-        }
-      ],
-      "directors_normalized": [],
-      "directors_raw": null,
-      "eligibility": "eligible",
-      "entity_kind": "feature_film",
-      "film_id": "tmdb:1585239",
-      "first_observed_at": null,
-      "identity_type": "tmdb",
-      "last_observed_at": null,
-      "match_confidence": 0.9815,
-      "match_method": "automatic",
-      "match_status": "confirmed_automatic",
-      "normalized_title": "Club Kid",
-      "presentation_labels": [],
-      "provenance": {
-        "source_identity_key": "tasveer|id|165670",
-        "tmdb_search_queries": [
-          {
-            "reason": "normalized_title_year",
-            "title": "Club Kid",
-            "year": 2026
-          }
-        ]
-      },
-      "runtime_min": 122,
-      "signals": {
-        "available_weight": 0.9,
-        "contributions": {
-          "runtime": {
-            "delta_minutes": 4,
-            "kind": "soft",
-            "matched": true,
-            "soft_weight": 0.1333,
-            "weight": 0.15
-          },
-          "title_exact": {
-            "kind": "match",
-            "matched": true,
-            "weight": 0.45
-          },
-          "year": {
-            "kind": "match",
-            "matched": true,
-            "weight": 0.3
-          }
-        },
-        "director_candidate_normalized": [
-          "jordan firstman"
-        ],
-        "director_conflict": false,
-        "director_overlap": false,
-        "director_source_normalized": [],
-        "director_status": "unavailable",
-        "director_weak_overlap": false,
-        "event_year_relaxed": false,
-        "external_id_exact": false,
-        "hard_conflict": false,
-        "matched_weight": 0.8833,
-        "original_title_exact": false,
-        "popularity": 9.9504,
-        "runtime_compatible_max": 3,
-        "runtime_conflict": false,
-        "runtime_conflict_min": 25,
-        "runtime_delta_minutes": 4,
-        "runtime_near": false,
-        "runtime_soft": true,
-        "runtime_soft_max": 12,
-        "runtime_status": "soft",
-        "search_query": "Club Kid",
-        "search_query_reason": "normalized_title_year",
-        "search_year_used": 2026,
-        "title_conflict": false,
-        "title_exact": true,
-        "title_prefix_equivalence": false,
-        "year_conflict": false,
-        "year_evidence": "compatible",
-        "year_exact": true,
-        "year_near": false,
-        "year_status": "match"
-      },
-      "source_identities": [
-        {
-          "showtime_film_key": "club-kid",
-          "source": "tasveer",
-          "source_film_id": "165670",
-          "source_title": "Club Kid (2026, USA, English)"
-        }
-      ],
-      "tmdb_id": 1585239,
-      "tmdb_original_title": null,
-      "tmdb_overview_excerpt": "A hard-partying New York City club promoter sees his whirlwind lifestyle upended by the arrival of the 10-year-old son he never knew he had.",
-      "tmdb_poster_path": "/o1qMU0ZB5XDX8IXJFFu3AkhOqjh.jpg",
-      "tmdb_release_year": 2026,
-      "tmdb_runtime_min": 126,
-      "tmdb_title": "Club Kid",
-      "top_candidate_margin": null,
-      "warnings": [
-        "runtime_soft_penalty"
-      ],
-      "year_hint": 2026,
-      "year_interpretation": {
-        "alternate_search_title": null,
-        "anniversary_year_derived": false,
-        "anniversary_years": null,
-        "applied_alias": null,
-        "applied_alias_id": null,
-        "applied_rules": [
-          "normalized_source_fallback"
-        ],
-        "base_title": "Club Kid (2026, USA, English)",
-        "canonical_year_candidate": 2026,
-        "event_labels": [],
-        "event_phrase": null,
-        "event_year": null,
-        "event_year_not_canonical": false,
-        "format_tags": [],
-        "presentation_labels": [],
-        "product_year": null,
-        "product_year_weak": false,
-        "program_series": null,
-        "removed_phrases": [],
-        "scoring_year": 2026,
-        "search_abbreviation": null,
-        "search_year": 2026,
-        "title_years": [
-          2026
-        ],
-        "warnings": [],
-        "year_confidence": "explicit",
-        "year_evidence": "derived_or_explicit",
-        "year_mismatch_relaxed": false
-      }
-    },
-    {
-      "auto_confirm_blocked_reason": null,
-      "candidates": [],
-      "directors_normalized": [],
-      "directors_raw": null,
-      "eligibility": "eligible",
-      "entity_kind": "feature_film",
-      "film_id": "source:tasveer:165708",
-      "first_observed_at": null,
-      "identity_type": "source",
-      "last_observed_at": null,
-      "match_confidence": null,
-      "match_method": "fallback",
-      "match_status": "unmatched",
-      "normalized_title": "Queering India (India, 2026) With Post-Film",
-      "presentation_labels": [
-        "q&a"
-      ],
-      "provenance": {
-        "source_identity_key": "tasveer|id|165708",
-        "tmdb_search_queries": [
-          {
-            "reason": "normalized_title",
-            "title": "Queering India (India, 2026) With Post-Film",
-            "year": null
-          }
-        ]
-      },
-      "runtime_min": 63,
-      "signals": null,
-      "source_identities": [
-        {
-          "showtime_film_key": "queering-india-india-2026-with-post-film-q-a-2026",
-          "source": "tasveer",
-          "source_film_id": "165708",
-          "source_title": "Queering India (India, 2026) With Post-Film Q&A"
-        }
-      ],
-      "tmdb_id": null,
-      "top_candidate_margin": null,
-      "warnings": [
-        "event_year_not_canonical"
-      ],
-      "year_hint": null,
-      "year_interpretation": {
-        "alternate_search_title": null,
-        "anniversary_year_derived": false,
-        "anniversary_years": null,
-        "applied_alias": null,
-        "applied_alias_id": null,
-        "applied_rules": [
-          "presentation_trailing_atoms"
-        ],
-        "base_title": "Queering India (India, 2026) With Post-Film",
-        "canonical_year_candidate": null,
-        "event_labels": [
-          "Q&A"
-        ],
-        "event_phrase": null,
-        "event_year": 2026,
-        "event_year_not_canonical": true,
-        "format_tags": [],
-        "presentation_labels": [
-          "q&a"
-        ],
-        "product_year": null,
-        "product_year_weak": false,
-        "program_series": null,
-        "removed_phrases": [
-          "Q&A"
-        ],
-        "scoring_year": null,
-        "search_abbreviation": null,
-        "search_year": null,
-        "title_years": [
-          2026
-        ],
-        "warnings": [
-          "event_year_not_canonical"
-        ],
-        "year_confidence": "none",
-        "year_evidence": "uncertain_rerelease_restoration",
-        "year_mismatch_relaxed": true
-      }
-    },
-    {
-      "auto_confirm_blocked_reason": null,
-      "candidates": [
-        {
-          "director": "Andrew H. Brown",
-          "original_title": null,
-          "overview_excerpt": "As a Nairobi journalist probes a land battle entangling the local government and a powerful multinational corporation, covered wounds are revealed and family secrets are exposed.",
-          "popularity": 0.8883,
-          "poster_path": "/a5YGraLDDgg6kTB5MxBzzrWjyWc.jpg",
-          "release_year": 2026,
-          "runtime_min": 96,
+          "runtime_min": 101,
           "score": 1.0,
-          "search_query": "Kikuyu Land",
+          "search_query": "Tutu",
           "search_query_reason": "normalized_title_year",
           "search_year_used": 2026,
           "signals": {
@@ -55836,7 +54614,7 @@
               }
             },
             "director_candidate_normalized": [
-              "andrew h brown"
+              "sam pollard"
             ],
             "director_conflict": false,
             "director_overlap": false,
@@ -55848,7 +54626,7 @@
             "hard_conflict": false,
             "matched_weight": 0.9,
             "original_title_exact": false,
-            "popularity": 0.8883,
+            "popularity": 0.5322,
             "runtime_compatible_max": 3,
             "runtime_conflict": false,
             "runtime_conflict_min": 25,
@@ -55857,7 +54635,7 @@
             "runtime_soft": false,
             "runtime_soft_max": 12,
             "runtime_status": "match",
-            "search_query": "Kikuyu Land",
+            "search_query": "Tutu",
             "search_query_reason": "normalized_title_year",
             "search_year_used": 2026,
             "title_conflict": false,
@@ -55869,35 +54647,458 @@
             "year_near": false,
             "year_status": "match"
           },
-          "title": "Kikuyu Land",
-          "tmdb_id": 1596306,
+          "title": "Tutu",
+          "tmdb_id": 1616135,
           "warnings": []
+        },
+        {
+          "director": "Manon Gaurin",
+          "original_title": "Toi+Moi - Seuls contre tous",
+          "overview_excerpt": "Alma Lancaster, 18, appears to lead a perfect life within a wealthy family who believes she is studying law. In secret, she pursues her true dream: filmmaking. On campus, she meets Vadim Arcadi, 20, a magnetic and solit…",
+          "popularity": 5.9078,
+          "poster_path": "/bAbBNVplg7h79sm94OyHeKk8Phz.jpg",
+          "release_year": 2026,
+          "runtime_min": 94,
+          "score": 0.4259,
+          "search_query": "Tutu",
+          "search_query_reason": "normalized_title_year",
+          "search_year_used": 2026,
+          "signals": {
+            "available_weight": 0.9,
+            "contributions": {
+              "runtime": {
+                "delta_minutes": 7,
+                "kind": "soft",
+                "matched": true,
+                "soft_weight": 0.0833,
+                "weight": 0.15
+              },
+              "title_exact": {
+                "kind": "conflict",
+                "matched": false,
+                "weight": 0.45
+              },
+              "year": {
+                "kind": "match",
+                "matched": true,
+                "weight": 0.3
+              }
+            },
+            "director_candidate_normalized": [
+              "manon gaurin"
+            ],
+            "director_conflict": false,
+            "director_overlap": false,
+            "director_source_normalized": [],
+            "director_status": "unavailable",
+            "director_weak_overlap": false,
+            "event_year_relaxed": false,
+            "external_id_exact": false,
+            "hard_conflict": true,
+            "matched_weight": 0.3833,
+            "original_title_exact": false,
+            "popularity": 5.9078,
+            "runtime_compatible_max": 3,
+            "runtime_conflict": false,
+            "runtime_conflict_min": 25,
+            "runtime_delta_minutes": 7,
+            "runtime_near": false,
+            "runtime_soft": true,
+            "runtime_soft_max": 12,
+            "runtime_status": "soft",
+            "search_query": "Tutu",
+            "search_query_reason": "normalized_title_year",
+            "search_year_used": 2026,
+            "title_conflict": true,
+            "title_exact": false,
+            "title_prefix_equivalence": false,
+            "year_conflict": false,
+            "year_evidence": "compatible",
+            "year_exact": true,
+            "year_near": false,
+            "year_status": "match"
+          },
+          "title": "You+Me - Against the World",
+          "tmdb_id": 1641629,
+          "warnings": [
+            "title_conflict",
+            "runtime_soft_penalty"
+          ]
+        },
+        {
+          "director": "James Natbais",
+          "original_title": null,
+          "overview_excerpt": "In the hills of rural Timor Island, a traditional leader watches the bees he once trusted disappear. As their hum fades, so does the honey that sustain his community. Seasons shift, flowers bloom out of rhythm, and he h…",
+          "popularity": 0.1153,
+          "poster_path": "/fho6XcC9CKNK59yNNHbmFuBd9i7.jpg",
+          "release_year": 2026,
+          "runtime_min": 14,
+          "score": 0.3333,
+          "search_query": "Tutu",
+          "search_query_reason": "normalized_title_year",
+          "search_year_used": 2026,
+          "signals": {
+            "available_weight": 0.9,
+            "contributions": {
+              "runtime": {
+                "kind": "conflict",
+                "matched": false,
+                "weight": 0.15
+              },
+              "title_exact": {
+                "kind": "conflict",
+                "matched": false,
+                "weight": 0.45
+              },
+              "year": {
+                "kind": "match",
+                "matched": true,
+                "weight": 0.3
+              }
+            },
+            "director_candidate_normalized": [
+              "james natbais"
+            ],
+            "director_conflict": false,
+            "director_overlap": false,
+            "director_source_normalized": [],
+            "director_status": "unavailable",
+            "director_weak_overlap": false,
+            "event_year_relaxed": false,
+            "external_id_exact": false,
+            "hard_conflict": true,
+            "matched_weight": 0.3,
+            "original_title_exact": false,
+            "popularity": 0.1153,
+            "runtime_compatible_max": 3,
+            "runtime_conflict": true,
+            "runtime_conflict_min": 25,
+            "runtime_delta_minutes": 87,
+            "runtime_near": false,
+            "runtime_soft": false,
+            "runtime_soft_max": 12,
+            "runtime_status": "conflict",
+            "search_query": "Tutu",
+            "search_query_reason": "normalized_title_year",
+            "search_year_used": 2026,
+            "title_conflict": true,
+            "title_exact": false,
+            "title_prefix_equivalence": false,
+            "year_conflict": false,
+            "year_evidence": "compatible",
+            "year_exact": true,
+            "year_near": false,
+            "year_status": "match"
+          },
+          "title": "Tutu Teno: The Song For The Bees",
+          "tmdb_id": 1766350,
+          "warnings": [
+            "title_conflict",
+            "runtime_conflict"
+          ]
+        },
+        {
+          "director": "Sancia Miala Shiba Nash",
+          "original_title": null,
+          "overview_excerpt": "A glimpse into the life, work, community, and collaborations of Japanese-Korean artist and designer Colleen Kimura.",
+          "popularity": 0.0687,
+          "poster_path": "/95uvvE3LTqy53BGwMEkl8rCFNqd.jpg",
+          "release_year": 2026,
+          "runtime_min": 12,
+          "score": 0.3333,
+          "search_query": "Tutu",
+          "search_query_reason": "normalized_title_year",
+          "search_year_used": 2026,
+          "signals": {
+            "available_weight": 0.9,
+            "contributions": {
+              "runtime": {
+                "kind": "conflict",
+                "matched": false,
+                "weight": 0.15
+              },
+              "title_exact": {
+                "kind": "conflict",
+                "matched": false,
+                "weight": 0.45
+              },
+              "year": {
+                "kind": "match",
+                "matched": true,
+                "weight": 0.3
+              }
+            },
+            "director_candidate_normalized": [
+              "sancia miala shiba nash"
+            ],
+            "director_conflict": false,
+            "director_overlap": false,
+            "director_source_normalized": [],
+            "director_status": "unavailable",
+            "director_weak_overlap": false,
+            "event_year_relaxed": false,
+            "external_id_exact": false,
+            "hard_conflict": true,
+            "matched_weight": 0.3,
+            "original_title_exact": false,
+            "popularity": 0.0687,
+            "runtime_compatible_max": 3,
+            "runtime_conflict": true,
+            "runtime_conflict_min": 25,
+            "runtime_delta_minutes": 89,
+            "runtime_near": false,
+            "runtime_soft": false,
+            "runtime_soft_max": 12,
+            "runtime_status": "conflict",
+            "search_query": "Tutu",
+            "search_query_reason": "normalized_title_year",
+            "search_year_used": 2026,
+            "title_conflict": true,
+            "title_exact": false,
+            "title_prefix_equivalence": false,
+            "year_conflict": false,
+            "year_evidence": "compatible",
+            "year_exact": true,
+            "year_near": false,
+            "year_status": "match"
+          },
+          "title": "Tutuvi",
+          "tmdb_id": 1809967,
+          "warnings": [
+            "title_conflict",
+            "runtime_conflict"
+          ]
+        },
+        {
+          "director": null,
+          "original_title": null,
+          "overview_excerpt": "Burned-out ex-baseball player Hank Thompson unexpectedly finds himself embroiled in a dangerous struggle for survival amidst the criminal underbelly of late 1990s New York City, forced to navigate a treacherous underwor…",
+          "popularity": 6.6673,
+          "poster_path": "/1BHrxIpMcJxYgSsVMILNhsEh6NR.jpg",
+          "release_year": 2025,
+          "runtime_min": null,
+          "score": 0.2106,
+          "search_query": "Tutu",
+          "search_query_reason": "normalized_title_year",
+          "search_year_used": 2026,
+          "signals": {
+            "available_weight": 0.57,
+            "contributions": {
+              "title_exact": {
+                "kind": "conflict",
+                "matched": false,
+                "weight": 0.45
+              },
+              "year": {
+                "kind": "near",
+                "matched": true,
+                "weight": 0.12
+              }
+            },
+            "director_candidate_normalized": [],
+            "director_conflict": false,
+            "director_overlap": false,
+            "director_source_normalized": [],
+            "director_status": "unavailable",
+            "director_weak_overlap": false,
+            "event_year_relaxed": false,
+            "external_id_exact": false,
+            "hard_conflict": true,
+            "matched_weight": 0.12,
+            "original_title_exact": false,
+            "popularity": 6.6673,
+            "runtime_compatible_max": 3,
+            "runtime_conflict": false,
+            "runtime_conflict_min": 25,
+            "runtime_delta_minutes": null,
+            "runtime_near": false,
+            "runtime_soft": false,
+            "runtime_soft_max": 12,
+            "runtime_status": "unavailable",
+            "search_query": "Tutu",
+            "search_query_reason": "normalized_title_year",
+            "search_year_used": 2026,
+            "title_conflict": true,
+            "title_exact": false,
+            "title_prefix_equivalence": false,
+            "year_conflict": false,
+            "year_evidence": "compatible",
+            "year_exact": false,
+            "year_near": true,
+            "year_status": "near"
+          },
+          "title": "Caught Stealing",
+          "tmdb_id": 1245993,
+          "warnings": [
+            "title_conflict",
+            "year_proximity"
+          ]
+        },
+        {
+          "director": "Edgar Wright",
+          "original_title": null,
+          "overview_excerpt": "As bass guitarist for a garage-rock band, Scott Pilgrim has never had trouble getting a girlfriend; usually, the problem is getting rid of them. But when Ramona Flowers skates into his heart, he finds she has the most t…",
+          "popularity": 11.9949,
+          "poster_path": "/g5IoYeudx9XBEfwNL0fHvSckLBz.jpg",
+          "release_year": 2010,
+          "runtime_min": 113,
+          "score": 0.0001,
+          "search_query": "Tutu",
+          "search_query_reason": "normalized_title_year",
+          "search_year_used": 2026,
+          "signals": {
+            "available_weight": 0.9,
+            "contributions": {
+              "runtime": {
+                "delta_minutes": 12,
+                "kind": "soft",
+                "matched": true,
+                "soft_weight": 0.0,
+                "weight": 0.15
+              },
+              "title_exact": {
+                "kind": "conflict",
+                "matched": false,
+                "weight": 0.45
+              },
+              "year": {
+                "kind": "conflict",
+                "matched": false,
+                "weight": 0.3
+              }
+            },
+            "director_candidate_normalized": [
+              "edgar wright"
+            ],
+            "director_conflict": false,
+            "director_overlap": false,
+            "director_source_normalized": [],
+            "director_status": "unavailable",
+            "director_weak_overlap": false,
+            "event_year_relaxed": false,
+            "external_id_exact": false,
+            "hard_conflict": true,
+            "matched_weight": 0.0,
+            "original_title_exact": false,
+            "popularity": 11.9949,
+            "runtime_compatible_max": 3,
+            "runtime_conflict": false,
+            "runtime_conflict_min": 25,
+            "runtime_delta_minutes": 12,
+            "runtime_near": false,
+            "runtime_soft": true,
+            "runtime_soft_max": 12,
+            "runtime_status": "soft",
+            "search_query": "Tutu",
+            "search_query_reason": "normalized_title_year",
+            "search_year_used": 2026,
+            "title_conflict": true,
+            "title_exact": false,
+            "title_prefix_equivalence": false,
+            "year_conflict": true,
+            "year_evidence": "conflict",
+            "year_exact": false,
+            "year_near": false,
+            "year_status": "conflict"
+          },
+          "title": "Scott Pilgrim vs. the World",
+          "tmdb_id": 22538,
+          "warnings": [
+            "title_conflict",
+            "year_conflict",
+            "runtime_soft_penalty"
+          ]
+        },
+        {
+          "director": null,
+          "original_title": null,
+          "overview_excerpt": "Bella once again finds herself surrounded by danger as Seattle is ravaged by a string of mysterious killings and a malicious vampire continues her quest for revenge. In the midst of it all, she is forced to choose betwe…",
+          "popularity": 10.1936,
+          "poster_path": "/dK4Gi1UdMiHzHc7r7CZQG4IQ9Sr.jpg",
+          "release_year": 2010,
+          "runtime_min": null,
+          "score": 0.0001,
+          "search_query": "Tutu",
+          "search_query_reason": "normalized_title_year",
+          "search_year_used": 2026,
+          "signals": {
+            "available_weight": 0.75,
+            "contributions": {
+              "title_exact": {
+                "kind": "conflict",
+                "matched": false,
+                "weight": 0.45
+              },
+              "year": {
+                "kind": "conflict",
+                "matched": false,
+                "weight": 0.3
+              }
+            },
+            "director_candidate_normalized": [],
+            "director_conflict": false,
+            "director_overlap": false,
+            "director_source_normalized": [],
+            "director_status": "unavailable",
+            "director_weak_overlap": false,
+            "event_year_relaxed": false,
+            "external_id_exact": false,
+            "hard_conflict": true,
+            "matched_weight": 0.0,
+            "original_title_exact": false,
+            "popularity": 10.1936,
+            "runtime_compatible_max": 3,
+            "runtime_conflict": false,
+            "runtime_conflict_min": 25,
+            "runtime_delta_minutes": null,
+            "runtime_near": false,
+            "runtime_soft": false,
+            "runtime_soft_max": 12,
+            "runtime_status": "unavailable",
+            "search_query": "Tutu",
+            "search_query_reason": "normalized_title_year",
+            "search_year_used": 2026,
+            "title_conflict": true,
+            "title_exact": false,
+            "title_prefix_equivalence": false,
+            "year_conflict": true,
+            "year_evidence": "conflict",
+            "year_exact": false,
+            "year_near": false,
+            "year_status": "conflict"
+          },
+          "title": "The Twilight Saga: Eclipse",
+          "tmdb_id": 24021,
+          "warnings": [
+            "title_conflict",
+            "year_conflict"
+          ]
         }
       ],
       "directors_normalized": [],
       "directors_raw": null,
       "eligibility": "eligible",
       "entity_kind": "feature_film",
-      "film_id": "tmdb:1596306",
+      "film_id": "tmdb:1616135",
       "first_observed_at": null,
       "identity_type": "tmdb",
       "last_observed_at": null,
       "match_confidence": 1.0,
       "match_method": "automatic",
       "match_status": "confirmed_automatic",
-      "normalized_title": "Kikuyu Land",
+      "normalized_title": "Tutu",
       "presentation_labels": [],
       "provenance": {
-        "source_identity_key": "tasveer|id|165876",
+        "source_identity_key": "tasveer|id|167544",
         "tmdb_search_queries": [
           {
             "reason": "normalized_title_year",
-            "title": "Kikuyu Land",
+            "title": "Tutu",
             "year": 2026
           }
         ]
       },
-      "runtime_min": 96,
+      "runtime_min": 101,
       "signals": {
         "available_weight": 0.9,
         "contributions": {
@@ -55918,7 +55119,7 @@
           }
         },
         "director_candidate_normalized": [
-          "andrew h brown"
+          "sam pollard"
         ],
         "director_conflict": false,
         "director_overlap": false,
@@ -55930,7 +55131,7 @@
         "hard_conflict": false,
         "matched_weight": 0.9,
         "original_title_exact": false,
-        "popularity": 0.8883,
+        "popularity": 0.5322,
         "runtime_compatible_max": 3,
         "runtime_conflict": false,
         "runtime_conflict_min": 25,
@@ -55939,7 +55140,7 @@
         "runtime_soft": false,
         "runtime_soft_max": 12,
         "runtime_status": "match",
-        "search_query": "Kikuyu Land",
+        "search_query": "Tutu",
         "search_query_reason": "normalized_title_year",
         "search_year_used": 2026,
         "title_conflict": false,
@@ -55953,20 +55154,20 @@
       },
       "source_identities": [
         {
-          "showtime_film_key": "kikuyu-land",
+          "showtime_film_key": "tutu",
           "source": "tasveer",
-          "source_film_id": "165876",
-          "source_title": "Kikuyu Land (2026, Kenya)"
+          "source_film_id": "167544",
+          "source_title": "Tutu (2026, UK & Ireland, English)"
         }
       ],
-      "tmdb_id": 1596306,
+      "tmdb_id": 1616135,
       "tmdb_original_title": null,
-      "tmdb_overview_excerpt": "As a Nairobi journalist probes a land battle entangling the local government and a powerful multinational corporation, covered wounds are revealed and family secrets are exposed.",
-      "tmdb_poster_path": "/a5YGraLDDgg6kTB5MxBzzrWjyWc.jpg",
+      "tmdb_overview_excerpt": "Through never-before-seen archival footage and first-hand accounts of those who knew him best, the film traces Archbishop Desmond Tutu’s rise as the voice of the oppressed, guided by faith, hope and an understanding of …",
+      "tmdb_poster_path": "/tAKSVQcntHHEpwoE1hsmuQxelQe.jpg",
       "tmdb_release_year": 2026,
-      "tmdb_runtime_min": 96,
-      "tmdb_title": "Kikuyu Land",
-      "top_candidate_margin": null,
+      "tmdb_runtime_min": 101,
+      "tmdb_title": "Tutu",
+      "top_candidate_margin": 0.5741,
       "warnings": [],
       "year_hint": 2026,
       "year_interpretation": {
@@ -55978,7 +55179,7 @@
         "applied_rules": [
           "normalized_source_fallback"
         ],
-        "base_title": "Kikuyu Land (2026, Kenya)",
+        "base_title": "Tutu (2026, UK & Ireland, English)",
         "canonical_year_candidate": 2026,
         "event_labels": [],
         "event_phrase": null,
@@ -56624,8 +55825,213 @@
         "year_evidence": "derived_or_explicit",
         "year_mismatch_relaxed": false
       }
+    },
+    {
+      "auto_confirm_blocked_reason": null,
+      "candidates": [
+        {
+          "director": "Joe Russo",
+          "original_title": null,
+          "overview_excerpt": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered.",
+          "popularity": 307.1335,
+          "poster_path": "/jzPwsojjFStf5lR5Nm07w2hH56G.jpg",
+          "release_year": 2026,
+          "runtime_min": 165,
+          "score": 0.92,
+          "search_query": "Avengers: Doomsday",
+          "search_query_reason": "normalized_title_year",
+          "search_year_used": 2026,
+          "signals": {
+            "available_weight": 0.9,
+            "contributions": {
+              "runtime": {
+                "kind": "miss",
+                "matched": false,
+                "weight": 0.15
+              },
+              "title_exact": {
+                "kind": "match",
+                "matched": true,
+                "weight": 0.45
+              },
+              "year": {
+                "kind": "match",
+                "matched": true,
+                "weight": 0.3
+              }
+            },
+            "director_candidate_normalized": [
+              "joe russo"
+            ],
+            "director_conflict": false,
+            "director_overlap": false,
+            "director_source_normalized": [],
+            "director_status": "unavailable",
+            "director_weak_overlap": false,
+            "event_year_relaxed": false,
+            "external_id_exact": false,
+            "hard_conflict": false,
+            "matched_weight": 0.75,
+            "original_title_exact": false,
+            "popularity": 307.1335,
+            "runtime_compatible_max": 3,
+            "runtime_conflict": false,
+            "runtime_conflict_min": 25,
+            "runtime_delta_minutes": 14,
+            "runtime_near": false,
+            "runtime_soft": false,
+            "runtime_soft_max": 12,
+            "runtime_status": "miss",
+            "search_query": "Avengers: Doomsday",
+            "search_query_reason": "normalized_title_year",
+            "search_year_used": 2026,
+            "title_conflict": false,
+            "title_exact": true,
+            "title_prefix_equivalence": false,
+            "year_conflict": false,
+            "year_evidence": "compatible",
+            "year_exact": true,
+            "year_near": false,
+            "year_status": "match"
+          },
+          "title": "Avengers: Doomsday",
+          "tmdb_id": 1003596,
+          "warnings": [
+            "runtime_mismatch"
+          ]
+        }
+      ],
+      "directors_normalized": [],
+      "directors_raw": null,
+      "eligibility": "eligible",
+      "entity_kind": "feature_film",
+      "film_id": "tmdb:1003596",
+      "first_observed_at": null,
+      "identity_type": "tmdb",
+      "last_observed_at": null,
+      "match_confidence": 0.92,
+      "match_method": "automatic",
+      "match_status": "confirmed_automatic",
+      "normalized_title": "Avengers: Doomsday",
+      "presentation_labels": [],
+      "provenance": {
+        "source_identity_key": "tasveer|id|169030",
+        "tmdb_search_queries": [
+          {
+            "reason": "normalized_title_year",
+            "title": "Avengers: Doomsday",
+            "year": 2026
+          }
+        ]
+      },
+      "runtime_min": 151,
+      "signals": {
+        "available_weight": 0.9,
+        "contributions": {
+          "runtime": {
+            "kind": "miss",
+            "matched": false,
+            "weight": 0.15
+          },
+          "title_exact": {
+            "kind": "match",
+            "matched": true,
+            "weight": 0.45
+          },
+          "year": {
+            "kind": "match",
+            "matched": true,
+            "weight": 0.3
+          }
+        },
+        "director_candidate_normalized": [
+          "joe russo"
+        ],
+        "director_conflict": false,
+        "director_overlap": false,
+        "director_source_normalized": [],
+        "director_status": "unavailable",
+        "director_weak_overlap": false,
+        "event_year_relaxed": false,
+        "external_id_exact": false,
+        "hard_conflict": false,
+        "matched_weight": 0.75,
+        "original_title_exact": false,
+        "popularity": 307.1335,
+        "runtime_compatible_max": 3,
+        "runtime_conflict": false,
+        "runtime_conflict_min": 25,
+        "runtime_delta_minutes": 14,
+        "runtime_near": false,
+        "runtime_soft": false,
+        "runtime_soft_max": 12,
+        "runtime_status": "miss",
+        "search_query": "Avengers: Doomsday",
+        "search_query_reason": "normalized_title_year",
+        "search_year_used": 2026,
+        "title_conflict": false,
+        "title_exact": true,
+        "title_prefix_equivalence": false,
+        "year_conflict": false,
+        "year_evidence": "compatible",
+        "year_exact": true,
+        "year_near": false,
+        "year_status": "match"
+      },
+      "source_identities": [
+        {
+          "showtime_film_key": "avengers-doomsday",
+          "source": "tasveer",
+          "source_film_id": "169030",
+          "source_title": "Avengers: Doomsday (2026, US, Englsih)"
+        }
+      ],
+      "tmdb_id": 1003596,
+      "tmdb_original_title": null,
+      "tmdb_overview_excerpt": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered.",
+      "tmdb_poster_path": "/jzPwsojjFStf5lR5Nm07w2hH56G.jpg",
+      "tmdb_release_year": 2026,
+      "tmdb_runtime_min": 165,
+      "tmdb_title": "Avengers: Doomsday",
+      "top_candidate_margin": null,
+      "warnings": [
+        "runtime_mismatch"
+      ],
+      "year_hint": 2026,
+      "year_interpretation": {
+        "alternate_search_title": null,
+        "anniversary_year_derived": false,
+        "anniversary_years": null,
+        "applied_alias": null,
+        "applied_alias_id": null,
+        "applied_rules": [
+          "normalized_source_fallback"
+        ],
+        "base_title": "Avengers: Doomsday (2026, US, Englsih)",
+        "canonical_year_candidate": 2026,
+        "event_labels": [],
+        "event_phrase": null,
+        "event_year": null,
+        "event_year_not_canonical": false,
+        "format_tags": [],
+        "presentation_labels": [],
+        "product_year": null,
+        "product_year_weak": false,
+        "program_series": null,
+        "removed_phrases": [],
+        "scoring_year": 2026,
+        "search_abbreviation": null,
+        "search_year": 2026,
+        "title_years": [
+          2026
+        ],
+        "warnings": [],
+        "year_confidence": "explicit",
+        "year_evidence": "derived_or_explicit",
+        "year_mismatch_relaxed": false
+      }
     }
   ],
-  "generated_at": "2026-12-05T15:59:12+00:00",
+  "generated_at": "2026-12-06T16:00:41+00:00",
   "schema_version": "1.0.0"
 }
