@@ -1,12 +1,12 @@
 {
   "catalog_path": "data/film_identity/film_identity_catalog.json",
   "collisions": 0,
-  "coverage_rate": 0.5828877005347594,
-  "generated_at": "2026-12-05T16:00:31+00:00",
+  "coverage_rate": 0.5815217391304348,
+  "generated_at": "2026-12-06T14:59:49+00:00",
   "index_size": 126,
   "invalid_identities": 0,
-  "mapping_misses": 78,
-  "non_null_film_id": 109,
+  "mapping_misses": 77,
+  "non_null_film_id": 107,
   "notes": [
     "Public film_id emits confirmed tmdb:<id> only; unmatched/program → null.",
     "Mapping key is source_identity_key (source|id|sid preferred).",
@@ -14,11 +14,11 @@
     "Saved/Seen/NI readers prefer filmId with showtimeFilmKey aliases (T-FILMID-03).",
     "Film Detail / Home / Search join enrichment by exact filmId only."
   ],
-  "null_film_id": 78,
+  "null_film_id": 77,
   "per_source": {
     "amc": {
-      "films": 84,
-      "null_film_id": 44,
+      "films": 83,
+      "null_film_id": 43,
       "with_film_id": 40
     },
     "anderson_school": {
@@ -27,9 +27,9 @@
       "with_film_id": 2
     },
     "beacon": {
-      "films": 33,
+      "films": 32,
       "null_film_id": 10,
-      "with_film_id": 23
+      "with_film_id": 22
     },
     "central_cinema": {
       "films": 2,
@@ -47,9 +47,9 @@
       "with_film_id": 6
     },
     "nwff": {
-      "films": 30,
+      "films": 29,
       "null_film_id": 10,
-      "with_film_id": 20
+      "with_film_id": 19
     },
     "siff": {
       "films": 33,
@@ -57,17 +57,26 @@
       "with_film_id": 28
     },
     "tasveer": {
-      "films": 5,
+      "films": 4,
       "null_film_id": 1,
-      "with_film_id": 4
+      "with_film_id": 3
     }
+  },
+  "performance_identity": {
+    "ambiguous": 0,
+    "inherited_from_registry": 11,
+    "matched": 0,
+    "registry_path": "data/performance_identity/performance_identity_current.json",
+    "registry_persisted": false,
+    "registry_upserts": 0,
+    "unmatched_gi": 11
   },
   "repeated_canonical_across_films": 5,
   "schema_version": "1.0.0",
   "source_fallback_emitted": 0,
   "status": "ok",
-  "total_public_films": 187,
-  "unique_tmdb_ids": 104,
+  "total_public_films": 184,
+  "unique_tmdb_ids": 102,
   "warning_count": 0,
   "warnings": []
 }

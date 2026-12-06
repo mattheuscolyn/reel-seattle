@@ -1,21 +1,21 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-05T07:14:15-08:00",
+  "generated_at": "2026-12-06T07:09:39-08:00",
   "audit_kind": "film_pipeline_source_metadata",
   "logs_dir": "data/daily_logs",
   "sources": {
     "amc": {
       "status": "ok",
-      "latest_log": "data/daily_logs/2026-12-05_amc.json",
-      "generated_at": "2026-12-05T07:01:14-08:00",
-      "record_count": 7499,
+      "latest_log": "data/daily_logs/2026-12-06_amc.json",
+      "generated_at": "2026-12-06T06:59:17-08:00",
+      "record_count": 7113,
       "malformed_record_count": 0,
       "warning_count": 0,
       "error_count": 0,
-      "source_identity_count": 84,
+      "source_identity_count": 83,
       "eligible_feature_count": 70,
       "title": {
-        "with_title": 84,
+        "with_title": 83,
         "missing": 0
       },
       "runtime": {
@@ -42,7 +42,7 @@
       },
       "cleanup": {
         "adapter_cleaned_identity_count": 0,
-        "matcher_cleaned_identity_count": 22,
+        "matcher_cleaned_identity_count": 21,
         "adapter_cleanup_samples": [],
         "matcher_cleanup_samples": [
           {
@@ -57,13 +57,6 @@
             "matcher_title": "It's a Wonderful Life",
             "rules": [
               "presentation_trailing_atoms"
-            ]
-          },
-          {
-            "source_title": "MET Opera: Samson et Dalila (2026)",
-            "matcher_title": "MET Opera: Samson et Dalila",
-            "rules": [
-              "film_year_paren"
             ]
           },
           {
@@ -114,6 +107,13 @@
             "rules": [
               "film_year_paren"
             ]
+          },
+          {
+            "source_title": "MET Opera: Parsifal Encore (2027)",
+            "matcher_title": "MET Opera: Parsifal Encore",
+            "rules": [
+              "film_year_paren"
+            ]
           }
         ]
       },
@@ -122,7 +122,7 @@
         "samples": []
       },
       "entity_kind_counts": {
-        "broadcast_event": 10,
+        "broadcast_event": 9,
         "feature_film": 70,
         "live_event": 2,
         "mystery_screening": 2
@@ -462,22 +462,6 @@
           "matcher_cleanup": false,
           "normalization_rules": [
             "normalized_source_fallback"
-          ]
-        },
-        {
-          "source_identity_key": "id:83930",
-          "source_title": "MET Opera: Samson et Dalila (2026)",
-          "adapter_identity_title": null,
-          "matcher_title": "MET Opera: Samson et Dalila",
-          "program_series": null,
-          "runtime_min": 234,
-          "release_year": null,
-          "eligibility": "non_film",
-          "entity_kind": "broadcast_event",
-          "adapter_cleanup": false,
-          "matcher_cleanup": true,
-          "normalization_rules": [
-            "film_year_paren"
           ]
         },
         {
@@ -1478,9 +1462,9 @@
     },
     "siff": {
       "status": "ok",
-      "latest_log": "data/daily_logs/2026-12-05_siff.json",
-      "generated_at": "2026-12-05T07:00:35-08:00",
-      "record_count": 200,
+      "latest_log": "data/daily_logs/2026-12-06_siff.json",
+      "generated_at": "2026-12-06T06:58:36-08:00",
+      "record_count": 186,
       "malformed_record_count": 0,
       "warning_count": 7,
       "error_count": 0,
@@ -2207,20 +2191,20 @@
     },
     "beacon": {
       "status": "ok",
-      "latest_log": "data/daily_logs/2026-12-05_beacon.json",
-      "generated_at": "2026-12-05T07:00:35-08:00",
-      "record_count": 53,
+      "latest_log": "data/daily_logs/2026-12-06_beacon.json",
+      "generated_at": "2026-12-06T06:58:36-08:00",
+      "record_count": 51,
       "malformed_record_count": 0,
       "warning_count": 0,
       "error_count": 0,
-      "source_identity_count": 33,
-      "eligible_feature_count": 31,
+      "source_identity_count": 32,
+      "eligible_feature_count": 30,
       "title": {
-        "with_title": 33,
+        "with_title": 32,
         "missing": 0
       },
       "runtime": {
-        "eligible_features_with_runtime": 30,
+        "eligible_features_with_runtime": 29,
         "eligible_features_missing_runtime": 1,
         "missing_feature_samples": [
           "?????? CINEMA"
@@ -2228,7 +2212,7 @@
       },
       "release_year": {
         "strategy": "source_page_when_published",
-        "eligible_features_with_year": 28,
+        "eligible_features_with_year": 27,
         "eligible_features_missing_year": 3,
         "missing_feature_samples": [
           "?????? CINEMA",
@@ -2280,7 +2264,7 @@
         ]
       },
       "entity_kind_counts": {
-        "feature_film": 31,
+        "feature_film": 30,
         "multi_feature_program": 1,
         "mystery_screening": 1
       },
@@ -2750,22 +2734,6 @@
           ]
         },
         {
-          "source_identity_key": "id:the-living-end",
-          "source_title": "THE LIVING END",
-          "adapter_identity_title": null,
-          "matcher_title": "The Living End",
-          "program_series": null,
-          "runtime_min": 84,
-          "release_year": 1992,
-          "eligibility": "eligible",
-          "entity_kind": "feature_film",
-          "adapter_cleanup": false,
-          "matcher_cleanup": false,
-          "normalization_rules": [
-            "normalized_source_fallback"
-          ]
-        },
-        {
           "source_identity_key": "id:the-palm-beach-story",
           "source_title": "THE PALM BEACH STORY",
           "adapter_identity_title": null,
@@ -2817,20 +2785,20 @@
     },
     "nwff": {
       "status": "ok",
-      "latest_log": "data/daily_logs/2026-12-05_nwff.json",
-      "generated_at": "2026-12-05T06:59:04-08:00",
-      "record_count": 88,
+      "latest_log": "data/daily_logs/2026-12-06_nwff.json",
+      "generated_at": "2026-12-06T06:57:20-08:00",
+      "record_count": 84,
       "malformed_record_count": 0,
       "warning_count": 0,
       "error_count": 0,
-      "source_identity_count": 30,
-      "eligible_feature_count": 28,
+      "source_identity_count": 29,
+      "eligible_feature_count": 27,
       "title": {
-        "with_title": 30,
+        "with_title": 29,
         "missing": 0
       },
       "runtime": {
-        "eligible_features_with_runtime": 27,
+        "eligible_features_with_runtime": 26,
         "eligible_features_missing_runtime": 1,
         "missing_feature_samples": [
           "Tr*nny Jackass"
@@ -2838,7 +2806,7 @@
       },
       "release_year": {
         "strategy": "source_page_when_published",
-        "eligible_features_with_year": 26,
+        "eligible_features_with_year": 25,
         "eligible_features_missing_year": 2,
         "missing_feature_samples": [
           "23rd Annual Animation Show of Shows",
@@ -3010,7 +2978,7 @@
         ]
       },
       "entity_kind_counts": {
-        "feature_film": 28,
+        "feature_film": 27,
         "shorts_program": 2
       },
       "identities": [
@@ -3054,22 +3022,6 @@
           "program_series": null,
           "runtime_min": 124,
           "release_year": 1980,
-          "eligibility": "eligible",
-          "entity_kind": "feature_film",
-          "adapter_cleanup": false,
-          "matcher_cleanup": false,
-          "normalization_rules": [
-            "normalized_source_fallback"
-          ]
-        },
-        {
-          "source_identity_key": "id:carol",
-          "source_title": "Carol",
-          "adapter_identity_title": null,
-          "matcher_title": "Carol",
-          "program_series": null,
-          "runtime_min": 118,
-          "release_year": 2015,
           "eligibility": "eligible",
           "entity_kind": "feature_film",
           "adapter_cleanup": false,
@@ -3499,8 +3451,8 @@
     },
     "central_cinema": {
       "status": "ok",
-      "latest_log": "data/daily_logs/2026-12-05_central_cinema.json",
-      "generated_at": "2026-12-05T06:59:23-08:00",
+      "latest_log": "data/daily_logs/2026-12-06_central_cinema.json",
+      "generated_at": "2026-12-06T06:57:40-08:00",
       "record_count": 9,
       "malformed_record_count": 0,
       "warning_count": 0,
@@ -3575,8 +3527,8 @@
     },
     "grand_illusion": {
       "status": "ok",
-      "latest_log": "data/daily_logs/2026-12-05_grand_illusion.json",
-      "generated_at": "2026-12-05T07:00:32-08:00",
+      "latest_log": "data/daily_logs/2026-12-06_grand_illusion.json",
+      "generated_at": "2026-12-06T06:58:34-08:00",
       "record_count": 18,
       "malformed_record_count": 0,
       "warning_count": 0,
@@ -3814,42 +3766,36 @@
     },
     "tasveer": {
       "status": "ok",
-      "latest_log": "data/daily_logs/2026-12-05_tasveer.json",
-      "generated_at": "2026-12-05T07:00:33-08:00",
-      "record_count": 26,
+      "latest_log": "data/daily_logs/2026-12-06_tasveer.json",
+      "generated_at": "2026-12-06T06:58:34-08:00",
+      "record_count": 38,
       "malformed_record_count": 0,
       "warning_count": 0,
       "error_count": 0,
-      "source_identity_count": 5,
-      "eligible_feature_count": 5,
+      "source_identity_count": 4,
+      "eligible_feature_count": 4,
       "title": {
-        "with_title": 5,
+        "with_title": 4,
         "missing": 0
       },
       "runtime": {
-        "eligible_features_with_runtime": 5,
+        "eligible_features_with_runtime": 4,
         "eligible_features_missing_runtime": 0,
         "missing_feature_samples": []
       },
       "release_year": {
         "strategy": "source_title_when_present",
         "eligible_features_with_year": 4,
-        "eligible_features_missing_year": 1,
-        "missing_feature_samples": [
-          "Queering India (India, 2026) With Post-Film Q&A"
-        ]
+        "eligible_features_missing_year": 0,
+        "missing_feature_samples": []
       },
       "cleanup": {
         "adapter_cleaned_identity_count": 4,
-        "matcher_cleaned_identity_count": 1,
+        "matcher_cleaned_identity_count": 0,
         "adapter_cleanup_samples": [
           {
-            "source_title": "Club Kid (2026, USA, English)",
-            "identity_title": "Club Kid"
-          },
-          {
-            "source_title": "Kikuyu Land (2026, Kenya)",
-            "identity_title": "Kikuyu Land"
+            "source_title": "Tutu (2026, UK & Ireland, English)",
+            "identity_title": "Tutu"
           },
           {
             "source_title": "Josephine (2026, US, English)",
@@ -3858,65 +3804,29 @@
           {
             "source_title": "Hundreds Of Beavers (2022, US, English)",
             "identity_title": "Hundreds Of Beavers"
+          },
+          {
+            "source_title": "Avengers: Doomsday (2026, US, Englsih)",
+            "identity_title": "Avengers: Doomsday"
           }
         ],
-        "matcher_cleanup_samples": [
-          {
-            "source_title": "Queering India (India, 2026) With Post-Film Q&A",
-            "matcher_title": "Queering India (India, 2026) With Post-Film",
-            "rules": [
-              "presentation_trailing_atoms"
-            ]
-          }
-        ]
+        "matcher_cleanup_samples": []
       },
       "series": {
         "identity_count": 0,
         "samples": []
       },
       "entity_kind_counts": {
-        "feature_film": 5
+        "feature_film": 4
       },
       "identities": [
         {
-          "source_identity_key": "id:165670",
-          "source_title": "Club Kid (2026, USA, English)",
-          "adapter_identity_title": "Club Kid",
-          "matcher_title": "Club Kid (2026, USA, English)",
+          "source_identity_key": "id:167544",
+          "source_title": "Tutu (2026, UK & Ireland, English)",
+          "adapter_identity_title": "Tutu",
+          "matcher_title": "Tutu (2026, UK & Ireland, English)",
           "program_series": null,
-          "runtime_min": 122,
-          "release_year": 2026,
-          "eligibility": "eligible",
-          "entity_kind": "feature_film",
-          "adapter_cleanup": true,
-          "matcher_cleanup": false,
-          "normalization_rules": [
-            "normalized_source_fallback"
-          ]
-        },
-        {
-          "source_identity_key": "id:165708",
-          "source_title": "Queering India (India, 2026) With Post-Film Q&A",
-          "adapter_identity_title": null,
-          "matcher_title": "Queering India (India, 2026) With Post-Film",
-          "program_series": null,
-          "runtime_min": 63,
-          "release_year": null,
-          "eligibility": "eligible",
-          "entity_kind": "feature_film",
-          "adapter_cleanup": false,
-          "matcher_cleanup": true,
-          "normalization_rules": [
-            "presentation_trailing_atoms"
-          ]
-        },
-        {
-          "source_identity_key": "id:165876",
-          "source_title": "Kikuyu Land (2026, Kenya)",
-          "adapter_identity_title": "Kikuyu Land",
-          "matcher_title": "Kikuyu Land (2026, Kenya)",
-          "program_series": null,
-          "runtime_min": 96,
+          "runtime_min": 101,
           "release_year": 2026,
           "eligibility": "eligible",
           "entity_kind": "feature_film",
@@ -3957,14 +3867,30 @@
           "normalization_rules": [
             "normalized_source_fallback"
           ]
+        },
+        {
+          "source_identity_key": "id:169030",
+          "source_title": "Avengers: Doomsday (2026, US, Englsih)",
+          "adapter_identity_title": "Avengers: Doomsday",
+          "matcher_title": "Avengers: Doomsday (2026, US, Englsih)",
+          "program_series": null,
+          "runtime_min": 151,
+          "release_year": 2026,
+          "eligibility": "eligible",
+          "entity_kind": "feature_film",
+          "adapter_cleanup": true,
+          "matcher_cleanup": false,
+          "normalization_rules": [
+            "normalized_source_fallback"
+          ]
         }
       ]
     },
     "anderson_school": {
       "status": "ok",
-      "latest_log": "data/daily_logs/2026-12-05_anderson_school.json",
-      "generated_at": "2026-12-05T07:00:34-08:00",
-      "record_count": 54,
+      "latest_log": "data/daily_logs/2026-12-06_anderson_school.json",
+      "generated_at": "2026-12-06T06:58:36-08:00",
+      "record_count": 51,
       "malformed_record_count": 0,
       "warning_count": 0,
       "error_count": 0,
@@ -4319,9 +4245,9 @@
     },
     "majestic_bay": {
       "status": "ok",
-      "latest_log": "data/daily_logs/2026-12-05_majestic_bay.json",
-      "generated_at": "2026-12-05T07:00:35-08:00",
-      "record_count": 87,
+      "latest_log": "data/daily_logs/2026-12-06_majestic_bay.json",
+      "generated_at": "2026-12-06T06:58:36-08:00",
+      "record_count": 79,
       "malformed_record_count": 0,
       "warning_count": 0,
       "error_count": 0,
@@ -4526,7 +4452,6 @@
       "nwff",
       "central_cinema",
       "grand_illusion",
-      "tasveer",
       "stg"
     ],
     "sources_where_listing_does_not_expose_release_year": [
