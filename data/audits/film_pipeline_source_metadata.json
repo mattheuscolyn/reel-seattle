@@ -1,35 +1,34 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-06T07:09:39-08:00",
+  "generated_at": "2026-12-07T10:13:18-08:00",
   "audit_kind": "film_pipeline_source_metadata",
   "logs_dir": "data/daily_logs",
   "sources": {
     "amc": {
       "status": "ok",
-      "latest_log": "data/daily_logs/2026-12-06_amc.json",
-      "generated_at": "2026-12-06T06:59:17-08:00",
-      "record_count": 7113,
+      "latest_log": "data/daily_logs/2026-12-07_amc.json",
+      "generated_at": "2026-12-07T10:02:03-08:00",
+      "record_count": 6764,
       "malformed_record_count": 0,
       "warning_count": 0,
       "error_count": 0,
-      "source_identity_count": 83,
-      "eligible_feature_count": 70,
+      "source_identity_count": 80,
+      "eligible_feature_count": 67,
       "title": {
-        "with_title": 83,
+        "with_title": 80,
         "missing": 0
       },
       "runtime": {
-        "eligible_features_with_runtime": 70,
+        "eligible_features_with_runtime": 67,
         "eligible_features_missing_runtime": 0,
         "missing_feature_samples": []
       },
       "release_year": {
         "strategy": "source_catalog_join",
         "eligible_features_with_year": 0,
-        "eligible_features_missing_year": 70,
+        "eligible_features_missing_year": 67,
         "missing_feature_samples": [
           "Avengers: Doomsday",
-          "Forgotten Island",
           "Disney's Hexed",
           "The Cat in the Hat",
           "Dune: Part Three",
@@ -37,7 +36,8 @@
           "Violent Night 2",
           "Jumanji: Open World",
           "Werwulf",
-          "The Angry Birds Movie 3"
+          "The Angry Birds Movie 3",
+          "Focker In-Law"
         ]
       },
       "cleanup": {
@@ -123,7 +123,7 @@
       },
       "entity_kind_counts": {
         "broadcast_event": 9,
-        "feature_film": 70,
+        "feature_film": 67,
         "live_event": 2,
         "mystery_screening": 2
       },
@@ -135,22 +135,6 @@
           "matcher_title": "Avengers: Doomsday",
           "program_series": null,
           "runtime_min": 151,
-          "release_year": null,
-          "eligibility": "eligible",
-          "entity_kind": "feature_film",
-          "adapter_cleanup": false,
-          "matcher_cleanup": false,
-          "normalization_rules": [
-            "normalized_source_fallback"
-          ]
-        },
-        {
-          "source_identity_key": "id:71470",
-          "source_title": "Forgotten Island",
-          "adapter_identity_title": null,
-          "matcher_title": "Forgotten Island",
-          "program_series": null,
-          "runtime_min": 109,
           "release_year": null,
           "eligibility": "eligible",
           "entity_kind": "feature_film",
@@ -1059,35 +1043,19 @@
           ]
         },
         {
-          "source_identity_key": "id:85376",
-          "source_title": "ZERO A.D.: The Birth of Christ Early Access Event",
+          "source_identity_key": "id:85358",
+          "source_title": "The Holiday - 20th Anniversary",
           "adapter_identity_title": null,
-          "matcher_title": "ZERO A.D.: The Birth of Christ Early Access Event",
+          "matcher_title": "The Holiday",
           "program_series": null,
-          "runtime_min": 115,
-          "release_year": null,
-          "eligibility": "eligible",
-          "entity_kind": "feature_film",
-          "adapter_cleanup": false,
-          "matcher_cleanup": false,
-          "normalization_rules": [
-            "normalized_source_fallback"
-          ]
-        },
-        {
-          "source_identity_key": "id:85431",
-          "source_title": "RBO - Nutcracker (2026)",
-          "adapter_identity_title": null,
-          "matcher_title": "RBO - Nutcracker",
-          "program_series": null,
-          "runtime_min": 130,
+          "runtime_min": 135,
           "release_year": null,
           "eligibility": "eligible",
           "entity_kind": "feature_film",
           "adapter_cleanup": false,
           "matcher_cleanup": true,
           "normalization_rules": [
-            "film_year_paren"
+            "presentation_segment"
           ]
         },
         {
@@ -1241,22 +1209,6 @@
           "matcher_title": "Project Hail Mary",
           "program_series": null,
           "runtime_min": 157,
-          "release_year": null,
-          "eligibility": "eligible",
-          "entity_kind": "feature_film",
-          "adapter_cleanup": false,
-          "matcher_cleanup": false,
-          "normalization_rules": [
-            "normalized_source_fallback"
-          ]
-        },
-        {
-          "source_identity_key": "id:85597",
-          "source_title": "Prince 3121 Las Vegas Live",
-          "adapter_identity_title": null,
-          "matcher_title": "Prince 3121 Las Vegas Live",
-          "program_series": null,
-          "runtime_min": 115,
           "release_year": null,
           "eligibility": "eligible",
           "entity_kind": "feature_film",
@@ -1462,20 +1414,20 @@
     },
     "siff": {
       "status": "ok",
-      "latest_log": "data/daily_logs/2026-12-06_siff.json",
-      "generated_at": "2026-12-06T06:58:36-08:00",
-      "record_count": 186,
+      "latest_log": "data/daily_logs/2026-12-07_siff.json",
+      "generated_at": "2026-12-07T10:01:18-08:00",
+      "record_count": 171,
       "malformed_record_count": 0,
       "warning_count": 7,
       "error_count": 0,
-      "source_identity_count": 33,
-      "eligible_feature_count": 32,
+      "source_identity_count": 31,
+      "eligible_feature_count": 30,
       "title": {
-        "with_title": 33,
+        "with_title": 31,
         "missing": 0
       },
       "runtime": {
-        "eligible_features_with_runtime": 31,
+        "eligible_features_with_runtime": 29,
         "eligible_features_missing_runtime": 1,
         "missing_feature_samples": [
           "The Debut"
@@ -1483,13 +1435,13 @@
       },
       "release_year": {
         "strategy": "source_page_metadata",
-        "eligible_features_with_year": 32,
+        "eligible_features_with_year": 30,
         "eligible_features_missing_year": 0,
         "missing_feature_samples": []
       },
       "cleanup": {
-        "adapter_cleaned_identity_count": 12,
-        "matcher_cleaned_identity_count": 12,
+        "adapter_cleaned_identity_count": 11,
+        "matcher_cleaned_identity_count": 11,
         "adapter_cleanup_samples": [
           {
             "source_title": "Holiday Favorites: Fiddler on the Roof Sing-along",
@@ -1512,10 +1464,6 @@
             "identity_title": "The Outsiders (35mm)"
           },
           {
-            "source_title": "SIFF Book Club: Twilight (35mm)",
-            "identity_title": "Twilight (35mm)"
-          },
-          {
             "source_title": "SIFF Movie Club: 20,000 Species of Bees",
             "identity_title": "20,000 Species of Bees"
           },
@@ -1530,6 +1478,10 @@
           {
             "source_title": "SIFF Movie Club: Mary and Max (35mm)",
             "identity_title": "Mary and Max (35mm)"
+          },
+          {
+            "source_title": "SIFF Movie Club: Midnight (35mm)",
+            "identity_title": "Midnight (35mm)"
           }
         ],
         "matcher_cleanup_samples": [
@@ -1569,13 +1521,6 @@
             ]
           },
           {
-            "source_title": "SIFF Book Club: Twilight (35mm)",
-            "matcher_title": "SIFF Book Club: Twilight",
-            "rules": [
-              "format_or_accessibility_paren"
-            ]
-          },
-          {
             "source_title": "SIFF Movie Club: 20,000 Species of Bees",
             "matcher_title": "20,000 Species of Bees",
             "rules": [
@@ -1603,11 +1548,19 @@
               "program_series:siff-movie-club",
               "format_or_accessibility_paren"
             ]
+          },
+          {
+            "source_title": "SIFF Movie Club: Midnight (35mm)",
+            "matcher_title": "Midnight",
+            "rules": [
+              "program_series:siff-movie-club",
+              "format_or_accessibility_paren"
+            ]
           }
         ]
       },
       "series": {
-        "identity_count": 17,
+        "identity_count": 16,
         "samples": [
           {
             "source_title": "Community Screening: Singin’ In the Rain",
@@ -1638,21 +1591,21 @@
             "program_series": "SIFF Book Club"
           },
           {
-            "source_title": "SIFF Book Club: Twilight (35mm)",
-            "program_series": "SIFF Book Club"
-          },
-          {
             "source_title": "SIFF Movie Club: 20,000 Species of Bees",
             "program_series": "SIFF Movie Club"
           },
           {
             "source_title": "SIFF Movie Club: Damnation",
             "program_series": "SIFF Movie Club"
+          },
+          {
+            "source_title": "SIFF Movie Club: Days of Heaven",
+            "program_series": "SIFF Movie Club"
           }
         ]
       },
       "entity_kind_counts": {
-        "feature_film": 32,
+        "feature_film": 30,
         "multi_feature_program": 1
       },
       "identities": [
@@ -1810,22 +1763,6 @@
           "release_year": 2026,
           "eligibility": "non_film",
           "entity_kind": "multi_feature_program",
-          "adapter_cleanup": false,
-          "matcher_cleanup": false,
-          "normalization_rules": [
-            "normalized_source_fallback"
-          ]
-        },
-        {
-          "source_identity_key": "id:cinema/in-theaters/on-the-road",
-          "source_title": "On The Road",
-          "adapter_identity_title": null,
-          "matcher_title": "On The Road",
-          "program_series": null,
-          "runtime_min": 93,
-          "release_year": 2025,
-          "eligibility": "eligible",
-          "entity_kind": "feature_film",
           "adapter_cleanup": false,
           "matcher_cleanup": false,
           "normalization_rules": [
@@ -2025,22 +1962,6 @@
           ]
         },
         {
-          "source_identity_key": "id:programs-and-events/siff-book-club/twilight",
-          "source_title": "SIFF Book Club: Twilight (35mm)",
-          "adapter_identity_title": "Twilight (35mm)",
-          "matcher_title": "SIFF Book Club: Twilight",
-          "program_series": "SIFF Book Club",
-          "runtime_min": 127,
-          "release_year": 2008,
-          "eligibility": "eligible",
-          "entity_kind": "feature_film",
-          "adapter_cleanup": true,
-          "matcher_cleanup": true,
-          "normalization_rules": [
-            "format_or_accessibility_paren"
-          ]
-        },
-        {
           "source_identity_key": "id:programs-and-events/siff-movie-club/20000-species-of-bees",
           "source_title": "SIFF Movie Club: 20,000 Species of Bees",
           "adapter_identity_title": "20,000 Species of Bees",
@@ -2191,9 +2112,9 @@
     },
     "beacon": {
       "status": "ok",
-      "latest_log": "data/daily_logs/2026-12-06_beacon.json",
-      "generated_at": "2026-12-06T06:58:36-08:00",
-      "record_count": 51,
+      "latest_log": "data/daily_logs/2026-12-07_beacon.json",
+      "generated_at": "2026-12-07T10:01:18-08:00",
+      "record_count": 49,
       "malformed_record_count": 0,
       "warning_count": 0,
       "error_count": 0,
@@ -2785,20 +2706,20 @@
     },
     "nwff": {
       "status": "ok",
-      "latest_log": "data/daily_logs/2026-12-06_nwff.json",
-      "generated_at": "2026-12-06T06:57:20-08:00",
-      "record_count": 84,
+      "latest_log": "data/daily_logs/2026-12-07_nwff.json",
+      "generated_at": "2026-12-07T09:59:41-08:00",
+      "record_count": 80,
       "malformed_record_count": 0,
       "warning_count": 0,
       "error_count": 0,
-      "source_identity_count": 29,
-      "eligible_feature_count": 27,
+      "source_identity_count": 28,
+      "eligible_feature_count": 26,
       "title": {
-        "with_title": 29,
+        "with_title": 28,
         "missing": 0
       },
       "runtime": {
-        "eligible_features_with_runtime": 26,
+        "eligible_features_with_runtime": 25,
         "eligible_features_missing_runtime": 1,
         "missing_feature_samples": [
           "Tr*nny Jackass"
@@ -2806,7 +2727,7 @@
       },
       "release_year": {
         "strategy": "source_page_when_published",
-        "eligible_features_with_year": 25,
+        "eligible_features_with_year": 24,
         "eligible_features_missing_year": 2,
         "missing_feature_samples": [
           "23rd Annual Animation Show of Shows",
@@ -2978,7 +2899,7 @@
         ]
       },
       "entity_kind_counts": {
-        "feature_film": 27,
+        "feature_film": 26,
         "shorts_program": 2
       },
       "identities": [
@@ -3430,50 +3351,35 @@
           "normalization_rules": [
             "normalized_source_fallback"
           ]
-        },
-        {
-          "source_identity_key": "id:zero-patience",
-          "source_title": "Zero Patience",
-          "adapter_identity_title": null,
-          "matcher_title": "Zero Patience",
-          "program_series": null,
-          "runtime_min": 97,
-          "release_year": 1993,
-          "eligibility": "eligible",
-          "entity_kind": "feature_film",
-          "adapter_cleanup": false,
-          "matcher_cleanup": false,
-          "normalization_rules": [
-            "normalized_source_fallback"
-          ]
         }
       ]
     },
     "central_cinema": {
       "status": "ok",
-      "latest_log": "data/daily_logs/2026-12-06_central_cinema.json",
-      "generated_at": "2026-12-06T06:57:40-08:00",
-      "record_count": 9,
+      "latest_log": "data/daily_logs/2026-12-07_central_cinema.json",
+      "generated_at": "2026-12-07T10:00:00-08:00",
+      "record_count": 8,
       "malformed_record_count": 0,
       "warning_count": 0,
       "error_count": 0,
-      "source_identity_count": 2,
-      "eligible_feature_count": 2,
+      "source_identity_count": 3,
+      "eligible_feature_count": 3,
       "title": {
-        "with_title": 2,
+        "with_title": 3,
         "missing": 0
       },
       "runtime": {
-        "eligible_features_with_runtime": 2,
+        "eligible_features_with_runtime": 3,
         "eligible_features_missing_runtime": 0,
         "missing_feature_samples": []
       },
       "release_year": {
         "strategy": "source_page_when_published",
         "eligible_features_with_year": 0,
-        "eligible_features_missing_year": 2,
+        "eligible_features_missing_year": 3,
         "missing_feature_samples": [
           "Scrooged",
+          "Seattle Scare Society: Blademas II",
           "The Muppet Christmas Carol"
         ]
       },
@@ -3488,7 +3394,7 @@
         "samples": []
       },
       "entity_kind_counts": {
-        "feature_film": 2
+        "feature_film": 3
       },
       "identities": [
         {
@@ -3498,6 +3404,22 @@
           "matcher_title": "Scrooged",
           "program_series": null,
           "runtime_min": 101,
+          "release_year": null,
+          "eligibility": "eligible",
+          "entity_kind": "feature_film",
+          "adapter_cleanup": false,
+          "matcher_cleanup": false,
+          "normalization_rules": [
+            "normalized_source_fallback"
+          ]
+        },
+        {
+          "source_identity_key": "id:seattle-scare-society-blademas-ii",
+          "source_title": "Seattle Scare Society: Blademas II",
+          "adapter_identity_title": null,
+          "matcher_title": "Seattle Scare Society: Blademas II",
+          "program_series": null,
+          "runtime_min": 117,
           "release_year": null,
           "eligibility": "eligible",
           "entity_kind": "feature_film",
@@ -3527,8 +3449,8 @@
     },
     "grand_illusion": {
       "status": "ok",
-      "latest_log": "data/daily_logs/2026-12-06_grand_illusion.json",
-      "generated_at": "2026-12-06T06:58:34-08:00",
+      "latest_log": "data/daily_logs/2026-12-07_grand_illusion.json",
+      "generated_at": "2026-12-07T10:01:16-08:00",
       "record_count": 18,
       "malformed_record_count": 0,
       "warning_count": 0,
@@ -3766,9 +3688,9 @@
     },
     "tasveer": {
       "status": "ok",
-      "latest_log": "data/daily_logs/2026-12-06_tasveer.json",
-      "generated_at": "2026-12-06T06:58:34-08:00",
-      "record_count": 38,
+      "latest_log": "data/daily_logs/2026-12-07_tasveer.json",
+      "generated_at": "2026-12-07T10:01:17-08:00",
+      "record_count": 36,
       "malformed_record_count": 0,
       "warning_count": 0,
       "error_count": 0,
@@ -3888,9 +3810,9 @@
     },
     "anderson_school": {
       "status": "ok",
-      "latest_log": "data/daily_logs/2026-12-06_anderson_school.json",
-      "generated_at": "2026-12-06T06:58:36-08:00",
-      "record_count": 51,
+      "latest_log": "data/daily_logs/2026-12-07_anderson_school.json",
+      "generated_at": "2026-12-07T10:01:18-08:00",
+      "record_count": 48,
       "malformed_record_count": 0,
       "warning_count": 0,
       "error_count": 0,
@@ -4245,9 +4167,9 @@
     },
     "majestic_bay": {
       "status": "ok",
-      "latest_log": "data/daily_logs/2026-12-06_majestic_bay.json",
-      "generated_at": "2026-12-06T06:58:36-08:00",
-      "record_count": 79,
+      "latest_log": "data/daily_logs/2026-12-07_majestic_bay.json",
+      "generated_at": "2026-12-07T10:01:18-08:00",
+      "record_count": 70,
       "malformed_record_count": 0,
       "warning_count": 0,
       "error_count": 0,
