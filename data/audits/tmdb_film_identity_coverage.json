@@ -1,11 +1,11 @@
 {
   "by_source": {
     "amc": {
-      "confirmed_automatic": 32,
-      "confirmed_manual": 4,
+      "confirmed_automatic": 36,
+      "confirmed_manual": 5,
       "non_film": 13,
       "review_required": 19,
-      "total": 80,
+      "total": 85,
       "unmatched": 12
     },
     "anderson_school": {
@@ -14,16 +14,17 @@
       "total": 4
     },
     "beacon": {
-      "confirmed_automatic": 22,
-      "non_film": 3,
+      "confirmed_automatic": 21,
+      "non_film": 2,
       "review_required": 3,
-      "total": 32,
+      "total": 30,
       "unmatched": 4
     },
     "central_cinema": {
       "confirmed_automatic": 2,
-      "total": 3,
-      "unmatched": 1
+      "non_film": 1,
+      "total": 5,
+      "unmatched": 2
     },
     "grand_illusion": {
       "confirmed_automatic": 3,
@@ -31,9 +32,9 @@
       "unmatched": 5
     },
     "majestic_bay": {
-      "confirmed_automatic": 4,
+      "confirmed_automatic": 5,
       "review_required": 4,
-      "total": 9,
+      "total": 10,
       "unmatched": 1
     },
     "nwff": {
@@ -50,87 +51,88 @@
       "unmatched": 4
     },
     "tasveer": {
-      "confirmed_automatic": 3,
+      "confirmed_automatic": 6,
       "review_required": 1,
-      "total": 4
+      "total": 7
     }
   },
   "by_status": {
-    "confirmed_automatic": 112,
-    "confirmed_manual": 4,
+    "confirmed_automatic": 119,
+    "confirmed_manual": 5,
     "non_film": 19,
     "review_required": 32,
-    "unmatched": 32
+    "unmatched": 33
   },
   "calibration": {
-    "anniversary_derived_years": 4,
-    "auto_confirm_blocked_by_ambiguity": 1,
+    "anniversary_derived_years": 3,
+    "auto_confirm_blocked_by_ambiguity": 2,
     "auto_confirm_blocked_by_hard_conflict": 16,
-    "director_comparisons": 39,
-    "director_unavailable": 114,
-    "event_year_titles": 10,
-    "normalized_title_exact_matches": 143,
+    "director_comparisons": 43,
+    "director_unavailable": 117,
+    "event_year_titles": 9,
+    "normalized_title_exact_matches": 150,
     "review_required_sparse_evidence": 10,
     "top_candidate_margin_buckets": {
       "0.00-0.07": 4,
       "0.08-0.19": 6,
-      "0.20+": 48,
-      "none": 141
+      "0.20+": 52,
+      "none": 146
     }
   },
   "common_warning_categories": {
     "anniversary_year_derived": 1,
-    "director_unavailable": 27,
-    "director_weak_overlap": 1,
+    "director_unavailable": 28,
     "event_year_not_canonical": 7,
     "implausible_anniversary_arithmetic": 2,
     "live_or_broadcast_event": 11,
-    "missing_year_supported_by_other_evidence": 55,
+    "missing_year_supported_by_other_evidence": 60,
     "multi_feature_program": 2,
     "mystery_or_unannounced": 3,
-    "product_year_weak_evidence": 39,
+    "product_year_weak_evidence": 44,
     "program_entity_not_tmdb_movie": 18,
     "runtime_conflict": 4,
     "runtime_mismatch": 10,
-    "runtime_soft_penalty": 19,
+    "runtime_soft_penalty": 18,
+    "same_title_remake_ambiguity": 2,
     "shorts_or_festival_program": 2,
     "title_conflict": 9,
-    "used_collection_identity_title_candidate": 18,
+    "used_collection_identity_title_candidate": 17,
     "weak_title_only_match": 10,
     "year_conflict": 5,
-    "year_evidence_absent": 64
+    "year_evidence_absent": 70
   },
   "confidence_distribution": {
     "0.00-0.54": 9,
     "0.55-0.79": 14,
-    "0.80-0.91": 7,
-    "0.92-1.00": 127
+    "0.80-0.91": 6,
+    "0.92-1.00": 136
   },
-  "confirmed_automatic": 112,
-  "confirmed_manual": 4,
+  "confirmed_automatic": 119,
+  "confirmed_manual": 5,
   "deferred": 0,
   "duplicate_merge_counts": {
-    "distinct_tmdb_ids": 99,
+    "distinct_tmdb_ids": 104,
     "note": "Cross-source merges only via shared confirmed tmdb_id; not auto-merged in T-FILMID-01"
   },
-  "eligible_movie_like": 181,
+  "eligible_movie_like": 189,
   "entity_kind_counts": {
     "broadcast_event": 9,
-    "feature_film": 181,
+    "feature_film": 189,
     "live_event": 2,
     "multi_feature_program": 2,
     "mystery_screening": 3,
-    "shorts_program": 2
+    "shorts_program": 2,
+    "unknown_program": 1
   },
   "errors": 0,
-  "fallback_usage": 83,
-  "generated_at": "2026-12-07T20:19:00+00:00",
+  "fallback_usage": 84,
+  "generated_at": "2026-12-08T19:10:45+00:00",
   "multiple_shorts": 0,
   "non_film": 19,
   "rejected": 0,
   "review_queue_size": 32,
   "review_required": 32,
   "schema_version": "1.0.0",
-  "total_unique_source_identities": 199,
-  "unmatched": 32
+  "total_unique_source_identities": 208,
+  "unmatched": 33
 }
