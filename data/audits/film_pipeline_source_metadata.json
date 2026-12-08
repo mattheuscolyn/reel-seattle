@@ -1,32 +1,32 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-07T10:13:18-08:00",
+  "generated_at": "2026-12-08T09:45:12-08:00",
   "audit_kind": "film_pipeline_source_metadata",
   "logs_dir": "data/daily_logs",
   "sources": {
     "amc": {
       "status": "ok",
-      "latest_log": "data/daily_logs/2026-12-07_amc.json",
-      "generated_at": "2026-12-07T10:02:03-08:00",
-      "record_count": 6764,
+      "latest_log": "data/daily_logs/2026-12-08_amc.json",
+      "generated_at": "2026-12-08T09:33:04-08:00",
+      "record_count": 7728,
       "malformed_record_count": 0,
       "warning_count": 0,
       "error_count": 0,
-      "source_identity_count": 80,
-      "eligible_feature_count": 67,
+      "source_identity_count": 85,
+      "eligible_feature_count": 72,
       "title": {
-        "with_title": 80,
+        "with_title": 85,
         "missing": 0
       },
       "runtime": {
-        "eligible_features_with_runtime": 67,
+        "eligible_features_with_runtime": 72,
         "eligible_features_missing_runtime": 0,
         "missing_feature_samples": []
       },
       "release_year": {
         "strategy": "source_catalog_join",
         "eligible_features_with_year": 0,
-        "eligible_features_missing_year": 67,
+        "eligible_features_missing_year": 72,
         "missing_feature_samples": [
           "Avengers: Doomsday",
           "Disney's Hexed",
@@ -123,7 +123,7 @@
       },
       "entity_kind_counts": {
         "broadcast_event": 9,
-        "feature_film": 67,
+        "feature_film": 72,
         "live_event": 2,
         "mystery_screening": 2
       },
@@ -401,6 +401,22 @@
           ]
         },
         {
+          "source_identity_key": "id:82875",
+          "source_title": "Mr. Irrelevant",
+          "adapter_identity_title": null,
+          "matcher_title": "Mr. Irrelevant",
+          "program_series": null,
+          "runtime_min": 125,
+          "release_year": null,
+          "eligibility": "eligible",
+          "entity_kind": "feature_film",
+          "adapter_cleanup": false,
+          "matcher_cleanup": false,
+          "normalization_rules": [
+            "normalized_source_fallback"
+          ]
+        },
+        {
           "source_identity_key": "id:83313",
           "source_title": "Live Like That",
           "adapter_identity_title": null,
@@ -481,6 +497,22 @@
           ]
         },
         {
+          "source_identity_key": "id:84055",
+          "source_title": "Fatherland",
+          "adapter_identity_title": null,
+          "matcher_title": "Fatherland",
+          "program_series": null,
+          "runtime_min": 82,
+          "release_year": null,
+          "eligibility": "eligible",
+          "entity_kind": "feature_film",
+          "adapter_cleanup": false,
+          "matcher_cleanup": false,
+          "normalization_rules": [
+            "normalized_source_fallback"
+          ]
+        },
+        {
           "source_identity_key": "id:84118",
           "source_title": "Flavia Girl Detective",
           "adapter_identity_title": null,
@@ -503,6 +535,22 @@
           "matcher_title": "The Further Mis-Adventures Of Cliff Booth",
           "program_series": null,
           "runtime_min": 145,
+          "release_year": null,
+          "eligibility": "eligible",
+          "entity_kind": "feature_film",
+          "adapter_cleanup": false,
+          "matcher_cleanup": false,
+          "normalization_rules": [
+            "normalized_source_fallback"
+          ]
+        },
+        {
+          "source_identity_key": "id:84240",
+          "source_title": "Wicker",
+          "adapter_identity_title": null,
+          "matcher_title": "Wicker",
+          "program_series": null,
+          "runtime_min": 105,
           "release_year": null,
           "eligibility": "eligible",
           "entity_kind": "feature_film",
@@ -673,6 +721,22 @@
           ]
         },
         {
+          "source_identity_key": "id:84366",
+          "source_title": "La Bola Negra",
+          "adapter_identity_title": null,
+          "matcher_title": "La Bola Negra",
+          "program_series": null,
+          "runtime_min": 159,
+          "release_year": null,
+          "eligibility": "eligible",
+          "entity_kind": "feature_film",
+          "adapter_cleanup": false,
+          "matcher_cleanup": false,
+          "normalization_rules": [
+            "normalized_source_fallback"
+          ]
+        },
+        {
           "source_identity_key": "id:84449",
           "source_title": "The Debut",
           "adapter_identity_title": null,
@@ -824,6 +888,22 @@
           "matcher_title": "Ramayana",
           "program_series": null,
           "runtime_min": 195,
+          "release_year": null,
+          "eligibility": "eligible",
+          "entity_kind": "feature_film",
+          "adapter_cleanup": false,
+          "matcher_cleanup": false,
+          "normalization_rules": [
+            "normalized_source_fallback"
+          ]
+        },
+        {
+          "source_identity_key": "id:85018",
+          "source_title": "Artificial",
+          "adapter_identity_title": null,
+          "matcher_title": "Artificial",
+          "program_series": null,
+          "runtime_min": 140,
           "release_year": null,
           "eligibility": "eligible",
           "entity_kind": "feature_film",
@@ -1139,22 +1219,6 @@
           ]
         },
         {
-          "source_identity_key": "id:85538",
-          "source_title": "Romeo + Juliet 30th Anniversary",
-          "adapter_identity_title": null,
-          "matcher_title": "Romeo + Juliet",
-          "program_series": null,
-          "runtime_min": 130,
-          "release_year": null,
-          "eligibility": "eligible",
-          "entity_kind": "feature_film",
-          "adapter_cleanup": false,
-          "matcher_cleanup": true,
-          "normalization_rules": [
-            "presentation_trailing_atoms"
-          ]
-        },
-        {
           "source_identity_key": "id:85551",
           "source_title": "Many Many Happy Returns",
           "adapter_identity_title": null,
@@ -1241,6 +1305,22 @@
           "matcher_title": "AMC Screen Unseen: December 14",
           "program_series": null,
           "runtime_min": 129,
+          "release_year": null,
+          "eligibility": "non_film",
+          "entity_kind": "mystery_screening",
+          "adapter_cleanup": false,
+          "matcher_cleanup": false,
+          "normalization_rules": [
+            "normalized_source_fallback"
+          ]
+        },
+        {
+          "source_identity_key": "id:85615",
+          "source_title": "AMC Scream Unseen: December 21",
+          "adapter_identity_title": null,
+          "matcher_title": "AMC Scream Unseen: December 21",
+          "program_series": null,
+          "runtime_min": 115,
           "release_year": null,
           "eligibility": "non_film",
           "entity_kind": "mystery_screening",
@@ -1347,22 +1427,6 @@
           ]
         },
         {
-          "source_identity_key": "id:85700",
-          "source_title": "AMC Screen Unseen: December 7",
-          "adapter_identity_title": null,
-          "matcher_title": "AMC Screen Unseen: December 7",
-          "program_series": null,
-          "runtime_min": 118,
-          "release_year": null,
-          "eligibility": "non_film",
-          "entity_kind": "mystery_screening",
-          "adapter_cleanup": false,
-          "matcher_cleanup": false,
-          "normalization_rules": [
-            "normalized_source_fallback"
-          ]
-        },
-        {
           "source_identity_key": "id:85703",
           "source_title": "Maatrubhumi: May War Rest in Peace",
           "adapter_identity_title": null,
@@ -1395,6 +1459,22 @@
           ]
         },
         {
+          "source_identity_key": "id:85770",
+          "source_title": "Puella Magi Madoka Magica The Movie -Walpurgisnacht Rising-",
+          "adapter_identity_title": null,
+          "matcher_title": "Puella Magi Madoka Magica The Movie -Walpurgisnacht Rising",
+          "program_series": null,
+          "runtime_min": 120,
+          "release_year": null,
+          "eligibility": "eligible",
+          "entity_kind": "feature_film",
+          "adapter_cleanup": false,
+          "matcher_cleanup": true,
+          "normalization_rules": [
+            "normalized_source_fallback"
+          ]
+        },
+        {
           "source_identity_key": "id:85777",
           "source_title": "The Angry Birds Movie 3: Sensory Friendly Screening",
           "adapter_identity_title": null,
@@ -1414,9 +1494,9 @@
     },
     "siff": {
       "status": "ok",
-      "latest_log": "data/daily_logs/2026-12-07_siff.json",
-      "generated_at": "2026-12-07T10:01:18-08:00",
-      "record_count": 171,
+      "latest_log": "data/daily_logs/2026-12-08_siff.json",
+      "generated_at": "2026-12-08T09:32:11-08:00",
+      "record_count": 233,
       "malformed_record_count": 0,
       "warning_count": 7,
       "error_count": 0,
@@ -1440,8 +1520,8 @@
         "missing_feature_samples": []
       },
       "cleanup": {
-        "adapter_cleaned_identity_count": 11,
-        "matcher_cleaned_identity_count": 11,
+        "adapter_cleaned_identity_count": 10,
+        "matcher_cleaned_identity_count": 10,
         "adapter_cleanup_samples": [
           {
             "source_title": "Holiday Favorites: Fiddler on the Roof Sing-along",
@@ -1468,10 +1548,6 @@
             "identity_title": "20,000 Species of Bees"
           },
           {
-            "source_title": "SIFF Movie Club: Damnation",
-            "identity_title": "Damnation"
-          },
-          {
             "source_title": "SIFF Movie Club: Days of Heaven",
             "identity_title": "Days of Heaven"
           },
@@ -1482,6 +1558,10 @@
           {
             "source_title": "SIFF Movie Club: Midnight (35mm)",
             "identity_title": "Midnight (35mm)"
+          },
+          {
+            "source_title": "SIFF Movie Club: The Love Witch (35mm)",
+            "identity_title": "The Love Witch (35mm)"
           }
         ],
         "matcher_cleanup_samples": [
@@ -1528,13 +1608,6 @@
             ]
           },
           {
-            "source_title": "SIFF Movie Club: Damnation",
-            "matcher_title": "Damnation",
-            "rules": [
-              "program_series:siff-movie-club"
-            ]
-          },
-          {
             "source_title": "SIFF Movie Club: Days of Heaven",
             "matcher_title": "Days of Heaven",
             "rules": [
@@ -1556,11 +1629,19 @@
               "program_series:siff-movie-club",
               "format_or_accessibility_paren"
             ]
+          },
+          {
+            "source_title": "SIFF Movie Club: The Love Witch (35mm)",
+            "matcher_title": "The Love Witch",
+            "rules": [
+              "program_series:siff-movie-club",
+              "format_or_accessibility_paren"
+            ]
           }
         ]
       },
       "series": {
-        "identity_count": 16,
+        "identity_count": 15,
         "samples": [
           {
             "source_title": "Community Screening: Singin’ In the Rain",
@@ -1595,11 +1676,11 @@
             "program_series": "SIFF Movie Club"
           },
           {
-            "source_title": "SIFF Movie Club: Damnation",
+            "source_title": "SIFF Movie Club: Days of Heaven",
             "program_series": "SIFF Movie Club"
           },
           {
-            "source_title": "SIFF Movie Club: Days of Heaven",
+            "source_title": "SIFF Movie Club: Mary and Max (35mm)",
             "program_series": "SIFF Movie Club"
           }
         ]
@@ -1616,6 +1697,22 @@
           "matcher_title": "All of a Sudden",
           "program_series": null,
           "runtime_min": 196,
+          "release_year": 2026,
+          "eligibility": "eligible",
+          "entity_kind": "feature_film",
+          "adapter_cleanup": false,
+          "matcher_cleanup": false,
+          "normalization_rules": [
+            "normalized_source_fallback"
+          ]
+        },
+        {
+          "source_identity_key": "id:cinema/in-theaters/behemoth",
+          "source_title": "Behemoth!",
+          "adapter_identity_title": null,
+          "matcher_title": "Behemoth!",
+          "program_series": null,
+          "runtime_min": 127,
           "release_year": 2026,
           "eligibility": "eligible",
           "entity_kind": "feature_film",
@@ -1978,22 +2075,6 @@
           ]
         },
         {
-          "source_identity_key": "id:programs-and-events/siff-movie-club/damnation",
-          "source_title": "SIFF Movie Club: Damnation",
-          "adapter_identity_title": "Damnation",
-          "matcher_title": "Damnation",
-          "program_series": "SIFF Movie Club",
-          "runtime_min": 116,
-          "release_year": 1988,
-          "eligibility": "eligible",
-          "entity_kind": "feature_film",
-          "adapter_cleanup": true,
-          "matcher_cleanup": true,
-          "normalization_rules": [
-            "program_series:siff-movie-club"
-          ]
-        },
-        {
           "source_identity_key": "id:programs-and-events/siff-movie-club/days-of-heaven",
           "source_title": "SIFF Movie Club: Days of Heaven",
           "adapter_identity_title": "Days of Heaven",
@@ -2112,31 +2193,28 @@
     },
     "beacon": {
       "status": "ok",
-      "latest_log": "data/daily_logs/2026-12-07_beacon.json",
-      "generated_at": "2026-12-07T10:01:18-08:00",
-      "record_count": 49,
+      "latest_log": "data/daily_logs/2026-12-08_beacon.json",
+      "generated_at": "2026-12-08T09:32:11-08:00",
+      "record_count": 47,
       "malformed_record_count": 0,
       "warning_count": 0,
       "error_count": 0,
-      "source_identity_count": 32,
-      "eligible_feature_count": 30,
+      "source_identity_count": 30,
+      "eligible_feature_count": 28,
       "title": {
-        "with_title": 32,
+        "with_title": 30,
         "missing": 0
       },
       "runtime": {
-        "eligible_features_with_runtime": 29,
-        "eligible_features_missing_runtime": 1,
-        "missing_feature_samples": [
-          "?????? CINEMA"
-        ]
+        "eligible_features_with_runtime": 28,
+        "eligible_features_missing_runtime": 0,
+        "missing_feature_samples": []
       },
       "release_year": {
         "strategy": "source_page_when_published",
-        "eligible_features_with_year": 27,
-        "eligible_features_missing_year": 3,
+        "eligible_features_with_year": 26,
+        "eligible_features_missing_year": 2,
         "missing_feature_samples": [
-          "?????? CINEMA",
           "FIVE MINUTES TO LIVE!",
           "GHOST STORIES FOR CHRISTMAS"
         ]
@@ -2185,7 +2263,7 @@
         ]
       },
       "entity_kind_counts": {
-        "feature_film": 30,
+        "feature_film": 28,
         "multi_feature_program": 1,
         "mystery_screening": 1
       },
@@ -2230,22 +2308,6 @@
           "program_series": null,
           "runtime_min": 98,
           "release_year": 1965,
-          "eligibility": "eligible",
-          "entity_kind": "feature_film",
-          "adapter_cleanup": false,
-          "matcher_cleanup": false,
-          "normalization_rules": [
-            "normalized_source_fallback"
-          ]
-        },
-        {
-          "source_identity_key": "id:blindfold",
-          "source_title": "?????? CINEMA",
-          "adapter_identity_title": null,
-          "matcher_title": "?????? Cinema",
-          "program_series": null,
-          "runtime_min": null,
-          "release_year": null,
           "eligibility": "eligible",
           "entity_kind": "feature_film",
           "adapter_cleanup": false,
@@ -2406,22 +2468,6 @@
           "program_series": null,
           "runtime_min": 94,
           "release_year": 1990,
-          "eligibility": "eligible",
-          "entity_kind": "feature_film",
-          "adapter_cleanup": false,
-          "matcher_cleanup": false,
-          "normalization_rules": [
-            "normalized_source_fallback"
-          ]
-        },
-        {
-          "source_identity_key": "id:it-happened-one-night",
-          "source_title": "IT HAPPENED ONE NIGHT",
-          "adapter_identity_title": null,
-          "matcher_title": "It Happened One Night",
-          "program_series": null,
-          "runtime_min": 105,
-          "release_year": 1934,
           "eligibility": "eligible",
           "entity_kind": "feature_film",
           "adapter_cleanup": false,
@@ -2706,9 +2752,9 @@
     },
     "nwff": {
       "status": "ok",
-      "latest_log": "data/daily_logs/2026-12-07_nwff.json",
-      "generated_at": "2026-12-07T09:59:41-08:00",
-      "record_count": 80,
+      "latest_log": "data/daily_logs/2026-12-08_nwff.json",
+      "generated_at": "2026-12-08T09:30:49-08:00",
+      "record_count": 78,
       "malformed_record_count": 0,
       "warning_count": 0,
       "error_count": 0,
@@ -3356,28 +3402,29 @@
     },
     "central_cinema": {
       "status": "ok",
-      "latest_log": "data/daily_logs/2026-12-07_central_cinema.json",
-      "generated_at": "2026-12-07T10:00:00-08:00",
-      "record_count": 8,
+      "latest_log": "data/daily_logs/2026-12-08_central_cinema.json",
+      "generated_at": "2026-12-08T09:31:12-08:00",
+      "record_count": 7,
       "malformed_record_count": 0,
       "warning_count": 0,
       "error_count": 0,
-      "source_identity_count": 3,
-      "eligible_feature_count": 3,
+      "source_identity_count": 5,
+      "eligible_feature_count": 4,
       "title": {
-        "with_title": 3,
+        "with_title": 5,
         "missing": 0
       },
       "runtime": {
-        "eligible_features_with_runtime": 3,
+        "eligible_features_with_runtime": 4,
         "eligible_features_missing_runtime": 0,
         "missing_feature_samples": []
       },
       "release_year": {
         "strategy": "source_page_when_published",
         "eligible_features_with_year": 0,
-        "eligible_features_missing_year": 3,
+        "eligible_features_missing_year": 4,
         "missing_feature_samples": [
+          "Hundreds of Beavers: Northwoods Christmas Edition",
           "Scrooged",
           "Seattle Scare Society: Blademas II",
           "The Muppet Christmas Carol"
@@ -3394,9 +3441,42 @@
         "samples": []
       },
       "entity_kind_counts": {
-        "feature_film": 3
+        "feature_film": 4,
+        "unknown_program": 1
       },
       "identities": [
+        {
+          "source_identity_key": "id:cartoon-happy-hour",
+          "source_title": "Cartoon Happy Hour",
+          "adapter_identity_title": null,
+          "matcher_title": "Cartoon Happy Hour",
+          "program_series": null,
+          "runtime_min": 120,
+          "release_year": null,
+          "eligibility": "non_film",
+          "entity_kind": "unknown_program",
+          "adapter_cleanup": false,
+          "matcher_cleanup": false,
+          "normalization_rules": [
+            "normalized_source_fallback"
+          ]
+        },
+        {
+          "source_identity_key": "id:hundreds-of-beavers-with-the-grand-illusion-northwoods-christmas-edition",
+          "source_title": "Hundreds of Beavers: Northwoods Christmas Edition",
+          "adapter_identity_title": null,
+          "matcher_title": "Hundreds of Beavers: Northwoods Christmas Edition",
+          "program_series": null,
+          "runtime_min": 108,
+          "release_year": null,
+          "eligibility": "eligible",
+          "entity_kind": "feature_film",
+          "adapter_cleanup": false,
+          "matcher_cleanup": false,
+          "normalization_rules": [
+            "normalized_source_fallback"
+          ]
+        },
         {
           "source_identity_key": "id:scrooged",
           "source_title": "Scrooged",
@@ -3449,9 +3529,9 @@
     },
     "grand_illusion": {
       "status": "ok",
-      "latest_log": "data/daily_logs/2026-12-07_grand_illusion.json",
-      "generated_at": "2026-12-07T10:01:16-08:00",
-      "record_count": 18,
+      "latest_log": "data/daily_logs/2026-12-08_grand_illusion.json",
+      "generated_at": "2026-12-08T09:32:08-08:00",
+      "record_count": 17,
       "malformed_record_count": 0,
       "warning_count": 0,
       "error_count": 1,
@@ -3688,31 +3768,31 @@
     },
     "tasveer": {
       "status": "ok",
-      "latest_log": "data/daily_logs/2026-12-07_tasveer.json",
-      "generated_at": "2026-12-07T10:01:17-08:00",
-      "record_count": 36,
+      "latest_log": "data/daily_logs/2026-12-08_tasveer.json",
+      "generated_at": "2026-12-08T09:32:08-08:00",
+      "record_count": 57,
       "malformed_record_count": 0,
       "warning_count": 0,
       "error_count": 0,
-      "source_identity_count": 4,
-      "eligible_feature_count": 4,
+      "source_identity_count": 7,
+      "eligible_feature_count": 7,
       "title": {
-        "with_title": 4,
+        "with_title": 7,
         "missing": 0
       },
       "runtime": {
-        "eligible_features_with_runtime": 4,
+        "eligible_features_with_runtime": 7,
         "eligible_features_missing_runtime": 0,
         "missing_feature_samples": []
       },
       "release_year": {
         "strategy": "source_title_when_present",
-        "eligible_features_with_year": 4,
+        "eligible_features_with_year": 7,
         "eligible_features_missing_year": 0,
         "missing_feature_samples": []
       },
       "cleanup": {
-        "adapter_cleaned_identity_count": 4,
+        "adapter_cleaned_identity_count": 7,
         "matcher_cleaned_identity_count": 0,
         "adapter_cleanup_samples": [
           {
@@ -3724,12 +3804,24 @@
             "identity_title": "Josephine"
           },
           {
+            "source_title": "Ramayana: Rise of a Legend (2026, India, English)",
+            "identity_title": "Ramayana: Rise of a Legend"
+          },
+          {
             "source_title": "Hundreds Of Beavers (2022, US, English)",
             "identity_title": "Hundreds Of Beavers"
           },
           {
-            "source_title": "Avengers: Doomsday (2026, US, Englsih)",
+            "source_title": "Elsinore (2026, UK, English)",
+            "identity_title": "Elsinore"
+          },
+          {
+            "source_title": "Avengers: Doomsday (2026, US, English)",
             "identity_title": "Avengers: Doomsday"
+          },
+          {
+            "source_title": "Soul Patrol (2026, US, English)",
+            "identity_title": "Soul Patrol"
           }
         ],
         "matcher_cleanup_samples": []
@@ -3739,7 +3831,7 @@
         "samples": []
       },
       "entity_kind_counts": {
-        "feature_film": 4
+        "feature_film": 7
       },
       "identities": [
         {
@@ -3775,6 +3867,22 @@
           ]
         },
         {
+          "source_identity_key": "id:167635",
+          "source_title": "Ramayana: Rise of a Legend (2026, India, English)",
+          "adapter_identity_title": "Ramayana: Rise of a Legend",
+          "matcher_title": "Ramayana: Rise of a Legend (2026, India, English)",
+          "program_series": null,
+          "runtime_min": 195,
+          "release_year": 2026,
+          "eligibility": "eligible",
+          "entity_kind": "feature_film",
+          "adapter_cleanup": true,
+          "matcher_cleanup": false,
+          "normalization_rules": [
+            "normalized_source_fallback"
+          ]
+        },
+        {
           "source_identity_key": "id:168653",
           "source_title": "Hundreds Of Beavers (2022, US, English)",
           "adapter_identity_title": "Hundreds Of Beavers",
@@ -3791,12 +3899,44 @@
           ]
         },
         {
+          "source_identity_key": "id:169029",
+          "source_title": "Elsinore (2026, UK, English)",
+          "adapter_identity_title": "Elsinore",
+          "matcher_title": "Elsinore (2026, UK, English)",
+          "program_series": null,
+          "runtime_min": 111,
+          "release_year": 2026,
+          "eligibility": "eligible",
+          "entity_kind": "feature_film",
+          "adapter_cleanup": true,
+          "matcher_cleanup": false,
+          "normalization_rules": [
+            "normalized_source_fallback"
+          ]
+        },
+        {
           "source_identity_key": "id:169030",
-          "source_title": "Avengers: Doomsday (2026, US, Englsih)",
+          "source_title": "Avengers: Doomsday (2026, US, English)",
           "adapter_identity_title": "Avengers: Doomsday",
-          "matcher_title": "Avengers: Doomsday (2026, US, Englsih)",
+          "matcher_title": "Avengers: Doomsday (2026, US, English)",
           "program_series": null,
           "runtime_min": 151,
+          "release_year": 2026,
+          "eligibility": "eligible",
+          "entity_kind": "feature_film",
+          "adapter_cleanup": true,
+          "matcher_cleanup": false,
+          "normalization_rules": [
+            "normalized_source_fallback"
+          ]
+        },
+        {
+          "source_identity_key": "id:169372",
+          "source_title": "Soul Patrol (2026, US, English)",
+          "adapter_identity_title": "Soul Patrol",
+          "matcher_title": "Soul Patrol (2026, US, English)",
+          "program_series": null,
+          "runtime_min": 100,
           "release_year": 2026,
           "eligibility": "eligible",
           "entity_kind": "feature_film",
@@ -3810,9 +3950,9 @@
     },
     "anderson_school": {
       "status": "ok",
-      "latest_log": "data/daily_logs/2026-12-07_anderson_school.json",
-      "generated_at": "2026-12-07T10:01:18-08:00",
-      "record_count": 48,
+      "latest_log": "data/daily_logs/2026-12-08_anderson_school.json",
+      "generated_at": "2026-12-08T09:32:10-08:00",
+      "record_count": 46,
       "malformed_record_count": 0,
       "warning_count": 0,
       "error_count": 0,
@@ -4167,27 +4307,27 @@
     },
     "majestic_bay": {
       "status": "ok",
-      "latest_log": "data/daily_logs/2026-12-07_majestic_bay.json",
-      "generated_at": "2026-12-07T10:01:18-08:00",
-      "record_count": 70,
+      "latest_log": "data/daily_logs/2026-12-08_majestic_bay.json",
+      "generated_at": "2026-12-08T09:32:11-08:00",
+      "record_count": 109,
       "malformed_record_count": 0,
       "warning_count": 0,
       "error_count": 0,
-      "source_identity_count": 9,
-      "eligible_feature_count": 9,
+      "source_identity_count": 10,
+      "eligible_feature_count": 10,
       "title": {
-        "with_title": 9,
+        "with_title": 10,
         "missing": 0
       },
       "runtime": {
-        "eligible_features_with_runtime": 9,
+        "eligible_features_with_runtime": 10,
         "eligible_features_missing_runtime": 0,
         "missing_feature_samples": []
       },
       "release_year": {
         "strategy": "not_exposed_by_listing",
         "eligible_features_with_year": 0,
-        "eligible_features_missing_year": 9,
+        "eligible_features_missing_year": 10,
         "missing_feature_samples": [
           "Wildwood",
           "You Can See Everything",
@@ -4197,7 +4337,8 @@
           "Dune: Part Three",
           "Avengers: Doomsday",
           "Elf: Buddy's Sing and Cheer Along",
-          "Gremlins"
+          "Gremlins",
+          "I Play Rocky"
         ]
       },
       "cleanup": {
@@ -4211,7 +4352,7 @@
         "samples": []
       },
       "entity_kind_counts": {
-        "feature_film": 9
+        "feature_film": 10
       },
       "identities": [
         {
@@ -4357,6 +4498,22 @@
           "normalization_rules": [
             "normalized_source_fallback"
           ]
+        },
+        {
+          "source_identity_key": "id:0000001824",
+          "source_title": "I Play Rocky",
+          "adapter_identity_title": null,
+          "matcher_title": "I Play Rocky",
+          "program_series": null,
+          "runtime_min": 128,
+          "release_year": null,
+          "eligibility": "eligible",
+          "entity_kind": "feature_film",
+          "adapter_cleanup": false,
+          "matcher_cleanup": false,
+          "normalization_rules": [
+            "normalized_source_fallback"
+          ]
         }
       ]
     }
@@ -4365,7 +4522,6 @@
     "missing_logs": [],
     "sources_with_feature_runtime_gaps": [
       "siff",
-      "beacon",
       "nwff",
       "stg"
     ],

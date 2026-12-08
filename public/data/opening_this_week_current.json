@@ -1,6 +1,6 @@
 {
   "schema_version": "1.1.0",
-  "generated_at": "2026-12-07T10:06:59-08:00",
+  "generated_at": "2026-12-08T09:38:14-08:00",
   "timezone": "America/Los_Angeles",
   "week": {
     "start_date": "2026-12-07",
@@ -12,14 +12,14 @@
     "description": "Citywide opening_date is the earliest non-canceled scheduled Date across enabled Seattle theaters after collapsing variants to parent film identity. A film is a member when week_start <= opening_date <= week_end (Pacific Monday–Sunday). Current showtimes join visibility metadata only. opening_type is soft QA classification (theatrical/repertory/event/limited) and does not affect membership."
   },
   "stats": {
-    "entry_count": 39,
+    "entry_count": 42,
     "low_confidence_count": 0,
     "override_applied_count": 0,
     "earliest_opening_date": "2026-12-07",
     "latest_opening_date": "2026-12-13",
     "opening_type_counts": {
-      "limited": 15,
-      "theatrical": 11,
+      "limited": 16,
+      "theatrical": 13,
       "repertory": 8,
       "event": 5
     }
@@ -35,7 +35,7 @@
         "siff-cinema-uptown"
       ],
       "theater_count_on_opening_date": 1,
-      "visible_showtime_count": 2,
+      "visible_showtime_count": 0,
       "engagement_days": 1,
       "historical_screening_count": 1,
       "opening_type": "limited",
@@ -66,7 +66,7 @@
         "siff-film-center"
       ],
       "theater_count_on_opening_date": 1,
-      "visible_showtime_count": 4,
+      "visible_showtime_count": 2,
       "engagement_days": 2,
       "historical_screening_count": 2,
       "opening_type": "theatrical",
@@ -346,12 +346,15 @@
       "film_title": "George Michael: The Faith Tour",
       "opening_date": "2026-12-10",
       "theaters_on_opening_date": [
-        "amc-factoria-8"
+        "amc-alderwood-mall-16",
+        "amc-factoria-8",
+        "amc-kent-station-14",
+        "amc-pacific-place-11"
       ],
-      "theater_count_on_opening_date": 1,
-      "visible_showtime_count": 66,
+      "theater_count_on_opening_date": 4,
+      "visible_showtime_count": 130,
       "engagement_days": 7,
-      "historical_screening_count": 33,
+      "historical_screening_count": 65,
       "opening_type": "event",
       "confidence": "high",
       "evidence": {
@@ -364,6 +367,8 @@
         "mature_theater_ids": [
           "amc-alderwood-mall-16",
           "amc-factoria-8",
+          "amc-kent-station-14",
+          "amc-pacific-place-11",
           "amc-southcenter-16"
         ],
         "sources": [
@@ -379,12 +384,14 @@
       "film_title": "Godzilla Minus Zero/Minus Color",
       "opening_date": "2026-12-10",
       "theaters_on_opening_date": [
+        "amc-alderwood-mall-16",
+        "amc-kent-station-14",
         "amc-southcenter-16"
       ],
-      "theater_count_on_opening_date": 1,
-      "visible_showtime_count": 14,
+      "theater_count_on_opening_date": 3,
+      "visible_showtime_count": 68,
       "engagement_days": 7,
-      "historical_screening_count": 7,
+      "historical_screening_count": 34,
       "opening_type": "theatrical",
       "confidence": "high",
       "evidence": {
@@ -395,10 +402,43 @@
         "distinct_scheduled_dates": 7,
         "bootstrap_theater_ids": [],
         "mature_theater_ids": [
+          "amc-alderwood-mall-16",
+          "amc-kent-station-14",
           "amc-southcenter-16"
         ],
         "sources": [
           "amc"
+        ]
+      },
+      "override": null
+    },
+    {
+      "showtime_film_key": "hundreds-of-beavers-northwoods-christmas-edition",
+      "parent_film_key": "hundreds-of-beavers-northwoods-christmas-edition",
+      "film_id": null,
+      "film_title": "Hundreds of Beavers: Northwoods Christmas Edition",
+      "opening_date": "2026-12-10",
+      "theaters_on_opening_date": [
+        "central-cinema"
+      ],
+      "theater_count_on_opening_date": 1,
+      "visible_showtime_count": 2,
+      "engagement_days": 1,
+      "historical_screening_count": 1,
+      "opening_type": "limited",
+      "confidence": "high",
+      "evidence": {
+        "identity_method": "showtime_film_key",
+        "variant_showtime_film_keys": [
+          "hundreds-of-beavers-northwoods-christmas-edition"
+        ],
+        "distinct_scheduled_dates": 1,
+        "bootstrap_theater_ids": [],
+        "mature_theater_ids": [
+          "central-cinema"
+        ],
+        "sources": [
+          "central_cinema"
         ]
       },
       "override": null
@@ -516,9 +556,9 @@
         "amc-woodinville-12"
       ],
       "theater_count_on_opening_date": 7,
-      "visible_showtime_count": 236,
+      "visible_showtime_count": 386,
       "engagement_days": 7,
-      "historical_screening_count": 118,
+      "historical_screening_count": 193,
       "opening_type": "theatrical",
       "confidence": "high",
       "evidence": {
@@ -606,6 +646,37 @@
       "override": null
     },
     {
+      "showtime_film_key": "ramayana-rise-of-a-legend",
+      "parent_film_key": "ramayana-rise-of-a-legend",
+      "film_id": null,
+      "film_title": "Ramayana: Rise of a Legend",
+      "opening_date": "2026-12-11",
+      "theaters_on_opening_date": [
+        "tasveer-film-center"
+      ],
+      "theater_count_on_opening_date": 1,
+      "visible_showtime_count": 12,
+      "engagement_days": 6,
+      "historical_screening_count": 6,
+      "opening_type": "theatrical",
+      "confidence": "high",
+      "evidence": {
+        "identity_method": "showtime_film_key",
+        "variant_showtime_film_keys": [
+          "ramayana-rise-of-a-legend"
+        ],
+        "distinct_scheduled_dates": 6,
+        "bootstrap_theater_ids": [],
+        "mature_theater_ids": [
+          "tasveer-film-center"
+        ],
+        "sources": [
+          "tasveer"
+        ]
+      },
+      "override": null
+    },
+    {
       "showtime_film_key": "seattle-against-war-presents-walker",
       "parent_film_key": "seattle-against-war-presents-walker",
       "film_id": null,
@@ -646,9 +717,9 @@
         "siff-cinema-downtown"
       ],
       "theater_count_on_opening_date": 1,
-      "visible_showtime_count": 6,
-      "engagement_days": 3,
-      "historical_screening_count": 3,
+      "visible_showtime_count": 8,
+      "engagement_days": 4,
+      "historical_screening_count": 4,
       "opening_type": "theatrical",
       "confidence": "high",
       "evidence": {
@@ -656,7 +727,7 @@
         "variant_showtime_film_keys": [
           "godfather"
         ],
-        "distinct_scheduled_dates": 3,
+        "distinct_scheduled_dates": 4,
         "bootstrap_theater_ids": [],
         "mature_theater_ids": [
           "siff-cinema-downtown"
@@ -856,6 +927,43 @@
           "siff-film-center"
         ],
         "sources": [
+          "siff"
+        ]
+      },
+      "override": null
+    },
+    {
+      "showtime_film_key": "debut",
+      "parent_film_key": "debut",
+      "film_id": "tmdb:1391239",
+      "film_title": "The Debut",
+      "opening_date": "2026-12-12",
+      "theaters_on_opening_date": [
+        "siff-cinema-uptown"
+      ],
+      "theater_count_on_opening_date": 1,
+      "visible_showtime_count": 790,
+      "engagement_days": 16,
+      "historical_screening_count": 395,
+      "opening_type": "theatrical",
+      "confidence": "high",
+      "evidence": {
+        "identity_method": "film_id",
+        "variant_showtime_film_keys": [
+          "debut"
+        ],
+        "distinct_scheduled_dates": 16,
+        "bootstrap_theater_ids": [],
+        "mature_theater_ids": [
+          "amc-alderwood-mall-16",
+          "amc-kent-station-14",
+          "amc-pacific-place-11",
+          "amc-southcenter-16",
+          "amc-woodinville-12",
+          "siff-cinema-uptown"
+        ],
+        "sources": [
+          "amc",
           "siff"
         ]
       },
