@@ -1,7 +1,7 @@
 # Film identity live match summary
 
 - schema_version: `1.0.0`
-- generated_at: `2026-12-08T19:10:45+00:00`
+- generated_at: `2026-12-09T21:52:36+00:00`
 - total_unique_source_identities: **208**
 - confirmed_automatic: **119**
 - confirmed_manual: **5**
