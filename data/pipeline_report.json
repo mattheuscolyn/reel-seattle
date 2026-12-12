@@ -1,0 +1,210 @@
+{
+  "schema_version": "1.0.0",
+  "generated_at": "2026-12-08T09:33:44-08:00",
+  "status": "success",
+  "window": {
+    "start_date": "2026-12-08",
+    "end_date": "2027-07-08"
+  },
+  "sources": {
+    "amc": {
+      "status": "success",
+      "showtime_count": 7723,
+      "film_count": 85,
+      "theater_count": 7,
+      "last_successful_run": "2026-12-08",
+      "warnings": [
+        "AMC allowlist: 2 disabled registry matches skipped: AMC Kitsap 8, AMC Lakewood Mall 12"
+      ],
+      "errors": []
+    },
+    "siff": {
+      "status": "success",
+      "showtime_count": 233,
+      "film_count": 31,
+      "theater_count": 3,
+      "last_successful_run": "2026-12-08",
+      "warnings": [
+        "SIFF parent/series page with no direct showtimes: programs-and-events/celluloid-screenings",
+        "SIFF parent/series page with no direct showtimes: programs-and-events/community-screenings",
+        "SIFF parent/series page with no direct showtimes: programs-and-events/holiday-favorites",
+        "SIFF parent/series page with no direct showtimes: programs-and-events/siff-book-club",
+        "SIFF parent/series page with no direct showtimes: programs-and-events/siff-movie-club",
+        "SIFF parent/series page with no direct showtimes: programs-and-events/the-godfather-trilogy",
+        "SIFF parent/series page with no direct showtimes: programs-and-events/the-open-road"
+      ],
+      "errors": []
+    },
+    "beacon": {
+      "status": "success",
+      "showtime_count": 47,
+      "film_count": 30,
+      "theater_count": 1,
+      "last_successful_run": "2026-12-08",
+      "warnings": [],
+      "errors": []
+    },
+    "nwff": {
+      "status": "success",
+      "showtime_count": 78,
+      "film_count": 28,
+      "theater_count": 1,
+      "last_successful_run": "2026-12-08",
+      "warnings": [],
+      "errors": []
+    },
+    "central_cinema": {
+      "status": "success",
+      "showtime_count": 7,
+      "film_count": 5,
+      "theater_count": 1,
+      "last_successful_run": "2026-12-08",
+      "warnings": [],
+      "errors": []
+    },
+    "grand_illusion": {
+      "status": "success",
+      "showtime_count": 10,
+      "film_count": 8,
+      "theater_count": 2,
+      "last_successful_run": "2026-11-12",
+      "warnings": [],
+      "errors": [
+        "{'code': 'unknown_or_missing_venue', 'message': 'unknown_venue:The Egyptian Theater', 'source_program_id': 'love-exposure-new-4k-restoration', 'source_value': 'The Egyptian Theater – 805 E Pine St, Seattle', 'affects_completeness': True}"
+      ]
+    },
+    "tasveer": {
+      "status": "success",
+      "showtime_count": 57,
+      "film_count": 7,
+      "theater_count": 1,
+      "last_successful_run": "2026-12-08",
+      "warnings": [],
+      "errors": []
+    },
+    "anderson_school": {
+      "status": "success",
+      "showtime_count": 46,
+      "film_count": 2,
+      "theater_count": 1,
+      "last_successful_run": "2026-12-08",
+      "warnings": [],
+      "errors": []
+    },
+    "stg": {
+      "status": "stale",
+      "showtime_count": 0,
+      "film_count": 0,
+      "theater_count": 0,
+      "last_successful_run": "2027-07-26",
+      "warnings": [
+        "Source intentionally paused; scraping and publication disabled."
+      ],
+      "errors": []
+    },
+    "majestic_bay": {
+      "status": "success",
+      "showtime_count": 109,
+      "film_count": 10,
+      "theater_count": 1,
+      "last_successful_run": "2026-12-08",
+      "warnings": [],
+      "errors": []
+    }
+  },
+  "totals": {
+    "showtime_count": 8310,
+    "film_count": 185,
+    "theater_count": 16
+  },
+  "messages": [],
+  "amc_source_catalog": {
+    "id": "amc_source_catalog",
+    "status": "success",
+    "build_attempted": true,
+    "build_succeeded": true,
+    "soft_failure": false,
+    "outcome": "promoted",
+    "artifacts_written_this_run": true,
+    "artifacts_retained_from_prior": false,
+    "reported_at": "2026-12-08T09:45:12-08:00",
+    "last_successful_build_at": "2026-12-08T09:43:33-08:00",
+    "message": "AMC source catalog: promoted",
+    "warnings": [],
+    "errors": [],
+    "refresh": {
+      "active_ids": 85,
+      "selected": 85,
+      "success": 85,
+      "failed": 0,
+      "invalid": 0
+    },
+    "artifacts": {
+      "amc_movie_products": {
+        "id": "amc_movie_products",
+        "path": "data/source_catalog/amc_movie_products.json",
+        "exists": true,
+        "valid": true,
+        "schema_version": "1.0.0",
+        "generated_at": "2026-12-08T09:43:33-08:00",
+        "record_count": 504,
+        "written_this_run": true,
+        "retained_from_prior": false,
+        "warnings": [],
+        "errors": []
+      },
+      "amc_release_observations": {
+        "id": "amc_release_observations",
+        "path": "data/source_catalog/amc_release_observations.json",
+        "exists": true,
+        "valid": true,
+        "schema_version": "1.0.0",
+        "generated_at": "2026-12-08T09:43:33-08:00",
+        "record_count": 444,
+        "written_this_run": true,
+        "retained_from_prior": false,
+        "warnings": [],
+        "errors": []
+      }
+    },
+    "products_summary": {
+      "total": 504,
+      "active": 85,
+      "inactive": 419,
+      "with_release_id": 494,
+      "without_release_id": 10,
+      "refresh_pending": 0,
+      "refresh_success": 504,
+      "refresh_stale": 0,
+      "refresh_failed": 0,
+      "refresh_invalid": 0,
+      "refresh_status_missing": 0,
+      "stored_stats": {
+        "products": 504,
+        "active_products": 85,
+        "inactive_products": 419,
+        "with_release_id": 494,
+        "without_release_id": 10,
+        "refresh_pending": 0,
+        "refresh_success": 504,
+        "refresh_stale": 0,
+        "refresh_failed": 0,
+        "refresh_invalid": 0,
+        "special_presentations": 233
+      }
+    },
+    "releases_summary": {
+      "total": 444,
+      "singleton_groups": 420,
+      "multi_product_groups": 24,
+      "membership_references": 494,
+      "unresolved_member_references": 0,
+      "stored_stats": {
+        "release_observations": 444,
+        "singleton_groups": 420,
+        "multi_product_groups": 24,
+        "largest_group": 21
+      }
+    }
+  }
+}
