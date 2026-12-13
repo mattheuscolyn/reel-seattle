@@ -559,3 +559,57 @@ test('live HomeData inventory stays film-level and groups far-future bookings as
     assert.equal(COMPOSER_SRC.includes('Now Playing'), false);
   }
 });
+
+test('screening filters match all conditions on one screening and drive theater badges', () => {
+  const amc = 'amc-pacific-place-11';
+  const indie = 'siff-uptown';
+  const data = {
+    ...home([
+      film(),
+      film({ filmKey: 'beta', filmId: 'tmdb:202', title: 'Beta' }),
+      film({ filmKey: 'unknown', filmId: 'tmdb:303', title: 'Unknown Runtime', runtimeMin: null }),
+      film({ filmKey: 'other', filmId: 'tmdb:404', title: 'Other Only' }),
+    ], [
+      opp({ opportunityKey: 'alpha-amc', theaterId: amc, localTime: '21:00' }),
+      opp({ opportunityKey: 'alpha-indie', theaterId: indie, localTime: '19:20' }),
+      opp({ opportunityKey: 'beta-amc', filmKey: 'beta', theaterId: amc, localTime: '17:00' }),
+      opp({ opportunityKey: 'beta-indie', filmKey: 'beta', theaterId: indie, localTime: '21:00', localDate: LATER }),
+      opp({ filmKey: 'unknown', theaterId: indie, localTime: '19:00' }),
+      opp({ filmKey: 'other', theaterId: 'regal', localTime: '19:00' }),
+    ]),
+    theatersById: {
+      [amc]: { source: 'amc', type: 'chain' },
+      [indie]: { source: 'siff', type: 'rep' },
+      regal: { source: 'regal', type: 'chain' },
+    },
+  };
+  const unfiltered = composeAllMoviesPresentation(data, { now: NOW });
+  assert.equal(unfiltered.films.find((row) => row.filmKey === 'alpha').theaterBadge.label, 'AMC + Indie');
+  assert.equal(unfiltered.films.find((row) => row.filmKey === 'other').theaterBadge.label, 'Other theaters');
+
+  const screeningFilters = { from: THIS_WEEK, through: THIS_WEEK, earliest: '19:00', latest: '21:00', theaterIds: [indie, amc] };
+  const filtered = composeAllMoviesPresentation(data, { now: NOW, screeningFilters });
+  assert.deepEqual(filtered.films.map((row) => [row.filmKey, row.theaterBadge.label, row.opportunityKey]), [['alpha', 'Indie', 'alpha-indie']]);
+  assert.equal(filtered.countLabel, '1 of 4 movies');
+  assert.deepEqual(normalizeAllMoviesUi({ screeningFilters }).screeningFilters.theaterIds, [amc, indie]);
+
+  const none = composeAllMoviesPresentation(data, { now: NOW, screeningFilters: { ...screeningFilters, theaterIds: [amc] } });
+  assert.equal(none.visibleCount, 0);
+  assert.equal(none.emptyAction.id, 'clear-filters');
+});
+
+test('Today uses Seattle dates and midnight finish does not include after-midnight films', () => {
+  const data = home([
+    film(),
+    film({ filmKey: 'beta', filmId: 'tmdb:202', runtimeMin: 101 }),
+  ], [
+    opp({ filmKey: 'alpha', localDate: TODAY, localTime: '22:20' }),
+    opp({ filmKey: 'beta', localDate: TODAY, localTime: '22:20' }),
+    opp({ filmKey: 'beta', localDate: THIS_WEEK, localTime: '20:00' }),
+  ]);
+  const page = composeAllMoviesPresentation(data, {
+    now: NOW,
+    screeningFilters: { dateMode: 'today', latest: '00:00' },
+  });
+  assert.deepEqual(page.films.map((row) => row.filmKey), ['alpha']);
+});

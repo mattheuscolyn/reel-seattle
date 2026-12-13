@@ -13,15 +13,12 @@ import {
   restoreListPosition,
 } from '../navigation/listPositionRestore.js';
 import {
-  ALL_MOVIES_AVAILABILITY_FILTERS,
   ALL_MOVIES_PAGE_TAGLINE,
   ALL_MOVIES_PAGE_TITLE,
   ALL_MOVIES_SORT_OPTIONS,
   DEFAULT_ALL_MOVIES_UI,
   collectAllMoviesCanonicalFilmIds,
   composeAllMoviesPresentation,
-  countAllMoviesMatchingGenreKeys,
-  normalizeAllMoviesGenreKeys,
   normalizeAllMoviesUi,
 } from './composeAllMoviesPresentation.js';
 import { readAllMoviesPresentation } from './allMoviesPresentationCache.js';
@@ -31,6 +28,15 @@ import {
   useProgressiveCount,
 } from '../navigation/useDestinationReveal.js';
 import { pacificSortableDateTime } from '../showtimes/showtimeEligibility.js';
+import { isActionableScreening } from '../showtimes/canonicalScreening.js';
+import { formatCompactDateLabel } from '../explore/exploreCatalog.js';
+import { formatDisplayClock } from '../stores/scheduleSettingsStore.js';
+import {
+  countMovieScreeningFilters,
+  listMovieTheaters,
+  MOVIE_THEATER_GROUPS,
+  movieScreeningFilterError,
+} from './movieScreeningFilters.js';
 
 function visibleMovieSections(sections, count) {
   let remaining = count;
@@ -57,7 +63,7 @@ function AllMoviesRow({ row, onOpen }) {
       className={
         row.posterUrl ? 'v2-am-row v2-am-row-has-poster' : 'v2-am-row v2-am-row-text'
       }
-      aria-label={[row.title, row.metaLine, row.nextWhenLabel, row.aggregateLabel]
+      aria-label={[row.title, row.metaLine, row.theaterBadge?.label]
         .filter(Boolean)
         .join('. ')}
       data-all-movies-group={row.groupId}
@@ -74,11 +80,10 @@ function AllMoviesRow({ row, onOpen }) {
         {row.metaLine ? (
           <span className="v2-am-row-meta">{row.metaLine}</span>
         ) : null}
-        {row.nextWhenLabel ? (
-          <span className="v2-am-row-when">{row.nextWhenLabel}</span>
-        ) : null}
-        {row.aggregateLabel ? (
-          <span className="v2-am-row-more">{row.aggregateLabel}</span>
+        {row.theaterBadge ? (
+          <span className={`v2-am-badge is-${row.theaterBadge.type}`}>
+            {row.theaterBadge.label}
+          </span>
         ) : null}
       </span>
       <span className="v2-am-row-chevron" aria-hidden="true">
@@ -88,119 +93,111 @@ function AllMoviesRow({ row, onOpen }) {
   );
 }
 
-/**
- * Mobile-first genre picker. Sheet-open state stays local — not in allMoviesUi.
- *
- * @param {{
- *   open: boolean,
- *   titleId: string,
- *   sheetId: string,
- *   options: { key: string, label: string, count: number }[],
- *   draftKeys: string[],
- *   previewCount: number,
- *   onToggle: (key: string) => void,
- *   onClose: () => void,
- *   onApply: () => void,
- *   onReset: () => void,
- * }} props
- */
-function AllMoviesGenreSheet({
-  open,
-  titleId,
-  sheetId,
-  options,
-  draftKeys,
-  previewCount,
-  onToggle,
-  onClose,
-  onApply,
-  onReset,
-}) {
-  const closeRef = useRef(/** @type {HTMLButtonElement | null} */ (null));
-  const selected = new Set(draftKeys);
+function MovieFilterDialog({ id, ui, theaters, genres, previewCount, onChange, onClear, onApply, onClose }) {
+  const dialogRef = useRef(null);
+  const titleId = useId();
+  const filters = ui.screeningFilters ?? {};
+  const [custom, setCustom] = useState(Boolean(filters.from || filters.through));
+  const dateMode = custom ? 'custom' : ui.availability === 'this-week' ? 'this-week' : filters.dateMode === 'today' ? 'today' : 'all';
+  const error = movieScreeningFilterError(filters);
 
   useEffect(() => {
-    if (!open) return undefined;
-    const frame = requestAnimationFrame(() => closeRef.current?.focus());
-    const onKey = (event) => {
-      if (event.key === 'Escape') {
-        event.preventDefault();
-        onClose();
-      }
-    };
-    window.addEventListener('keydown', onKey);
-    return () => {
-      cancelAnimationFrame(frame);
-      window.removeEventListener('keydown', onKey);
-    };
-  }, [open, onClose]);
+    const dialog = dialogRef.current;
+    dialog.showModal();
+    return () => dialog.close();
+  }, []);
 
-  if (!open) return null;
-
-  const previewLabel = `${previewCount} ${previewCount === 1 ? 'movie' : 'movies'}`;
+  const patch = (patchFilters) => onChange({ screeningFilters: { ...filters, ...patchFilters } });
+  const toggle = (items, key) => items.includes(key) ? items.filter((item) => item !== key) : [...items, key];
+  const pickDate = (id) => {
+    setCustom(id === 'custom');
+    onChange({
+      availability: id === 'this-week' ? 'this-week' : 'all',
+      screeningFilters: { ...filters, dateMode: id === 'today' ? 'today' : 'any', from: '', through: '' },
+    });
+  };
 
   return (
-    <div
-      id={sheetId}
-      className="v2-am-genre-sheet"
-      role="dialog"
-      aria-modal="true"
-      aria-labelledby={titleId}
-      data-all-movies-genre-sheet="open"
-    >
-      <button
-        type="button"
-        className="v2-am-genre-sheet-backdrop"
-        aria-label="Close genres"
-        onClick={onClose}
-      />
-      <div className="v2-am-genre-sheet-panel">
-        <div className="v2-am-genre-sheet-head">
-          <h2 id={titleId}>Genres</h2>
-          <button
-            ref={closeRef}
-            type="button"
-            className="v2-am-genre-sheet-close"
-            onClick={onClose}
-          >
-            Close
-          </button>
-        </div>
-        <p className="v2-am-genre-sheet-preview" aria-live="polite">
-          {previewLabel}
-        </p>
-        <ul className="v2-am-genre-options" role="list">
-          {options.map((option) => {
-            const checked = selected.has(option.key);
+    <dialog ref={dialogRef} id={id} aria-labelledby={titleId} className="v2-am-filter-dialog"
+      onCancel={(event) => { event.preventDefault(); onClose(); }}
+      onClick={(event) => { if (event.target === event.currentTarget) {
+        const rect = event.currentTarget.getBoundingClientRect();
+        if (event.clientX < rect.left || event.clientX > rect.right || event.clientY < rect.top || event.clientY > rect.bottom) onClose();
+      } }}>
+      <div className="v2-am-filter-body">
+        <header className="v2-am-genre-sheet-head">
+          <h2 id={titleId}>Filters</h2>
+          <button type="button" className="v2-am-genre-sheet-close" onClick={onClose}>Close</button>
+        </header>
+        <fieldset>
+          <legend>Dates</legend>
+          <div className="v2-am-filter-presets">
+            {[
+              { id: 'all', label: 'Any date' },
+              { id: 'today', label: 'Today' },
+              { id: 'this-week', label: 'This Week' },
+              { id: 'custom', label: 'Custom' },
+            ]              .map((option) => (
+                <button type="button" key={option.id} aria-pressed={dateMode === option.id}
+                  onClick={() => pickDate(option.id)}>{option.label}</button>
+              ))}
+          </div>
+          {custom ? (
+            <div className="v2-am-filter-fields">
+              <label>From<input type="date" value={filters.from ?? ''} onChange={(e) => patch({ from: e.target.value })} /></label>
+              <label>Through<input type="date" value={filters.through ?? ''} onChange={(e) => patch({ through: e.target.value })} /></label>
+            </div>
+          ) : null}
+        </fieldset>
+        <fieldset>
+          <legend>Time window</legend>
+          <div className="v2-am-filter-fields">
+            <label>Earliest start<input type="time" value={filters.earliest ?? ''} onChange={(e) => patch({ earliest: e.target.value })} /></label>
+            <label>Latest end<input type="time" value={filters.latest ?? ''} onChange={(e) => patch({ latest: e.target.value })} /></label>
+          </div>
+          <p className="v2-am-filter-hint">Seattle time. End times are estimated from the listed start and runtime, before any trailers. Screenings without a known runtime are skipped when you set an end time.</p>
+        </fieldset>
+        <fieldset>
+          <legend>Theaters</legend>
+          {MOVIE_THEATER_GROUPS.map(({ id, label }) => {
+            const options = theaters.filter((option) => option.group === id);
+            if (!options.length) return null;
+            const selected = options.filter((option) => filters.theaterIds?.includes(option.id)).length;
             return (
-              <li key={option.key}>
-                <label className="v2-am-genre-option">
-                  <input
-                    type="checkbox"
-                    checked={checked}
-                    onChange={() => onToggle(option.key)}
-                  />
-                  <span className="v2-am-genre-option-label">{option.label}</span>
-                  <span className="v2-am-genre-option-count">{option.count}</span>
-                </label>
-              </li>
+              <details className="v2-am-filter-group" key={id}>
+                <summary>{label}<span>{selected ? `${selected} selected` : `${options.length} locations`}</span></summary>
+                {options.map((option) => (
+                  <label className="v2-am-genre-option" key={option.id}>
+                    <input type="checkbox" checked={filters.theaterIds?.includes(option.id) ?? false}
+                      onChange={() => patch({ theaterIds: toggle(filters.theaterIds ?? [], option.id) })} />
+                    <span>{option.name}</span>
+                  </label>
+                ))}
+              </details>
             );
           })}
-        </ul>
-        <div className="v2-am-genre-sheet-actions">
-          <button type="button" onClick={onReset}>
-            Clear genres
-          </button>
-          <button
-            type="button"
-            className="v2-am-genre-sheet-apply"
-            onClick={onApply}
-          >
-            Apply
-          </button>
-        </div>
+          {!theaters.length ? <p className="v2-am-filter-hint">No theater options are available.</p> : null}
+        </fieldset>
+        <details className="v2-am-filter-group">
+          <summary>Genres<span>{ui.genreKeys.length ? `${ui.genreKeys.length} selected` : 'All genres'}</span></summary>
+          {genres.map((option) => (
+            <label className="v2-am-genre-option" key={option.key}>
+              <input type="checkbox" checked={ui.genreKeys.includes(option.key)}
+                onChange={() => onChange({ genreKeys: toggle(ui.genreKeys, option.key) })} />
+              <span>{option.label}</span>
+            </label>
+          ))}
+          {!genres.length ? <p className="v2-am-filter-hint">No genre options are available.</p> : null}
+        </details>
       </div>
-    </div>
+      <footer className="v2-am-genre-sheet-actions">
+        {error ? <p role="alert" className="v2-am-filter-error">{error}</p> : null}
+        <button type="button" onClick={() => { setCustom(false); onClear(); }}>Clear all</button>
+        <button type="button" disabled={Boolean(error)} className="v2-am-genre-sheet-apply" onClick={onApply}>
+          Show {previewCount} {previewCount === 1 ? 'movie' : 'movies'}
+        </button>
+      </footer>
+    </dialog>
   );
 }
 
@@ -246,17 +243,17 @@ export default function AllMoviesSurface({
 }) {
   const searchId = useId();
   const sortMenuId = useId();
-  const availabilityLabelId = useId();
-  const genreSheetTitleId = useId();
-  const genreSheetId = useId();
-  const normalized = normalizeAllMoviesUi(ui);
+  const filterId = useId();
+  const normalized = useMemo(() => normalizeAllMoviesUi(ui), [ui]);
   const { storage, preferences, revision } = useDiscoveryVisibility();
   const [sortOpen, setSortOpen] = useState(false);
-  const [genresOpen, setGenresOpen] = useState(false);
-  const [draftGenreKeys, setDraftGenreKeys] = useState(normalized.genreKeys);
+  const [draftFilters, setDraftFilters] = useState(null);
   const [draftQuery, setDraftQuery] = useState(normalized.query);
 
   const genreKeySig = normalized.genreKeys.join('\0');
+  const screeningFilterSig = JSON.stringify(normalized.screeningFilters ?? null);
+  const filtersOpen = draftFilters !== null;
+  const filterTrigger = useRef(null);
   const contentRevealed = useDestinationReveal('all-movies');
   const presentation = useMemo(() => {
     if (!contentRevealed) return null;
@@ -269,6 +266,7 @@ export default function AllMoviesSurface({
         availability: normalized.availability,
         sort: normalized.sort,
         genreKeySig,
+        screeningFilterSig,
         timeFormatId: timeFormatId ?? '',
         revision,
         hideNotInterested: preferences.hideNotInterested === true,
@@ -282,6 +280,7 @@ export default function AllMoviesSurface({
           availability: normalized.availability,
           sort: normalized.sort,
           genreKeys: normalized.genreKeys,
+          screeningFilters: normalized.screeningFilters,
           enrichmentIndex,
           timeFormatId,
           storage,
@@ -292,10 +291,9 @@ export default function AllMoviesSurface({
     contentRevealed,
     homeData,
     loadStatus,
-    normalized.query,
-    normalized.availability,
-    normalized.sort,
+    normalized,
     genreKeySig,
+    screeningFilterSig,
     enrichmentIndex,
     timeFormatId,
     storage,
@@ -311,25 +309,23 @@ export default function AllMoviesSurface({
   const shownMovieCount = useProgressiveCount(movieTotal, {
     initial: 18,
     step: 48,
-    resetKey: `${normalized.query}\0${normalized.availability}\0${normalized.sort}\0${genreKeySig}`,
+    resetKey: `${normalized.query}\0${normalized.availability}\0${normalized.sort}\0${genreKeySig}\0${screeningFilterSig}`,
     revealAll: listRestore != null,
   });
   const shownSections = presentation
-    ? visibleMovieSections(presentation.sections, shownMovieCount)
+    ? visibleMovieSections(
+        normalized.sort === 'az' || normalized.availability !== 'all' || normalized.screeningFilters
+          ? [{ id: 'results', label: 'Matching movies', films: presentation.films }]
+          : presentation.sections,
+        shownMovieCount,
+      )
     : [];
 
-  useBodyScrollLock(sortOpen || genresOpen);
+  useBodyScrollLock(sortOpen || filtersOpen);
 
   useEffect(() => {
     setDraftQuery(normalized.query);
   }, [normalized.query]);
-
-  useEffect(() => {
-    if (genresOpen) return;
-    // genreKeySig is the stable dependency. normalized.genreKeys is a new
-    // array every render, and depending on it retriggers this effect forever.
-    setDraftGenreKeys(normalized.genreKeys);
-  }, [genreKeySig, genresOpen]);
 
   useEffect(() => {
     if (typeof onHydrateFilmIds !== 'function') return;
@@ -372,49 +368,34 @@ export default function AllMoviesSurface({
     if (actionId === 'clear-genres') commitUi({ genreKeys: [] });
     if (actionId === 'show-later') commitUi({ availability: 'later' });
     if (actionId === 'show-all') commitUi({ availability: 'all' });
+    if (actionId === 'clear-filters') commitUi(clearFilters);
   };
 
-  const openGenres = () => {
-    setDraftGenreKeys(normalized.genreKeys);
-    setSortOpen(false);
-    setGenresOpen(true);
-  };
-
-  const closeGenres = () => {
-    setGenresOpen(false);
-    setDraftGenreKeys(normalized.genreKeys);
-  };
-
-  const applyGenres = () => {
-    commitUi({ genreKeys: normalizeAllMoviesGenreKeys(draftGenreKeys) });
-    setGenresOpen(false);
-  };
-
-  const resetGenres = () => {
-    setDraftGenreKeys([]);
-    commitUi({ genreKeys: [] });
-    setGenresOpen(false);
-  };
-
-  const toggleDraftGenre = (key) => {
-    setDraftGenreKeys((current) => {
-      const next = current.includes(key)
-        ? current.filter((item) => item !== key)
-        : [...current, key];
-      return normalizeAllMoviesGenreKeys(next);
-    });
-  };
-
-  const previewCount = presentation
-    ? countAllMoviesMatchingGenreKeys(
-        presentation.facetGenreKeys,
-        draftGenreKeys,
-      )
-    : 0;
-  const genreButtonLabel =
-    normalized.genreKeys.length > 0
-      ? `Genres · ${normalized.genreKeys.length}`
-      : 'Genres';
+  const clearFilters = { availability: 'all', genreKeys: [], screeningFilters: undefined };
+  const openFilters = () => { setSortOpen(false); setDraftFilters(normalized); };
+  const closeFilters = () => { setDraftFilters(null); requestAnimationFrame(() => filterTrigger.current?.focus()); };
+  const theaters = useMemo(() => filtersOpen
+    ? listMovieTheaters(homeData?.opportunities?.filter((row) => isActionableScreening(row)), homeData?.theatersById)
+    : [], [filtersOpen, homeData]);
+  const draftPreview = useMemo(() => draftFilters
+    ? composeAllMoviesPresentation(homeData, {
+        ...draftFilters, loadStatus, enrichmentIndex, timeFormatId, storage, visibilityPreferences: preferences,
+      })
+    : null, [draftFilters, homeData, loadStatus, enrichmentIndex, timeFormatId, storage, preferences]);
+  const f = normalized.screeningFilters ?? {};
+  const patchScreenings = (patch) => commitUi({ screeningFilters: { ...f, ...patch } });
+  const filterCount = countMovieScreeningFilters(f) + Number(normalized.availability !== 'all') + Number(normalized.genreKeys.length > 0);
+  const dates = f.from && f.through
+    ? `${formatCompactDateLabel(f.from)} – ${formatCompactDateLabel(f.through)}`
+    : f.from ? `From ${formatCompactDateLabel(f.from)}` : f.through ? `Through ${formatCompactDateLabel(f.through)}` : null;
+  const chips = [
+    normalized.availability !== 'all' ? [normalized.availability === 'this-week' ? 'This Week' : 'Later', () => commitUi({ availability: 'all' })] : null,
+    f.dateMode === 'today' || dates ? [dates ?? 'Today', () => patchScreenings({ dateMode: 'any', from: '', through: '' })] : null,
+    f.earliest ? [`Starts after ${formatDisplayClock(f.earliest, timeFormatId)}`, () => patchScreenings({ earliest: '' })] : null,
+    f.latest ? [`Ends by ${formatDisplayClock(f.latest, timeFormatId)}`, () => patchScreenings({ latest: '' })] : null,
+    f.theaterIds?.length ? [`${f.theaterIds.length} ${f.theaterIds.length === 1 ? 'theater' : 'theaters'}`, () => patchScreenings({ theaterIds: [] })] : null,
+    normalized.genreKeys.length ? [`${normalized.genreKeys.length} ${normalized.genreKeys.length === 1 ? 'genre' : 'genres'}`, () => commitUi({ genreKeys: [] })] : null,
+  ].filter(Boolean);
 
   return (
     <section
@@ -433,6 +414,7 @@ export default function AllMoviesSurface({
         <p className="v2-am-page-tagline">{ALL_MOVIES_PAGE_TAGLINE}</p>
       </header>
 
+      <div className="v2-am-toolbar">
       <div className="v2-am-search">
         <label className="v2-visually-hidden" htmlFor={searchId}>
           Search All Movies
@@ -469,61 +451,22 @@ export default function AllMoviesSurface({
         ) : null}
       </div>
 
-      <div
-        className="v2-am-availability"
-        role="radiogroup"
-        aria-labelledby={availabilityLabelId}
-      >
-        <span id={availabilityLabelId} className="v2-visually-hidden">
-          Availability
-        </span>
-        {ALL_MOVIES_AVAILABILITY_FILTERS.map((option) => {
-          const selected = option.id === normalized.availability;
-          return (
-            <button
-              key={option.id}
-              type="button"
-              role="radio"
-              aria-checked={selected}
-              className={
-                selected
-                  ? 'v2-am-availability-btn is-selected'
-                  : 'v2-am-availability-btn'
-              }
-              onClick={() => commitUi({ availability: option.id })}
-            >
-              {option.label}
-            </button>
-          );
-        })}
+        <button ref={filterTrigger} type="button" className="v2-am-genre-btn v2-am-filter-trigger"
+          aria-haspopup="dialog" aria-expanded={filtersOpen} aria-controls={filtersOpen ? filterId : undefined}
+          onClick={openFilters}>Filters{filterCount ? ` · ${filterCount}` : ''}</button>
       </div>
-
+      {chips.length ? (
+        <div className="v2-am-filter-chips" aria-label="Active filters">
+          {chips.map(([label, clear]) => (
+            <button type="button" key={label} onClick={clear} aria-label={`Remove ${label} filter`}>
+              {label} <span aria-hidden="true">×</span>
+            </button>
+          ))}
+        </div>
+      ) : null}
       <div className="v2-am-page-controls">
-        <button
-          type="button"
-          className={
-            normalized.genreKeys.length > 0
-              ? 'v2-am-genre-btn is-active'
-              : 'v2-am-genre-btn'
-          }
-          aria-label={
-            normalized.genreKeys.length > 0
-              ? `Genres, ${normalized.genreKeys.length} selected`
-              : 'Genres'
-          }
-          aria-expanded={genresOpen}
-          aria-controls={genresOpen ? genreSheetId : undefined}
-          aria-haspopup="dialog"
-          data-all-movies-genres="trigger"
-          onClick={() => {
-            if (genresOpen) closeGenres();
-            else openGenres();
-          }}
-        >
-          {genreButtonLabel}
-        </button>
         {presentation?.countLabel ? (
-          <p className="v2-am-page-count">{presentation.countLabel}</p>
+          <p className="v2-am-page-count" aria-live="polite">{presentation.countLabel}</p>
         ) : (
           <p className="v2-am-page-count">
             {contentRevealed ? (
@@ -542,7 +485,6 @@ export default function AllMoviesSurface({
             aria-controls={sortMenuId}
             aria-haspopup="listbox"
             onClick={() => {
-              setGenresOpen(false);
               setSortOpen((open) => !open);
             }}
           >
@@ -605,7 +547,7 @@ export default function AllMoviesSurface({
           >
             <h2
               id={`v2-am-section-${section.id}`}
-              className="v2-am-section-heading"
+              className={section.id === 'results' ? 'v2-visually-hidden' : 'v2-am-section-heading'}
             >
               {section.label}
             </h2>
@@ -632,19 +574,13 @@ export default function AllMoviesSurface({
 
       <TmdbAttribution compact />
 
-      {genresOpen && presentation ? (
-        <AllMoviesGenreSheet
-          open={genresOpen}
-          titleId={genreSheetTitleId}
-          sheetId={genreSheetId}
-          options={presentation.genreOptions}
-          draftKeys={draftGenreKeys}
-          previewCount={previewCount}
-          onToggle={toggleDraftGenre}
-          onClose={closeGenres}
-          onApply={applyGenres}
-          onReset={resetGenres}
-        />
+      {filtersOpen ? (
+        <MovieFilterDialog id={filterId} ui={draftFilters} theaters={theaters}
+          genres={draftPreview?.genreInventory ?? []} previewCount={draftPreview?.visibleCount ?? 0}
+          onChange={(patch) => setDraftFilters((previous) => normalizeAllMoviesUi({ ...previous, ...patch }))}
+          onClear={() => setDraftFilters((previous) => normalizeAllMoviesUi({ ...previous, ...clearFilters }))}
+          onApply={() => { commitUi({ ...draftFilters, screeningFilters: draftFilters.screeningFilters }); closeFilters(); }}
+          onClose={closeFilters} />
       ) : null}
     </section>
   );

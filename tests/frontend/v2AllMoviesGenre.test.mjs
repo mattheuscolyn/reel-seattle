@@ -159,11 +159,11 @@ test('Genre is an All Movies filter, not a Browse By destination', () => {
   assert.equal(BROWSE_SRC.includes("id: COLLECTION_IDS.genres"), false);
   assert.match(PAGE_SRC, /Genres/);
   assert.match(PAGE_SRC, /aria-expanded/);
-  assert.match(PAGE_SRC, /role="dialog"/);
+  assert.match(PAGE_SRC, /<dialog/);
   assert.match(PAGE_SRC, /type="checkbox"/);
-  assert.match(PAGE_SRC, /Clear genres/);
-  assert.match(PAGE_SRC, /Apply/);
-  assert.equal(PAGE_SRC.includes('genresOpen'), true);
+  assert.match(PAGE_SRC, /Clear all/);
+  assert.match(PAGE_SRC, /Show \{previewCount\}/);
+  assert.match(PAGE_SRC, /const filtersOpen = draftFilters !== null/);
   assert.equal(COMPOSER_SRC.includes('URLSearchParams'), false);
   assert.match(APP_SRC, /allMoviesUi/);
   assert.match(COMPOSER_SRC, /session state/);
@@ -488,8 +488,8 @@ test('All Movies UI restore includes two selected genres', () => {
   nav = navigateBack(nav);
   assert.equal(nav.surface?.collectionId, COLLECTION_IDS.allMovies);
   assert.match(PAGE_SRC, /genreKeys/);
-  assert.equal(PAGE_SRC.includes('setGenresOpen(true)'), true);
-  assert.equal(PAGE_SRC.includes('genresOpen:'), false);
+  assert.match(PAGE_SRC, /setDraftFilters\(normalized\)/);
+  assert.equal(PAGE_SRC.includes('filtersOpen:'), false);
 });
 
 test('preview counts use faceted rows rather than applying the draft filter to options', () => {

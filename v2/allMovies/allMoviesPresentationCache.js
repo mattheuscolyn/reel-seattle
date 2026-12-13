@@ -17,6 +17,7 @@ let presentationCache = null;
  *   availability: string,
  *   sort: string,
  *   genreKeySig: string,
+ *   screeningFilterSig?: string,
  *   timeFormatId: string,
  *   revision: number,
  *   hideNotInterested: boolean,
@@ -35,6 +36,7 @@ export function readAllMoviesPresentation(key, build) {
     presentationCache.availability === key.availability &&
     presentationCache.sort === key.sort &&
     presentationCache.genreKeySig === key.genreKeySig &&
+    presentationCache.screeningFilterSig === key.screeningFilterSig &&
     presentationCache.timeFormatId === key.timeFormatId &&
     presentationCache.revision === key.revision &&
     presentationCache.hideNotInterested === key.hideNotInterested &&

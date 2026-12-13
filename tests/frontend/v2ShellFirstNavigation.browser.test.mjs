@@ -200,7 +200,7 @@ test(
       const title = page.locator('#v2-am-page-title');
       await title.waitFor({ timeout: 8_000 });
       const shellAt = Date.now();
-      assert.equal((await title.textContent())?.trim(), 'All Movies');
+      assert.equal((await title.textContent())?.trim(), 'Movies');
       assert.equal(
         await page
           .locator('.v2-am-page[data-destination-phase="shell"]')

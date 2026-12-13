@@ -44,11 +44,17 @@ import {
   opportunitySortableKey,
   parseLocalTimeMinutes,
 } from '../showtimes/showtimeEligibility.js';
+import {
+  countMovieScreeningFilters,
+  matchMovieScreenings,
+  movieTheaterBadge,
+  normalizeMovieScreeningFilters,
+} from './movieScreeningFilters.js';
 import { filterVisibleFilms } from '../visibility/filmVisibility.js';
 
-export const ALL_MOVIES_PAGE_TITLE = 'All Movies';
+export const ALL_MOVIES_PAGE_TITLE = 'Movies';
 export const ALL_MOVIES_PAGE_TAGLINE =
-  'Every film with upcoming Seattle showtimes.';
+  'Films with booked Seattle-area showtimes.';
 
 /** Rolling Pacific window: today through today + 6 (7 calendar days). */
 export const ALL_MOVIES_THIS_WEEK_SPAN_DAYS = 6;
@@ -211,7 +217,8 @@ export function normalizeAllMoviesUi(ui) {
   const query =
     typeof ui?.query === 'string' ? normalizeSearchQuery(ui.query) : '';
   const genreKeys = normalizeAllMoviesGenreKeys(ui?.genreKeys);
-  return { query, availability, sort, genreKeys };
+  const screeningFilters = normalizeMovieScreeningFilters(ui?.screeningFilters);
+  return { query, availability, sort, genreKeys, ...(screeningFilters ? { screeningFilters } : {}) };
 }
 
 /**
@@ -480,6 +487,7 @@ export function buildAllMoviesInventory(homeData, options = {}) {
       representative,
       members,
       availability,
+      opportunities,
       nextOpportunity,
       nextSortable: opportunitySortableKey(nextOpportunity) ?? '',
       showtimeCount: opportunities.length,
@@ -626,6 +634,7 @@ function toAllMoviesRow(item, resolved, options) {
   }
 
   return {
+    theaterBadge: movieTheaterBadge(item.opportunities, options.theatersById),
     groupId: item.groupId,
     filmKey: item.filmKey,
     filmId: resolved.filmId ?? item.filmId,
@@ -672,6 +681,7 @@ function toAllMoviesRow(item, resolved, options) {
  *   availability?: string,
  *   sort?: string,
  *   genreKeys?: string[],
+ *   screeningFilters?: object,
  *   enrichmentIndex?: object | null,
  *   timeFormatId?: string,
  *   now?: Date,
@@ -748,6 +758,8 @@ export function composeAllMoviesPresentation(homeData, options = {}) {
   }
 
   const inventory = buildAllMoviesInventory(homeData, { now: options.now });
+  const hasScreeningFilters = countMovieScreeningFilters(ui.screeningFilters) > 0;
+  const screeningsByGroup = new Map();
   const rawRows = inventory.items.map((item) => {
     const resolved = resolveCanonicalFilmPresentation({
       filmKey: item.filmKey,
@@ -757,7 +769,33 @@ export function composeAllMoviesPresentation(homeData, options = {}) {
       fallbackRecord: item.representative,
       context: 'collection',
     });
-    return toAllMoviesRow(item, resolved, {
+    let cardItem = item;
+    if (hasScreeningFilters || ui.availability === 'this-week') {
+      const memberRuntime = new Map(item.members.map((member) => [member.filmKey, member.runtimeMin]));
+      const matching = matchMovieScreenings(item.opportunities, ui.screeningFilters, {
+        todayIso: inventory.todayIso,
+        weekEndIso: inventory.weekEndIso,
+        availability: ui.availability,
+        runtimeFor: (screening) => memberRuntime.get(screening.showtimeFilmKey)
+          ?? resolved.enriched.runtimeMin ?? memberRuntime.get(screening.filmKey),
+      });
+      screeningsByGroup.set(item.groupId, matching.length > 0);
+      if (matching.length) {
+        const next = matching[0];
+        cardItem = {
+          ...item,
+          opportunities: matching,
+          nextOpportunity: next,
+          nextSortable: opportunitySortableKey(next) ?? '',
+          availability: resolveAvailabilityBucket(matching, inventory.todayIso, inventory.weekEndIso),
+          showtimeCount: matching.length,
+          theaterCount: new Set(matching.map((row) => row.theaterId).filter(Boolean)).size,
+          farthestDate: matching.at(-1)?.localDate ?? null,
+        };
+      }
+    }
+    return toAllMoviesRow(cardItem, resolved, {
+      theatersById: homeData.theatersById,
       todayIso: inventory.todayIso,
       timeFormatId,
       enrichmentIndex,
@@ -770,18 +808,21 @@ export function composeAllMoviesPresentation(homeData, options = {}) {
   const searched = ui.query
     ? rows.filter((row) => matchesAllMoviesQuery(row, ui.query))
     : rows;
+  const eligible = hasScreeningFilters
+    ? searched.filter((row) => screeningsByGroup.get(row.groupId))
+    : searched;
   const facetRows =
     ui.availability === 'all'
-      ? searched
-      : searched.filter((row) => row.availability === ui.availability);
+      ? eligible
+      : eligible.filter((row) => row.availability === ui.availability);
   const genreInventory = buildAllMoviesGenreOptions(rows);
   const genreOptions = buildAllMoviesGenreOptions(facetRows);
   const selectedGenreSet = new Set(ui.genreKeys);
   const matched = ui.genreKeys.length
-    ? searched.filter((row) =>
+    ? eligible.filter((row) =>
         filmMatchesAllMoviesGenres(row.genreKeys, selectedGenreSet),
       )
-    : searched;
+    : eligible;
 
   const matchedThisWeek = matched.filter((row) => row.availability === 'this-week');
   const matchedLater = matched.filter((row) => row.availability === 'later');
@@ -815,7 +856,7 @@ export function composeAllMoviesPresentation(homeData, options = {}) {
   const totalCount = rows.length;
   const visibleCount = filtered.length;
   const hasRestrictingFilter =
-    Boolean(ui.query) || ui.availability !== 'all' || ui.genreKeys.length > 0;
+    Boolean(ui.query) || ui.availability !== 'all' || ui.genreKeys.length > 0 || hasScreeningFilters;
   const countLabel = hasRestrictingFilter
     ? `${visibleCount} of ${totalCount} ${totalCount === 1 ? 'movie' : 'movies'}`
     : `${totalCount} ${totalCount === 1 ? 'movie' : 'movies'}`;
@@ -830,6 +871,10 @@ export function composeAllMoviesPresentation(homeData, options = {}) {
     state = 'search-empty';
     emptyMessage = `No movies match ‘${ui.query}’.`;
     emptyAction = { id: 'clear-search', label: 'Clear search' };
+  } else if (hasScreeningFilters && visibleCount === 0) {
+    state = 'filter-empty';
+    emptyMessage = 'No movies have a screening that matches these filters.';
+    emptyAction = { id: 'clear-filters', label: 'Clear filters' };
   } else if (ui.genreKeys.length > 0 && matched.length === 0) {
     state = 'genre-empty';
     emptyMessage = 'No movies match these genres.';
