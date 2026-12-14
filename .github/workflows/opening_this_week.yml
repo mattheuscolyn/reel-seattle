@@ -42,6 +42,9 @@ jobs:
           python -m pip install --upgrade pip
           pip install -r requirements.txt
 
+      - name: Restore complete showtime history
+        run: python scripts/showtime_history_archive.py hydrate
+
       - name: Rebuild opening_this_week_current.json
         run: python scripts/build_opening_this_week_current.py
 
@@ -59,5 +62,6 @@ jobs:
             exit 0
           fi
           git commit -m "Opening This Week data update $(date +%Y-%m-%d)"
+          git restore --worktree -- data/history/showtimes_history.csv
           git pull --rebase origin main
           git push

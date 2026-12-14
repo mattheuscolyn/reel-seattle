@@ -9,7 +9,7 @@ A Seattle-area movie planning app: browse current showtimes, save films for late
 - **Planner** — unified same-theater planner for 2–4 films or max-mode marathons (AMC, SIFF, Beacon); supports required, preferred (`preferred=...`), and excluded films; **Share lineup** on each result card copies or natively shares a readable schedule summary plus the current filter URL
 - Legacy **`/marathon`** bookmarks redirect to **`/planner?count=max`** with optional localStorage filter migration
 - Loads **`public/data/showtimes_current.json`** (14-day window, updated daily)
-- Canonical historical archive: **`data/history/showtimes_history.csv`** (not shipped to the browser)
+- Canonical historical archive: **`data/history/showtimes_history_parts/`** (not shipped to the browser). Run `python scripts/showtime_history_archive.py hydrate` before local history analysis; the tracked CSV is a migration seed, not current data.
 
 ## Development
 

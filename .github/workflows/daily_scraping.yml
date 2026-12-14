@@ -68,6 +68,9 @@ jobs:
         run: |
           echo "AMC_API_KEY=$AMC_API_KEY" >> $GITHUB_ENV
 
+      - name: Restore complete showtime history
+        run: python scripts/showtime_history_archive.py hydrate
+
       - name: Run daily scraping
         # Indie collection (SIFF, Beacon, NWFF, Central Cinema, Grand Illusion,
         # Tasveer, Anderson School, Majestic Bay) runs inside
@@ -134,11 +137,41 @@ jobs:
       - name: Re-validate public data artifacts after catalog health update
         run: python scripts/validate_public_data_artifacts.py
 
+      - name: Pack validated showtime history
+        run: |
+          python scripts/showtime_history_archive.py pack
+          # Keep only new or modified raw source logs, not the entire historical log store.
+          mkdir -p "$RUNNER_TEMP/reel-scrape-logs"
+          { git diff --name-only --diff-filter=ACMR -z HEAD -- data/daily_logs/
+            git ls-files --others --exclude-standard -z -- data/daily_logs/
+          } | xargs -0 -r cp --parents -t "$RUNNER_TEMP/reel-scrape-logs" --
+
+      # Keep each successfully scraped snapshot recoverable even if Git publication fails.
+      - name: Preserve scrape snapshot
+        uses: actions/upload-artifact@v4
+        with:
+          name: daily-showtime-snapshot-${{ github.run_id }}-${{ github.run_attempt }}
+          retention-days: 30
+          if-no-files-found: error
+          path: |
+            ${{ runner.temp }}/reel-scrape-logs/
+            data/history/showtimes_history_parts/
+            data/history/screening_observations.jsonl.gz
+            data/history/screening_lifecycle.jsonl.gz
+            data/history/screening_snapshot_status.jsonl
+            data/history/screening_observation_metrics.json
+            public/data/showtimes_current.json
+            public/data/pipeline_report.json
+
       - name: Commit and push changes
         run: |
           git config --local user.email "action@github.com"
           git config --local user.name "GitHub Action"
-          git add data/history/showtimes_history.csv
+          # The original CSV is a seed only. The archive is the current canonical history.
+          git add -A data/history/showtimes_history_parts/
+          git restore --worktree -- data/history/showtimes_history.csv
+          # Abort before pushing if another generated blob is approaching GitHub's 100 MiB cap.
+          # The validated scrape remains available from the uploaded snapshot in this case.
           git add data/history/screening_observations.jsonl.gz
           git add data/history/screening_lifecycle.jsonl.gz
           git add data/history/screening_snapshot_status.jsonl
@@ -190,7 +223,15 @@ jobs:
           git add public/showtimes.csv
           git add public/indieshowtimes.csv
           git add public/marathon/
-          git commit -m "Daily showtime data update $(date +%Y-%m-%d)" || exit 0
+          git diff --cached --quiet && exit 0
+          git diff --cached --name-only --diff-filter=ACMR -z | python -c '
+          import os, sys
+          paths = [os.fsdecode(p) for p in sys.stdin.buffer.read().split(bytes([0])) if p]
+          oversized = [f"{p}: {os.path.getsize(p):,} bytes" for p in paths if os.path.getsize(p) >= 95 * 1024 * 1024]
+          if oversized:
+              sys.exit("Generated files too large to publish safely: " + "; ".join(oversized))
+          '
+          git commit -m "Daily showtime data update $(date +%Y-%m-%d)"
           # Some generated scratch files are intentionally not staged above.
           # Preserve them in the runner's local stash so they cannot prevent
           # rebasing the already-validated, selectively committed artifacts.
@@ -215,7 +256,7 @@ jobs:
             if git push origin HEAD:main; then
               exit 0
             fi
-            echo "main advanced during push (attempt $attempt); retrying"
+            echo "Push rejected (attempt $attempt); see Git output above"
           done
           echo "::error::Could not publish daily data after 3 attempts"
           exit 1

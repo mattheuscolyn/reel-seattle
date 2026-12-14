@@ -25,14 +25,14 @@ This system automatically scrapes showtimes from indie theaters and AMC theaters
 - `data/daily_logs/YYYY-MM-DD_nwff.json` - Option C NWFF scrape log (contract + mapping + `records[]`)
 - `data/daily_logs/YYYY-MM-DD_central_cinema.json` - Option C Central Cinema scrape log (contract + mapping + `records[]`)
 - `data/daily_logs/YYYY-MM-DD_grand_illusion.json` - Option C Grand Illusion scrape log (programmer source; partner `theater_id`s)
-- `data/history/showtimes_history.csv` - **Canonical** historical showtime data (not shipped to GitHub Pages); includes nullable `source_showtime_id`
+- `data/history/showtimes_history_parts/` - **Canonical** compressed history, with a checksum manifest (not shipped to GitHub Pages). The hydrated CSV includes nullable `source_showtime_id`.
 - `public/data/showtimes_current.json` - Lean normalized showtimes for today through today + 14 days (emitted by `daily_processor.py`; loaded by the React app). This is the **public viewing horizon**. AMC collection/history may contain farther-future rows that this file intentionally omits.
 - `public/data/pipeline_report.json` - Daily pipeline observability report with per-source freshness (emitted by `daily_processor.py`)
 - `public/data/movies_announcements.csv` - Track when movies were first announced
 - `public/data/newly_announced.csv` - Movies announced in last 7 days
 - `public/data/newly_added_current.json` - Frontend-safe JSON slice of recently announced film+theater pairs in the current showtimes window (emitted by `daily_processor.py`)
 
-**Archive locations:** canonical history is `data/history/showtimes_history.csv`. Per-scrape JSON logs are `data/daily_logs/YYYY-MM-DD_{source}.json`. The obsolete `public/data/daily_logs/` legacy CSV archive is no longer written or committed.
+**Archive locations:** canonical history is `data/history/showtimes_history_parts/`. Per-scrape JSON logs are `data/daily_logs/YYYY-MM-DD_{source}.json`. The obsolete `public/data/daily_logs/` legacy CSV archive is no longer written or committed.
 - `data/theaters.json` - **Canonical** theater definitions (edit this file)
 - `public/data/theaters.json` - Deployed copy of the registry (synced from `data/theaters.json` by `daily_processor.py`)
 - `schema/theaters/v1.0.0.json` - JSON Schema for the registry
@@ -230,9 +230,9 @@ Unmatched or disabled theatres are skipped with a summary log line. `source_exte
 
 ### showtimes_history.csv
 
-**Canonical path:** `data/history/showtimes_history.csv` — read and written by `daily_processor.py`.
+**Working path:** `data/history/showtimes_history.csv` — read and written by `daily_processor.py`. Run `python scripts/showtime_history_archive.py hydrate` before local scrapes or historical analysis. The original tracked CSV is only a migration baseline. Daily CI validates the updated CSV, packs it byte-for-byte into bounded gzip parts, saves a recovery artifact for 30 days, and commits the parts instead of the large CSV.
 
-**Deploy:** The full history CSV is **not** copied into `dist/` or served to browsers. Canonical history remains in `data/history/showtimes_history.csv` only. The obsolete `public/data/showtimes_history.csv` compatibility copy has been removed and is listed in `.gitignore` so it cannot be accidentally re-committed.
+**Deploy:** The full history CSV is **not** copied into `dist/` or served to browsers. Canonical history remains in `data/history/showtimes_history_parts/` after the first successful archive publication. The obsolete `public/data/showtimes_history.csv` compatibility copy has been removed and is listed in `.gitignore` so it cannot be accidentally re-committed.
 
 ### showtimes_current.json
 
