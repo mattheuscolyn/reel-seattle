@@ -50,6 +50,9 @@ jobs:
     steps:
       - name: Checkout repository
         uses: actions/checkout@v5
+        with:
+          # Resolve main after the concurrency lock; the triggering SHA may be stale.
+          ref: refs/heads/main
 
       - name: Set up Python
         uses: actions/setup-python@v5
