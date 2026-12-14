@@ -1,11 +1,11 @@
 {
   "catalog_path": "data/film_identity/film_identity_catalog.json",
   "collisions": 0,
-  "coverage_rate": 0.5290322580645161,
-  "generated_at": "2026-12-14T18:21:35+00:00",
+  "coverage_rate": 0.4880952380952381,
+  "generated_at": "2026-12-14T19:35:26+00:00",
   "index_size": 124,
   "invalid_identities": 0,
-  "mapping_misses": 73,
+  "mapping_misses": 86,
   "non_null_film_id": 82,
   "notes": [
     "Public film_id emits confirmed tmdb:<id> only; unmatched/program → null.",
@@ -14,7 +14,7 @@
     "Saved/Seen/NI readers prefer filmId with showtimeFilmKey aliases (T-FILMID-03).",
     "Film Detail / Home / Search join enrichment by exact filmId only."
   ],
-  "null_film_id": 73,
+  "null_film_id": 86,
   "per_source": {
     "amc": {
       "films": 73,
@@ -37,8 +37,8 @@
       "with_film_id": 0
     },
     "grand_illusion": {
-      "films": 2,
-      "null_film_id": 2,
+      "films": 5,
+      "null_film_id": 5,
       "with_film_id": 0
     },
     "majestic_bay": {
@@ -60,6 +60,11 @@
       "films": 7,
       "null_film_id": 2,
       "with_film_id": 5
+    },
+    "wflm": {
+      "films": 11,
+      "null_film_id": 11,
+      "with_film_id": 0
     }
   },
   "performance_identity": {
@@ -67,15 +72,15 @@
     "inherited_from_registry": 2,
     "matched": 0,
     "registry_path": "data/performance_identity/performance_identity_current.json",
-    "registry_persisted": false,
-    "registry_upserts": 0,
-    "unmatched_gi": 2
+    "registry_persisted": true,
+    "registry_upserts": 8,
+    "unmatched_gi": 10
   },
   "repeated_canonical_across_films": 4,
   "schema_version": "1.0.0",
   "source_fallback_emitted": 0,
   "status": "ok",
-  "total_public_films": 155,
+  "total_public_films": 168,
   "unique_tmdb_ids": 78,
   "warning_count": 0,
   "warnings": []

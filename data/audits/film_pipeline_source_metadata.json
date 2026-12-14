@@ -1,13 +1,13 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-14T10:34:29-08:00",
+  "generated_at": "2026-12-14T11:46:56-08:00",
   "audit_kind": "film_pipeline_source_metadata",
   "logs_dir": "data/daily_logs",
   "sources": {
     "amc": {
       "status": "ok",
       "latest_log": "data/daily_logs/2026-12-14_amc.json",
-      "generated_at": "2026-12-14T10:20:49-08:00",
+      "generated_at": "2026-12-14T11:34:46-08:00",
       "record_count": 7030,
       "malformed_record_count": 0,
       "warning_count": 0,
@@ -1319,7 +1319,7 @@
     "siff": {
       "status": "ok",
       "latest_log": "data/daily_logs/2026-12-14_siff.json",
-      "generated_at": "2026-12-14T10:20:07-08:00",
+      "generated_at": "2026-12-14T11:34:08-08:00",
       "record_count": 261,
       "malformed_record_count": 0,
       "warning_count": 8,
@@ -1939,7 +1939,7 @@
     "beacon": {
       "status": "ok",
       "latest_log": "data/daily_logs/2026-12-14_beacon.json",
-      "generated_at": "2026-12-14T10:20:07-08:00",
+      "generated_at": "2026-12-14T11:34:08-08:00",
       "record_count": 35,
       "malformed_record_count": 0,
       "warning_count": 0,
@@ -2371,7 +2371,7 @@
     "nwff": {
       "status": "ok",
       "latest_log": "data/daily_logs/2026-12-14_nwff.json",
-      "generated_at": "2026-12-14T10:19:12-08:00",
+      "generated_at": "2026-12-14T11:33:15-08:00",
       "record_count": 80,
       "malformed_record_count": 0,
       "warning_count": 0,
@@ -2956,7 +2956,7 @@
     "central_cinema": {
       "status": "ok",
       "latest_log": "data/daily_logs/2026-12-14_central_cinema.json",
-      "generated_at": "2026-12-14T10:19:28-08:00",
+      "generated_at": "2026-12-14T11:33:31-08:00",
       "record_count": 7,
       "malformed_record_count": 0,
       "warning_count": 0,
@@ -3100,25 +3100,25 @@
     "grand_illusion": {
       "status": "ok",
       "latest_log": "data/daily_logs/2026-12-14_grand_illusion.json",
-      "generated_at": "2026-12-14T10:20:05-08:00",
-      "record_count": 9,
+      "generated_at": "2026-12-14T11:34:05-08:00",
+      "record_count": 10,
       "malformed_record_count": 0,
       "warning_count": 0,
-      "error_count": 1,
-      "source_identity_count": 4,
-      "eligible_feature_count": 4,
+      "error_count": 0,
+      "source_identity_count": 5,
+      "eligible_feature_count": 5,
       "title": {
-        "with_title": 4,
+        "with_title": 5,
         "missing": 0
       },
       "runtime": {
-        "eligible_features_with_runtime": 4,
+        "eligible_features_with_runtime": 5,
         "eligible_features_missing_runtime": 0,
         "missing_feature_samples": []
       },
       "release_year": {
         "strategy": "source_page_when_published",
-        "eligible_features_with_year": 3,
+        "eligible_features_with_year": 4,
         "eligible_features_missing_year": 1,
         "missing_feature_samples": [
           "Miami Vice: The Director’s Final Cut – New 4K Restoration"
@@ -3126,7 +3126,7 @@
       },
       "cleanup": {
         "adapter_cleaned_identity_count": 0,
-        "matcher_cleaned_identity_count": 3,
+        "matcher_cleaned_identity_count": 4,
         "adapter_cleanup_samples": [],
         "matcher_cleanup_samples": [
           {
@@ -3144,6 +3144,13 @@
             ]
           },
           {
+            "source_title": "Love Exposure – New 4K Restoration",
+            "matcher_title": "Love Exposure",
+            "rules": [
+              "presentation_segment"
+            ]
+          },
+          {
             "source_title": "Miami Vice: The Director’s Final Cut – New 4K Restoration",
             "matcher_title": "Miami Vice: The Director’s Final Cut",
             "rules": [
@@ -3157,7 +3164,7 @@
         "samples": []
       },
       "entity_kind_counts": {
-        "feature_film": 4
+        "feature_film": 5
       },
       "identities": [
         {
@@ -3190,6 +3197,22 @@
           "matcher_cleanup": true,
           "normalization_rules": [
             "presentation_trailing_atoms"
+          ]
+        },
+        {
+          "source_identity_key": "id:love-exposure-new-4k-restoration",
+          "source_title": "Love Exposure – New 4K Restoration",
+          "adapter_identity_title": null,
+          "matcher_title": "Love Exposure",
+          "program_series": null,
+          "runtime_min": 237,
+          "release_year": 2008,
+          "eligibility": "eligible",
+          "entity_kind": "feature_film",
+          "adapter_cleanup": false,
+          "matcher_cleanup": true,
+          "normalization_rules": [
+            "presentation_segment"
           ]
         },
         {
@@ -3229,7 +3252,7 @@
     "tasveer": {
       "status": "ok",
       "latest_log": "data/daily_logs/2026-12-14_tasveer.json",
-      "generated_at": "2026-12-14T10:20:05-08:00",
+      "generated_at": "2026-12-14T11:34:06-08:00",
       "record_count": 45,
       "malformed_record_count": 0,
       "warning_count": 0,
@@ -3419,7 +3442,7 @@
     "anderson_school": {
       "status": "ok",
       "latest_log": "data/daily_logs/2026-12-14_anderson_school.json",
-      "generated_at": "2026-12-14T10:20:07-08:00",
+      "generated_at": "2026-12-14T11:34:08-08:00",
       "record_count": 48,
       "malformed_record_count": 0,
       "warning_count": 0,
@@ -3776,7 +3799,7 @@
     "majestic_bay": {
       "status": "ok",
       "latest_log": "data/daily_logs/2026-12-14_majestic_bay.json",
-      "generated_at": "2026-12-14T10:20:07-08:00",
+      "generated_at": "2026-12-14T11:34:08-08:00",
       "record_count": 67,
       "malformed_record_count": 0,
       "warning_count": 0,
@@ -3950,13 +3973,253 @@
           ]
         }
       ]
+    },
+    "wflm": {
+      "status": "ok",
+      "latest_log": "data/daily_logs/2026-12-14_wflm.json",
+      "generated_at": "2026-12-14T11:34:08-08:00",
+      "record_count": 11,
+      "malformed_record_count": 0,
+      "warning_count": 5,
+      "error_count": 0,
+      "source_identity_count": 11,
+      "eligible_feature_count": 11,
+      "title": {
+        "with_title": 11,
+        "missing": 0
+      },
+      "runtime": {
+        "eligible_features_with_runtime": 0,
+        "eligible_features_missing_runtime": 11,
+        "missing_feature_samples": [
+          "Die Hard",
+          "Digger",
+          "Hausu",
+          "Home Alone",
+          "In the Mouth of Madness",
+          "Deadly Games",
+          "Party Monster",
+          "REX",
+          "Speed",
+          "The Devils"
+        ]
+      },
+      "release_year": {
+        "strategy": "not_exposed_by_listing",
+        "eligible_features_with_year": 0,
+        "eligible_features_missing_year": 11,
+        "missing_feature_samples": [
+          "Die Hard",
+          "Digger",
+          "Hausu",
+          "Home Alone",
+          "In the Mouth of Madness",
+          "Deadly Games",
+          "Party Monster",
+          "REX",
+          "Speed",
+          "The Devils"
+        ]
+      },
+      "cleanup": {
+        "adapter_cleaned_identity_count": 0,
+        "matcher_cleaned_identity_count": 0,
+        "adapter_cleanup_samples": [],
+        "matcher_cleanup_samples": []
+      },
+      "series": {
+        "identity_count": 0,
+        "samples": []
+      },
+      "entity_kind_counts": {
+        "feature_film": 11
+      },
+      "identities": [
+        {
+          "source_identity_key": "id:app.promotix.com/events/details/die-hard-tickets",
+          "source_title": "Die Hard",
+          "adapter_identity_title": null,
+          "matcher_title": "Die Hard",
+          "program_series": null,
+          "runtime_min": null,
+          "release_year": null,
+          "eligibility": "eligible",
+          "entity_kind": "feature_film",
+          "adapter_cleanup": false,
+          "matcher_cleanup": false,
+          "normalization_rules": [
+            "normalized_source_fallback"
+          ]
+        },
+        {
+          "source_identity_key": "id:app.promotix.com/events/details/digger-tickets",
+          "source_title": "Digger",
+          "adapter_identity_title": null,
+          "matcher_title": "Digger",
+          "program_series": null,
+          "runtime_min": null,
+          "release_year": null,
+          "eligibility": "eligible",
+          "entity_kind": "feature_film",
+          "adapter_cleanup": false,
+          "matcher_cleanup": false,
+          "normalization_rules": [
+            "normalized_source_fallback"
+          ]
+        },
+        {
+          "source_identity_key": "id:app.promotix.com/events/details/hausu-tickets",
+          "source_title": "Hausu",
+          "adapter_identity_title": null,
+          "matcher_title": "Hausu",
+          "program_series": null,
+          "runtime_min": null,
+          "release_year": null,
+          "eligibility": "eligible",
+          "entity_kind": "feature_film",
+          "adapter_cleanup": false,
+          "matcher_cleanup": false,
+          "normalization_rules": [
+            "normalized_source_fallback"
+          ]
+        },
+        {
+          "source_identity_key": "id:app.promotix.com/events/details/home-alone-tickets-2",
+          "source_title": "Home Alone",
+          "adapter_identity_title": null,
+          "matcher_title": "Home Alone",
+          "program_series": null,
+          "runtime_min": null,
+          "release_year": null,
+          "eligibility": "eligible",
+          "entity_kind": "feature_film",
+          "adapter_cleanup": false,
+          "matcher_cleanup": false,
+          "normalization_rules": [
+            "normalized_source_fallback"
+          ]
+        },
+        {
+          "source_identity_key": "id:app.promotix.com/events/details/in-the-mouth-of-madness-tickets",
+          "source_title": "In the Mouth of Madness",
+          "adapter_identity_title": null,
+          "matcher_title": "In the Mouth of Madness",
+          "program_series": null,
+          "runtime_min": null,
+          "release_year": null,
+          "eligibility": "eligible",
+          "entity_kind": "feature_film",
+          "adapter_cleanup": false,
+          "matcher_cleanup": false,
+          "normalization_rules": [
+            "normalized_source_fallback"
+          ]
+        },
+        {
+          "source_identity_key": "id:app.promotix.com/events/details/midnight-movie---deadly-games-tickets",
+          "source_title": "Deadly Games",
+          "adapter_identity_title": null,
+          "matcher_title": "Deadly Games",
+          "program_series": null,
+          "runtime_min": null,
+          "release_year": null,
+          "eligibility": "eligible",
+          "entity_kind": "feature_film",
+          "adapter_cleanup": false,
+          "matcher_cleanup": false,
+          "normalization_rules": [
+            "normalized_source_fallback"
+          ]
+        },
+        {
+          "source_identity_key": "id:app.promotix.com/events/details/midnight-movie---party-monster-tickets",
+          "source_title": "Party Monster",
+          "adapter_identity_title": null,
+          "matcher_title": "Party Monster",
+          "program_series": null,
+          "runtime_min": null,
+          "release_year": null,
+          "eligibility": "eligible",
+          "entity_kind": "feature_film",
+          "adapter_cleanup": false,
+          "matcher_cleanup": false,
+          "normalization_rules": [
+            "normalized_source_fallback"
+          ]
+        },
+        {
+          "source_identity_key": "id:app.promotix.com/events/details/rex-tickets",
+          "source_title": "REX",
+          "adapter_identity_title": null,
+          "matcher_title": "REX",
+          "program_series": null,
+          "runtime_min": null,
+          "release_year": null,
+          "eligibility": "eligible",
+          "entity_kind": "feature_film",
+          "adapter_cleanup": false,
+          "matcher_cleanup": false,
+          "normalization_rules": [
+            "normalized_source_fallback"
+          ]
+        },
+        {
+          "source_identity_key": "id:app.promotix.com/events/details/speed-tickets",
+          "source_title": "Speed",
+          "adapter_identity_title": null,
+          "matcher_title": "Speed",
+          "program_series": null,
+          "runtime_min": null,
+          "release_year": null,
+          "eligibility": "eligible",
+          "entity_kind": "feature_film",
+          "adapter_cleanup": false,
+          "matcher_cleanup": false,
+          "normalization_rules": [
+            "normalized_source_fallback"
+          ]
+        },
+        {
+          "source_identity_key": "id:app.promotix.com/events/details/the-devils-tickets",
+          "source_title": "The Devils",
+          "adapter_identity_title": null,
+          "matcher_title": "The Devils",
+          "program_series": null,
+          "runtime_min": null,
+          "release_year": null,
+          "eligibility": "eligible",
+          "entity_kind": "feature_film",
+          "adapter_cleanup": false,
+          "matcher_cleanup": false,
+          "normalization_rules": [
+            "normalized_source_fallback"
+          ]
+        },
+        {
+          "source_identity_key": "id:www.strangertickets.com/events/189956050/2001-a-space-odyssey",
+          "source_title": "2001: A Space Odyssey",
+          "adapter_identity_title": null,
+          "matcher_title": "2001: A Space Odyssey",
+          "program_series": null,
+          "runtime_min": null,
+          "release_year": null,
+          "eligibility": "eligible",
+          "entity_kind": "feature_film",
+          "adapter_cleanup": false,
+          "matcher_cleanup": false,
+          "normalization_rules": [
+            "normalized_source_fallback"
+          ]
+        }
+      ]
     }
   },
   "findings": {
     "missing_logs": [],
     "sources_with_feature_runtime_gaps": [
       "siff",
-      "stg"
+      "stg",
+      "wflm"
     ],
     "sources_with_feature_year_gaps_requiring_review": [
       "beacon",
@@ -3967,7 +4230,8 @@
     ],
     "sources_where_listing_does_not_expose_release_year": [
       "anderson_school",
-      "majestic_bay"
+      "majestic_bay",
+      "wflm"
     ]
   }
 }

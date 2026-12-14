@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-14T10:21:30-08:00",
+  "generated_at": "2026-12-14T11:35:22-08:00",
   "status": "success",
   "window": {
     "start_date": "2026-12-14",
@@ -65,14 +65,12 @@
     },
     "grand_illusion": {
       "status": "success",
-      "showtime_count": 2,
-      "film_count": 2,
-      "theater_count": 1,
-      "last_successful_run": "2026-11-12",
+      "showtime_count": 10,
+      "film_count": 5,
+      "theater_count": 2,
+      "last_successful_run": "2026-12-14",
       "warnings": [],
-      "errors": [
-        "{'code': 'unknown_or_missing_venue', 'message': 'unknown_venue:The Egyptian Theater', 'source_program_id': 'love-exposure-new-4k-restoration', 'source_value': 'The Egyptian Theater – 805 E Pine St, Seattle', 'affects_completeness': True}"
-      ]
+      "errors": []
     },
     "tasveer": {
       "status": "success",
@@ -111,12 +109,28 @@
       "last_successful_run": "2026-12-14",
       "warnings": [],
       "errors": []
+    },
+    "wflm": {
+      "status": "success",
+      "showtime_count": 11,
+      "film_count": 11,
+      "theater_count": 1,
+      "last_successful_run": "2026-12-14",
+      "warnings": [
+        "unconfirmed_listing: WFLM announcement not yet timed: 01.24 // Tickets to be announced soon",
+        "unconfirmed_listing: WFLM announcement not yet timed: 01.29 // to be announced",
+        "unconfirmed_listing: WFLM announcement not yet timed: 01.29 // To be announced",
+        "unresolved_wflm_listing: TUES // 12.15 // 7:30 PM (https://www.instagram.com/classifiedcinema): no supported event-specific ticket link",
+        "unresolved_wflm_listing: SAT // 2.19 // 7:00 pm (https://app.promotix.com/events/details/TO-ALL-THE-BOOKS-tickets): weekday and date disagree",
+        "WFLM gallery partial: confirmed screenings added; prior rows retained."
+      ],
+      "errors": []
     }
   },
   "totals": {
-    "showtime_count": 7568,
-    "film_count": 155,
-    "theater_count": 16
+    "showtime_count": 7587,
+    "film_count": 168,
+    "theater_count": 17
   },
   "messages": [],
   "amc_source_catalog": {
@@ -128,8 +142,8 @@
     "outcome": "promoted",
     "artifacts_written_this_run": true,
     "artifacts_retained_from_prior": false,
-    "reported_at": "2026-12-14T10:34:29-08:00",
-    "last_successful_build_at": "2026-12-14T10:33:05-08:00",
+    "reported_at": "2026-12-14T11:46:55-08:00",
+    "last_successful_build_at": "2026-12-14T11:45:32-08:00",
     "message": "AMC source catalog: promoted",
     "warnings": [],
     "errors": [],
@@ -147,7 +161,7 @@
         "exists": true,
         "valid": true,
         "schema_version": "1.0.0",
-        "generated_at": "2026-12-14T10:33:05-08:00",
+        "generated_at": "2026-12-14T11:45:32-08:00",
         "record_count": 516,
         "written_this_run": true,
         "retained_from_prior": false,
@@ -160,7 +174,7 @@
         "exists": true,
         "valid": true,
         "schema_version": "1.0.0",
-        "generated_at": "2026-12-14T10:33:05-08:00",
+        "generated_at": "2026-12-14T11:45:32-08:00",
         "record_count": 449,
         "written_this_run": true,
         "retained_from_prior": false,

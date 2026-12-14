@@ -1,6 +1,6 @@
 {
   "schema_version": "1.2.0",
-  "generated_at": "2026-12-14T10:34:32-08:00",
+  "generated_at": "2026-12-14T11:46:58-08:00",
   "timezone": "America/Los_Angeles",
   "window": {
     "start_date": "2026-12-14",
@@ -17,19 +17,19 @@
   "sources": {
     "amc_coming_soon_catalog": {
       "available": true,
-      "generated_at": "2026-12-14T10:34:30-08:00",
+      "generated_at": "2026-12-14T11:46:56-08:00",
       "fetch_status": "success",
       "movies": 255
     },
     "tmdb_us_theatrical": {
       "available": true,
-      "generated_at": "2026-12-14T10:34:30-08:00",
+      "generated_at": "2026-12-14T11:46:56-08:00",
       "fetch_status": "success",
       "candidates": 185
     },
     "reel_seattle_showtimes": {
       "available": true,
-      "generated_at": "2026-12-14T10:21:30-08:00",
+      "generated_at": "2026-12-14T11:35:22-08:00",
       "published_window_end": "2027-07-08"
     },
     "amc_theater_bookings": {
@@ -38,16 +38,16 @@
     }
   },
   "stats": {
-    "entry_count": 310,
-    "user_visible_count": 59,
+    "entry_count": 316,
+    "user_visible_count": 65,
     "hidden_count": 251,
     "classification_counts": {
-      "confirmed_local": 58,
+      "confirmed_local": 64,
       "amc_announced": 131,
       "tmdb_only": 121
     },
     "relevance_tier_counts": {
-      "confirmed_local": 58,
+      "confirmed_local": 64,
       "locally_announced": 0,
       "strongly_expected": 10,
       "weak_national_only": 121
@@ -56,40 +56,40 @@
       "amc_coming_soon_catalog": 148,
       "amc_theater_booking": 19,
       "tmdb_us_theatrical": 182,
-      "reel_seattle_scheduled": 58
+      "reel_seattle_scheduled": 64
     },
     "presentation_kind_counts": {
       "event": 1,
-      "film": 294,
+      "film": 300,
       "placeholder": 13,
       "rerelease": 2
     },
     "presentation_source_counts": {
       "amc_catalog": 106,
       "confirmed_enrichment": 7,
-      "fallback": 50,
+      "fallback": 56,
       "inferred_tmdb": 147
     },
-    "entries_with_poster": 170,
+    "entries_with_poster": 171,
     "engagement_count": 26,
     "synthetic_film_group_count": 12,
     "horizon_counts": {
-      "30_days": 25,
-      "60_days": 52,
-      "90_days": 59
+      "30_days": 31,
+      "60_days": 58,
+      "90_days": 65
     },
     "earliest_expected_release_date": "2026-12-14",
     "latest_expected_release_date": "2027-03-14",
     "entries_with_confirmed_film_id": 7,
-    "entries_without_confirmed_film_id": 303,
+    "entries_without_confirmed_film_id": 309,
     "entries_with_tmdb_id": 184,
     "ambiguous_identity_count": 0,
     "duplicate_film_id_count": 0,
     "duplicate_join_key_count": 0,
-    "merged_candidate_count": 465,
+    "merged_candidate_count": 478,
     "collapsed_event_variants": 0,
     "excluded_counts": {
-      "currently_available": 74,
+      "currently_available": 81,
       "expected_release_date_outside_window": 81,
       "no_expected_release_date": 0,
       "insufficient_evidence": 0,
@@ -101,7 +101,7 @@
     "local_booking_kind_counts": {
       "release_like": 18,
       "local_programming": 7,
-      "ambiguous_retained": 31
+      "ambiguous_retained": 37
     }
   },
   "entries": [
@@ -1015,9 +1015,9 @@
         "amc": {
           "amc_movie_id": "85830",
           "source_title": "Love Bite",
-          "has_scheduled_showtimes": false,
+          "has_scheduled_showtimes": true,
           "online_ticket_availability_date_utc": "2026-12-18T06:00:00Z",
-          "earliest_showing_utc": null,
+          "earliest_showing_utc": "2026-12-18T01:50:00Z",
           "runtime_min": 143,
           "mpaa_rating": "NR",
           "genre": "COMEDY",
@@ -1189,9 +1189,9 @@
         "amc": {
           "amc_movie_id": "85769",
           "source_title": "Tholi Prema Katha",
-          "has_scheduled_showtimes": false,
+          "has_scheduled_showtimes": true,
           "online_ticket_availability_date_utc": "2026-12-18T06:00:00Z",
-          "earliest_showing_utc": null,
+          "earliest_showing_utc": "2026-12-18T02:15:00Z",
           "runtime_min": 113,
           "mpaa_rating": "NR",
           "genre": "ROMANCE",
@@ -3386,6 +3386,84 @@
     },
     {
       "film_id": null,
+      "title": "Die Hard",
+      "join_key": "die-hard",
+      "parent_film_keys": [
+        "die-hard"
+      ],
+      "showtime_film_keys": [
+        "die-hard"
+      ],
+      "tmdb_id": null,
+      "amc_movie_id": null,
+      "amc_movie_ids": [],
+      "expected_release_date": "2026-12-25",
+      "expected_release_date_source": "reel_seattle_first_local_screening",
+      "amc_catalog_release_date": null,
+      "tmdb_us_release_date": null,
+      "first_local_screening_date": "2026-12-25",
+      "first_local_screening_source": "reel_seattle_showtimes",
+      "local_status": "scheduled",
+      "local_theater_ids": [
+        "the-egyptian"
+      ],
+      "local_theaters": [
+        {
+          "theater_id": "the-egyptian",
+          "name": "The Egyptian Theater"
+        }
+      ],
+      "local_theater_count": 1,
+      "local_showtime_count": 1,
+      "evidence": {
+        "amc_coming_soon_catalog": false,
+        "amc_theater_booking": false,
+        "tmdb_us_theatrical": false,
+        "reel_seattle_scheduled": true
+      },
+      "classification": "confirmed_local",
+      "relevance_tier": "confirmed_local",
+      "user_visible": true,
+      "visibility_reason": null,
+      "exclusion_reason": null,
+      "tmdb_popularity": null,
+      "local_evidence_strength": "strong",
+      "relevance_reason": "confirmed_local_ambiguous_retained",
+      "popularity_threshold_applied": null,
+      "local_booking_kind": "ambiguous_retained",
+      "engagements": [],
+      "presentation": {
+        "kind": "film",
+        "source": "fallback",
+        "poster_url": null,
+        "poster_path": null,
+        "backdrop_url": null,
+        "backdrop_path": null,
+        "overview": null,
+        "runtime_minutes": null,
+        "rating": null,
+        "release_year": 2026
+      },
+      "identity": {
+        "method": "join_key",
+        "film_id_confirmed": false,
+        "tmdb_id_inferred": false,
+        "ambiguous": false,
+        "synthetic_film_group": false,
+        "variant_titles": [
+          "Die Hard"
+        ],
+        "contributing_sources": [
+          "reel_seattle"
+        ]
+      },
+      "source_metadata": {
+        "amc": null,
+        "tmdb": null
+      }
+    },
+    {
+      "film_id": null,
       "title": "Fiddler on the Roof Sing-along",
       "join_key": "fiddler-on-the-roof",
       "parent_film_keys": [
@@ -3458,6 +3536,84 @@
         "synthetic_film_group": true,
         "variant_titles": [
           "Fiddler on the Roof Sing-along"
+        ],
+        "contributing_sources": [
+          "reel_seattle"
+        ]
+      },
+      "source_metadata": {
+        "amc": null,
+        "tmdb": null
+      }
+    },
+    {
+      "film_id": null,
+      "title": "Speed",
+      "join_key": "speed",
+      "parent_film_keys": [
+        "speed"
+      ],
+      "showtime_film_keys": [
+        "speed"
+      ],
+      "tmdb_id": null,
+      "amc_movie_id": null,
+      "amc_movie_ids": [],
+      "expected_release_date": "2026-12-25",
+      "expected_release_date_source": "reel_seattle_first_local_screening",
+      "amc_catalog_release_date": null,
+      "tmdb_us_release_date": null,
+      "first_local_screening_date": "2026-12-25",
+      "first_local_screening_source": "reel_seattle_showtimes",
+      "local_status": "scheduled",
+      "local_theater_ids": [
+        "the-egyptian"
+      ],
+      "local_theaters": [
+        {
+          "theater_id": "the-egyptian",
+          "name": "The Egyptian Theater"
+        }
+      ],
+      "local_theater_count": 1,
+      "local_showtime_count": 1,
+      "evidence": {
+        "amc_coming_soon_catalog": false,
+        "amc_theater_booking": false,
+        "tmdb_us_theatrical": false,
+        "reel_seattle_scheduled": true
+      },
+      "classification": "confirmed_local",
+      "relevance_tier": "confirmed_local",
+      "user_visible": true,
+      "visibility_reason": null,
+      "exclusion_reason": null,
+      "tmdb_popularity": null,
+      "local_evidence_strength": "strong",
+      "relevance_reason": "confirmed_local_ambiguous_retained",
+      "popularity_threshold_applied": null,
+      "local_booking_kind": "ambiguous_retained",
+      "engagements": [],
+      "presentation": {
+        "kind": "film",
+        "source": "fallback",
+        "poster_url": null,
+        "poster_path": null,
+        "backdrop_url": null,
+        "backdrop_path": null,
+        "overview": null,
+        "runtime_minutes": null,
+        "rating": null,
+        "release_year": 2026
+      },
+      "identity": {
+        "method": "join_key",
+        "film_id_confirmed": false,
+        "tmdb_id_inferred": false,
+        "ambiguous": false,
+        "synthetic_film_group": false,
+        "variant_titles": [
+          "Speed"
         ],
         "contributing_sources": [
           "reel_seattle"
@@ -4281,6 +4437,84 @@
     },
     {
       "film_id": null,
+      "title": "Digger",
+      "join_key": "digger",
+      "parent_film_keys": [
+        "digger"
+      ],
+      "showtime_film_keys": [
+        "digger"
+      ],
+      "tmdb_id": null,
+      "amc_movie_id": null,
+      "amc_movie_ids": [],
+      "expected_release_date": "2026-12-26",
+      "expected_release_date_source": "reel_seattle_first_local_screening",
+      "amc_catalog_release_date": null,
+      "tmdb_us_release_date": null,
+      "first_local_screening_date": "2026-12-26",
+      "first_local_screening_source": "reel_seattle_showtimes",
+      "local_status": "scheduled",
+      "local_theater_ids": [
+        "the-egyptian"
+      ],
+      "local_theaters": [
+        {
+          "theater_id": "the-egyptian",
+          "name": "The Egyptian Theater"
+        }
+      ],
+      "local_theater_count": 1,
+      "local_showtime_count": 1,
+      "evidence": {
+        "amc_coming_soon_catalog": false,
+        "amc_theater_booking": false,
+        "tmdb_us_theatrical": false,
+        "reel_seattle_scheduled": true
+      },
+      "classification": "confirmed_local",
+      "relevance_tier": "confirmed_local",
+      "user_visible": true,
+      "visibility_reason": null,
+      "exclusion_reason": null,
+      "tmdb_popularity": null,
+      "local_evidence_strength": "strong",
+      "relevance_reason": "confirmed_local_ambiguous_retained",
+      "popularity_threshold_applied": null,
+      "local_booking_kind": "ambiguous_retained",
+      "engagements": [],
+      "presentation": {
+        "kind": "film",
+        "source": "fallback",
+        "poster_url": null,
+        "poster_path": null,
+        "backdrop_url": null,
+        "backdrop_path": null,
+        "overview": null,
+        "runtime_minutes": null,
+        "rating": null,
+        "release_year": 2026
+      },
+      "identity": {
+        "method": "join_key",
+        "film_id_confirmed": false,
+        "tmdb_id_inferred": false,
+        "ambiguous": false,
+        "synthetic_film_group": false,
+        "variant_titles": [
+          "Digger"
+        ],
+        "contributing_sources": [
+          "reel_seattle"
+        ]
+      },
+      "source_metadata": {
+        "amc": null,
+        "tmdb": null
+      }
+    },
+    {
+      "film_id": null,
       "title": "Fanny And Alexander",
       "join_key": "fanny-and-alexander",
       "parent_film_keys": [
@@ -4443,6 +4677,84 @@
     },
     {
       "film_id": null,
+      "title": "The Devils",
+      "join_key": "devils",
+      "parent_film_keys": [
+        "devils"
+      ],
+      "showtime_film_keys": [
+        "devils"
+      ],
+      "tmdb_id": null,
+      "amc_movie_id": null,
+      "amc_movie_ids": [],
+      "expected_release_date": "2026-12-26",
+      "expected_release_date_source": "reel_seattle_first_local_screening",
+      "amc_catalog_release_date": null,
+      "tmdb_us_release_date": null,
+      "first_local_screening_date": "2026-12-26",
+      "first_local_screening_source": "reel_seattle_showtimes",
+      "local_status": "scheduled",
+      "local_theater_ids": [
+        "the-egyptian"
+      ],
+      "local_theaters": [
+        {
+          "theater_id": "the-egyptian",
+          "name": "The Egyptian Theater"
+        }
+      ],
+      "local_theater_count": 1,
+      "local_showtime_count": 1,
+      "evidence": {
+        "amc_coming_soon_catalog": false,
+        "amc_theater_booking": false,
+        "tmdb_us_theatrical": false,
+        "reel_seattle_scheduled": true
+      },
+      "classification": "confirmed_local",
+      "relevance_tier": "confirmed_local",
+      "user_visible": true,
+      "visibility_reason": null,
+      "exclusion_reason": null,
+      "tmdb_popularity": null,
+      "local_evidence_strength": "strong",
+      "relevance_reason": "confirmed_local_ambiguous_retained",
+      "popularity_threshold_applied": null,
+      "local_booking_kind": "ambiguous_retained",
+      "engagements": [],
+      "presentation": {
+        "kind": "film",
+        "source": "fallback",
+        "poster_url": null,
+        "poster_path": null,
+        "backdrop_url": null,
+        "backdrop_path": null,
+        "overview": null,
+        "runtime_minutes": null,
+        "rating": null,
+        "release_year": 2026
+      },
+      "identity": {
+        "method": "join_key",
+        "film_id_confirmed": false,
+        "tmdb_id_inferred": false,
+        "ambiguous": false,
+        "synthetic_film_group": false,
+        "variant_titles": [
+          "The Devils"
+        ],
+        "contributing_sources": [
+          "reel_seattle"
+        ]
+      },
+      "source_metadata": {
+        "amc": null,
+        "tmdb": null
+      }
+    },
+    {
+      "film_id": null,
       "title": "11 X 14",
       "join_key": "11-x-14",
       "parent_film_keys": [
@@ -4509,6 +4821,84 @@
         "synthetic_film_group": false,
         "variant_titles": [
           "11 X 14"
+        ],
+        "contributing_sources": [
+          "reel_seattle"
+        ]
+      },
+      "source_metadata": {
+        "amc": null,
+        "tmdb": null
+      }
+    },
+    {
+      "film_id": null,
+      "title": "Party Monster",
+      "join_key": "party-monster",
+      "parent_film_keys": [
+        "party-monster"
+      ],
+      "showtime_film_keys": [
+        "party-monster"
+      ],
+      "tmdb_id": null,
+      "amc_movie_id": null,
+      "amc_movie_ids": [],
+      "expected_release_date": "2026-12-27",
+      "expected_release_date_source": "reel_seattle_first_local_screening",
+      "amc_catalog_release_date": null,
+      "tmdb_us_release_date": null,
+      "first_local_screening_date": "2026-12-27",
+      "first_local_screening_source": "reel_seattle_showtimes",
+      "local_status": "scheduled",
+      "local_theater_ids": [
+        "the-egyptian"
+      ],
+      "local_theaters": [
+        {
+          "theater_id": "the-egyptian",
+          "name": "The Egyptian Theater"
+        }
+      ],
+      "local_theater_count": 1,
+      "local_showtime_count": 1,
+      "evidence": {
+        "amc_coming_soon_catalog": false,
+        "amc_theater_booking": false,
+        "tmdb_us_theatrical": false,
+        "reel_seattle_scheduled": true
+      },
+      "classification": "confirmed_local",
+      "relevance_tier": "confirmed_local",
+      "user_visible": true,
+      "visibility_reason": null,
+      "exclusion_reason": null,
+      "tmdb_popularity": null,
+      "local_evidence_strength": "strong",
+      "relevance_reason": "confirmed_local_ambiguous_retained",
+      "popularity_threshold_applied": null,
+      "local_booking_kind": "ambiguous_retained",
+      "engagements": [],
+      "presentation": {
+        "kind": "film",
+        "source": "fallback",
+        "poster_url": null,
+        "poster_path": null,
+        "backdrop_url": null,
+        "backdrop_path": null,
+        "overview": null,
+        "runtime_minutes": null,
+        "rating": null,
+        "release_year": 2026
+      },
+      "identity": {
+        "method": "join_key",
+        "film_id_confirmed": false,
+        "tmdb_id_inferred": false,
+        "ambiguous": false,
+        "synthetic_film_group": false,
+        "variant_titles": [
+          "Party Monster"
         ],
         "contributing_sources": [
           "reel_seattle"
@@ -6066,6 +6456,84 @@
             "no_votes_and_low_popularity"
           ]
         }
+      }
+    },
+    {
+      "film_id": null,
+      "title": "2001: A Space Odyssey",
+      "join_key": "2001-a-space-odyssey-2001",
+      "parent_film_keys": [
+        "amc-movie-www-strangertickets-com-events-189956050-2001-a-space-odyssey"
+      ],
+      "showtime_film_keys": [
+        "2001-a-space-odyssey-2001"
+      ],
+      "tmdb_id": null,
+      "amc_movie_id": null,
+      "amc_movie_ids": [],
+      "expected_release_date": "2027-01-01",
+      "expected_release_date_source": "reel_seattle_first_local_screening",
+      "amc_catalog_release_date": null,
+      "tmdb_us_release_date": null,
+      "first_local_screening_date": "2027-01-01",
+      "first_local_screening_source": "reel_seattle_showtimes",
+      "local_status": "scheduled",
+      "local_theater_ids": [
+        "the-egyptian"
+      ],
+      "local_theaters": [
+        {
+          "theater_id": "the-egyptian",
+          "name": "The Egyptian Theater"
+        }
+      ],
+      "local_theater_count": 1,
+      "local_showtime_count": 1,
+      "evidence": {
+        "amc_coming_soon_catalog": false,
+        "amc_theater_booking": false,
+        "tmdb_us_theatrical": false,
+        "reel_seattle_scheduled": true
+      },
+      "classification": "confirmed_local",
+      "relevance_tier": "confirmed_local",
+      "user_visible": true,
+      "visibility_reason": null,
+      "exclusion_reason": null,
+      "tmdb_popularity": null,
+      "local_evidence_strength": "strong",
+      "relevance_reason": "confirmed_local_ambiguous_retained",
+      "popularity_threshold_applied": null,
+      "local_booking_kind": "ambiguous_retained",
+      "engagements": [],
+      "presentation": {
+        "kind": "film",
+        "source": "fallback",
+        "poster_url": null,
+        "poster_path": null,
+        "backdrop_url": null,
+        "backdrop_path": null,
+        "overview": null,
+        "runtime_minutes": null,
+        "rating": null,
+        "release_year": 2027
+      },
+      "identity": {
+        "method": "join_key",
+        "film_id_confirmed": false,
+        "tmdb_id_inferred": false,
+        "ambiguous": false,
+        "synthetic_film_group": false,
+        "variant_titles": [
+          "2001: A Space Odyssey"
+        ],
+        "contributing_sources": [
+          "reel_seattle"
+        ]
+      },
+      "source_metadata": {
+        "amc": null,
+        "tmdb": null
       }
     },
     {
@@ -9391,9 +9859,9 @@
         "amc": {
           "amc_movie_id": "85274",
           "source_title": "January 12 Vidudala",
-          "has_scheduled_showtimes": false,
+          "has_scheduled_showtimes": true,
           "online_ticket_availability_date_utc": "2027-01-12T06:00:00Z",
-          "earliest_showing_utc": null,
+          "earliest_showing_utc": "2027-01-11T12:15:00Z",
           "runtime_min": 150,
           "mpaa_rating": "NR",
           "genre": "COMEDY",
@@ -18133,7 +18601,7 @@
       "presentation": {
         "kind": "rerelease",
         "source": "amc_catalog",
-        "poster_url": null,
+        "poster_url": "https://amc-theatres-res.cloudinary.com/v1797274011/amc-cdn/content/general/hxprn3mrq8op7mxsclkn.jpg",
         "poster_path": null,
         "backdrop_url": null,
         "backdrop_path": null,
@@ -18169,7 +18637,7 @@
           "genre": "DRAMA",
           "slug": "the-prestige-20th-anniversary-85502",
           "synopsis": "AMC has been advised that this film contains sequences with flashing lights that may affect photosensitive viewers. Award-winning actors Hugh Jackman, Christian Bale, Michael Caine and Scarlett Johansson star in “The Prestige,” the twisting, turning story that, like all great magic tricks, stays with you long after the final reveal. Robert Angier (Jackman), a charismatic showman, and Alfred Borden (Bale), a gifted illusionist, are two young, passionate magicians – friends and partners until one fateful night when their biggest trick goes terribly wrong. Now the bitterest of enemies, they will stop at nothing to learn each other’s secrets. \nAs their rivalry escalates into a total obsession full of deceit and sabotage, they risk everything to become the greatest magician of all time. But nothing is as it seems, so watch closely.",
-          "poster_url": null,
+          "poster_url": "https://amc-theatres-res.cloudinary.com/v1797274011/amc-cdn/content/general/hxprn3mrq8op7mxsclkn.jpg",
           "hero_desktop_url": null,
           "hero_mobile_url": null,
           "presentation_category": "anniversary_or_rerelease",

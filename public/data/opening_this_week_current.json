@@ -1,6 +1,6 @@
 {
   "schema_version": "1.1.0",
-  "generated_at": "2026-12-14T10:26:48-08:00",
+  "generated_at": "2026-12-14T11:40:17-08:00",
   "timezone": "America/Los_Angeles",
   "week": {
     "start_date": "2026-12-14",
@@ -12,14 +12,14 @@
     "description": "Citywide opening_date is the earliest non-canceled scheduled Date across enabled Seattle theaters after collapsing variants to parent film identity. A film is a member when week_start <= opening_date <= week_end (Pacific Monday–Sunday). Current showtimes join visibility metadata only. opening_type is soft QA classification (theatrical/repertory/event/limited) and does not affect membership."
   },
   "stats": {
-    "entry_count": 23,
-    "low_confidence_count": 0,
+    "entry_count": 25,
+    "low_confidence_count": 5,
     "override_applied_count": 0,
     "earliest_opening_date": "2026-12-14",
     "latest_opening_date": "2026-12-20",
     "opening_type_counts": {
       "repertory": 6,
-      "theatrical": 7,
+      "theatrical": 9,
       "event": 2,
       "limited": 8
     }
@@ -66,9 +66,9 @@
         "central-cinema"
       ],
       "theater_count_on_opening_date": 1,
-      "visible_showtime_count": 6,
-      "engagement_days": 3,
-      "historical_screening_count": 3,
+      "visible_showtime_count": 8,
+      "engagement_days": 4,
+      "historical_screening_count": 4,
       "opening_type": "repertory",
       "confidence": "high",
       "evidence": {
@@ -76,13 +76,16 @@
         "variant_showtime_film_keys": [
           "home-alone"
         ],
-        "distinct_scheduled_dates": 3,
-        "bootstrap_theater_ids": [],
+        "distinct_scheduled_dates": 4,
+        "bootstrap_theater_ids": [
+          "the-egyptian"
+        ],
         "mature_theater_ids": [
           "central-cinema"
         ],
         "sources": [
-          "central_cinema"
+          "central_cinema",
+          "wflm"
         ]
       },
       "override": null
@@ -378,6 +381,37 @@
       "override": null
     },
     {
+      "showtime_film_key": "fargo-in-35mm",
+      "parent_film_key": "fargo-in-35mm",
+      "film_id": null,
+      "film_title": "Fargo in 35mm",
+      "opening_date": "2026-12-16",
+      "theaters_on_opening_date": [
+        "siff-film-center"
+      ],
+      "theater_count_on_opening_date": 1,
+      "visible_showtime_count": 4,
+      "engagement_days": 2,
+      "historical_screening_count": 2,
+      "opening_type": "theatrical",
+      "confidence": "high",
+      "evidence": {
+        "identity_method": "showtime_film_key",
+        "variant_showtime_film_keys": [
+          "fargo-in-35mm"
+        ],
+        "distinct_scheduled_dates": 2,
+        "bootstrap_theater_ids": [],
+        "mature_theater_ids": [
+          "siff-film-center"
+        ],
+        "sources": [
+          "siff"
+        ]
+      },
+      "override": null
+    },
+    {
       "showtime_film_key": "all-of-a-sudden",
       "parent_film_key": "all-of-a-sudden",
       "film_id": "tmdb:1476614",
@@ -637,6 +671,37 @@
       "override": null
     },
     {
+      "showtime_film_key": "it-s-a-wonderful-life-in-35mm",
+      "parent_film_key": "it-s-a-wonderful-life-in-35mm",
+      "film_id": null,
+      "film_title": "It's a Wonderful Life in 35mm",
+      "opening_date": "2026-12-18",
+      "theaters_on_opening_date": [
+        "siff-film-center"
+      ],
+      "theater_count_on_opening_date": 1,
+      "visible_showtime_count": 10,
+      "engagement_days": 3,
+      "historical_screening_count": 5,
+      "opening_type": "theatrical",
+      "confidence": "high",
+      "evidence": {
+        "identity_method": "showtime_film_key",
+        "variant_showtime_film_keys": [
+          "it-s-a-wonderful-life-in-35mm"
+        ],
+        "distinct_scheduled_dates": 3,
+        "bootstrap_theater_ids": [],
+        "mature_theater_ids": [
+          "siff-film-center"
+        ],
+        "sources": [
+          "siff"
+        ]
+      },
+      "override": null
+    },
+    {
       "showtime_film_key": "christmas-pop-up",
       "parent_film_key": "christmas-pop-up",
       "film_id": "tmdb:1708599",
@@ -800,5 +865,161 @@
       "override": null
     }
   ],
-  "low_confidence_candidates": []
+  "low_confidence_candidates": [
+    {
+      "showtime_film_key": "hausu",
+      "parent_film_key": "hausu",
+      "film_id": null,
+      "film_title": "Hausu",
+      "opening_date": "2026-12-18",
+      "theaters_on_opening_date": [
+        "the-egyptian"
+      ],
+      "theater_count_on_opening_date": 1,
+      "visible_showtime_count": 2,
+      "engagement_days": 1,
+      "historical_screening_count": 1,
+      "opening_type": "limited",
+      "confidence": "low",
+      "evidence": {
+        "identity_method": "showtime_film_key",
+        "variant_showtime_film_keys": [
+          "hausu"
+        ],
+        "distinct_scheduled_dates": 1,
+        "bootstrap_theater_ids": [
+          "the-egyptian"
+        ],
+        "mature_theater_ids": [],
+        "sources": [
+          "wflm"
+        ]
+      },
+      "override": null
+    },
+    {
+      "showtime_film_key": "in-the-mouth-of-madness",
+      "parent_film_key": "in-the-mouth-of-madness",
+      "film_id": null,
+      "film_title": "In the Mouth of Madness",
+      "opening_date": "2026-12-19",
+      "theaters_on_opening_date": [
+        "the-egyptian"
+      ],
+      "theater_count_on_opening_date": 1,
+      "visible_showtime_count": 2,
+      "engagement_days": 1,
+      "historical_screening_count": 1,
+      "opening_type": "limited",
+      "confidence": "low",
+      "evidence": {
+        "identity_method": "showtime_film_key",
+        "variant_showtime_film_keys": [
+          "in-the-mouth-of-madness"
+        ],
+        "distinct_scheduled_dates": 1,
+        "bootstrap_theater_ids": [
+          "the-egyptian"
+        ],
+        "mature_theater_ids": [],
+        "sources": [
+          "wflm"
+        ]
+      },
+      "override": null
+    },
+    {
+      "showtime_film_key": "rex",
+      "parent_film_key": "rex",
+      "film_id": null,
+      "film_title": "REX",
+      "opening_date": "2026-12-19",
+      "theaters_on_opening_date": [
+        "the-egyptian"
+      ],
+      "theater_count_on_opening_date": 1,
+      "visible_showtime_count": 2,
+      "engagement_days": 1,
+      "historical_screening_count": 1,
+      "opening_type": "limited",
+      "confidence": "low",
+      "evidence": {
+        "identity_method": "showtime_film_key",
+        "variant_showtime_film_keys": [
+          "rex"
+        ],
+        "distinct_scheduled_dates": 1,
+        "bootstrap_theater_ids": [
+          "the-egyptian"
+        ],
+        "mature_theater_ids": [],
+        "sources": [
+          "wflm"
+        ]
+      },
+      "override": null
+    },
+    {
+      "showtime_film_key": "deadly-games",
+      "parent_film_key": "deadly-games",
+      "film_id": null,
+      "film_title": "Deadly Games",
+      "opening_date": "2026-12-20",
+      "theaters_on_opening_date": [
+        "the-egyptian"
+      ],
+      "theater_count_on_opening_date": 1,
+      "visible_showtime_count": 2,
+      "engagement_days": 1,
+      "historical_screening_count": 1,
+      "opening_type": "limited",
+      "confidence": "low",
+      "evidence": {
+        "identity_method": "showtime_film_key",
+        "variant_showtime_film_keys": [
+          "deadly-games"
+        ],
+        "distinct_scheduled_dates": 1,
+        "bootstrap_theater_ids": [
+          "the-egyptian"
+        ],
+        "mature_theater_ids": [],
+        "sources": [
+          "wflm"
+        ]
+      },
+      "override": null
+    },
+    {
+      "showtime_film_key": "love-exposure-new-4k-restoration",
+      "parent_film_key": "love-exposure-new-4k-restoration",
+      "film_id": null,
+      "film_title": "Love Exposure – New 4K Restoration",
+      "opening_date": "2026-12-20",
+      "theaters_on_opening_date": [
+        "the-egyptian"
+      ],
+      "theater_count_on_opening_date": 1,
+      "visible_showtime_count": 2,
+      "engagement_days": 1,
+      "historical_screening_count": 1,
+      "opening_type": "limited",
+      "confidence": "low",
+      "evidence": {
+        "identity_method": "showtime_film_key",
+        "variant_showtime_film_keys": [
+          "love-exposure-new-4k-restoration"
+        ],
+        "distinct_scheduled_dates": 1,
+        "bootstrap_theater_ids": [
+          "the-egyptian"
+        ],
+        "mature_theater_ids": [],
+        "sources": [
+          "wflm"
+        ]
+      },
+      "override": null
+    }
+  ]
 }

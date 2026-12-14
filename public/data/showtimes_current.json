@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-14T10:21:30-08:00",
+  "generated_at": "2026-12-14T11:35:22-08:00",
   "timezone": "America/Los_Angeles",
   "window": {
     "start_date": "2026-12-14",
@@ -15,7 +15,8 @@
     "majestic_bay",
     "nwff",
     "siff",
-    "tasveer"
+    "tasveer",
+    "wflm"
   ],
   "sources": {
     "amc": {
@@ -55,10 +56,10 @@
     },
     "grand_illusion": {
       "status": "success",
-      "showtime_count": 2,
-      "film_count": 2,
-      "theater_count": 1,
-      "last_successful_run": "2026-11-12"
+      "showtime_count": 10,
+      "film_count": 5,
+      "theater_count": 2,
+      "last_successful_run": "2026-12-14"
     },
     "tasveer": {
       "status": "success",
@@ -87,12 +88,19 @@
       "film_count": 8,
       "theater_count": 1,
       "last_successful_run": "2026-12-14"
+    },
+    "wflm": {
+      "status": "success",
+      "showtime_count": 11,
+      "film_count": 11,
+      "theater_count": 1,
+      "last_successful_run": "2026-12-14"
     }
   },
   "stats": {
-    "showtime_count": 7568,
-    "film_count": 155,
-    "theater_count": 16
+    "showtime_count": 7587,
+    "film_count": 168,
+    "theater_count": 17
   },
   "theaters": [
     {
@@ -316,6 +324,22 @@
       "timezone": "America/Los_Angeles"
     },
     {
+      "id": "the-egyptian",
+      "name": "The Egyptian Theater",
+      "aliases": [
+        "The Egyptian",
+        "Egyptian Theater",
+        "The Egyptian Theatre",
+        "WFLM Egyptian"
+      ],
+      "source": "wflm",
+      "enabled": true,
+      "type": "indie",
+      "city": "Seattle",
+      "neighborhood": "Capitol Hill",
+      "timezone": "America/Los_Angeles"
+    },
+    {
       "id": "the-moore-theatre",
       "name": "The Moore Theatre",
       "aliases": [
@@ -355,6 +379,19 @@
       "is_special_screening": false,
       "source_film_id": "programs-and-events/siff-movie-club/20000-species-of-bees",
       "film_id": "tmdb:1053600",
+      "content_classification": null
+    },
+    {
+      "showtime_film_key": "2001-a-space-odyssey-2001",
+      "title": "2001: A Space Odyssey",
+      "runtime_min": null,
+      "poster_url": "https://images.squarespace-cdn.com/content/v1/69f407f3cbfa70110cf97f0a/0824cc93-784f-432c-8fad-40e7cb0ba28c/Instagram_Template+5.png",
+      "parent_film_key": "amc-movie-www-strangertickets-com-events-189956050-2001-a-space-odyssey",
+      "parent_display_title": "2001: A Space Odyssey",
+      "screening_variant_type": "none",
+      "is_special_screening": false,
+      "source_film_id": "www.strangertickets.com/events/189956050/2001-a-space-odyssey",
+      "film_id": null,
       "content_classification": null
     },
     {
@@ -774,6 +811,19 @@
       "content_classification": null
     },
     {
+      "showtime_film_key": "deadly-games",
+      "title": "Deadly Games",
+      "runtime_min": null,
+      "poster_url": "https://images.squarespace-cdn.com/content/v1/69f407f3cbfa70110cf97f0a/62f32a1c-8374-441d-8985-a89917f3da76/Screenshot+2026-11-25+at+6.13.29%E2%80%AFPM.png",
+      "parent_film_key": "deadly-games",
+      "parent_display_title": "Deadly Games",
+      "screening_variant_type": "none",
+      "is_special_screening": false,
+      "source_film_id": "app.promotix.com/events/details/midnight-movie---deadly-games-tickets",
+      "film_id": null,
+      "content_classification": null
+    },
+    {
       "showtime_film_key": "debut",
       "title": "The Debut",
       "runtime_min": 105,
@@ -797,6 +847,45 @@
       "is_special_screening": false,
       "source_film_id": "detective-bureau-2-3-go-to-hell-bastards",
       "film_id": "tmdb:88535",
+      "content_classification": null
+    },
+    {
+      "showtime_film_key": "devils",
+      "title": "The Devils",
+      "runtime_min": null,
+      "poster_url": "https://images.squarespace-cdn.com/content/v1/69f407f3cbfa70110cf97f0a/48445f94-c6e3-4788-9862-8561df0f8a98/Screenshot+2026-12-11+at+7.56.44%E2%80%AFPM.png",
+      "parent_film_key": "devils",
+      "parent_display_title": "The Devils",
+      "screening_variant_type": "none",
+      "is_special_screening": false,
+      "source_film_id": "app.promotix.com/events/details/the-devils-tickets",
+      "film_id": null,
+      "content_classification": null
+    },
+    {
+      "showtime_film_key": "die-hard",
+      "title": "Die Hard",
+      "runtime_min": null,
+      "poster_url": "https://images.squarespace-cdn.com/content/v1/69f407f3cbfa70110cf97f0a/16e834ba-8a72-4fdb-b8ec-762be255f8d9/MV5BMGNlYmM1NmQtYWExMS00NmRjLTg5ZmEtMmYyYzJkMzljYWMxXkEyXkFqcGc%40._V1_.jpg",
+      "parent_film_key": "die-hard",
+      "parent_display_title": "Die Hard",
+      "screening_variant_type": "family_holiday_title",
+      "is_special_screening": false,
+      "source_film_id": "app.promotix.com/events/details/die-hard-tickets",
+      "film_id": null,
+      "content_classification": null
+    },
+    {
+      "showtime_film_key": "digger",
+      "title": "Digger",
+      "runtime_min": null,
+      "poster_url": "https://images.squarespace-cdn.com/content/v1/69f407f3cbfa70110cf97f0a/0837315a-1e72-417e-a03f-5f87b407c0fa/Screenshot+2026-12-11+at+7.50.53%E2%80%AFPM.png",
+      "parent_film_key": "digger",
+      "parent_display_title": "Digger",
+      "screening_variant_type": "none",
+      "is_special_screening": false,
+      "source_film_id": "app.promotix.com/events/details/digger-tickets",
+      "film_id": null,
       "content_classification": null
     },
     {
@@ -978,6 +1067,19 @@
       "screening_variant_type": "none",
       "is_special_screening": false,
       "source_film_id": "fanny-and-alexander",
+      "film_id": null,
+      "content_classification": null
+    },
+    {
+      "showtime_film_key": "fargo-in-35mm",
+      "title": "Fargo in 35mm",
+      "runtime_min": 98,
+      "poster_url": "https://grandillusioncinema.org/wp-content/uploads/2026/11/fargoposter.jpg",
+      "parent_film_key": "fargo-in-35mm",
+      "parent_display_title": "Fargo in 35mm",
+      "screening_variant_type": "none",
+      "is_special_screening": false,
+      "source_film_id": "fargo-in-35mm",
       "film_id": null,
       "content_classification": null
     },
@@ -1216,6 +1318,19 @@
       "content_classification": null
     },
     {
+      "showtime_film_key": "hausu",
+      "title": "Hausu",
+      "runtime_min": null,
+      "poster_url": "https://images.squarespace-cdn.com/content/v1/69f407f3cbfa70110cf97f0a/f7005ce3-3258-4697-b6ae-32e4a028e4a6/houseposter_500.jpg",
+      "parent_film_key": "hausu",
+      "parent_display_title": "Hausu",
+      "screening_variant_type": "none",
+      "is_special_screening": false,
+      "source_film_id": "app.promotix.com/events/details/hausu-tickets",
+      "film_id": null,
+      "content_classification": null
+    },
+    {
       "showtime_film_key": "hershey",
       "title": "Hershey",
       "runtime_min": 110,
@@ -1294,6 +1409,19 @@
       "content_classification": null
     },
     {
+      "showtime_film_key": "in-the-mouth-of-madness",
+      "title": "In the Mouth of Madness",
+      "runtime_min": null,
+      "poster_url": "https://images.squarespace-cdn.com/content/v1/69f407f3cbfa70110cf97f0a/0dfc9695-f148-4cb6-ba28-1fd0bcf48a20/Untitled_Artwork+3.jpg",
+      "parent_film_key": "in-the-mouth-of-madness",
+      "parent_display_title": "In the Mouth of Madness",
+      "screening_variant_type": "none",
+      "is_special_screening": false,
+      "source_film_id": "app.promotix.com/events/details/in-the-mouth-of-madness-tickets",
+      "film_id": null,
+      "content_classification": null
+    },
+    {
       "showtime_film_key": "ink",
       "title": "Ink",
       "runtime_min": 117,
@@ -1330,6 +1458,19 @@
       "is_special_screening": true,
       "source_film_id": "82788",
       "film_id": "tmdb:1585",
+      "content_classification": null
+    },
+    {
+      "showtime_film_key": "it-s-a-wonderful-life-in-35mm",
+      "title": "It's a Wonderful Life in 35mm",
+      "runtime_min": 130,
+      "poster_url": "https://grandillusioncinema.org/wp-content/uploads/2021/09/its_a_wonderful_life_poster.jpg",
+      "parent_film_key": "it-s-a-wonderful-life-in-35mm",
+      "parent_display_title": "It's a Wonderful Life in 35mm",
+      "screening_variant_type": "family_holiday_title",
+      "is_special_screening": false,
+      "source_film_id": "its-a-wonderful-life",
+      "film_id": null,
       "content_classification": null
     },
     {
@@ -1420,6 +1561,19 @@
       "screening_variant_type": "none",
       "is_special_screening": false,
       "source_film_id": "83313",
+      "film_id": null,
+      "content_classification": null
+    },
+    {
+      "showtime_film_key": "love-exposure-new-4k-restoration",
+      "title": "Love Exposure – New 4K Restoration",
+      "runtime_min": 237,
+      "poster_url": "https://grandillusioncinema.org/wp-content/uploads/2026/11/loveexposureposterfinal.jpg",
+      "parent_film_key": "love-exposure-new-4k-restoration",
+      "parent_display_title": "Love Exposure – New 4K Restoration",
+      "screening_variant_type": "none",
+      "is_special_screening": false,
+      "source_film_id": "love-exposure-new-4k-restoration",
       "film_id": null,
       "content_classification": null
     },
@@ -1853,6 +2007,19 @@
       "content_classification": null
     },
     {
+      "showtime_film_key": "party-monster",
+      "title": "Party Monster",
+      "runtime_min": null,
+      "poster_url": "https://images.squarespace-cdn.com/content/v1/69f407f3cbfa70110cf97f0a/e20e2af6-108e-4e7f-87ef-760c024a0bcd/Screenshot+2026-11-26+at+11.55.43%E2%80%AFPM.png",
+      "parent_film_key": "party-monster",
+      "parent_display_title": "Party Monster",
+      "screening_variant_type": "none",
+      "is_special_screening": false,
+      "source_film_id": "app.promotix.com/events/details/midnight-movie---party-monster-tickets",
+      "film_id": null,
+      "content_classification": null
+    },
+    {
       "showtime_film_key": "peregrine-falcon",
       "title": "Peregrine Falcon",
       "runtime_min": 75,
@@ -1895,7 +2062,7 @@
       "showtime_film_key": "prestige-20th-anniversary",
       "title": "The Prestige: 20th Anniversary",
       "runtime_min": 130,
-      "poster_url": null,
+      "poster_url": "https://amc-theatres-res.cloudinary.com/v1797274011/amc-cdn/content/general/hxprn3mrq8op7mxsclkn.jpg",
       "parent_film_key": "prestige",
       "parent_display_title": "The Prestige",
       "screening_variant_type": "anniversary",
@@ -2009,6 +2176,19 @@
       "content_classification": null
     },
     {
+      "showtime_film_key": "rex",
+      "title": "REX",
+      "runtime_min": null,
+      "poster_url": "https://images.squarespace-cdn.com/content/v1/69f407f3cbfa70110cf97f0a/54041bf6-bcf2-4c3b-adb8-1a56c5466721/rex+poster.webp",
+      "parent_film_key": "rex",
+      "parent_display_title": "REX",
+      "screening_variant_type": "none",
+      "is_special_screening": false,
+      "source_film_id": "app.promotix.com/events/details/rex-tickets",
+      "film_id": null,
+      "content_classification": null
+    },
+    {
       "showtime_film_key": "scorchy",
       "title": "Scorchy",
       "runtime_min": 99,
@@ -2084,6 +2264,19 @@
       "is_special_screening": false,
       "source_film_id": "169372",
       "film_id": "tmdb:1591604",
+      "content_classification": null
+    },
+    {
+      "showtime_film_key": "speed",
+      "title": "Speed",
+      "runtime_min": null,
+      "poster_url": "https://images.squarespace-cdn.com/content/v1/69f407f3cbfa70110cf97f0a/9bd6d1ee-63dd-4c36-9b3b-b3d2642789ff/MV5BMDRjMzFlZWUtODNjYy00MzE1LWJhMjgtZDlkYTY3N2MxNDhmXkEyXkFqcGc%40._V1_.jpg",
+      "parent_film_key": "speed",
+      "parent_display_title": "Speed",
+      "screening_variant_type": "none",
+      "is_special_screening": false,
+      "source_film_id": "app.promotix.com/events/details/speed-tickets",
+      "film_id": null,
       "content_classification": null
     },
     {
@@ -45689,7 +45882,7 @@
       "film_title": "Avengers: Doomsday",
       "runtime_min": 151,
       "poster_url": "https://amc-theatres-res.cloudinary.com/v1795448116/amc-cdn/content/general/x63zhd3n3ixhizlniewq.jpg",
-      "status": "sold_out",
+      "status": "active",
       "format_tags": [
         "reald-3d",
         "infinity-vision",
@@ -49530,7 +49723,11 @@
       "runtime_min": 151,
       "poster_url": "https://amc-theatres-res.cloudinary.com/v1795448116/amc-cdn/content/general/x63zhd3n3ixhizlniewq.jpg",
       "status": "active",
-      "format_tags": [],
+      "format_tags": [
+        "reald-3d",
+        "closed-caption",
+        "audio-description"
+      ],
       "ticket_url": null,
       "source": "amc",
       "source_film_id": "70533",
@@ -58728,6 +58925,41 @@
       "is_special_screening": false
     },
     {
+      "id": "43ed9ad96292903c",
+      "date": "2026-12-18",
+      "time": "19:00",
+      "time_display": "7:00 PM",
+      "theater_id": "the-egyptian",
+      "showtime_film_key": "home-alone",
+      "film_title": "Home Alone",
+      "runtime_min": null,
+      "poster_url": "https://images.squarespace-cdn.com/content/v1/69f407f3cbfa70110cf97f0a/e61dd494-6506-4440-88fb-81c46c51a829/MV5BNzNmNmQ2ZDEtMTc1MS00NjNiLThlMGUtZmQxNTg1Nzg5NWMzXkEyXkFqcGc%40._V1_.jpg",
+      "status": "active",
+      "format_tags": [],
+      "ticket_url": "https://app.promotix.com/events/details/HOME-ALONE-tickets-2",
+      "source": "wflm",
+      "source_film_id": "app.promotix.com/events/details/home-alone-tickets-2",
+      "source_title": "Home Alone",
+      "identity_title": null,
+      "release_year": null,
+      "program_series": null,
+      "source_showtime_id": null,
+      "attributes": {},
+      "special_event": {
+        "is_special_event": false,
+        "types": [],
+        "labels": [],
+        "confidence": null,
+        "evidence": []
+      },
+      "first_seen_at": "2026-12-14",
+      "last_seen_at": "2026-12-14",
+      "parent_film_key": "home-alone",
+      "parent_display_title": "Home Alone",
+      "screening_variant_type": "family_holiday_title",
+      "is_special_screening": false
+    },
+    {
       "id": "325e83d478a826a3",
       "date": "2026-12-18",
       "time": "19:15",
@@ -60756,6 +60988,41 @@
       "last_seen_at": "2026-12-14",
       "parent_film_key": "avengers-doomsday",
       "parent_display_title": "Avengers: Doomsday",
+      "screening_variant_type": "none",
+      "is_special_screening": false
+    },
+    {
+      "id": "153f9753d6f7d172",
+      "date": "2026-12-18",
+      "time": "22:00",
+      "time_display": "10:00 PM",
+      "theater_id": "the-egyptian",
+      "showtime_film_key": "hausu",
+      "film_title": "Hausu",
+      "runtime_min": null,
+      "poster_url": "https://images.squarespace-cdn.com/content/v1/69f407f3cbfa70110cf97f0a/f7005ce3-3258-4697-b6ae-32e4a028e4a6/houseposter_500.jpg",
+      "status": "active",
+      "format_tags": [],
+      "ticket_url": "https://app.promotix.com/events/details/HAUSU-tickets",
+      "source": "wflm",
+      "source_film_id": "app.promotix.com/events/details/hausu-tickets",
+      "source_title": "Hausu",
+      "identity_title": null,
+      "release_year": null,
+      "program_series": null,
+      "source_showtime_id": null,
+      "attributes": {},
+      "special_event": {
+        "is_special_event": false,
+        "types": [],
+        "labels": [],
+        "confidence": null,
+        "evidence": []
+      },
+      "first_seen_at": "2026-12-14",
+      "last_seen_at": "2026-12-14",
+      "parent_film_key": "hausu",
+      "parent_display_title": "Hausu",
       "screening_variant_type": "none",
       "is_special_screening": false
     },
@@ -69823,6 +70090,41 @@
       "is_special_screening": false
     },
     {
+      "id": "ec9b0c9f0aa240c7",
+      "date": "2026-12-19",
+      "time": "16:00",
+      "time_display": "4:00 PM",
+      "theater_id": "the-egyptian",
+      "showtime_film_key": "rex",
+      "film_title": "REX",
+      "runtime_min": null,
+      "poster_url": "https://images.squarespace-cdn.com/content/v1/69f407f3cbfa70110cf97f0a/54041bf6-bcf2-4c3b-adb8-1a56c5466721/rex+poster.webp",
+      "status": "active",
+      "format_tags": [],
+      "ticket_url": "https://app.promotix.com/events/details/REX-tickets",
+      "source": "wflm",
+      "source_film_id": "app.promotix.com/events/details/rex-tickets",
+      "source_title": "REX",
+      "identity_title": null,
+      "release_year": null,
+      "program_series": null,
+      "source_showtime_id": null,
+      "attributes": {},
+      "special_event": {
+        "is_special_event": false,
+        "types": [],
+        "labels": [],
+        "confidence": null,
+        "evidence": []
+      },
+      "first_seen_at": "2026-12-14",
+      "last_seen_at": "2026-12-14",
+      "parent_film_key": "rex",
+      "parent_display_title": "REX",
+      "screening_variant_type": "none",
+      "is_special_screening": false
+    },
+    {
       "id": "41593573913b1da7",
       "date": "2026-12-19",
       "time": "16:10",
@@ -73490,6 +73792,41 @@
       "is_special_screening": false
     },
     {
+      "id": "f88393b5d7b3681a",
+      "date": "2026-12-19",
+      "time": "21:00",
+      "time_display": "9:00 PM",
+      "theater_id": "the-egyptian",
+      "showtime_film_key": "in-the-mouth-of-madness",
+      "film_title": "In the Mouth of Madness",
+      "runtime_min": null,
+      "poster_url": "https://images.squarespace-cdn.com/content/v1/69f407f3cbfa70110cf97f0a/0dfc9695-f148-4cb6-ba28-1fd0bcf48a20/Untitled_Artwork+3.jpg",
+      "status": "active",
+      "format_tags": [],
+      "ticket_url": "https://app.promotix.com/events/details/IN-THE-MOUTH-OF-MADNESS-tickets",
+      "source": "wflm",
+      "source_film_id": "app.promotix.com/events/details/in-the-mouth-of-madness-tickets",
+      "source_title": "In the Mouth of Madness",
+      "identity_title": null,
+      "release_year": null,
+      "program_series": null,
+      "source_showtime_id": null,
+      "attributes": {},
+      "special_event": {
+        "is_special_event": false,
+        "types": [],
+        "labels": [],
+        "confidence": null,
+        "evidence": []
+      },
+      "first_seen_at": "2026-12-14",
+      "last_seen_at": "2026-12-14",
+      "parent_film_key": "in-the-mouth-of-madness",
+      "parent_display_title": "In the Mouth of Madness",
+      "screening_variant_type": "none",
+      "is_special_screening": false
+    },
+    {
       "id": "84a03424652620c0",
       "date": "2026-12-19",
       "time": "21:10",
@@ -75574,6 +75911,41 @@
       "last_seen_at": "2026-12-14",
       "parent_film_key": "avengers-doomsday",
       "parent_display_title": "Avengers: Doomsday",
+      "screening_variant_type": "none",
+      "is_special_screening": false
+    },
+    {
+      "id": "1eaaf0a6e61b7c8d",
+      "date": "2026-12-20",
+      "time": "00:00",
+      "time_display": "12:00 AM",
+      "theater_id": "the-egyptian",
+      "showtime_film_key": "deadly-games",
+      "film_title": "Deadly Games",
+      "runtime_min": null,
+      "poster_url": "https://images.squarespace-cdn.com/content/v1/69f407f3cbfa70110cf97f0a/62f32a1c-8374-441d-8985-a89917f3da76/Screenshot+2026-11-25+at+6.13.29%E2%80%AFPM.png",
+      "status": "active",
+      "format_tags": [],
+      "ticket_url": "https://app.promotix.com/events/details/MIDNIGHT-MOVIE---Deadly-Games-tickets",
+      "source": "wflm",
+      "source_film_id": "app.promotix.com/events/details/midnight-movie---deadly-games-tickets",
+      "source_title": "Deadly Games",
+      "identity_title": null,
+      "release_year": null,
+      "program_series": null,
+      "source_showtime_id": null,
+      "attributes": {},
+      "special_event": {
+        "is_special_event": false,
+        "types": [],
+        "labels": [],
+        "confidence": null,
+        "evidence": []
+      },
+      "first_seen_at": "2026-12-14",
+      "last_seen_at": "2026-12-14",
+      "parent_film_key": "deadly-games",
+      "parent_display_title": "Deadly Games",
       "screening_variant_type": "none",
       "is_special_screening": false
     },
@@ -138255,6 +138627,41 @@
       "is_special_screening": false
     },
     {
+      "id": "e3327c83f980c015",
+      "date": "2026-12-25",
+      "time": "18:00",
+      "time_display": "6:00 PM",
+      "theater_id": "the-egyptian",
+      "showtime_film_key": "die-hard",
+      "film_title": "Die Hard",
+      "runtime_min": null,
+      "poster_url": "https://images.squarespace-cdn.com/content/v1/69f407f3cbfa70110cf97f0a/16e834ba-8a72-4fdb-b8ec-762be255f8d9/MV5BMGNlYmM1NmQtYWExMS00NmRjLTg5ZmEtMmYyYzJkMzljYWMxXkEyXkFqcGc%40._V1_.jpg",
+      "status": "active",
+      "format_tags": [],
+      "ticket_url": "https://app.promotix.com/events/details/DIE-HARD-tickets",
+      "source": "wflm",
+      "source_film_id": "app.promotix.com/events/details/die-hard-tickets",
+      "source_title": "Die Hard",
+      "identity_title": null,
+      "release_year": null,
+      "program_series": null,
+      "source_showtime_id": null,
+      "attributes": {},
+      "special_event": {
+        "is_special_event": false,
+        "types": [],
+        "labels": [],
+        "confidence": null,
+        "evidence": []
+      },
+      "first_seen_at": "2026-12-14",
+      "last_seen_at": "2026-12-14",
+      "parent_film_key": "die-hard",
+      "parent_display_title": "Die Hard",
+      "screening_variant_type": "family_holiday_title",
+      "is_special_screening": false
+    },
+    {
       "id": "786f85540f7a280d",
       "date": "2026-12-25",
       "time": "18:15",
@@ -140972,6 +141379,41 @@
       "last_seen_at": "2026-12-14",
       "parent_film_key": "avengers-doomsday",
       "parent_display_title": "Avengers: Doomsday",
+      "screening_variant_type": "none",
+      "is_special_screening": false
+    },
+    {
+      "id": "51f2ca79a0119960",
+      "date": "2026-12-25",
+      "time": "21:30",
+      "time_display": "9:30 PM",
+      "theater_id": "the-egyptian",
+      "showtime_film_key": "speed",
+      "film_title": "Speed",
+      "runtime_min": null,
+      "poster_url": "https://images.squarespace-cdn.com/content/v1/69f407f3cbfa70110cf97f0a/9bd6d1ee-63dd-4c36-9b3b-b3d2642789ff/MV5BMDRjMzFlZWUtODNjYy00MzE1LWJhMjgtZDlkYTY3N2MxNDhmXkEyXkFqcGc%40._V1_.jpg",
+      "status": "active",
+      "format_tags": [],
+      "ticket_url": "https://app.promotix.com/events/details/SPEED-tickets",
+      "source": "wflm",
+      "source_film_id": "app.promotix.com/events/details/speed-tickets",
+      "source_title": "Speed",
+      "identity_title": null,
+      "release_year": null,
+      "program_series": null,
+      "source_showtime_id": null,
+      "attributes": {},
+      "special_event": {
+        "is_special_event": false,
+        "types": [],
+        "labels": [],
+        "confidence": null,
+        "evidence": []
+      },
+      "first_seen_at": "2026-12-14",
+      "last_seen_at": "2026-12-14",
+      "parent_film_key": "speed",
+      "parent_display_title": "Speed",
       "screening_variant_type": "none",
       "is_special_screening": false
     },
@@ -150882,6 +151324,41 @@
       "is_special_screening": false
     },
     {
+      "id": "29d9663285f615fb",
+      "date": "2026-12-26",
+      "time": "18:00",
+      "time_display": "6:00 PM",
+      "theater_id": "the-egyptian",
+      "showtime_film_key": "digger",
+      "film_title": "Digger",
+      "runtime_min": null,
+      "poster_url": "https://images.squarespace-cdn.com/content/v1/69f407f3cbfa70110cf97f0a/0837315a-1e72-417e-a03f-5f87b407c0fa/Screenshot+2026-12-11+at+7.50.53%E2%80%AFPM.png",
+      "status": "active",
+      "format_tags": [],
+      "ticket_url": "https://app.promotix.com/events/details/DIGGER-tickets",
+      "source": "wflm",
+      "source_film_id": "app.promotix.com/events/details/digger-tickets",
+      "source_title": "Digger",
+      "identity_title": null,
+      "release_year": null,
+      "program_series": null,
+      "source_showtime_id": null,
+      "attributes": {},
+      "special_event": {
+        "is_special_event": false,
+        "types": [],
+        "labels": [],
+        "confidence": null,
+        "evidence": []
+      },
+      "first_seen_at": "2026-12-14",
+      "last_seen_at": "2026-12-14",
+      "parent_film_key": "digger",
+      "parent_display_title": "Digger",
+      "screening_variant_type": "none",
+      "is_special_screening": false
+    },
+    {
       "id": "e12521c454e7636a",
       "date": "2026-12-26",
       "time": "18:15",
@@ -153434,6 +153911,41 @@
       "is_special_screening": false
     },
     {
+      "id": "636f941d782c3f2b",
+      "date": "2026-12-26",
+      "time": "21:00",
+      "time_display": "9:00 PM",
+      "theater_id": "the-egyptian",
+      "showtime_film_key": "devils",
+      "film_title": "The Devils",
+      "runtime_min": null,
+      "poster_url": "https://images.squarespace-cdn.com/content/v1/69f407f3cbfa70110cf97f0a/48445f94-c6e3-4788-9862-8561df0f8a98/Screenshot+2026-12-11+at+7.56.44%E2%80%AFPM.png",
+      "status": "active",
+      "format_tags": [],
+      "ticket_url": "https://app.promotix.com/events/details/The-Devils-tickets",
+      "source": "wflm",
+      "source_film_id": "app.promotix.com/events/details/the-devils-tickets",
+      "source_title": "The Devils",
+      "identity_title": null,
+      "release_year": null,
+      "program_series": null,
+      "source_showtime_id": null,
+      "attributes": {},
+      "special_event": {
+        "is_special_event": false,
+        "types": [],
+        "labels": [],
+        "confidence": null,
+        "evidence": []
+      },
+      "first_seen_at": "2026-12-14",
+      "last_seen_at": "2026-12-14",
+      "parent_film_key": "devils",
+      "parent_display_title": "The Devils",
+      "screening_variant_type": "none",
+      "is_special_screening": false
+    },
+    {
       "id": "52878bf8820af018",
       "date": "2026-12-26",
       "time": "21:20",
@@ -155649,6 +156161,41 @@
       "last_seen_at": "2026-12-14",
       "parent_film_key": "debut",
       "parent_display_title": "The Debut",
+      "screening_variant_type": "none",
+      "is_special_screening": false
+    },
+    {
+      "id": "22daa19f53c14d1b",
+      "date": "2026-12-27",
+      "time": "00:00",
+      "time_display": "12:00 AM",
+      "theater_id": "the-egyptian",
+      "showtime_film_key": "party-monster",
+      "film_title": "Party Monster",
+      "runtime_min": null,
+      "poster_url": "https://images.squarespace-cdn.com/content/v1/69f407f3cbfa70110cf97f0a/e20e2af6-108e-4e7f-87ef-760c024a0bcd/Screenshot+2026-11-26+at+11.55.43%E2%80%AFPM.png",
+      "status": "active",
+      "format_tags": [],
+      "ticket_url": "https://app.promotix.com/events/details/MIDNIGHT-MOVIE---Party-Monster-tickets",
+      "source": "wflm",
+      "source_film_id": "app.promotix.com/events/details/midnight-movie---party-monster-tickets",
+      "source_title": "Party Monster",
+      "identity_title": null,
+      "release_year": null,
+      "program_series": null,
+      "source_showtime_id": null,
+      "attributes": {},
+      "special_event": {
+        "is_special_event": false,
+        "types": [],
+        "labels": [],
+        "confidence": null,
+        "evidence": []
+      },
+      "first_seen_at": "2026-12-14",
+      "last_seen_at": "2026-12-14",
+      "parent_film_key": "party-monster",
+      "parent_display_title": "Party Monster",
       "screening_variant_type": "none",
       "is_special_screening": false
     },
@@ -222222,6 +222769,41 @@
       "last_seen_at": "2026-12-14",
       "parent_film_key": "mr-irrelevant",
       "parent_display_title": "Mr. Irrelevant",
+      "screening_variant_type": "none",
+      "is_special_screening": false
+    },
+    {
+      "id": "5d8a9d9093237ec2",
+      "date": "2027-01-01",
+      "time": "16:20",
+      "time_display": "4:20 PM",
+      "theater_id": "the-egyptian",
+      "showtime_film_key": "2001-a-space-odyssey-2001",
+      "film_title": "2001: A Space Odyssey",
+      "runtime_min": null,
+      "poster_url": "https://images.squarespace-cdn.com/content/v1/69f407f3cbfa70110cf97f0a/0824cc93-784f-432c-8fad-40e7cb0ba28c/Instagram_Template+5.png",
+      "status": "active",
+      "format_tags": [],
+      "ticket_url": "https://www.strangertickets.com/events/189956050/2001-a-space-odyssey",
+      "source": "wflm",
+      "source_film_id": "www.strangertickets.com/events/189956050/2001-a-space-odyssey",
+      "source_title": "2001: A Space Odyssey",
+      "identity_title": null,
+      "release_year": null,
+      "program_series": null,
+      "source_showtime_id": null,
+      "attributes": {},
+      "special_event": {
+        "is_special_event": false,
+        "types": [],
+        "labels": [],
+        "confidence": null,
+        "evidence": []
+      },
+      "first_seen_at": "2026-12-14",
+      "last_seen_at": "2026-12-14",
+      "parent_film_key": "amc-movie-www-strangertickets-com-events-189956050-2001-a-space-odyssey",
+      "parent_display_title": "2001: A Space Odyssey",
       "screening_variant_type": "none",
       "is_special_screening": false
     },
@@ -294726,7 +295308,7 @@
       "showtime_film_key": "prestige-20th-anniversary",
       "film_title": "The Prestige: 20th Anniversary",
       "runtime_min": 130,
-      "poster_url": null,
+      "poster_url": "https://amc-theatres-res.cloudinary.com/v1797274011/amc-cdn/content/general/hxprn3mrq8op7mxsclkn.jpg",
       "status": "active",
       "format_tags": [
         "imax-at-amc",
@@ -294867,7 +295449,7 @@
       "showtime_film_key": "prestige-20th-anniversary",
       "film_title": "The Prestige: 20th Anniversary",
       "runtime_min": 130,
-      "poster_url": null,
+      "poster_url": "https://amc-theatres-res.cloudinary.com/v1797274011/amc-cdn/content/general/hxprn3mrq8op7mxsclkn.jpg",
       "status": "active",
       "format_tags": [
         "closed-caption",
@@ -295048,7 +295630,7 @@
       "showtime_film_key": "prestige-20th-anniversary",
       "film_title": "The Prestige: 20th Anniversary",
       "runtime_min": 130,
-      "poster_url": null,
+      "poster_url": "https://amc-theatres-res.cloudinary.com/v1797274011/amc-cdn/content/general/hxprn3mrq8op7mxsclkn.jpg",
       "status": "active",
       "format_tags": [
         "imax-at-amc",
@@ -295199,7 +295781,7 @@
       "showtime_film_key": "prestige-20th-anniversary",
       "film_title": "The Prestige: 20th Anniversary",
       "runtime_min": 130,
-      "poster_url": null,
+      "poster_url": "https://amc-theatres-res.cloudinary.com/v1797274011/amc-cdn/content/general/hxprn3mrq8op7mxsclkn.jpg",
       "status": "active",
       "format_tags": [
         "closed-caption",
@@ -295609,7 +296191,7 @@
       "showtime_film_key": "prestige-20th-anniversary",
       "film_title": "The Prestige: 20th Anniversary",
       "runtime_min": 130,
-      "poster_url": null,
+      "poster_url": "https://amc-theatres-res.cloudinary.com/v1797274011/amc-cdn/content/general/hxprn3mrq8op7mxsclkn.jpg",
       "status": "active",
       "format_tags": [
         "imax-at-amc",
@@ -295785,7 +296367,7 @@
       "showtime_film_key": "prestige-20th-anniversary",
       "film_title": "The Prestige: 20th Anniversary",
       "runtime_min": 130,
-      "poster_url": null,
+      "poster_url": "https://amc-theatres-res.cloudinary.com/v1797274011/amc-cdn/content/general/hxprn3mrq8op7mxsclkn.jpg",
       "status": "active",
       "format_tags": [
         "imax-at-amc",
@@ -295836,7 +296418,7 @@
       "showtime_film_key": "prestige-20th-anniversary",
       "film_title": "The Prestige: 20th Anniversary",
       "runtime_min": 130,
-      "poster_url": null,
+      "poster_url": "https://amc-theatres-res.cloudinary.com/v1797274011/amc-cdn/content/general/hxprn3mrq8op7mxsclkn.jpg",
       "status": "active",
       "format_tags": [
         "closed-caption",
@@ -295986,7 +296568,7 @@
       "showtime_film_key": "prestige-20th-anniversary",
       "film_title": "The Prestige: 20th Anniversary",
       "runtime_min": 130,
-      "poster_url": null,
+      "poster_url": "https://amc-theatres-res.cloudinary.com/v1797274011/amc-cdn/content/general/hxprn3mrq8op7mxsclkn.jpg",
       "status": "active",
       "format_tags": [
         "closed-caption",
@@ -296272,7 +296854,7 @@
       "showtime_film_key": "prestige-20th-anniversary",
       "film_title": "The Prestige: 20th Anniversary",
       "runtime_min": 130,
-      "poster_url": null,
+      "poster_url": "https://amc-theatres-res.cloudinary.com/v1797274011/amc-cdn/content/general/hxprn3mrq8op7mxsclkn.jpg",
       "status": "active",
       "format_tags": [
         "imax-at-amc",
@@ -296323,7 +296905,7 @@
       "showtime_film_key": "prestige-20th-anniversary",
       "film_title": "The Prestige: 20th Anniversary",
       "runtime_min": 130,
-      "poster_url": null,
+      "poster_url": "https://amc-theatres-res.cloudinary.com/v1797274011/amc-cdn/content/general/hxprn3mrq8op7mxsclkn.jpg",
       "status": "active",
       "format_tags": [
         "closed-caption",
@@ -296413,7 +296995,7 @@
       "showtime_film_key": "prestige-20th-anniversary",
       "film_title": "The Prestige: 20th Anniversary",
       "runtime_min": 130,
-      "poster_url": null,
+      "poster_url": "https://amc-theatres-res.cloudinary.com/v1797274011/amc-cdn/content/general/hxprn3mrq8op7mxsclkn.jpg",
       "status": "active",
       "format_tags": [
         "imax-at-amc",
@@ -296639,7 +297221,7 @@
       "showtime_film_key": "prestige-20th-anniversary",
       "film_title": "The Prestige: 20th Anniversary",
       "runtime_min": 130,
-      "poster_url": null,
+      "poster_url": "https://amc-theatres-res.cloudinary.com/v1797274011/amc-cdn/content/general/hxprn3mrq8op7mxsclkn.jpg",
       "status": "active",
       "format_tags": [
         "closed-caption",
@@ -296740,7 +297322,7 @@
       "showtime_film_key": "prestige-20th-anniversary",
       "film_title": "The Prestige: 20th Anniversary",
       "runtime_min": 130,
-      "poster_url": null,
+      "poster_url": "https://amc-theatres-res.cloudinary.com/v1797274011/amc-cdn/content/general/hxprn3mrq8op7mxsclkn.jpg",
       "status": "active",
       "format_tags": [
         "imax-at-amc",
@@ -296886,7 +297468,7 @@
       "showtime_film_key": "prestige-20th-anniversary",
       "film_title": "The Prestige: 20th Anniversary",
       "runtime_min": 130,
-      "poster_url": null,
+      "poster_url": "https://amc-theatres-res.cloudinary.com/v1797274011/amc-cdn/content/general/hxprn3mrq8op7mxsclkn.jpg",
       "status": "active",
       "format_tags": [
         "closed-caption",
@@ -297026,7 +297608,7 @@
       "showtime_film_key": "prestige-20th-anniversary",
       "film_title": "The Prestige: 20th Anniversary",
       "runtime_min": 130,
-      "poster_url": null,
+      "poster_url": "https://amc-theatres-res.cloudinary.com/v1797274011/amc-cdn/content/general/hxprn3mrq8op7mxsclkn.jpg",
       "status": "active",
       "format_tags": [
         "imax-at-amc",
@@ -297222,7 +297804,7 @@
       "showtime_film_key": "prestige-20th-anniversary",
       "film_title": "The Prestige: 20th Anniversary",
       "runtime_min": 130,
-      "poster_url": null,
+      "poster_url": "https://amc-theatres-res.cloudinary.com/v1797274011/amc-cdn/content/general/hxprn3mrq8op7mxsclkn.jpg",
       "status": "active",
       "format_tags": [
         "closed-caption",
@@ -297543,7 +298125,7 @@
       "showtime_film_key": "prestige-20th-anniversary",
       "film_title": "The Prestige: 20th Anniversary",
       "runtime_min": 130,
-      "poster_url": null,
+      "poster_url": "https://amc-theatres-res.cloudinary.com/v1797274011/amc-cdn/content/general/hxprn3mrq8op7mxsclkn.jpg",
       "status": "active",
       "format_tags": [
         "imax-at-amc",
@@ -297594,7 +298176,7 @@
       "showtime_film_key": "prestige-20th-anniversary",
       "film_title": "The Prestige: 20th Anniversary",
       "runtime_min": 130,
-      "poster_url": null,
+      "poster_url": "https://amc-theatres-res.cloudinary.com/v1797274011/amc-cdn/content/general/hxprn3mrq8op7mxsclkn.jpg",
       "status": "active",
       "format_tags": [
         "closed-caption",
@@ -297684,7 +298266,7 @@
       "showtime_film_key": "prestige-20th-anniversary",
       "film_title": "The Prestige: 20th Anniversary",
       "runtime_min": 130,
-      "poster_url": null,
+      "poster_url": "https://amc-theatres-res.cloudinary.com/v1797274011/amc-cdn/content/general/hxprn3mrq8op7mxsclkn.jpg",
       "status": "active",
       "format_tags": [
         "imax-at-amc",
@@ -297945,7 +298527,7 @@
       "showtime_film_key": "prestige-20th-anniversary",
       "film_title": "The Prestige: 20th Anniversary",
       "runtime_min": 130,
-      "poster_url": null,
+      "poster_url": "https://amc-theatres-res.cloudinary.com/v1797274011/amc-cdn/content/general/hxprn3mrq8op7mxsclkn.jpg",
       "status": "active",
       "format_tags": [
         "closed-caption",
@@ -298046,7 +298628,7 @@
       "showtime_film_key": "prestige-20th-anniversary",
       "film_title": "The Prestige: 20th Anniversary",
       "runtime_min": 130,
-      "poster_url": null,
+      "poster_url": "https://amc-theatres-res.cloudinary.com/v1797274011/amc-cdn/content/general/hxprn3mrq8op7mxsclkn.jpg",
       "status": "active",
       "format_tags": [
         "imax-at-amc",
@@ -298282,7 +298864,7 @@
       "showtime_film_key": "prestige-20th-anniversary",
       "film_title": "The Prestige: 20th Anniversary",
       "runtime_min": 130,
-      "poster_url": null,
+      "poster_url": "https://amc-theatres-res.cloudinary.com/v1797274011/amc-cdn/content/general/hxprn3mrq8op7mxsclkn.jpg",
       "status": "active",
       "format_tags": [
         "imax-at-amc",
@@ -298478,7 +299060,7 @@
       "showtime_film_key": "prestige-20th-anniversary",
       "film_title": "The Prestige: 20th Anniversary",
       "runtime_min": 130,
-      "poster_url": null,
+      "poster_url": "https://amc-theatres-res.cloudinary.com/v1797274011/amc-cdn/content/general/hxprn3mrq8op7mxsclkn.jpg",
       "status": "active",
       "format_tags": [
         "closed-caption",
@@ -298780,7 +299362,7 @@
       "showtime_film_key": "prestige-20th-anniversary",
       "film_title": "The Prestige: 20th Anniversary",
       "runtime_min": 130,
-      "poster_url": null,
+      "poster_url": "https://amc-theatres-res.cloudinary.com/v1797274011/amc-cdn/content/general/hxprn3mrq8op7mxsclkn.jpg",
       "status": "active",
       "format_tags": [
         "closed-caption",
@@ -299044,7 +299626,7 @@
       "showtime_film_key": "prestige-20th-anniversary",
       "film_title": "The Prestige: 20th Anniversary",
       "runtime_min": 130,
-      "poster_url": null,
+      "poster_url": "https://amc-theatres-res.cloudinary.com/v1797274011/amc-cdn/content/general/hxprn3mrq8op7mxsclkn.jpg",
       "status": "active",
       "format_tags": [
         "imax-at-amc",
@@ -299095,7 +299677,7 @@
       "showtime_film_key": "prestige-20th-anniversary",
       "film_title": "The Prestige: 20th Anniversary",
       "runtime_min": 130,
-      "poster_url": null,
+      "poster_url": "https://amc-theatres-res.cloudinary.com/v1797274011/amc-cdn/content/general/hxprn3mrq8op7mxsclkn.jpg",
       "status": "active",
       "format_tags": [
         "imax-at-amc",
@@ -299181,7 +299763,7 @@
       "showtime_film_key": "prestige-20th-anniversary",
       "film_title": "The Prestige: 20th Anniversary",
       "runtime_min": 130,
-      "poster_url": null,
+      "poster_url": "https://amc-theatres-res.cloudinary.com/v1797274011/amc-cdn/content/general/hxprn3mrq8op7mxsclkn.jpg",
       "status": "active",
       "format_tags": [
         "closed-caption",
@@ -299321,7 +299903,7 @@
       "showtime_film_key": "prestige-20th-anniversary",
       "film_title": "The Prestige: 20th Anniversary",
       "runtime_min": 130,
-      "poster_url": null,
+      "poster_url": "https://amc-theatres-res.cloudinary.com/v1797274011/amc-cdn/content/general/hxprn3mrq8op7mxsclkn.jpg",
       "status": "active",
       "format_tags": [
         "closed-caption",
@@ -299422,7 +300004,7 @@
       "showtime_film_key": "prestige-20th-anniversary",
       "film_title": "The Prestige: 20th Anniversary",
       "runtime_min": 130,
-      "poster_url": null,
+      "poster_url": "https://amc-theatres-res.cloudinary.com/v1797274011/amc-cdn/content/general/hxprn3mrq8op7mxsclkn.jpg",
       "status": "active",
       "format_tags": [
         "imax-at-amc",
@@ -299518,7 +300100,7 @@
       "showtime_film_key": "prestige-20th-anniversary",
       "film_title": "The Prestige: 20th Anniversary",
       "runtime_min": 130,
-      "poster_url": null,
+      "poster_url": "https://amc-theatres-res.cloudinary.com/v1797274011/amc-cdn/content/general/hxprn3mrq8op7mxsclkn.jpg",
       "status": "active",
       "format_tags": [
         "closed-caption",
@@ -299568,7 +300150,7 @@
       "showtime_film_key": "prestige-20th-anniversary",
       "film_title": "The Prestige: 20th Anniversary",
       "runtime_min": 130,
-      "poster_url": null,
+      "poster_url": "https://amc-theatres-res.cloudinary.com/v1797274011/amc-cdn/content/general/hxprn3mrq8op7mxsclkn.jpg",
       "status": "active",
       "format_tags": [
         "closed-caption",
@@ -299708,7 +300290,7 @@
       "showtime_film_key": "prestige-20th-anniversary",
       "film_title": "The Prestige: 20th Anniversary",
       "runtime_min": 130,
-      "poster_url": null,
+      "poster_url": "https://amc-theatres-res.cloudinary.com/v1797274011/amc-cdn/content/general/hxprn3mrq8op7mxsclkn.jpg",
       "status": "active",
       "format_tags": [
         "imax-at-amc",
@@ -299759,7 +300341,7 @@
       "showtime_film_key": "prestige-20th-anniversary",
       "film_title": "The Prestige: 20th Anniversary",
       "runtime_min": 130,
-      "poster_url": null,
+      "poster_url": "https://amc-theatres-res.cloudinary.com/v1797274011/amc-cdn/content/general/hxprn3mrq8op7mxsclkn.jpg",
       "status": "active",
       "format_tags": [
         "closed-caption",
@@ -299859,7 +300441,7 @@
       "showtime_film_key": "prestige-20th-anniversary",
       "film_title": "The Prestige: 20th Anniversary",
       "runtime_min": 130,
-      "poster_url": null,
+      "poster_url": "https://amc-theatres-res.cloudinary.com/v1797274011/amc-cdn/content/general/hxprn3mrq8op7mxsclkn.jpg",
       "status": "active",
       "format_tags": [
         "closed-caption",
@@ -299960,7 +300542,7 @@
       "showtime_film_key": "prestige-20th-anniversary",
       "film_title": "The Prestige: 20th Anniversary",
       "runtime_min": 130,
-      "poster_url": null,
+      "poster_url": "https://amc-theatres-res.cloudinary.com/v1797274011/amc-cdn/content/general/hxprn3mrq8op7mxsclkn.jpg",
       "status": "active",
       "format_tags": [
         "imax-at-amc",
@@ -300096,7 +300678,7 @@
       "showtime_film_key": "prestige-20th-anniversary",
       "film_title": "The Prestige: 20th Anniversary",
       "runtime_min": 130,
-      "poster_url": null,
+      "poster_url": "https://amc-theatres-res.cloudinary.com/v1797274011/amc-cdn/content/general/hxprn3mrq8op7mxsclkn.jpg",
       "status": "active",
       "format_tags": [
         "imax-at-amc",
@@ -300147,7 +300729,7 @@
       "showtime_film_key": "prestige-20th-anniversary",
       "film_title": "The Prestige: 20th Anniversary",
       "runtime_min": 130,
-      "poster_url": null,
+      "poster_url": "https://amc-theatres-res.cloudinary.com/v1797274011/amc-cdn/content/general/hxprn3mrq8op7mxsclkn.jpg",
       "status": "active",
       "format_tags": [
         "closed-caption",
@@ -300247,7 +300829,7 @@
       "showtime_film_key": "prestige-20th-anniversary",
       "film_title": "The Prestige: 20th Anniversary",
       "runtime_min": 130,
-      "poster_url": null,
+      "poster_url": "https://amc-theatres-res.cloudinary.com/v1797274011/amc-cdn/content/general/hxprn3mrq8op7mxsclkn.jpg",
       "status": "active",
       "format_tags": [
         "closed-caption",
@@ -300423,7 +301005,7 @@
       "showtime_film_key": "prestige-20th-anniversary",
       "film_title": "The Prestige: 20th Anniversary",
       "runtime_min": 130,
-      "poster_url": null,
+      "poster_url": "https://amc-theatres-res.cloudinary.com/v1797274011/amc-cdn/content/general/hxprn3mrq8op7mxsclkn.jpg",
       "status": "active",
       "format_tags": [
         "imax-at-amc",
@@ -300519,7 +301101,7 @@
       "showtime_film_key": "prestige-20th-anniversary",
       "film_title": "The Prestige: 20th Anniversary",
       "runtime_min": 130,
-      "poster_url": null,
+      "poster_url": "https://amc-theatres-res.cloudinary.com/v1797274011/amc-cdn/content/general/hxprn3mrq8op7mxsclkn.jpg",
       "status": "active",
       "format_tags": [
         "closed-caption",
@@ -300619,7 +301201,7 @@
       "showtime_film_key": "prestige-20th-anniversary",
       "film_title": "The Prestige: 20th Anniversary",
       "runtime_min": 130,
-      "poster_url": null,
+      "poster_url": "https://amc-theatres-res.cloudinary.com/v1797274011/amc-cdn/content/general/hxprn3mrq8op7mxsclkn.jpg",
       "status": "active",
       "format_tags": [
         "imax-at-amc",
@@ -300670,7 +301252,7 @@
       "showtime_film_key": "prestige-20th-anniversary",
       "film_title": "The Prestige: 20th Anniversary",
       "runtime_min": 130,
-      "poster_url": null,
+      "poster_url": "https://amc-theatres-res.cloudinary.com/v1797274011/amc-cdn/content/general/hxprn3mrq8op7mxsclkn.jpg",
       "status": "active",
       "format_tags": [
         "closed-caption",
@@ -300760,7 +301342,7 @@
       "showtime_film_key": "prestige-20th-anniversary",
       "film_title": "The Prestige: 20th Anniversary",
       "runtime_min": 130,
-      "poster_url": null,
+      "poster_url": "https://amc-theatres-res.cloudinary.com/v1797274011/amc-cdn/content/general/hxprn3mrq8op7mxsclkn.jpg",
       "status": "active",
       "format_tags": [
         "closed-caption",
@@ -300911,7 +301493,7 @@
       "showtime_film_key": "prestige-20th-anniversary",
       "film_title": "The Prestige: 20th Anniversary",
       "runtime_min": 130,
-      "poster_url": null,
+      "poster_url": "https://amc-theatres-res.cloudinary.com/v1797274011/amc-cdn/content/general/hxprn3mrq8op7mxsclkn.jpg",
       "status": "active",
       "format_tags": [
         "imax-at-amc",
@@ -301047,7 +301629,7 @@
       "showtime_film_key": "prestige-20th-anniversary",
       "film_title": "The Prestige: 20th Anniversary",
       "runtime_min": 130,
-      "poster_url": null,
+      "poster_url": "https://amc-theatres-res.cloudinary.com/v1797274011/amc-cdn/content/general/hxprn3mrq8op7mxsclkn.jpg",
       "status": "active",
       "format_tags": [
         "imax-at-amc",
@@ -301098,7 +301680,7 @@
       "showtime_film_key": "prestige-20th-anniversary",
       "film_title": "The Prestige: 20th Anniversary",
       "runtime_min": 130,
-      "poster_url": null,
+      "poster_url": "https://amc-theatres-res.cloudinary.com/v1797274011/amc-cdn/content/general/hxprn3mrq8op7mxsclkn.jpg",
       "status": "active",
       "format_tags": [
         "closed-caption",
@@ -301148,7 +301730,7 @@
       "showtime_film_key": "prestige-20th-anniversary",
       "film_title": "The Prestige: 20th Anniversary",
       "runtime_min": 130,
-      "poster_url": null,
+      "poster_url": "https://amc-theatres-res.cloudinary.com/v1797274011/amc-cdn/content/general/hxprn3mrq8op7mxsclkn.jpg",
       "status": "active",
       "format_tags": [
         "closed-caption",
@@ -301339,7 +301921,7 @@
       "showtime_film_key": "prestige-20th-anniversary",
       "film_title": "The Prestige: 20th Anniversary",
       "runtime_min": 130,
-      "poster_url": null,
+      "poster_url": "https://amc-theatres-res.cloudinary.com/v1797274011/amc-cdn/content/general/hxprn3mrq8op7mxsclkn.jpg",
       "status": "active",
       "format_tags": [
         "imax-at-amc",
@@ -301390,7 +301972,7 @@
       "showtime_film_key": "prestige-20th-anniversary",
       "film_title": "The Prestige: 20th Anniversary",
       "runtime_min": 130,
-      "poster_url": null,
+      "poster_url": "https://amc-theatres-res.cloudinary.com/v1797274011/amc-cdn/content/general/hxprn3mrq8op7mxsclkn.jpg",
       "status": "active",
       "format_tags": [
         "closed-caption",
@@ -301485,7 +302067,7 @@
       "showtime_film_key": "prestige-20th-anniversary",
       "film_title": "The Prestige: 20th Anniversary",
       "runtime_min": 130,
-      "poster_url": null,
+      "poster_url": "https://amc-theatres-res.cloudinary.com/v1797274011/amc-cdn/content/general/hxprn3mrq8op7mxsclkn.jpg",
       "status": "active",
       "format_tags": [
         "closed-caption",
@@ -301585,7 +302167,7 @@
       "showtime_film_key": "prestige-20th-anniversary",
       "film_title": "The Prestige: 20th Anniversary",
       "runtime_min": 130,
-      "poster_url": null,
+      "poster_url": "https://amc-theatres-res.cloudinary.com/v1797274011/amc-cdn/content/general/hxprn3mrq8op7mxsclkn.jpg",
       "status": "active",
       "format_tags": [
         "imax-at-amc",
@@ -301636,7 +302218,7 @@
       "showtime_film_key": "prestige-20th-anniversary",
       "film_title": "The Prestige: 20th Anniversary",
       "runtime_min": 130,
-      "poster_url": null,
+      "poster_url": "https://amc-theatres-res.cloudinary.com/v1797274011/amc-cdn/content/general/hxprn3mrq8op7mxsclkn.jpg",
       "status": "active",
       "format_tags": [
         "closed-caption",
@@ -301726,7 +302308,7 @@
       "showtime_film_key": "prestige-20th-anniversary",
       "film_title": "The Prestige: 20th Anniversary",
       "runtime_min": 130,
-      "poster_url": null,
+      "poster_url": "https://amc-theatres-res.cloudinary.com/v1797274011/amc-cdn/content/general/hxprn3mrq8op7mxsclkn.jpg",
       "status": "active",
       "format_tags": [
         "closed-caption",
@@ -301911,7 +302493,7 @@
       "showtime_film_key": "prestige-20th-anniversary",
       "film_title": "The Prestige: 20th Anniversary",
       "runtime_min": 130,
-      "poster_url": null,
+      "poster_url": "https://amc-theatres-res.cloudinary.com/v1797274011/amc-cdn/content/general/hxprn3mrq8op7mxsclkn.jpg",
       "status": "active",
       "format_tags": [
         "closed-caption",
@@ -301961,7 +302543,7 @@
       "showtime_film_key": "prestige-20th-anniversary",
       "film_title": "The Prestige: 20th Anniversary",
       "runtime_min": 130,
-      "poster_url": null,
+      "poster_url": "https://amc-theatres-res.cloudinary.com/v1797274011/amc-cdn/content/general/hxprn3mrq8op7mxsclkn.jpg",
       "status": "active",
       "format_tags": [
         "closed-caption",
@@ -302135,7 +302717,7 @@
       "showtime_film_key": "prestige-20th-anniversary",
       "film_title": "The Prestige: 20th Anniversary",
       "runtime_min": 130,
-      "poster_url": null,
+      "poster_url": "https://amc-theatres-res.cloudinary.com/v1797274011/amc-cdn/content/general/hxprn3mrq8op7mxsclkn.jpg",
       "status": "active",
       "format_tags": [
         "closed-caption",
@@ -302230,7 +302812,7 @@
       "showtime_film_key": "prestige-20th-anniversary",
       "film_title": "The Prestige: 20th Anniversary",
       "runtime_min": 130,
-      "poster_url": null,
+      "poster_url": "https://amc-theatres-res.cloudinary.com/v1797274011/amc-cdn/content/general/hxprn3mrq8op7mxsclkn.jpg",
       "status": "active",
       "format_tags": [
         "closed-caption",
@@ -302370,7 +302952,7 @@
       "showtime_film_key": "prestige-20th-anniversary",
       "film_title": "The Prestige: 20th Anniversary",
       "runtime_min": 130,
-      "poster_url": null,
+      "poster_url": "https://amc-theatres-res.cloudinary.com/v1797274011/amc-cdn/content/general/hxprn3mrq8op7mxsclkn.jpg",
       "status": "active",
       "format_tags": [
         "closed-caption",
@@ -306487,8 +307069,8 @@
         "confidence": null,
         "evidence": []
       },
-      "first_seen_at": "2026-11-12",
-      "last_seen_at": "2026-11-12",
+      "first_seen_at": "2026-12-14",
+      "last_seen_at": "2026-12-14",
       "parent_film_key": "nirvanna-the-band-the-show-the-movie-the-35mm-print",
       "parent_display_title": "Nirvanna the Band the Show the Movie the 35mm print",
       "screening_variant_type": "none",
@@ -306536,13 +307118,419 @@
         "confidence": null,
         "evidence": []
       },
-      "first_seen_at": "2026-11-12",
-      "last_seen_at": "2026-11-12",
+      "first_seen_at": "2026-12-14",
+      "last_seen_at": "2026-12-14",
       "parent_film_key": "miami-vice-the-director-s-final-cut-new-4k-restoration",
       "parent_display_title": "Miami Vice: The Director’s Final Cut – New 4K Restoration",
       "screening_variant_type": "none",
       "is_special_screening": false,
       "performance_id": "xsrc:grand-illusion:4d07b7a321a18dbc"
+    },
+    {
+      "id": "84b0e48e883c617e",
+      "date": "2026-12-16",
+      "time": "19:15",
+      "time_display": "7:15 PM",
+      "theater_id": "siff-film-center",
+      "showtime_film_key": "fargo-in-35mm",
+      "film_title": "Fargo in 35mm",
+      "runtime_min": 98,
+      "poster_url": "https://grandillusioncinema.org/wp-content/uploads/2026/11/fargoposter.jpg",
+      "status": "active",
+      "format_tags": [
+        "35mm"
+      ],
+      "ticket_url": "https://prod5.agileticketing.net/websales/pages/info.aspx?evtinfo=671021~db6ae971-a7a0-4ce7-8336-1f487b58723c&",
+      "source": "grand_illusion",
+      "source_film_id": "fargo-in-35mm",
+      "source_title": "Fargo in 35mm",
+      "identity_title": null,
+      "release_year": 1996,
+      "program_series": null,
+      "source_showtime_id": null,
+      "attributes": {
+        "presenters": [
+          {
+            "id": "grand-illusion",
+            "name": "Grand Illusion Cinema",
+            "source_url": "https://grandillusioncinema.org/film/fargo-in-35mm/"
+          }
+        ],
+        "program_url": "https://grandillusioncinema.org/film/fargo-in-35mm/",
+        "presenter_id": "grand-illusion",
+        "source_occurrence_id": "fargo-in-35mm|siff-film-center|2026-12-16|19:15",
+        "ticket_url": "https://prod5.agileticketing.net/websales/pages/info.aspx?evtinfo=671021~db6ae971-a7a0-4ce7-8336-1f487b58723c&",
+        "source_url": "https://grandillusioncinema.org/film/fargo-in-35mm/"
+      },
+      "special_event": {
+        "is_special_event": false,
+        "types": [],
+        "labels": [],
+        "confidence": null,
+        "evidence": []
+      },
+      "first_seen_at": "2026-12-14",
+      "last_seen_at": "2026-12-14",
+      "parent_film_key": "fargo-in-35mm",
+      "parent_display_title": "Fargo in 35mm",
+      "screening_variant_type": "none",
+      "is_special_screening": false,
+      "performance_id": "xsrc:grand-illusion:891af476536733ca"
+    },
+    {
+      "id": "0807eda6fb89d5d6",
+      "date": "2026-12-17",
+      "time": "19:15",
+      "time_display": "7:15 PM",
+      "theater_id": "siff-film-center",
+      "showtime_film_key": "fargo-in-35mm",
+      "film_title": "Fargo in 35mm",
+      "runtime_min": 98,
+      "poster_url": "https://grandillusioncinema.org/wp-content/uploads/2026/11/fargoposter.jpg",
+      "status": "active",
+      "format_tags": [
+        "35mm"
+      ],
+      "ticket_url": "https://prod5.agileticketing.net/websales/pages/info.aspx?evtinfo=671021~db6ae971-a7a0-4ce7-8336-1f487b58723c&",
+      "source": "grand_illusion",
+      "source_film_id": "fargo-in-35mm",
+      "source_title": "Fargo in 35mm",
+      "identity_title": null,
+      "release_year": 1996,
+      "program_series": null,
+      "source_showtime_id": null,
+      "attributes": {
+        "presenters": [
+          {
+            "id": "grand-illusion",
+            "name": "Grand Illusion Cinema",
+            "source_url": "https://grandillusioncinema.org/film/fargo-in-35mm/"
+          }
+        ],
+        "program_url": "https://grandillusioncinema.org/film/fargo-in-35mm/",
+        "presenter_id": "grand-illusion",
+        "source_occurrence_id": "fargo-in-35mm|siff-film-center|2026-12-17|19:15",
+        "ticket_url": "https://prod5.agileticketing.net/websales/pages/info.aspx?evtinfo=671021~db6ae971-a7a0-4ce7-8336-1f487b58723c&",
+        "source_url": "https://grandillusioncinema.org/film/fargo-in-35mm/"
+      },
+      "special_event": {
+        "is_special_event": false,
+        "types": [],
+        "labels": [],
+        "confidence": null,
+        "evidence": []
+      },
+      "first_seen_at": "2026-12-14",
+      "last_seen_at": "2026-12-14",
+      "parent_film_key": "fargo-in-35mm",
+      "parent_display_title": "Fargo in 35mm",
+      "screening_variant_type": "none",
+      "is_special_screening": false,
+      "performance_id": "xsrc:grand-illusion:a8e0a3f6bcd19be0"
+    },
+    {
+      "id": "aa2be3f0ecdac0b1",
+      "date": "2026-12-18",
+      "time": "19:00",
+      "time_display": "7:00 PM",
+      "theater_id": "siff-film-center",
+      "showtime_film_key": "it-s-a-wonderful-life-in-35mm",
+      "film_title": "It's a Wonderful Life in 35mm",
+      "runtime_min": 130,
+      "poster_url": "https://grandillusioncinema.org/wp-content/uploads/2021/09/its_a_wonderful_life_poster.jpg",
+      "status": "active",
+      "format_tags": [
+        "35mm"
+      ],
+      "ticket_url": "https://prod5.agileticketing.net/websales/pages/info.aspx?evtinfo=162640~db6ae971-a7a0-4ce7-8336-1f487b58723c&",
+      "source": "grand_illusion",
+      "source_film_id": "its-a-wonderful-life",
+      "source_title": "It's a Wonderful Life in 35mm",
+      "identity_title": null,
+      "release_year": 1946,
+      "program_series": null,
+      "source_showtime_id": null,
+      "attributes": {
+        "presenters": [
+          {
+            "id": "grand-illusion",
+            "name": "Grand Illusion Cinema",
+            "source_url": "https://grandillusioncinema.org/film/its-a-wonderful-life/"
+          }
+        ],
+        "program_url": "https://grandillusioncinema.org/film/its-a-wonderful-life/",
+        "presenter_id": "grand-illusion",
+        "source_occurrence_id": "its-a-wonderful-life|siff-film-center|2026-12-18|19:00",
+        "ticket_url": "https://prod5.agileticketing.net/websales/pages/info.aspx?evtinfo=162640~db6ae971-a7a0-4ce7-8336-1f487b58723c&",
+        "source_url": "https://grandillusioncinema.org/film/its-a-wonderful-life/"
+      },
+      "special_event": {
+        "is_special_event": false,
+        "types": [],
+        "labels": [],
+        "confidence": null,
+        "evidence": []
+      },
+      "first_seen_at": "2026-12-14",
+      "last_seen_at": "2026-12-14",
+      "parent_film_key": "it-s-a-wonderful-life-in-35mm",
+      "parent_display_title": "It's a Wonderful Life in 35mm",
+      "screening_variant_type": "family_holiday_title",
+      "is_special_screening": false,
+      "performance_id": "xsrc:grand-illusion:10f2468a90dbe1e4"
+    },
+    {
+      "id": "a5efe552e40b7bc5",
+      "date": "2026-12-19",
+      "time": "15:30",
+      "time_display": "3:30 PM",
+      "theater_id": "siff-film-center",
+      "showtime_film_key": "it-s-a-wonderful-life-in-35mm",
+      "film_title": "It's a Wonderful Life in 35mm",
+      "runtime_min": 130,
+      "poster_url": "https://grandillusioncinema.org/wp-content/uploads/2021/09/its_a_wonderful_life_poster.jpg",
+      "status": "active",
+      "format_tags": [
+        "35mm"
+      ],
+      "ticket_url": "https://prod5.agileticketing.net/websales/pages/info.aspx?evtinfo=162640~db6ae971-a7a0-4ce7-8336-1f487b58723c&",
+      "source": "grand_illusion",
+      "source_film_id": "its-a-wonderful-life",
+      "source_title": "It's a Wonderful Life in 35mm",
+      "identity_title": null,
+      "release_year": 1946,
+      "program_series": null,
+      "source_showtime_id": null,
+      "attributes": {
+        "presenters": [
+          {
+            "id": "grand-illusion",
+            "name": "Grand Illusion Cinema",
+            "source_url": "https://grandillusioncinema.org/film/its-a-wonderful-life/"
+          }
+        ],
+        "program_url": "https://grandillusioncinema.org/film/its-a-wonderful-life/",
+        "presenter_id": "grand-illusion",
+        "source_occurrence_id": "its-a-wonderful-life|siff-film-center|2026-12-19|15:30",
+        "ticket_url": "https://prod5.agileticketing.net/websales/pages/info.aspx?evtinfo=162640~db6ae971-a7a0-4ce7-8336-1f487b58723c&",
+        "source_url": "https://grandillusioncinema.org/film/its-a-wonderful-life/"
+      },
+      "special_event": {
+        "is_special_event": false,
+        "types": [],
+        "labels": [],
+        "confidence": null,
+        "evidence": []
+      },
+      "first_seen_at": "2026-12-14",
+      "last_seen_at": "2026-12-14",
+      "parent_film_key": "it-s-a-wonderful-life-in-35mm",
+      "parent_display_title": "It's a Wonderful Life in 35mm",
+      "screening_variant_type": "family_holiday_title",
+      "is_special_screening": false,
+      "performance_id": "xsrc:grand-illusion:ab62aaad174bec49"
+    },
+    {
+      "id": "25e85d3f549d8a4d",
+      "date": "2026-12-19",
+      "time": "19:00",
+      "time_display": "7:00 PM",
+      "theater_id": "siff-film-center",
+      "showtime_film_key": "it-s-a-wonderful-life-in-35mm",
+      "film_title": "It's a Wonderful Life in 35mm",
+      "runtime_min": 130,
+      "poster_url": "https://grandillusioncinema.org/wp-content/uploads/2021/09/its_a_wonderful_life_poster.jpg",
+      "status": "active",
+      "format_tags": [
+        "35mm"
+      ],
+      "ticket_url": "https://prod5.agileticketing.net/websales/pages/info.aspx?evtinfo=162640~db6ae971-a7a0-4ce7-8336-1f487b58723c&",
+      "source": "grand_illusion",
+      "source_film_id": "its-a-wonderful-life",
+      "source_title": "It's a Wonderful Life in 35mm",
+      "identity_title": null,
+      "release_year": 1946,
+      "program_series": null,
+      "source_showtime_id": null,
+      "attributes": {
+        "presenters": [
+          {
+            "id": "grand-illusion",
+            "name": "Grand Illusion Cinema",
+            "source_url": "https://grandillusioncinema.org/film/its-a-wonderful-life/"
+          }
+        ],
+        "program_url": "https://grandillusioncinema.org/film/its-a-wonderful-life/",
+        "presenter_id": "grand-illusion",
+        "source_occurrence_id": "its-a-wonderful-life|siff-film-center|2026-12-19|19:00",
+        "ticket_url": "https://prod5.agileticketing.net/websales/pages/info.aspx?evtinfo=162640~db6ae971-a7a0-4ce7-8336-1f487b58723c&",
+        "source_url": "https://grandillusioncinema.org/film/its-a-wonderful-life/"
+      },
+      "special_event": {
+        "is_special_event": false,
+        "types": [],
+        "labels": [],
+        "confidence": null,
+        "evidence": []
+      },
+      "first_seen_at": "2026-12-14",
+      "last_seen_at": "2026-12-14",
+      "parent_film_key": "it-s-a-wonderful-life-in-35mm",
+      "parent_display_title": "It's a Wonderful Life in 35mm",
+      "screening_variant_type": "family_holiday_title",
+      "is_special_screening": false,
+      "performance_id": "xsrc:grand-illusion:297801d0aaae11d4"
+    },
+    {
+      "id": "80c9ed955b74f223",
+      "date": "2026-12-20",
+      "time": "13:00",
+      "time_display": "1:00 PM",
+      "theater_id": "the-egyptian",
+      "showtime_film_key": "love-exposure-new-4k-restoration",
+      "film_title": "Love Exposure – New 4K Restoration",
+      "runtime_min": 237,
+      "poster_url": "https://grandillusioncinema.org/wp-content/uploads/2026/11/loveexposureposterfinal.jpg",
+      "status": "active",
+      "format_tags": [],
+      "ticket_url": "https://prod5.agileticketing.net/websales/pages/info.aspx?evtinfo=671029~db6ae971-a7a0-4ce7-8336-1f487b58723c&",
+      "source": "grand_illusion",
+      "source_film_id": "love-exposure-new-4k-restoration",
+      "source_title": "Love Exposure – New 4K Restoration",
+      "identity_title": null,
+      "release_year": 2008,
+      "program_series": null,
+      "source_showtime_id": null,
+      "attributes": {
+        "presenters": [
+          {
+            "id": "grand-illusion",
+            "name": "Grand Illusion Cinema",
+            "source_url": "https://grandillusioncinema.org/film/love-exposure-new-4k-restoration/"
+          }
+        ],
+        "program_url": "https://grandillusioncinema.org/film/love-exposure-new-4k-restoration/",
+        "presenter_id": "grand-illusion",
+        "source_occurrence_id": "love-exposure-new-4k-restoration|the-egyptian|2026-12-20|13:00",
+        "ticket_url": "https://prod5.agileticketing.net/websales/pages/info.aspx?evtinfo=671029~db6ae971-a7a0-4ce7-8336-1f487b58723c&",
+        "source_url": "https://grandillusioncinema.org/film/love-exposure-new-4k-restoration/"
+      },
+      "special_event": {
+        "is_special_event": false,
+        "types": [],
+        "labels": [],
+        "confidence": null,
+        "evidence": []
+      },
+      "first_seen_at": "2026-12-14",
+      "last_seen_at": "2026-12-14",
+      "parent_film_key": "love-exposure-new-4k-restoration",
+      "parent_display_title": "Love Exposure – New 4K Restoration",
+      "screening_variant_type": "none",
+      "is_special_screening": false,
+      "performance_id": "xsrc:grand-illusion:1ecef3b5c8a92391"
+    },
+    {
+      "id": "6399fbaf4d8697de",
+      "date": "2026-12-20",
+      "time": "15:30",
+      "time_display": "3:30 PM",
+      "theater_id": "siff-film-center",
+      "showtime_film_key": "it-s-a-wonderful-life-in-35mm",
+      "film_title": "It's a Wonderful Life in 35mm",
+      "runtime_min": 130,
+      "poster_url": "https://grandillusioncinema.org/wp-content/uploads/2021/09/its_a_wonderful_life_poster.jpg",
+      "status": "active",
+      "format_tags": [
+        "35mm"
+      ],
+      "ticket_url": "https://prod5.agileticketing.net/websales/pages/info.aspx?evtinfo=162640~db6ae971-a7a0-4ce7-8336-1f487b58723c&",
+      "source": "grand_illusion",
+      "source_film_id": "its-a-wonderful-life",
+      "source_title": "It's a Wonderful Life in 35mm",
+      "identity_title": null,
+      "release_year": 1946,
+      "program_series": null,
+      "source_showtime_id": null,
+      "attributes": {
+        "presenters": [
+          {
+            "id": "grand-illusion",
+            "name": "Grand Illusion Cinema",
+            "source_url": "https://grandillusioncinema.org/film/its-a-wonderful-life/"
+          }
+        ],
+        "program_url": "https://grandillusioncinema.org/film/its-a-wonderful-life/",
+        "presenter_id": "grand-illusion",
+        "source_occurrence_id": "its-a-wonderful-life|siff-film-center|2026-12-20|15:30",
+        "ticket_url": "https://prod5.agileticketing.net/websales/pages/info.aspx?evtinfo=162640~db6ae971-a7a0-4ce7-8336-1f487b58723c&",
+        "source_url": "https://grandillusioncinema.org/film/its-a-wonderful-life/"
+      },
+      "special_event": {
+        "is_special_event": false,
+        "types": [],
+        "labels": [],
+        "confidence": null,
+        "evidence": []
+      },
+      "first_seen_at": "2026-12-14",
+      "last_seen_at": "2026-12-14",
+      "parent_film_key": "it-s-a-wonderful-life-in-35mm",
+      "parent_display_title": "It's a Wonderful Life in 35mm",
+      "screening_variant_type": "family_holiday_title",
+      "is_special_screening": false,
+      "performance_id": "xsrc:grand-illusion:2179ab5c487d4415"
+    },
+    {
+      "id": "92b967f5cb9df354",
+      "date": "2026-12-20",
+      "time": "19:00",
+      "time_display": "7:00 PM",
+      "theater_id": "siff-film-center",
+      "showtime_film_key": "it-s-a-wonderful-life-in-35mm",
+      "film_title": "It's a Wonderful Life in 35mm",
+      "runtime_min": 130,
+      "poster_url": "https://grandillusioncinema.org/wp-content/uploads/2021/09/its_a_wonderful_life_poster.jpg",
+      "status": "active",
+      "format_tags": [
+        "35mm"
+      ],
+      "ticket_url": "https://prod5.agileticketing.net/websales/pages/info.aspx?evtinfo=162640~db6ae971-a7a0-4ce7-8336-1f487b58723c&",
+      "source": "grand_illusion",
+      "source_film_id": "its-a-wonderful-life",
+      "source_title": "It's a Wonderful Life in 35mm",
+      "identity_title": null,
+      "release_year": 1946,
+      "program_series": null,
+      "source_showtime_id": null,
+      "attributes": {
+        "presenters": [
+          {
+            "id": "grand-illusion",
+            "name": "Grand Illusion Cinema",
+            "source_url": "https://grandillusioncinema.org/film/its-a-wonderful-life/"
+          }
+        ],
+        "program_url": "https://grandillusioncinema.org/film/its-a-wonderful-life/",
+        "presenter_id": "grand-illusion",
+        "source_occurrence_id": "its-a-wonderful-life|siff-film-center|2026-12-20|19:00",
+        "ticket_url": "https://prod5.agileticketing.net/websales/pages/info.aspx?evtinfo=162640~db6ae971-a7a0-4ce7-8336-1f487b58723c&",
+        "source_url": "https://grandillusioncinema.org/film/its-a-wonderful-life/"
+      },
+      "special_event": {
+        "is_special_event": false,
+        "types": [],
+        "labels": [],
+        "confidence": null,
+        "evidence": []
+      },
+      "first_seen_at": "2026-12-14",
+      "last_seen_at": "2026-12-14",
+      "parent_film_key": "it-s-a-wonderful-life-in-35mm",
+      "parent_display_title": "It's a Wonderful Life in 35mm",
+      "screening_variant_type": "family_holiday_title",
+      "is_special_screening": false,
+      "performance_id": "xsrc:grand-illusion:cc7b356168624b21"
     }
   ]
 }
