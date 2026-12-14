@@ -19,6 +19,15 @@ DAY = re.compile(r"(\d{1,2})[./](\d{1,2})(?:[./](\d{2}|\d{4}))?")
 TIME = re.compile(r"^(\d{1,2}):(\d{2})\s*([ap])\.?m\.?(?!\w)", re.I)
 WEEKDAYS = ("mon", "tue", "wed", "thu", "fri", "sat", "sun")
 PARTNER_HOSTS = {"grandillusioncinema.org", "www.grandillusioncinema.org"}
+CLASSIFIED_CINEMA_LINK = "https://www.instagram.com/classifiedcinema"
+# The distributor lists Dec 19, 7:30 PM with this identical ticket link.
+# Match only the exact erroneous venue caption; never repair other dates by guess.
+CORRECTED_SCREENINGS = {
+    (
+        "https://app.promotix.com/events/details/TO-ALL-THE-BOOKS-tickets",
+        "SAT // 2.19 // 7:00 pm",
+    ): (date(2026, 12, 19), "19:30"),
+}  # https://www.antennareleasing.com/screenings
 
 
 def _ticket_identity(url: str) -> tuple[str, str, bool] | None:
@@ -111,11 +120,23 @@ def fetch_wflm(start_date: date, end_date: date, *, fetch=http_exchange, scraped
             warnings.append({"code": "unconfirmed_listing", "message": f"WFLM announcement not yet timed: {caption}"})
             continue
         try:
-            identity = _ticket_identity(url)
-            if not identity:
-                raise ValueError("no supported event-specific ticket link")
-            program_id, title, midnight_series = identity
-            local_date, time = _screening_time(caption, start_date, midnight_series)
+            if url.rstrip("/") == CLASSIFIED_CINEMA_LINK:
+                # Official poster advertises an untitled, no-ticket mystery film.
+                program_id, title, midnight_series = "classified-cinema", "Classified Cinema: Secret Movie", False
+                ticket_url = None
+            else:
+                identity = _ticket_identity(url)
+                if not identity:
+                    raise ValueError("no supported event-specific ticket link")
+                program_id, title, midnight_series = identity
+                ticket_url = url
+            correction = CORRECTED_SCREENINGS.get((url, caption))
+            local_date, time = correction or _screening_time(caption, start_date, midnight_series)
+            if correction and start_date <= local_date <= end_date:
+                warnings.append({
+                    "code": "distributor_confirmed_time",
+                    "message": f"{title}: use distributor-confirmed {local_date} {time} Pacific.",
+                })
         except ValueError as exc:
             rejected.append({
                 "code": "unresolved_wflm_listing",
@@ -136,7 +157,7 @@ def fetch_wflm(start_date: date, end_date: date, *, fetch=http_exchange, scraped
             program_id=program_id, source_title=title, identity_title=title,
             program_url=url, showtime_id=showing_id, theater_id=THEATER_ID,
             theater_name=THEATER_NAME, local_date=local_date, local_time=time,
-            ticket_url=url, poster_url=poster, showtime_raw={"caption": caption},
+            ticket_url=ticket_url, poster_url=poster, showtime_raw={"caption": caption},
         ))
     return assemble_option_c(
         **base, screens=screens, rejected=rejected, contract_warnings=warnings,

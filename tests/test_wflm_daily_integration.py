@@ -51,7 +51,7 @@ def test_block_and_unknown_markup_cannot_clear_future_rows():
 def test_partial_preserves_old_rows_and_partner_is_published_once(tmp_path: Path):
     result = sample(
         card("FRI // 12.18 // 7:00 PM", ticket("HOME-ALONE")),
-        card("SAT // 2.19 // 7:00 pm", ticket("TO-ALL-THE-BOOKS")),
+        card("SAT // 2.19 // 7:00 pm", ticket("MISMATCH")),
         card("SUN // 12.20 // Grand Illusion ticketed event",
              "https://grandillusioncinema.org/film/love-exposure-new-4k-restoration/"),
     )
@@ -87,3 +87,15 @@ def test_partial_preserves_old_rows_and_partner_is_published_once(tmp_path: Path
     }
     assert len(live["showtimes"]) == 3
     validate_pipeline_report(build_pipeline_report(live))
+
+
+def test_classified_cinema_without_ticket_and_distributor_corrected_time():
+    result = sample(
+        card("TUES // 12.15 // 7:30 PM", "https://www.instagram.com/classifiedcinema"),
+        card("SAT // 2.19 // 7:00 pm", ticket("TO-ALL-THE-BOOKS")),
+    )
+    assert result.restate_safe
+    assert [(r.title_raw, r.date_raw, r.time_raw, r.ticket_url_raw) for r in result.records] == [
+        ("Classified Cinema: Secret Movie", "12/15/2026", "7:30 PM", None),
+        ("To All the Books", "12/19/2026", "7:30 PM", ticket("TO-ALL-THE-BOOKS")),
+    ]
