@@ -1,8 +1,31 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-14T11:34:08-08:00",
+  "generated_at": "2026-12-14T12:24:22-08:00",
   "source": "wflm",
   "records": [
+    {
+      "theater_name_raw": "The Egyptian Theater",
+      "date_raw": "12/15/2026",
+      "time_raw": "7:30 PM",
+      "title_raw": "Classified Cinema: Secret Movie",
+      "runtime_raw": null,
+      "poster_url_raw": "https://images.squarespace-cdn.com/content/v1/69f407f3cbfa70110cf97f0a/08c87b5a-cd0e-4fc5-ba8d-45ecf241bcba/IMG_1627.PNG",
+      "ticket_url_raw": null,
+      "canceled": null,
+      "almost_sold_out": null,
+      "format_raw": null,
+      "source_showtime_id": "classified-cinema:2026-12-15:19:30",
+      "source_film_url": "https://www.instagram.com/classifiedcinema",
+      "attributes": {
+        "source_film_id": "classified-cinema",
+        "source_program_id": "classified-cinema",
+        "source_showtime_id": "classified-cinema:2026-12-15:19:30",
+        "theater_id": "the-egyptian",
+        "local_date": "2026-12-15",
+        "local_time": "19:30",
+        "timezone": "America/Los_Angeles"
+      }
+    },
     {
       "theater_name_raw": "The Egyptian Theater",
       "date_raw": "12/18/2026",
@@ -69,6 +92,29 @@
         "theater_id": "the-egyptian",
         "local_date": "2026-12-19",
         "local_time": "16:00",
+        "timezone": "America/Los_Angeles"
+      }
+    },
+    {
+      "theater_name_raw": "The Egyptian Theater",
+      "date_raw": "12/19/2026",
+      "time_raw": "7:30 PM",
+      "title_raw": "To All the Books",
+      "runtime_raw": null,
+      "poster_url_raw": "https://images.squarespace-cdn.com/content/v1/69f407f3cbfa70110cf97f0a/265a1477-5b2d-4923-ae36-713113b6fae6/jY29i4EQp7OIHxENnAFrG1DA2AA-scaled.jpg",
+      "ticket_url_raw": "https://app.promotix.com/events/details/TO-ALL-THE-BOOKS-tickets",
+      "canceled": null,
+      "almost_sold_out": null,
+      "format_raw": null,
+      "source_showtime_id": "app.promotix.com/events/details/to-all-the-books-tickets:2026-12-19:19:30",
+      "source_film_url": "https://app.promotix.com/events/details/TO-ALL-THE-BOOKS-tickets",
+      "attributes": {
+        "source_film_id": "app.promotix.com/events/details/to-all-the-books-tickets",
+        "source_program_id": "app.promotix.com/events/details/to-all-the-books-tickets",
+        "source_showtime_id": "app.promotix.com/events/details/to-all-the-books-tickets:2026-12-19:19:30",
+        "theater_id": "the-egyptian",
+        "local_date": "2026-12-19",
+        "local_time": "19:30",
         "timezone": "America/Los_Angeles"
       }
     },
@@ -258,8 +304,8 @@
     }
   ],
   "stats": {
-    "scrape_status": "partial_failure",
-    "restate_safe": false,
+    "scrape_status": "success",
+    "restate_safe": true,
     "expected_structure_present": true,
     "discovery_ok": true,
     "discovered_programs": 13,
@@ -268,32 +314,31 @@
     "program_pages_failed": 0,
     "failed_program_urls": [],
     "valid_empty_proof": false,
-    "stale_retention_recommended": true,
+    "stale_retention_recommended": false,
     "inspected_scope_complete": true,
     "requested_window_start": "2026-12-14",
     "requested_window_end": "2027-12-14",
-    "record_count": 11,
-    "warning_count": 5,
+    "record_count": 13,
+    "warning_count": 4,
     "error_count": 0
   },
   "warnings": [
+    "distributor_confirmed_time: To All the Books: use distributor-confirmed 2026-12-19 19:30 Pacific.",
     "unconfirmed_listing: WFLM announcement not yet timed: 01.24 // Tickets to be announced soon",
     "unconfirmed_listing: WFLM announcement not yet timed: 01.29 // to be announced",
-    "unconfirmed_listing: WFLM announcement not yet timed: 01.29 // To be announced",
-    "unresolved_wflm_listing: TUES // 12.15 // 7:30 PM (https://www.instagram.com/classifiedcinema): no supported event-specific ticket link",
-    "unresolved_wflm_listing: SAT // 2.19 // 7:00 pm (https://app.promotix.com/events/details/TO-ALL-THE-BOOKS-tickets): weekday and date disagree"
+    "unconfirmed_listing: WFLM announcement not yet timed: 01.29 // To be announced"
   ],
   "errors": [],
   "mapping": {
-    "status": "partial_failure",
-    "restate_safe": false,
-    "accepted_records": 11,
-    "rejected_records": 2
+    "status": "success",
+    "restate_safe": true,
+    "accepted_records": 13,
+    "rejected_records": 0
   },
   "independent_source_result": {
     "contract_version": "1.0.0",
     "source": "wflm",
-    "scraped_at": "2026-12-14T11:34:08-08:00",
+    "scraped_at": "2026-12-14T12:24:22-08:00",
     "requested_window": {
       "start": "2026-12-14",
       "end": "2027-12-14"
@@ -303,28 +348,32 @@
       "end": "2027-12-14",
       "complete": true
     },
-    "status": "partial_failure",
-    "restate_safe": false,
+    "status": "success",
+    "restate_safe": true,
     "identity": {
       "program_strategy": "canonical_detail_url",
       "showtime_strategy": "composite_program_theater_datetime"
     },
     "structural_validation": {
-      "passed": false,
+      "passed": true,
       "checks": [
         {
           "code": "expected_structure",
-          "passed": false,
-          "severity": "error",
-          "message": "source was inspected but the scrape is not restatement-safe"
+          "passed": true,
+          "severity": "info",
+          "message": "expected source structure was present"
         }
       ]
     },
     "stats": {
-      "accepted_showtimes": 11,
-      "rejected_observations": 2
+      "accepted_showtimes": 13,
+      "rejected_observations": 0
     },
     "warnings": [
+      {
+        "code": "distributor_confirmed_time",
+        "message": "To All the Books: use distributor-confirmed 2026-12-19 19:30 Pacific."
+      },
       {
         "code": "unconfirmed_listing",
         "message": "WFLM announcement not yet timed: 01.24 // Tickets to be announced soon"
@@ -336,38 +385,30 @@
       {
         "code": "unconfirmed_listing",
         "message": "WFLM announcement not yet timed: 01.29 // To be announced"
-      },
-      {
-        "code": "unresolved_wflm_listing",
-        "message": "TUES // 12.15 // 7:30 PM (https://www.instagram.com/classifiedcinema): no supported event-specific ticket link"
-      },
-      {
-        "code": "unresolved_wflm_listing",
-        "message": "SAT // 2.19 // 7:00 pm (https://app.promotix.com/events/details/TO-ALL-THE-BOOKS-tickets): weekday and date disagree"
       }
     ],
-    "rejected_observations": [
-      {
-        "code": "unresolved_wflm_listing",
-        "message": "TUES // 12.15 // 7:30 PM (https://www.instagram.com/classifiedcinema): no supported event-specific ticket link",
-        "source_value": "TUES // 12.15 // 7:30 PM",
-        "affects_completeness": true
-      },
-      {
-        "code": "unresolved_wflm_listing",
-        "message": "SAT // 2.19 // 7:00 pm (https://app.promotix.com/events/details/TO-ALL-THE-BOOKS-tickets): weekday and date disagree",
-        "source_value": "SAT // 2.19 // 7:00 pm",
-        "affects_completeness": true
-      }
-    ],
+    "rejected_observations": [],
     "programs": [
+      {
+        "contract_version": "1.0.0",
+        "source": "wflm",
+        "source_program_id": "classified-cinema",
+        "source_title": "Classified Cinema: Secret Movie",
+        "source_program_url": "https://www.instagram.com/classifiedcinema",
+        "observed_at": "2026-12-14T12:24:22-08:00",
+        "program_kind": "film",
+        "raw": {
+          "source_title": "Classified Cinema: Secret Movie",
+          "identity_title": "Classified Cinema: Secret Movie"
+        }
+      },
       {
         "contract_version": "1.0.0",
         "source": "wflm",
         "source_program_id": "app.promotix.com/events/details/home-alone-tickets-2",
         "source_title": "Home Alone",
         "source_program_url": "https://app.promotix.com/events/details/HOME-ALONE-tickets-2",
-        "observed_at": "2026-12-14T11:34:08-08:00",
+        "observed_at": "2026-12-14T12:24:22-08:00",
         "program_kind": "film",
         "raw": {
           "source_title": "Home Alone",
@@ -380,7 +421,7 @@
         "source_program_id": "app.promotix.com/events/details/hausu-tickets",
         "source_title": "Hausu",
         "source_program_url": "https://app.promotix.com/events/details/HAUSU-tickets",
-        "observed_at": "2026-12-14T11:34:08-08:00",
+        "observed_at": "2026-12-14T12:24:22-08:00",
         "program_kind": "film",
         "raw": {
           "source_title": "Hausu",
@@ -393,7 +434,7 @@
         "source_program_id": "app.promotix.com/events/details/rex-tickets",
         "source_title": "REX",
         "source_program_url": "https://app.promotix.com/events/details/REX-tickets",
-        "observed_at": "2026-12-14T11:34:08-08:00",
+        "observed_at": "2026-12-14T12:24:22-08:00",
         "program_kind": "film",
         "raw": {
           "source_title": "REX",
@@ -403,10 +444,23 @@
       {
         "contract_version": "1.0.0",
         "source": "wflm",
+        "source_program_id": "app.promotix.com/events/details/to-all-the-books-tickets",
+        "source_title": "To All the Books",
+        "source_program_url": "https://app.promotix.com/events/details/TO-ALL-THE-BOOKS-tickets",
+        "observed_at": "2026-12-14T12:24:22-08:00",
+        "program_kind": "film",
+        "raw": {
+          "source_title": "To All the Books",
+          "identity_title": "To All the Books"
+        }
+      },
+      {
+        "contract_version": "1.0.0",
+        "source": "wflm",
         "source_program_id": "app.promotix.com/events/details/in-the-mouth-of-madness-tickets",
         "source_title": "In the Mouth of Madness",
         "source_program_url": "https://app.promotix.com/events/details/IN-THE-MOUTH-OF-MADNESS-tickets",
-        "observed_at": "2026-12-14T11:34:08-08:00",
+        "observed_at": "2026-12-14T12:24:22-08:00",
         "program_kind": "film",
         "raw": {
           "source_title": "In the Mouth of Madness",
@@ -419,7 +473,7 @@
         "source_program_id": "app.promotix.com/events/details/midnight-movie---deadly-games-tickets",
         "source_title": "Deadly Games",
         "source_program_url": "https://app.promotix.com/events/details/MIDNIGHT-MOVIE---Deadly-Games-tickets",
-        "observed_at": "2026-12-14T11:34:08-08:00",
+        "observed_at": "2026-12-14T12:24:22-08:00",
         "program_kind": "film",
         "raw": {
           "source_title": "Deadly Games",
@@ -432,7 +486,7 @@
         "source_program_id": "app.promotix.com/events/details/die-hard-tickets",
         "source_title": "Die Hard",
         "source_program_url": "https://app.promotix.com/events/details/DIE-HARD-tickets",
-        "observed_at": "2026-12-14T11:34:08-08:00",
+        "observed_at": "2026-12-14T12:24:22-08:00",
         "program_kind": "film",
         "raw": {
           "source_title": "Die Hard",
@@ -445,7 +499,7 @@
         "source_program_id": "app.promotix.com/events/details/speed-tickets",
         "source_title": "Speed",
         "source_program_url": "https://app.promotix.com/events/details/SPEED-tickets",
-        "observed_at": "2026-12-14T11:34:08-08:00",
+        "observed_at": "2026-12-14T12:24:22-08:00",
         "program_kind": "film",
         "raw": {
           "source_title": "Speed",
@@ -458,7 +512,7 @@
         "source_program_id": "app.promotix.com/events/details/digger-tickets",
         "source_title": "Digger",
         "source_program_url": "https://app.promotix.com/events/details/DIGGER-tickets",
-        "observed_at": "2026-12-14T11:34:08-08:00",
+        "observed_at": "2026-12-14T12:24:22-08:00",
         "program_kind": "film",
         "raw": {
           "source_title": "Digger",
@@ -471,7 +525,7 @@
         "source_program_id": "app.promotix.com/events/details/the-devils-tickets",
         "source_title": "The Devils",
         "source_program_url": "https://app.promotix.com/events/details/The-Devils-tickets",
-        "observed_at": "2026-12-14T11:34:08-08:00",
+        "observed_at": "2026-12-14T12:24:22-08:00",
         "program_kind": "film",
         "raw": {
           "source_title": "The Devils",
@@ -484,7 +538,7 @@
         "source_program_id": "app.promotix.com/events/details/midnight-movie---party-monster-tickets",
         "source_title": "Party Monster",
         "source_program_url": "https://app.promotix.com/events/details/MIDNIGHT-MOVIE---Party-Monster-tickets",
-        "observed_at": "2026-12-14T11:34:08-08:00",
+        "observed_at": "2026-12-14T12:24:22-08:00",
         "program_kind": "film",
         "raw": {
           "source_title": "Party Monster",
@@ -497,7 +551,7 @@
         "source_program_id": "www.strangertickets.com/events/189956050/2001-a-space-odyssey",
         "source_title": "2001: A Space Odyssey",
         "source_program_url": "https://www.strangertickets.com/events/189956050/2001-a-space-odyssey",
-        "observed_at": "2026-12-14T11:34:08-08:00",
+        "observed_at": "2026-12-14T12:24:22-08:00",
         "program_kind": "film",
         "raw": {
           "source_title": "2001: A Space Odyssey",
@@ -506,6 +560,26 @@
       }
     ],
     "showtimes": [
+      {
+        "contract_version": "1.0.0",
+        "source": "wflm",
+        "source_program_id": "classified-cinema",
+        "source_title": "Classified Cinema: Secret Movie",
+        "source_showtime_id": "classified-cinema:2026-12-15:19:30",
+        "theater_id": "the-egyptian",
+        "local_date": "2026-12-15",
+        "local_time": "19:30",
+        "timezone": "America/Los_Angeles",
+        "source_occurrence_url": "https://www.instagram.com/classifiedcinema",
+        "ticket_url": null,
+        "observed_at": "2026-12-14T12:24:22-08:00",
+        "raw": {
+          "theater_id": "the-egyptian",
+          "local_date": "2026-12-15",
+          "local_time": "19:30",
+          "caption": "TUES // 12.15 // 7:30 PM"
+        }
+      },
       {
         "contract_version": "1.0.0",
         "source": "wflm",
@@ -518,7 +592,7 @@
         "timezone": "America/Los_Angeles",
         "source_occurrence_url": "https://app.promotix.com/events/details/HOME-ALONE-tickets-2",
         "ticket_url": "https://app.promotix.com/events/details/HOME-ALONE-tickets-2",
-        "observed_at": "2026-12-14T11:34:08-08:00",
+        "observed_at": "2026-12-14T12:24:22-08:00",
         "raw": {
           "theater_id": "the-egyptian",
           "local_date": "2026-12-18",
@@ -538,7 +612,7 @@
         "timezone": "America/Los_Angeles",
         "source_occurrence_url": "https://app.promotix.com/events/details/HAUSU-tickets",
         "ticket_url": "https://app.promotix.com/events/details/HAUSU-tickets",
-        "observed_at": "2026-12-14T11:34:08-08:00",
+        "observed_at": "2026-12-14T12:24:22-08:00",
         "raw": {
           "theater_id": "the-egyptian",
           "local_date": "2026-12-18",
@@ -558,12 +632,32 @@
         "timezone": "America/Los_Angeles",
         "source_occurrence_url": "https://app.promotix.com/events/details/REX-tickets",
         "ticket_url": "https://app.promotix.com/events/details/REX-tickets",
-        "observed_at": "2026-12-14T11:34:08-08:00",
+        "observed_at": "2026-12-14T12:24:22-08:00",
         "raw": {
           "theater_id": "the-egyptian",
           "local_date": "2026-12-19",
           "local_time": "16:00",
           "caption": "SAT // 12.19 // 4:00 PM"
+        }
+      },
+      {
+        "contract_version": "1.0.0",
+        "source": "wflm",
+        "source_program_id": "app.promotix.com/events/details/to-all-the-books-tickets",
+        "source_title": "To All the Books",
+        "source_showtime_id": "app.promotix.com/events/details/to-all-the-books-tickets:2026-12-19:19:30",
+        "theater_id": "the-egyptian",
+        "local_date": "2026-12-19",
+        "local_time": "19:30",
+        "timezone": "America/Los_Angeles",
+        "source_occurrence_url": "https://app.promotix.com/events/details/TO-ALL-THE-BOOKS-tickets",
+        "ticket_url": "https://app.promotix.com/events/details/TO-ALL-THE-BOOKS-tickets",
+        "observed_at": "2026-12-14T12:24:22-08:00",
+        "raw": {
+          "theater_id": "the-egyptian",
+          "local_date": "2026-12-19",
+          "local_time": "19:30",
+          "caption": "SAT // 2.19 // 7:00 pm"
         }
       },
       {
@@ -578,7 +672,7 @@
         "timezone": "America/Los_Angeles",
         "source_occurrence_url": "https://app.promotix.com/events/details/IN-THE-MOUTH-OF-MADNESS-tickets",
         "ticket_url": "https://app.promotix.com/events/details/IN-THE-MOUTH-OF-MADNESS-tickets",
-        "observed_at": "2026-12-14T11:34:08-08:00",
+        "observed_at": "2026-12-14T12:24:22-08:00",
         "raw": {
           "theater_id": "the-egyptian",
           "local_date": "2026-12-19",
@@ -598,7 +692,7 @@
         "timezone": "America/Los_Angeles",
         "source_occurrence_url": "https://app.promotix.com/events/details/MIDNIGHT-MOVIE---Deadly-Games-tickets",
         "ticket_url": "https://app.promotix.com/events/details/MIDNIGHT-MOVIE---Deadly-Games-tickets",
-        "observed_at": "2026-12-14T11:34:08-08:00",
+        "observed_at": "2026-12-14T12:24:22-08:00",
         "raw": {
           "theater_id": "the-egyptian",
           "local_date": "2026-12-20",
@@ -618,7 +712,7 @@
         "timezone": "America/Los_Angeles",
         "source_occurrence_url": "https://app.promotix.com/events/details/DIE-HARD-tickets",
         "ticket_url": "https://app.promotix.com/events/details/DIE-HARD-tickets",
-        "observed_at": "2026-12-14T11:34:08-08:00",
+        "observed_at": "2026-12-14T12:24:22-08:00",
         "raw": {
           "theater_id": "the-egyptian",
           "local_date": "2026-12-25",
@@ -638,7 +732,7 @@
         "timezone": "America/Los_Angeles",
         "source_occurrence_url": "https://app.promotix.com/events/details/SPEED-tickets",
         "ticket_url": "https://app.promotix.com/events/details/SPEED-tickets",
-        "observed_at": "2026-12-14T11:34:08-08:00",
+        "observed_at": "2026-12-14T12:24:22-08:00",
         "raw": {
           "theater_id": "the-egyptian",
           "local_date": "2026-12-25",
@@ -658,7 +752,7 @@
         "timezone": "America/Los_Angeles",
         "source_occurrence_url": "https://app.promotix.com/events/details/DIGGER-tickets",
         "ticket_url": "https://app.promotix.com/events/details/DIGGER-tickets",
-        "observed_at": "2026-12-14T11:34:08-08:00",
+        "observed_at": "2026-12-14T12:24:22-08:00",
         "raw": {
           "theater_id": "the-egyptian",
           "local_date": "2026-12-26",
@@ -678,7 +772,7 @@
         "timezone": "America/Los_Angeles",
         "source_occurrence_url": "https://app.promotix.com/events/details/The-Devils-tickets",
         "ticket_url": "https://app.promotix.com/events/details/The-Devils-tickets",
-        "observed_at": "2026-12-14T11:34:08-08:00",
+        "observed_at": "2026-12-14T12:24:22-08:00",
         "raw": {
           "theater_id": "the-egyptian",
           "local_date": "2026-12-26",
@@ -698,7 +792,7 @@
         "timezone": "America/Los_Angeles",
         "source_occurrence_url": "https://app.promotix.com/events/details/MIDNIGHT-MOVIE---Party-Monster-tickets",
         "ticket_url": "https://app.promotix.com/events/details/MIDNIGHT-MOVIE---Party-Monster-tickets",
-        "observed_at": "2026-12-14T11:34:08-08:00",
+        "observed_at": "2026-12-14T12:24:22-08:00",
         "raw": {
           "theater_id": "the-egyptian",
           "local_date": "2026-12-27",
@@ -718,7 +812,7 @@
         "timezone": "America/Los_Angeles",
         "source_occurrence_url": "https://www.strangertickets.com/events/189956050/2001-a-space-odyssey",
         "ticket_url": "https://www.strangertickets.com/events/189956050/2001-a-space-odyssey",
-        "observed_at": "2026-12-14T11:34:08-08:00",
+        "observed_at": "2026-12-14T12:24:22-08:00",
         "raw": {
           "theater_id": "the-egyptian",
           "local_date": "2027-01-01",

@@ -1,6 +1,6 @@
 {
   "schema_version": "1.1.0",
-  "generated_at": "2026-12-14T11:40:17-08:00",
+  "generated_at": "2026-12-14T12:30:35-08:00",
   "timezone": "America/Los_Angeles",
   "week": {
     "start_date": "2026-12-14",
@@ -13,7 +13,7 @@
   },
   "stats": {
     "entry_count": 25,
-    "low_confidence_count": 5,
+    "low_confidence_count": 7,
     "override_applied_count": 0,
     "earliest_opening_date": "2026-12-14",
     "latest_opening_date": "2026-12-20",
@@ -461,9 +461,9 @@
         "tasveer-film-center"
       ],
       "theater_count_on_opening_date": 10,
-      "visible_showtime_count": 4848,
+      "visible_showtime_count": 4886,
       "engagement_days": 22,
-      "historical_screening_count": 2426,
+      "historical_screening_count": 2446,
       "opening_type": "theatrical",
       "confidence": "high",
       "evidence": {
@@ -867,6 +867,37 @@
   ],
   "low_confidence_candidates": [
     {
+      "showtime_film_key": "classified-cinema-secret-movie",
+      "parent_film_key": "classified-cinema-secret-movie",
+      "film_id": null,
+      "film_title": "Classified Cinema: Secret Movie",
+      "opening_date": "2026-12-15",
+      "theaters_on_opening_date": [
+        "the-egyptian"
+      ],
+      "theater_count_on_opening_date": 1,
+      "visible_showtime_count": 2,
+      "engagement_days": 1,
+      "historical_screening_count": 1,
+      "opening_type": "limited",
+      "confidence": "low",
+      "evidence": {
+        "identity_method": "showtime_film_key",
+        "variant_showtime_film_keys": [
+          "classified-cinema-secret-movie"
+        ],
+        "distinct_scheduled_dates": 1,
+        "bootstrap_theater_ids": [
+          "the-egyptian"
+        ],
+        "mature_theater_ids": [],
+        "sources": [
+          "wflm"
+        ]
+      },
+      "override": null
+    },
+    {
       "showtime_film_key": "hausu",
       "parent_film_key": "hausu",
       "film_id": null,
@@ -947,6 +978,37 @@
         "identity_method": "showtime_film_key",
         "variant_showtime_film_keys": [
           "rex"
+        ],
+        "distinct_scheduled_dates": 1,
+        "bootstrap_theater_ids": [
+          "the-egyptian"
+        ],
+        "mature_theater_ids": [],
+        "sources": [
+          "wflm"
+        ]
+      },
+      "override": null
+    },
+    {
+      "showtime_film_key": "to-all-the-books",
+      "parent_film_key": "to-all-the-books",
+      "film_id": null,
+      "film_title": "To All the Books",
+      "opening_date": "2026-12-19",
+      "theaters_on_opening_date": [
+        "the-egyptian"
+      ],
+      "theater_count_on_opening_date": 1,
+      "visible_showtime_count": 2,
+      "engagement_days": 1,
+      "historical_screening_count": 1,
+      "opening_type": "limited",
+      "confidence": "low",
+      "evidence": {
+        "identity_method": "showtime_film_key",
+        "variant_showtime_film_keys": [
+          "to-all-the-books"
         ],
         "distinct_scheduled_dates": 1,
         "bootstrap_theater_ids": [
