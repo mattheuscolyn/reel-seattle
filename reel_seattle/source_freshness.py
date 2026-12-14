@@ -25,6 +25,7 @@ KNOWN_SOURCES: tuple[str, ...] = (
     "anderson_school",
     "stg",
     "majestic_bay",
+    "wflm",
 )
 SOURCE_STATUSES: tuple[str, ...] = ("success", "stale", "empty", "failed")
 

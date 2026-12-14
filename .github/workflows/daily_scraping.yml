@@ -27,6 +27,7 @@ on:
     branches: [main]
     paths:
       - '.github/workflows/daily_scraping.yml'
+      - 'reel_seattle/adapters/wflm.py'
       # Refresh the derived Coming Soon artifact when its input rules change.
       - 'reel_seattle/validate.py'
       - 'reel_seattle/emit/coming_soon.py'

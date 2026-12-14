@@ -29,6 +29,7 @@ KNOWN_SOURCES = frozenset(
         "anderson_school",
         "stg",
         "majestic_bay",
+        "wflm",
     }
 )
 

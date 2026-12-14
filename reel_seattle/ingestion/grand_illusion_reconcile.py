@@ -29,7 +29,7 @@ from reel_seattle.normalize import showtime_film_key
 from reel_seattle.prototypes.grand_illusion import PRESENTER_ID, PRESENTER_NAME
 
 GI_SOURCE = "grand_illusion"
-HOST_SOURCES = frozenset({"siff", "beacon", "nwff", "central_cinema"})
+HOST_SOURCES = frozenset({"siff", "beacon", "nwff", "central_cinema", "wflm"})
 
 
 def parent_identity_key(title: str | None, *, source: str | None = None) -> str | None:

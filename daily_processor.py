@@ -32,6 +32,7 @@ INDIE_RESTATE_SOURCES = (
     "anderson_school",
     "stg",
     "majestic_bay",
+    "wflm",
 )
 OPTION_C_RESTATE_SOURCES = frozenset(
     {
@@ -42,6 +43,7 @@ OPTION_C_RESTATE_SOURCES = frozenset(
         "anderson_school",
         "stg",
         "majestic_bay",
+        "wflm",
     }
 )
 
@@ -391,6 +393,37 @@ def process_indie_csv_data(
             existing_future=existing_future,
             incoming_future=incoming_future,
         )
+        if source == "wflm" and input_kind != "json":
+            continue  # Never restate WFLM without its completeness metadata.
+        if (
+            not allowed and source == "wflm" and input_kind == "json"
+            and (scrape_stats or {}).get("scrape_status") == "partial_failure"
+        ):
+            # Some gallery cards cannot be confirmed. Ingest the trusted rows
+            # without treating any absence in a partial snapshot as cancellation.
+            existing = {
+                row.get("source_showtime_id"): row
+                for row in history_data
+                if row.get("source") == source and row.get("source_showtime_id")
+                and (row_date := parse_history_date(row.get("Date", ""))) is not None
+                and row_date >= today_date
+            }
+            for showtime in current_data:
+                show_date = parse_history_date(showtime.get("Date", ""))
+                showing_id = showtime.get("source_showtime_id")
+                if not showing_id or show_date is None or show_date < today_date:
+                    continue
+                if resolve_indie_row_source(showtime, theater_index) != source:
+                    continue
+                prior = existing.get(showing_id)
+                if prior is not None:
+                    prior["last_updated"] = today
+                else:
+                    add_new_showtime(showtime, history_data, today, source, theater_index)
+                    existing[showing_id] = history_data[-1]
+                _track_movie_announcement(showtime, today, announcements_data)
+            print("WFLM: ingested confirmed screenings from a partial gallery, retaining prior rows")
+            continue
         if not allowed:
             print(f"ERROR: {source} restate skipped — {skip_reason}")
             if scrape_stats and scrape_stats.get("stale_retention_recommended"):

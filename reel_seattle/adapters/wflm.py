@@ -1,0 +1,146 @@
+"""Read public WFLM gallery captions and their outbound ticket links."""
+
+from __future__ import annotations
+
+import re
+from datetime import date, timedelta
+from urllib.parse import unquote, urlsplit
+
+from bs4 import BeautifulSoup
+
+from reel_seattle.adapters.option_c import Screen, assemble_option_c, load_registry_theater_ids
+from reel_seattle.adapters.source_http import SourceHttpError, http_exchange
+
+SOURCE = "wflm"
+THEATER_ID = "the-egyptian"
+THEATER_NAME = "The Egyptian Theater"
+SCHEDULE_URL = "https://www.wflmseattle.com/coming-soon"
+DAY = re.compile(r"(\d{1,2})[./](\d{1,2})(?:[./](\d{2}|\d{4}))?")
+TIME = re.compile(r"^(\d{1,2}):(\d{2})\s*([ap])\.?m\.?(?!\w)", re.I)
+WEEKDAYS = ("mon", "tue", "wed", "thu", "fri", "sat", "sun")
+PARTNER_HOSTS = {"grandillusioncinema.org", "www.grandillusioncinema.org"}
+
+
+def _ticket_identity(url: str) -> tuple[str, str, bool] | None:
+    parsed = urlsplit(url)
+    if parsed.scheme != "https" or parsed.username or parsed.password:
+        return None
+    if parsed.netloc == "app.promotix.com":
+        match = re.fullmatch(r"/events/details/([\w-]+)-tickets(?:-\d+)?/?", parsed.path)
+        if not match:
+            return None
+        slug = match[1]
+        midnight = slug.casefold().startswith("midnight-movie---")
+        title = slug.split("---", 1)[-1] if midnight else slug
+    elif parsed.netloc in {"www.strangertickets.com", "strangertickets.com"}:
+        match = re.fullmatch(r"/events/(\d+)/([\w-]+)/?", unquote(parsed.path))
+        if not match:
+            return None
+        slug, title, midnight = match[1], match[2], False
+    else:
+        return None
+    name = title.replace("-", " ").title()
+    name = re.sub(r"\b(To|In|The|Of)\b", lambda m: m[0].lower() if m.start() else m[0], name)
+    special = {"Rex": "REX", "2001 A Space Odyssey": "2001: A Space Odyssey"}
+    return parsed.hostname + parsed.path.rstrip("/").casefold(), special.get(name, name), midnight
+
+
+def _screening_time(caption: str, start: date, midnight_series: bool) -> tuple[date, str]:
+    items = [item.strip() for item in caption.split("//")]
+    if len(items) != 3 or items[0][:3].casefold() not in WEEKDAYS:
+        raise ValueError("expected weekday, date and time")
+    weekday = WEEKDAYS.index(items[0][:3].casefold())
+    match = DAY.fullmatch(items[1])
+    if not match:
+        raise ValueError("missing numeric date")
+    month, day, year = match.groups()
+    if year is not None:
+        year_number = int(year) + (2000 if len(year) == 2 else 0)
+        local_date = date(year_number, int(month), int(day))
+    else:
+        candidates = []
+        for y in (start.year - 1, start.year, start.year + 1):
+            try:
+                candidates.append(date(y, int(month), int(day)))
+            except ValueError:
+                pass
+        if not candidates:
+            raise ValueError("invalid date")
+        local_date = min(candidates, key=lambda candidate: abs(candidate - start))
+    if local_date.weekday() != weekday:
+        raise ValueError("weekday and date disagree")
+    if midnight_series and items[2].casefold() == "midnight":
+        return local_date + timedelta(days=1), "00:00"
+    time_match = TIME.match(items[2])
+    if not time_match:
+        raise ValueError("unconfirmed time")
+    hour, minute, half = time_match.groups()
+    if not 1 <= int(hour) <= 12 or not 0 <= int(minute) <= 59:
+        raise ValueError("invalid time")
+    return local_date, f"{int(hour) % 12 + (12 if half.lower() == 'p' else 0):02d}:{minute}"
+
+
+def fetch_wflm(start_date: date, end_date: date, *, fetch=http_exchange, scraped_at=None):
+    base = dict(
+        source=SOURCE, window_start=start_date, window_end=end_date,
+        scraped_at=scraped_at, theater_ids=load_registry_theater_ids(),
+        program_strategy="canonical_detail_url", showtime_strategy="composite_program_theater_datetime",
+    )
+    try:
+        status, payload, _ = fetch(SCHEDULE_URL, timeout=20)
+    except (SourceHttpError, TimeoutError, OSError) as exc:
+        return assemble_option_c(**base, screens=[], request_error=f"WFLM fetch failed: {exc}")
+    if status != 200:
+        return assemble_option_c(**base, screens=[], request_error=f"WFLM HTTP {status}")
+    soup = BeautifulSoup(payload, "html.parser")
+    cards = soup.select("figure:has(.gallery-caption-content)")
+    if not cards or not soup.title or "The Egyptian" not in soup.title.get_text():
+        return assemble_option_c(**base, screens=[], structural_error="WFLM schedule gallery missing")
+
+    screens, rejected, warnings = [], [], []
+    seen = set()
+    for figure in cards:
+        caption = figure.select_one(".gallery-caption-content").get_text(" ", strip=True)
+        a = figure.find("a", href=True)
+        url = str(a["href"]).strip() if a else ""
+        parsed = urlsplit(url)
+        # Grand Illusion's own listing is authoritative for its times and tickets.
+        if parsed.netloc in PARTNER_HOSTS and parsed.path.startswith("/film/"):
+            continue
+        if not url and re.search(r"to be announced", caption, re.I):
+            warnings.append({"code": "unconfirmed_listing", "message": f"WFLM announcement not yet timed: {caption}"})
+            continue
+        try:
+            identity = _ticket_identity(url)
+            if not identity:
+                raise ValueError("no supported event-specific ticket link")
+            program_id, title, midnight_series = identity
+            local_date, time = _screening_time(caption, start_date, midnight_series)
+        except ValueError as exc:
+            rejected.append({
+                "code": "unresolved_wflm_listing",
+                "message": f"{caption} ({url or 'no link'}): {exc}",
+                "source_value": caption,
+                "affects_completeness": True,
+            })
+            continue
+        showing_id = f"{program_id}:{local_date}:{time}"
+        if showing_id in seen or not start_date <= local_date <= end_date:
+            continue
+        seen.add(showing_id)
+        img = figure.find("img")
+        poster = str(img.get("data-src", "")) if img else ""
+        if urlsplit(poster).netloc != "images.squarespace-cdn.com" or not poster.startswith("https://"):
+            poster = None
+        screens.append(Screen(
+            program_id=program_id, source_title=title, identity_title=title,
+            program_url=url, showtime_id=showing_id, theater_id=THEATER_ID,
+            theater_name=THEATER_NAME, local_date=local_date, local_time=time,
+            ticket_url=url, poster_url=poster, showtime_raw={"caption": caption},
+        ))
+    return assemble_option_c(
+        **base, screens=screens, rejected=rejected, contract_warnings=warnings,
+        structure_present=True, inspected_complete=True,
+        discovered_programs=len(screens) + len(rejected),
+        pages_attempted=1, pages_succeeded=1,
+    )

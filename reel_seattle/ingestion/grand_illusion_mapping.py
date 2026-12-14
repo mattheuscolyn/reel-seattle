@@ -47,6 +47,7 @@ GI_PARTNER_THEATER_IDS = frozenset(
         "northwest-film-forum",
         "central-cinema",
         "the-beacon",
+        "the-egyptian",
     }
 )
 
@@ -62,6 +63,7 @@ THEATER_DISPLAY_NAMES = {
     "northwest-film-forum": "Northwest Film Forum",
     "central-cinema": "Central Cinema",
     "the-beacon": "The Beacon",
+    "the-egyptian": "The Egyptian Theater",
 }
 
 

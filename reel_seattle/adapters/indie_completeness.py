@@ -387,6 +387,7 @@ def derived_indie_completeness_warnings(
         "anderson_school",
         "stg",
         "majestic_bay",
+        "wflm",
     }:
         return []
     if "restate_safe" not in stats:
@@ -406,10 +407,13 @@ def derived_indie_completeness_warnings(
         "anderson_school": "Anderson School",
         "stg": "STG",
         "majestic_bay": "Majestic Bay",
+        "wflm": "WFLM",
     }
     label = labels[source]
 
     if restate_safe is False:
+        if source == "wflm" and status == STATUS_PARTIAL_FAILURE:
+            return ["WFLM gallery partial: confirmed screenings added; prior rows retained."]
         if status == STATUS_PARTIAL_FAILURE and isinstance(succeeded, int) and isinstance(
             discovered, int
         ):

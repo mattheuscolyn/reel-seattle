@@ -30,6 +30,7 @@ SOURCES = (
     "anderson_school",
     "stg",
     "majestic_bay",
+    "wflm",
 )
 
 # This is source capability, not desired product behavior. Some public listings
@@ -46,6 +47,7 @@ RELEASE_YEAR_STRATEGY: dict[str, str] = {
     "anderson_school": "not_exposed_by_listing",
     "stg": "source_title_or_page_when_published",
     "majestic_bay": "not_exposed_by_listing",
+    "wflm": "not_exposed_by_listing",
 }
 
 _YEAR_MIN = 1888

@@ -195,6 +195,7 @@ def raw_showtimes_to_legacy_rows(source: str, records: list[RawShowtime]) -> lis
         "anderson_school",
         "stg",
         "majestic_bay",
+        "wflm",
     }:
         rows = [indie_raw_to_legacy_row(record) for record in records]
     else:

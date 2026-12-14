@@ -137,6 +137,7 @@ def load_daily_scrape_diagnostics(
                 "anderson_school",
                 "stg",
                 "majestic_bay",
+                "wflm",
             }:
                 for message in derived_indie_completeness_warnings(source, stats):
                     if message not in warnings:

@@ -22,6 +22,7 @@ KNOWN_SOURCES = (
     "anderson_school",
     "stg",
     "majestic_bay",
+    "wflm",
 )
 
 STATUS_ACTIVE = "active"

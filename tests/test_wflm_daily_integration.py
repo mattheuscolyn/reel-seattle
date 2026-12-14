@@ -1,0 +1,89 @@
+from datetime import date
+from pathlib import Path
+
+from daily_processor import add_new_showtime, process_indie_csv_data
+from reel_seattle.adapters.option_c import write_option_c_scrape_log
+from reel_seattle.adapters.scrape_log import daily_log_path
+from reel_seattle.adapters.wflm import fetch_wflm
+from reel_seattle.emit.current import build_showtimes_current
+from reel_seattle.normalize.theaters import build_theater_index
+from reel_seattle.pipeline_report import build_pipeline_report
+from reel_seattle.prototypes.grand_illusion import resolve_screening_venue
+from reel_seattle.validate import validate_pipeline_report, validate_theaters_registry_file
+
+TODAY = date(2026, 12, 14)
+END = date(2027, 2, 28)
+
+
+def card(caption, href=None):
+    link = f'<a href="{href}"><img></a>' if href else ""
+    return f'<figure>{link}<figcaption class="gallery-caption-content">{caption}</figcaption></figure>'
+
+
+def sample(*cards, status=200):
+    markup = "<title>The Egyptian</title>" + "".join(cards)
+    return fetch_wflm(TODAY, END, fetch=lambda *_a, **_k: (status, markup.encode(), {}))
+
+
+def ticket(slug):
+    return "https://app.promotix.com/events/details/" + slug + "-tickets"
+
+
+def test_gallery_and_cross_year_and_midnight():
+    home_alone = card("FRI // 12.18 // 7:00 PM", ticket("HOME-ALONE"))
+    result = sample(home_alone, home_alone,
+                    card("SAT // 12.19 // MIDNIGHT", ticket("MIDNIGHT-MOVIE---Deadly-Games")),
+                    card("Friday // 1.1.27 // 4:20 PM",
+                         "https://www.strangertickets.com/events/189956050/2001-a-space-odyssey"))
+    assert result.restate_safe
+    assert [(r.title_raw, r.date_raw, r.time_raw) for r in result.records] == [
+        ("Home Alone", "12/18/2026", "7:00 PM"),
+        ("Deadly Games", "12/20/2026", "12:00 AM"),
+        ("2001: A Space Odyssey", "01/01/2027", "4:20 PM"),
+    ]
+
+
+def test_block_and_unknown_markup_cannot_clear_future_rows():
+    assert not sample(status=403).restate_safe
+    assert not sample().restate_safe
+
+
+def test_partial_preserves_old_rows_and_partner_is_published_once(tmp_path: Path):
+    result = sample(
+        card("FRI // 12.18 // 7:00 PM", ticket("HOME-ALONE")),
+        card("SAT // 2.19 // 7:00 pm", ticket("TO-ALL-THE-BOOKS")),
+        card("SUN // 12.20 // Grand Illusion ticketed event",
+             "https://grandillusioncinema.org/film/love-exposure-new-4k-restoration/"),
+    )
+    assert result.contract["status"] == "partial_failure"
+    assert len(result.records) == 1
+    registry = validate_theaters_registry_file()
+    index = build_theater_index(registry)
+    assert resolve_screening_venue("The Egyptian Theater – 805 E Pine St, Seattle", index) == (
+        "the-egyptian", "The Egyptian Theater", False, None)
+    write_option_c_scrape_log(daily_log_path(TODAY, "wflm", logs_dir=tmp_path), result.log_envelope)
+    history = []
+    for source, title, day, time in [
+        ("grand_illusion", "Love Exposure", "12/20/2026", "1:00 PM"),
+        ("wflm", "Prior Screening", "12/21/2026", "8:00 PM"),
+    ]:
+        row = dict(Theater="The Egyptian Theater", Film=title, Date=day, Time=time)
+        if source == "grand_illusion":
+            row.update(source_film_id="love-exposure-new-4k-restoration",
+                       source_showtime_id="love-exposure|the-egyptian|2026-12-20|13:00",
+                       source_film_url="https://grandillusioncinema.org/film/love-exposure-new-4k-restoration/")
+        add_new_showtime(row, history, "12/13/2026", source, index)
+    for _ in range(2):
+        process_indie_csv_data(tmp_path / "none", history, [], "12/14/2026", index,
+                               today_date=TODAY, run_date_iso=TODAY.isoformat(), logs_dir=tmp_path)
+    assert len(history) == 3
+    live = build_showtimes_current(
+        history, registry=registry, reference_date=TODAY,
+        performance_identity_path=tmp_path / "identities.json", persist_performance_identity=True)
+    assert {x["film_title"]: (x["theater_id"], x["source"]) for x in live["showtimes"]} == {
+        "Love Exposure": ("the-egyptian", "grand_illusion"),
+        "Home Alone": ("the-egyptian", "wflm"),
+        "Prior Screening": ("the-egyptian", "wflm"),
+    }
+    assert len(live["showtimes"]) == 3
+    validate_pipeline_report(build_pipeline_report(live))
