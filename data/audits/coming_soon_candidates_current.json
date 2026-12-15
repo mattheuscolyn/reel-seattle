@@ -1,6 +1,6 @@
 {
   "schema_version": "1.2.0",
-  "generated_at": "2026-12-14T12:38:31-08:00",
+  "generated_at": "2026-12-14T16:32:42-08:00",
   "timezone": "America/Los_Angeles",
   "window": {
     "start_date": "2026-12-14",
@@ -17,46 +17,46 @@
   "sources": {
     "amc_coming_soon_catalog": {
       "available": true,
-      "generated_at": "2026-12-14T12:38:28-08:00",
+      "generated_at": "2026-12-14T16:32:39-08:00",
       "fetch_status": "success",
-      "movies": 255
+      "movies": 256
     },
     "tmdb_us_theatrical": {
       "available": true,
-      "generated_at": "2026-12-14T12:38:28-08:00",
+      "generated_at": "2026-12-14T16:32:39-08:00",
       "fetch_status": "success",
-      "candidates": 185
+      "candidates": 182
     },
     "reel_seattle_showtimes": {
       "available": true,
-      "generated_at": "2026-12-14T12:25:50-08:00",
+      "generated_at": "2026-12-14T16:22:05-08:00",
       "published_window_end": "2027-07-08"
     },
     "amc_theater_bookings": {
       "available": true,
-      "scrape_log": "data/daily_logs/2026-12-14_amc.json"
+      "scrape_log": "data/daily_logs/2026-12-15_amc.json"
     }
   },
   "stats": {
     "entry_count": 316,
-    "user_visible_count": 65,
-    "hidden_count": 251,
+    "user_visible_count": 66,
+    "hidden_count": 250,
     "classification_counts": {
-      "confirmed_local": 64,
-      "amc_announced": 131,
-      "tmdb_only": 121
+      "confirmed_local": 65,
+      "amc_announced": 132,
+      "tmdb_only": 119
     },
     "relevance_tier_counts": {
-      "confirmed_local": 64,
+      "confirmed_local": 65,
       "locally_announced": 0,
       "strongly_expected": 10,
-      "weak_national_only": 121
+      "weak_national_only": 122
     },
     "evidence_counts": {
-      "amc_coming_soon_catalog": 148,
+      "amc_coming_soon_catalog": 149,
       "amc_theater_booking": 19,
-      "tmdb_us_theatrical": 182,
-      "reel_seattle_scheduled": 64
+      "tmdb_us_theatrical": 179,
+      "reel_seattle_scheduled": 65
     },
     "presentation_kind_counts": {
       "event": 1,
@@ -65,24 +65,24 @@
       "rerelease": 2
     },
     "presentation_source_counts": {
-      "amc_catalog": 106,
+      "amc_catalog": 107,
       "confirmed_enrichment": 7,
-      "fallback": 56,
-      "inferred_tmdb": 147
+      "fallback": 57,
+      "inferred_tmdb": 145
     },
-    "entries_with_poster": 171,
-    "engagement_count": 26,
-    "synthetic_film_group_count": 12,
+    "entries_with_poster": 169,
+    "engagement_count": 27,
+    "synthetic_film_group_count": 13,
     "horizon_counts": {
       "30_days": 31,
-      "60_days": 58,
-      "90_days": 65
+      "60_days": 59,
+      "90_days": 66
     },
     "earliest_expected_release_date": "2026-12-14",
     "latest_expected_release_date": "2027-03-14",
     "entries_with_confirmed_film_id": 7,
     "entries_without_confirmed_film_id": 309,
-    "entries_with_tmdb_id": 184,
+    "entries_with_tmdb_id": 181,
     "ambiguous_identity_count": 0,
     "duplicate_film_id_count": 0,
     "duplicate_join_key_count": 0,
@@ -95,13 +95,13 @@
       "insufficient_evidence": 0,
       "presentation_filter": 13
     },
-    "low_relevance_no_local_evidence_count": 37,
+    "low_relevance_no_local_evidence_count": 36,
     "popularity_threshold": 5.0,
     "local_programming_excluded_count": 7,
     "local_booking_kind_counts": {
       "release_like": 18,
       "local_programming": 7,
-      "ambiguous_retained": 37
+      "ambiguous_retained": 38
     }
   },
   "entries": [
@@ -694,6 +694,90 @@
     },
     {
       "film_id": null,
+      "title": "Love Is All You Need",
+      "join_key": "love-is-all-you-need",
+      "parent_film_keys": [
+        "love-is-all-you-need"
+      ],
+      "showtime_film_keys": [],
+      "tmdb_id": 1804520,
+      "amc_movie_id": null,
+      "amc_movie_ids": [],
+      "expected_release_date": "2026-12-16",
+      "expected_release_date_source": "tmdb_us_release_date",
+      "amc_catalog_release_date": null,
+      "tmdb_us_release_date": "2026-12-16",
+      "first_local_screening_date": null,
+      "first_local_screening_source": null,
+      "local_status": "not_announced",
+      "local_theater_ids": [],
+      "local_theaters": [],
+      "local_theater_count": 0,
+      "local_showtime_count": 0,
+      "evidence": {
+        "amc_coming_soon_catalog": false,
+        "amc_theater_booking": false,
+        "tmdb_us_theatrical": true,
+        "reel_seattle_scheduled": false
+      },
+      "classification": "tmdb_only",
+      "relevance_tier": null,
+      "user_visible": false,
+      "visibility_reason": "tmdb_only_analysis_only",
+      "exclusion_reason": "tmdb_only_analysis_only",
+      "tmdb_popularity": 0.308,
+      "local_evidence_strength": "none",
+      "relevance_reason": "tmdb_only_analysis_only",
+      "popularity_threshold_applied": null,
+      "local_booking_kind": null,
+      "engagements": [],
+      "presentation": {
+        "kind": "film",
+        "source": "inferred_tmdb",
+        "poster_url": "https://image.tmdb.org/t/p/w500/bYrZFNTWltudGMK1pACjVvqC9NT.jpg",
+        "poster_path": "/bYrZFNTWltudGMK1pACjVvqC9NT.jpg",
+        "backdrop_url": null,
+        "backdrop_path": null,
+        "overview": "As an isolated teen girl falls for a teen boy , the relationship she craves begins to bloom. Shortly after, the relationship comes to an end only for her to be reset back to the beginning of meeting him, and fall for him again. Will she be able to find a way out of this loop, or will she be stuck in it forever…",
+        "runtime_minutes": null,
+        "rating": null,
+        "release_year": 2026
+      },
+      "identity": {
+        "method": "tmdb_id",
+        "film_id_confirmed": false,
+        "tmdb_id_inferred": true,
+        "ambiguous": false,
+        "synthetic_film_group": false,
+        "variant_titles": [
+          "Love Is All You Need"
+        ],
+        "contributing_sources": [
+          "tmdb"
+        ]
+      },
+      "source_metadata": {
+        "amc": null,
+        "tmdb": {
+          "tmdb_id": 1804520,
+          "original_title": "Love Is All You Need",
+          "original_language": "en",
+          "popularity": 0.308,
+          "vote_count": 0,
+          "poster_path": "/bYrZFNTWltudGMK1pACjVvqC9NT.jpg",
+          "backdrop_path": null,
+          "overview": "As an isolated teen girl falls for a teen boy , the relationship she craves begins to bloom. Shortly after, the relationship comes to an end only for her to be reset back to the beginning of meeting him, and fall for him again. Will she be able to find a way out of this loop, or will she be stuck in it forever…",
+          "has_poster": true,
+          "has_overview": true,
+          "quality_flags": [
+            "very_low_popularity",
+            "no_votes_and_low_popularity"
+          ]
+        }
+      }
+    },
+    {
+      "film_id": null,
       "title": "To Hold a Mountain",
       "join_key": "to-hold-a-mountain",
       "parent_film_keys": [
@@ -1017,7 +1101,7 @@
           "source_title": "Love Bite",
           "has_scheduled_showtimes": true,
           "online_ticket_availability_date_utc": "2026-12-18T06:00:00Z",
-          "earliest_showing_utc": "2026-12-18T01:50:00Z",
+          "earliest_showing_utc": "2026-12-17T21:45:00Z",
           "runtime_min": 143,
           "mpaa_rating": "NR",
           "genre": "COMEDY",
@@ -1191,7 +1275,7 @@
           "source_title": "Tholi Prema Katha",
           "has_scheduled_showtimes": true,
           "online_ticket_availability_date_utc": "2026-12-18T06:00:00Z",
-          "earliest_showing_utc": "2026-12-18T02:15:00Z",
+          "earliest_showing_utc": "2026-12-17T19:45:00Z",
           "runtime_min": 113,
           "mpaa_rating": "NR",
           "genre": "ROMANCE",
@@ -1625,89 +1709,6 @@
     },
     {
       "film_id": null,
-      "title": "Shirley",
-      "join_key": "shirley",
-      "parent_film_keys": [
-        "shirley"
-      ],
-      "showtime_film_keys": [],
-      "tmdb_id": 1826877,
-      "amc_movie_id": null,
-      "amc_movie_ids": [],
-      "expected_release_date": "2026-12-19",
-      "expected_release_date_source": "tmdb_us_release_date",
-      "amc_catalog_release_date": null,
-      "tmdb_us_release_date": "2026-12-19",
-      "first_local_screening_date": null,
-      "first_local_screening_source": null,
-      "local_status": "not_announced",
-      "local_theater_ids": [],
-      "local_theaters": [],
-      "local_theater_count": 0,
-      "local_showtime_count": 0,
-      "evidence": {
-        "amc_coming_soon_catalog": false,
-        "amc_theater_booking": false,
-        "tmdb_us_theatrical": true,
-        "reel_seattle_scheduled": false
-      },
-      "classification": "tmdb_only",
-      "relevance_tier": null,
-      "user_visible": false,
-      "visibility_reason": "tmdb_only_analysis_only",
-      "exclusion_reason": "tmdb_only_analysis_only",
-      "tmdb_popularity": 1.062,
-      "local_evidence_strength": "none",
-      "relevance_reason": "tmdb_only_analysis_only",
-      "popularity_threshold_applied": null,
-      "local_booking_kind": null,
-      "engagements": [],
-      "presentation": {
-        "kind": "film",
-        "source": "inferred_tmdb",
-        "poster_url": "https://image.tmdb.org/t/p/w500/tzSLJYh4uZeDN9UCrMnPmfhy0Xq.jpg",
-        "poster_path": "/tzSLJYh4uZeDN9UCrMnPmfhy0Xq.jpg",
-        "backdrop_url": null,
-        "backdrop_path": null,
-        "overview": "Two lifelong friends go on a camping and fishing trip in their home state of Wyoming.",
-        "runtime_minutes": null,
-        "rating": null,
-        "release_year": 2026
-      },
-      "identity": {
-        "method": "tmdb_id",
-        "film_id_confirmed": false,
-        "tmdb_id_inferred": true,
-        "ambiguous": false,
-        "synthetic_film_group": false,
-        "variant_titles": [
-          "Shirley"
-        ],
-        "contributing_sources": [
-          "tmdb"
-        ]
-      },
-      "source_metadata": {
-        "amc": null,
-        "tmdb": {
-          "tmdb_id": 1826877,
-          "original_title": "Shirley",
-          "original_language": "en",
-          "popularity": 1.062,
-          "vote_count": 0,
-          "poster_path": "/tzSLJYh4uZeDN9UCrMnPmfhy0Xq.jpg",
-          "backdrop_path": null,
-          "overview": "Two lifelong friends go on a camping and fishing trip in their home state of Wyoming.",
-          "has_poster": true,
-          "has_overview": true,
-          "quality_flags": [
-            "no_votes_and_low_popularity"
-          ]
-        }
-      }
-    },
-    {
-      "film_id": null,
       "title": "Captain Bonanza!",
       "join_key": "captain-bonanza",
       "parent_film_keys": [
@@ -1781,90 +1782,6 @@
           "poster_path": "/lZVPmVWgHx8ITSUHlb8QijhX5pc.jpg",
           "backdrop_path": null,
           "overview": "Daring hero Captain Bonanza -- né Hudson Hill -- uncovers a sinister plot surrounding three magic idols in the mystic Hudson Valley. But this scheme is far greater, and far deadlier, than he ever could have imagined.",
-          "has_poster": true,
-          "has_overview": true,
-          "quality_flags": [
-            "very_low_popularity",
-            "no_votes_and_low_popularity"
-          ]
-        }
-      }
-    },
-    {
-      "film_id": null,
-      "title": "Coyote",
-      "join_key": "coyote",
-      "parent_film_keys": [
-        "coyote"
-      ],
-      "showtime_film_keys": [],
-      "tmdb_id": 1874692,
-      "amc_movie_id": null,
-      "amc_movie_ids": [],
-      "expected_release_date": "2026-12-21",
-      "expected_release_date_source": "tmdb_us_release_date",
-      "amc_catalog_release_date": null,
-      "tmdb_us_release_date": "2026-12-21",
-      "first_local_screening_date": null,
-      "first_local_screening_source": null,
-      "local_status": "not_announced",
-      "local_theater_ids": [],
-      "local_theaters": [],
-      "local_theater_count": 0,
-      "local_showtime_count": 0,
-      "evidence": {
-        "amc_coming_soon_catalog": false,
-        "amc_theater_booking": false,
-        "tmdb_us_theatrical": true,
-        "reel_seattle_scheduled": false
-      },
-      "classification": "tmdb_only",
-      "relevance_tier": null,
-      "user_visible": false,
-      "visibility_reason": "tmdb_only_analysis_only",
-      "exclusion_reason": "tmdb_only_analysis_only",
-      "tmdb_popularity": 0.436,
-      "local_evidence_strength": "none",
-      "relevance_reason": "tmdb_only_analysis_only",
-      "popularity_threshold_applied": null,
-      "local_booking_kind": null,
-      "engagements": [],
-      "presentation": {
-        "kind": "film",
-        "source": "inferred_tmdb",
-        "poster_url": "https://image.tmdb.org/t/p/w500/ca5amzGOoTL5MEz4E459Lsn1ZLc.jpg",
-        "poster_path": "/ca5amzGOoTL5MEz4E459Lsn1ZLc.jpg",
-        "backdrop_url": null,
-        "backdrop_path": null,
-        "overview": "A troubled young country musician, haunted by the loss of the woman he once loved, hitchhikes across the American South in search of someone he left behind. Along the way, he is picked up by April, a free-spirited young woman, and Hunter, her wealthy but insecure musician boyfriend. As the three travel toward Florida, an unlikely friendship develops through music, shared experiences, and conversations. But as old wounds resurface, Coyote is forced to confront the past he has spent years running from.",
-        "runtime_minutes": null,
-        "rating": null,
-        "release_year": 2026
-      },
-      "identity": {
-        "method": "tmdb_id",
-        "film_id_confirmed": false,
-        "tmdb_id_inferred": true,
-        "ambiguous": false,
-        "synthetic_film_group": false,
-        "variant_titles": [
-          "Coyote"
-        ],
-        "contributing_sources": [
-          "tmdb"
-        ]
-      },
-      "source_metadata": {
-        "amc": null,
-        "tmdb": {
-          "tmdb_id": 1874692,
-          "original_title": "Coyote",
-          "original_language": "en",
-          "popularity": 0.436,
-          "vote_count": 0,
-          "poster_path": "/ca5amzGOoTL5MEz4E459Lsn1ZLc.jpg",
-          "backdrop_path": null,
-          "overview": "A troubled young country musician, haunted by the loss of the woman he once loved, hitchhikes across the American South in search of someone he left behind. Along the way, he is picked up by April, a free-spirited young woman, and Hunter, her wealthy but insecure musician boyfriend. As the three travel toward Florida, an unlikely friendship develops through music, shared experiences, and conversations. But as old wounds resurface, Coyote is forced to confront the past he has spent years running from.",
           "has_poster": true,
           "has_overview": true,
           "quality_flags": [
@@ -2013,7 +1930,7 @@
         }
       ],
       "local_theater_count": 6,
-      "local_showtime_count": 496,
+      "local_showtime_count": 502,
       "evidence": {
         "amc_coming_soon_catalog": true,
         "amc_theater_booking": true,
@@ -2236,7 +2153,7 @@
         }
       ],
       "local_theater_count": 6,
-      "local_showtime_count": 36,
+      "local_showtime_count": 37,
       "evidence": {
         "amc_coming_soon_catalog": true,
         "amc_theater_booking": true,
@@ -2817,7 +2734,7 @@
         }
       ],
       "local_theater_count": 6,
-      "local_showtime_count": 411,
+      "local_showtime_count": 410,
       "evidence": {
         "amc_coming_soon_catalog": true,
         "amc_theater_booking": true,
@@ -3181,9 +3098,9 @@
         "amc": {
           "amc_movie_id": "85441",
           "source_title": "Athimanoharam",
-          "has_scheduled_showtimes": false,
+          "has_scheduled_showtimes": true,
           "online_ticket_availability_date_utc": "2026-12-24T06:00:00Z",
-          "earliest_showing_utc": null,
+          "earliest_showing_utc": "2026-12-23T22:00:00Z",
           "runtime_min": 178,
           "mpaa_rating": "NR",
           "genre": "COMEDY",
@@ -3271,7 +3188,7 @@
           "source_title": "Dada",
           "has_scheduled_showtimes": true,
           "online_ticket_availability_date_utc": "2026-12-24T06:00:00Z",
-          "earliest_showing_utc": "2026-12-23T16:15:00Z",
+          "earliest_showing_utc": "2026-12-23T16:00:00Z",
           "runtime_min": 157,
           "mpaa_rating": "NR",
           "genre": "Action",
@@ -3695,9 +3612,9 @@
         "amc": {
           "amc_movie_id": "84351",
           "source_title": "Coward",
-          "has_scheduled_showtimes": false,
+          "has_scheduled_showtimes": true,
           "online_ticket_availability_date_utc": "2026-12-25T06:00:00Z",
-          "earliest_showing_utc": null,
+          "earliest_showing_utc": "2027-01-07T19:00:00Z",
           "runtime_min": 125,
           "mpaa_rating": "NR",
           "genre": "DRAMA",
@@ -4074,6 +3991,99 @@
           "hero_mobile_url": null,
           "presentation_category": "standard",
           "is_special_presentation": false
+        },
+        "tmdb": null
+      }
+    },
+    {
+      "film_id": null,
+      "title": "Tender Loving Care: Pre-Recorded w/ Mike Leigh & Damian Chazelle",
+      "join_key": "tender-loving-care-pre-recorded-w-mike-leigh-damian-chazelle",
+      "parent_film_keys": [
+        "tender-loving-care-pre-recorded-w-mike-leigh-damian-chazelle"
+      ],
+      "showtime_film_keys": [],
+      "tmdb_id": null,
+      "amc_movie_id": "85931",
+      "amc_movie_ids": [
+        "85931"
+      ],
+      "expected_release_date": "2026-12-25",
+      "expected_release_date_source": "amc_catalog_release_date",
+      "amc_catalog_release_date": "2026-12-25",
+      "tmdb_us_release_date": null,
+      "first_local_screening_date": null,
+      "first_local_screening_source": null,
+      "local_status": "not_announced",
+      "local_theater_ids": [],
+      "local_theaters": [],
+      "local_theater_count": 0,
+      "local_showtime_count": 0,
+      "evidence": {
+        "amc_coming_soon_catalog": true,
+        "amc_theater_booking": false,
+        "tmdb_us_theatrical": false,
+        "reel_seattle_scheduled": false
+      },
+      "classification": "amc_announced",
+      "relevance_tier": "weak_national_only",
+      "user_visible": false,
+      "visibility_reason": "weak_national_only",
+      "exclusion_reason": "weak_national_only",
+      "tmdb_popularity": null,
+      "local_evidence_strength": "weak",
+      "relevance_reason": "national_amc_without_tmdb",
+      "popularity_threshold_applied": null,
+      "local_booking_kind": null,
+      "engagements": [
+        {
+          "kind": "q_and_a",
+          "title": "Tender Loving Care: Pre-Recorded Q&A w/ Mike Leigh & Damian Chazelle",
+          "amc_movie_id": "85931"
+        }
+      ],
+      "presentation": {
+        "kind": "film",
+        "source": "amc_catalog",
+        "poster_url": null,
+        "poster_path": null,
+        "backdrop_url": null,
+        "backdrop_path": null,
+        "overview": "Palme d'Or winner and Academy Award nominee Mike Leigh returns with his next feature film, continuing his insightful exploration of the contemporary world. With his distinctive cinematic voice, he once again delves into themes that challenge and resonate with modern audiences. Showing includes special features.",
+        "runtime_minutes": 126,
+        "rating": "R",
+        "release_year": 2026
+      },
+      "identity": {
+        "method": "amc_movie_id",
+        "film_id_confirmed": false,
+        "tmdb_id_inferred": false,
+        "ambiguous": false,
+        "synthetic_film_group": true,
+        "variant_titles": [
+          "Tender Loving Care: Pre-Recorded Q&A w/ Mike Leigh & Damian Chazelle"
+        ],
+        "contributing_sources": [
+          "amc_catalog"
+        ]
+      },
+      "source_metadata": {
+        "amc": {
+          "amc_movie_id": "85931",
+          "source_title": "Tender Loving Care: Pre-Recorded Q&A w/ Mike Leigh & Damian Chazelle",
+          "has_scheduled_showtimes": false,
+          "online_ticket_availability_date_utc": "2026-12-25T06:00:00Z",
+          "earliest_showing_utc": null,
+          "runtime_min": 126,
+          "mpaa_rating": "R",
+          "genre": null,
+          "slug": "tender-loving-care-pre-recorded-q-a-w-mike-leigh-damian-chazelle-85931",
+          "synopsis": "Palme d'Or winner and Academy Award nominee Mike Leigh returns with his next feature film, continuing his insightful exploration of the contemporary world. With his distinctive cinematic voice, he once again delves into themes that challenge and resonate with modern audiences. Showing includes special features.",
+          "poster_url": null,
+          "hero_desktop_url": null,
+          "hero_mobile_url": null,
+          "presentation_category": "q_and_a",
+          "is_special_presentation": true
         },
         "tmdb": null
       }
@@ -8417,90 +8427,6 @@
     },
     {
       "film_id": null,
-      "title": "Trüebadour",
-      "join_key": "truebadour",
-      "parent_film_keys": [
-        "tr-ebadour"
-      ],
-      "showtime_film_keys": [],
-      "tmdb_id": 1288248,
-      "amc_movie_id": null,
-      "amc_movie_ids": [],
-      "expected_release_date": "2027-01-07",
-      "expected_release_date_source": "tmdb_us_release_date",
-      "amc_catalog_release_date": null,
-      "tmdb_us_release_date": "2027-01-07",
-      "first_local_screening_date": null,
-      "first_local_screening_source": null,
-      "local_status": "not_announced",
-      "local_theater_ids": [],
-      "local_theaters": [],
-      "local_theater_count": 0,
-      "local_showtime_count": 0,
-      "evidence": {
-        "amc_coming_soon_catalog": false,
-        "amc_theater_booking": false,
-        "tmdb_us_theatrical": true,
-        "reel_seattle_scheduled": false
-      },
-      "classification": "tmdb_only",
-      "relevance_tier": null,
-      "user_visible": false,
-      "visibility_reason": "tmdb_only_analysis_only",
-      "exclusion_reason": "tmdb_only_analysis_only",
-      "tmdb_popularity": 0.577,
-      "local_evidence_strength": "none",
-      "relevance_reason": "tmdb_only_analysis_only",
-      "popularity_threshold_applied": null,
-      "local_booking_kind": null,
-      "engagements": [],
-      "presentation": {
-        "kind": "film",
-        "source": "inferred_tmdb",
-        "poster_url": "https://image.tmdb.org/t/p/w500/qdkwDGKYZOAkss8TT0hbjEXX8nS.jpg",
-        "poster_path": "/qdkwDGKYZOAkss8TT0hbjEXX8nS.jpg",
-        "backdrop_url": null,
-        "backdrop_path": null,
-        "overview": "An enigmatic prodigy's mind-reading fiction generator disturbs a tech startup after its bombastic leader implements the device, unleashing unsettling stories with dire consequences.",
-        "runtime_minutes": null,
-        "rating": null,
-        "release_year": 2027
-      },
-      "identity": {
-        "method": "tmdb_id",
-        "film_id_confirmed": false,
-        "tmdb_id_inferred": true,
-        "ambiguous": false,
-        "synthetic_film_group": false,
-        "variant_titles": [
-          "Trüebadour"
-        ],
-        "contributing_sources": [
-          "tmdb"
-        ]
-      },
-      "source_metadata": {
-        "amc": null,
-        "tmdb": {
-          "tmdb_id": 1288248,
-          "original_title": "Trüebadour",
-          "original_language": "en",
-          "popularity": 0.577,
-          "vote_count": 0,
-          "poster_path": "/qdkwDGKYZOAkss8TT0hbjEXX8nS.jpg",
-          "backdrop_path": null,
-          "overview": "An enigmatic prodigy's mind-reading fiction generator disturbs a tech startup after its bombastic leader implements the device, unleashing unsettling stories with dire consequences.",
-          "has_poster": true,
-          "has_overview": true,
-          "quality_flags": [
-            "very_low_popularity",
-            "no_votes_and_low_popularity"
-          ]
-        }
-      }
-    },
-    {
-      "film_id": null,
       "title": "2nd Miracle in Cell #7",
       "join_key": "2nd-miracle-in-cell-7",
       "parent_film_keys": [
@@ -8845,9 +8771,9 @@
         "amc": {
           "amc_movie_id": "85719",
           "source_title": "Blood Behind Us",
-          "has_scheduled_showtimes": false,
+          "has_scheduled_showtimes": true,
           "online_ticket_availability_date_utc": "2027-01-08T06:00:00Z",
-          "earliest_showing_utc": null,
+          "earliest_showing_utc": "2027-01-07T19:00:00Z",
           "runtime_min": 110,
           "mpaa_rating": "NR",
           "genre": "Action",
@@ -8941,9 +8867,9 @@
         "amc": {
           "amc_movie_id": "85767",
           "source_title": "Cloud Girl",
-          "has_scheduled_showtimes": false,
+          "has_scheduled_showtimes": true,
           "online_ticket_availability_date_utc": "2027-01-08T06:00:00Z",
-          "earliest_showing_utc": null,
+          "earliest_showing_utc": "2027-01-08T13:15:00Z",
           "runtime_min": 87,
           "mpaa_rating": "PG",
           "genre": "ANIMATION",
@@ -9345,9 +9271,9 @@
         "amc": {
           "amc_movie_id": "84503",
           "source_title": "The Liberation",
-          "has_scheduled_showtimes": false,
+          "has_scheduled_showtimes": true,
           "online_ticket_availability_date_utc": "2027-01-08T06:00:00Z",
-          "earliest_showing_utc": null,
+          "earliest_showing_utc": "2027-01-14T16:00:00Z",
           "runtime_min": 120,
           "mpaa_rating": "R",
           "genre": "DRAMA",
@@ -18727,9 +18653,9 @@
         "amc": {
           "amc_movie_id": "85692",
           "source_title": "Ugly Cry",
-          "has_scheduled_showtimes": false,
+          "has_scheduled_showtimes": true,
           "online_ticket_availability_date_utc": "2027-01-15T06:00:00Z",
-          "earliest_showing_utc": null,
+          "earliest_showing_utc": "2027-01-15T19:00:00Z",
           "runtime_min": 94,
           "mpaa_rating": "NR",
           "genre": "Horror",
@@ -18916,6 +18842,84 @@
         "synthetic_film_group": true,
         "variant_titles": [
           "The Prestige: 20th Anniversary (70mm)"
+        ],
+        "contributing_sources": [
+          "reel_seattle"
+        ]
+      },
+      "source_metadata": {
+        "amc": null,
+        "tmdb": null
+      }
+    },
+    {
+      "film_id": null,
+      "title": "Toronto Apartment",
+      "join_key": "toronto-apartment",
+      "parent_film_keys": [
+        "toronto-apartment"
+      ],
+      "showtime_film_keys": [
+        "toronto-apartment"
+      ],
+      "tmdb_id": null,
+      "amc_movie_id": null,
+      "amc_movie_ids": [],
+      "expected_release_date": "2027-01-29",
+      "expected_release_date_source": "reel_seattle_first_local_screening",
+      "amc_catalog_release_date": null,
+      "tmdb_us_release_date": null,
+      "first_local_screening_date": "2027-01-29",
+      "first_local_screening_source": "reel_seattle_showtimes",
+      "local_status": "scheduled",
+      "local_theater_ids": [
+        "northwest-film-forum"
+      ],
+      "local_theaters": [
+        {
+          "theater_id": "northwest-film-forum",
+          "name": "Northwest Film Forum"
+        }
+      ],
+      "local_theater_count": 1,
+      "local_showtime_count": 7,
+      "evidence": {
+        "amc_coming_soon_catalog": false,
+        "amc_theater_booking": false,
+        "tmdb_us_theatrical": false,
+        "reel_seattle_scheduled": true
+      },
+      "classification": "confirmed_local",
+      "relevance_tier": "confirmed_local",
+      "user_visible": true,
+      "visibility_reason": null,
+      "exclusion_reason": null,
+      "tmdb_popularity": null,
+      "local_evidence_strength": "strong",
+      "relevance_reason": "confirmed_local_ambiguous_retained",
+      "popularity_threshold_applied": null,
+      "local_booking_kind": "ambiguous_retained",
+      "engagements": [],
+      "presentation": {
+        "kind": "film",
+        "source": "fallback",
+        "poster_url": null,
+        "poster_path": null,
+        "backdrop_url": null,
+        "backdrop_path": null,
+        "overview": null,
+        "runtime_minutes": null,
+        "rating": null,
+        "release_year": 2027
+      },
+      "identity": {
+        "method": "join_key",
+        "film_id_confirmed": false,
+        "tmdb_id_inferred": false,
+        "ambiguous": false,
+        "synthetic_film_group": false,
+        "variant_titles": [
+          "Toronto Apartment"
         ],
         "contributing_sources": [
           "reel_seattle"
@@ -21220,11 +21224,10 @@
       "title": "Karoshi",
       "join_key": "karoshi",
       "parent_film_keys": [
-        "kar-shi",
         "karoshi"
       ],
       "showtime_film_keys": [],
-      "tmdb_id": 1340208,
+      "tmdb_id": null,
       "amc_movie_id": "84178",
       "amc_movie_ids": [
         "84178"
@@ -21232,7 +21235,7 @@
       "expected_release_date": "2027-02-05",
       "expected_release_date_source": "amc_catalog_release_date",
       "amc_catalog_release_date": "2027-02-05",
-      "tmdb_us_release_date": "2027-02-05",
+      "tmdb_us_release_date": null,
       "first_local_screening_date": null,
       "first_local_screening_source": null,
       "local_status": "not_announced",
@@ -21243,18 +21246,18 @@
       "evidence": {
         "amc_coming_soon_catalog": true,
         "amc_theater_booking": false,
-        "tmdb_us_theatrical": true,
+        "tmdb_us_theatrical": false,
         "reel_seattle_scheduled": false
       },
       "classification": "amc_announced",
       "relevance_tier": "weak_national_only",
       "user_visible": false,
-      "visibility_reason": "low_relevance_no_local_evidence",
-      "exclusion_reason": "low_relevance_no_local_evidence",
-      "tmdb_popularity": 2.979,
-      "local_evidence_strength": "proxy",
-      "relevance_reason": "amc_tmdb_proxy_below_popularity_threshold",
-      "popularity_threshold_applied": 5.0,
+      "visibility_reason": "weak_national_only",
+      "exclusion_reason": "weak_national_only",
+      "tmdb_popularity": null,
+      "local_evidence_strength": "weak",
+      "relevance_reason": "national_amc_without_tmdb",
+      "popularity_threshold_applied": null,
       "local_booking_kind": null,
       "engagements": [],
       "presentation": {
@@ -21272,16 +21275,14 @@
       "identity": {
         "method": "amc_movie_id",
         "film_id_confirmed": false,
-        "tmdb_id_inferred": true,
+        "tmdb_id_inferred": false,
         "ambiguous": false,
         "synthetic_film_group": false,
         "variant_titles": [
-          "Karoshi",
-          "Karōshi"
+          "Karoshi"
         ],
         "contributing_sources": [
-          "amc_catalog",
-          "tmdb"
+          "amc_catalog"
         ]
       },
       "source_metadata": {
@@ -21302,21 +21303,7 @@
           "presentation_category": "standard",
           "is_special_presentation": false
         },
-        "tmdb": {
-          "tmdb_id": 1340208,
-          "original_title": "Karōshi",
-          "original_language": "en",
-          "popularity": 2.979,
-          "vote_count": 0,
-          "poster_path": "/xOwetUoCyca3yYlqZ5rlElgXiTV.jpg",
-          "backdrop_path": null,
-          "overview": "In a near-future Manhattan, corporate loyalty and cultural tradition have reshaped everyday life. When a mysterious outsider infiltrates a powerful company after a worker's death, he exposes the violent system hidden beneath its polished surface.",
-          "has_poster": true,
-          "has_overview": true,
-          "quality_flags": [
-            "no_votes_and_low_popularity"
-          ]
-        }
+        "tmdb": null
       }
     },
     {

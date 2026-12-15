@@ -1,14 +1,14 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-14T12:38:28-08:00",
+  "generated_at": "2026-12-14T16:32:38-08:00",
   "audit_kind": "film_pipeline_source_metadata",
   "logs_dir": "data/daily_logs",
   "sources": {
     "amc": {
       "status": "ok",
-      "latest_log": "data/daily_logs/2026-12-14_amc.json",
-      "generated_at": "2026-12-14T12:25:04-08:00",
-      "record_count": 7079,
+      "latest_log": "data/daily_logs/2026-12-15_amc.json",
+      "generated_at": "2026-12-14T16:21:36-08:00",
+      "record_count": 7276,
       "malformed_record_count": 0,
       "warning_count": 0,
       "error_count": 0,
@@ -1319,19 +1319,19 @@
     "siff": {
       "status": "ok",
       "latest_log": "data/daily_logs/2026-12-14_siff.json",
-      "generated_at": "2026-12-14T12:24:22-08:00",
-      "record_count": 261,
+      "generated_at": "2026-12-14T16:20:54-08:00",
+      "record_count": 270,
       "malformed_record_count": 0,
       "warning_count": 8,
       "error_count": 0,
-      "source_identity_count": 26,
-      "eligible_feature_count": 26,
+      "source_identity_count": 27,
+      "eligible_feature_count": 27,
       "title": {
-        "with_title": 26,
+        "with_title": 27,
         "missing": 0
       },
       "runtime": {
-        "eligible_features_with_runtime": 25,
+        "eligible_features_with_runtime": 26,
         "eligible_features_missing_runtime": 1,
         "missing_feature_samples": [
           "The Debut"
@@ -1339,7 +1339,7 @@
       },
       "release_year": {
         "strategy": "source_page_metadata",
-        "eligible_features_with_year": 26,
+        "eligible_features_with_year": 27,
         "eligible_features_missing_year": 0,
         "missing_feature_samples": []
       },
@@ -1511,7 +1511,7 @@
         ]
       },
       "entity_kind_counts": {
-        "feature_film": 26
+        "feature_film": 27
       },
       "identities": [
         {
@@ -1521,6 +1521,22 @@
           "matcher_title": "All of a Sudden",
           "program_series": null,
           "runtime_min": 196,
+          "release_year": 2026,
+          "eligibility": "eligible",
+          "entity_kind": "feature_film",
+          "adapter_cleanup": false,
+          "matcher_cleanup": false,
+          "normalization_rules": [
+            "normalized_source_fallback"
+          ]
+        },
+        {
+          "source_identity_key": "id:cinema/in-theaters/artificial",
+          "source_title": "Artificial",
+          "adapter_identity_title": null,
+          "matcher_title": "Artificial",
+          "program_series": null,
+          "runtime_min": 140,
           "release_year": 2026,
           "eligibility": "eligible",
           "entity_kind": "feature_film",
@@ -1939,7 +1955,7 @@
     "beacon": {
       "status": "ok",
       "latest_log": "data/daily_logs/2026-12-14_beacon.json",
-      "generated_at": "2026-12-14T12:24:22-08:00",
+      "generated_at": "2026-12-14T16:20:54-08:00",
       "record_count": 35,
       "malformed_record_count": 0,
       "warning_count": 0,
@@ -2371,25 +2387,25 @@
     "nwff": {
       "status": "ok",
       "latest_log": "data/daily_logs/2026-12-14_nwff.json",
-      "generated_at": "2026-12-14T12:23:21-08:00",
-      "record_count": 80,
+      "generated_at": "2026-12-14T16:00:59-08:00",
+      "record_count": 87,
       "malformed_record_count": 0,
       "warning_count": 0,
       "error_count": 0,
-      "source_identity_count": 25,
-      "eligible_feature_count": 23,
+      "source_identity_count": 26,
+      "eligible_feature_count": 24,
       "title": {
-        "with_title": 25,
+        "with_title": 26,
         "missing": 0
       },
       "runtime": {
-        "eligible_features_with_runtime": 23,
+        "eligible_features_with_runtime": 24,
         "eligible_features_missing_runtime": 0,
         "missing_feature_samples": []
       },
       "release_year": {
         "strategy": "source_page_when_published",
-        "eligible_features_with_year": 21,
+        "eligible_features_with_year": 22,
         "eligible_features_missing_year": 2,
         "missing_feature_samples": [
           "23rd Annual Animation Show of Shows",
@@ -2546,7 +2562,7 @@
         ]
       },
       "entity_kind_counts": {
-        "feature_film": 23,
+        "feature_film": 24,
         "shorts_program": 2
       },
       "identities": [
@@ -2735,6 +2751,22 @@
           "program_series": null,
           "runtime_min": 114,
           "release_year": 1989,
+          "eligibility": "eligible",
+          "entity_kind": "feature_film",
+          "adapter_cleanup": false,
+          "matcher_cleanup": false,
+          "normalization_rules": [
+            "normalized_source_fallback"
+          ]
+        },
+        {
+          "source_identity_key": "id:toronto-apartment",
+          "source_title": "Toronto Apartment",
+          "adapter_identity_title": null,
+          "matcher_title": "Toronto Apartment",
+          "program_series": null,
+          "runtime_min": 70,
+          "release_year": 2026,
           "eligibility": "eligible",
           "entity_kind": "feature_film",
           "adapter_cleanup": false,
@@ -2956,7 +2988,7 @@
     "central_cinema": {
       "status": "ok",
       "latest_log": "data/daily_logs/2026-12-14_central_cinema.json",
-      "generated_at": "2026-12-14T12:23:40-08:00",
+      "generated_at": "2026-12-14T16:01:18-08:00",
       "record_count": 7,
       "malformed_record_count": 0,
       "warning_count": 0,
@@ -3100,159 +3132,45 @@
     "grand_illusion": {
       "status": "ok",
       "latest_log": "data/daily_logs/2026-12-14_grand_illusion.json",
-      "generated_at": "2026-12-14T12:24:19-08:00",
-      "record_count": 10,
+      "generated_at": "2026-12-14T16:20:50-08:00",
+      "record_count": 0,
       "malformed_record_count": 0,
       "warning_count": 0,
       "error_count": 0,
-      "source_identity_count": 5,
-      "eligible_feature_count": 5,
+      "source_identity_count": 0,
+      "eligible_feature_count": 0,
       "title": {
-        "with_title": 5,
+        "with_title": 0,
         "missing": 0
       },
       "runtime": {
-        "eligible_features_with_runtime": 5,
+        "eligible_features_with_runtime": 0,
         "eligible_features_missing_runtime": 0,
         "missing_feature_samples": []
       },
       "release_year": {
         "strategy": "source_page_when_published",
-        "eligible_features_with_year": 4,
-        "eligible_features_missing_year": 1,
-        "missing_feature_samples": [
-          "Miami Vice: The Director’s Final Cut – New 4K Restoration"
-        ]
+        "eligible_features_with_year": 0,
+        "eligible_features_missing_year": 0,
+        "missing_feature_samples": []
       },
       "cleanup": {
         "adapter_cleaned_identity_count": 0,
-        "matcher_cleaned_identity_count": 4,
+        "matcher_cleaned_identity_count": 0,
         "adapter_cleanup_samples": [],
-        "matcher_cleanup_samples": [
-          {
-            "source_title": "Fargo in 35mm",
-            "matcher_title": "Fargo in",
-            "rules": [
-              "presentation_trailing_atoms"
-            ]
-          },
-          {
-            "source_title": "It's a Wonderful Life in 35mm",
-            "matcher_title": "It's a Wonderful Life in",
-            "rules": [
-              "presentation_trailing_atoms"
-            ]
-          },
-          {
-            "source_title": "Love Exposure – New 4K Restoration",
-            "matcher_title": "Love Exposure",
-            "rules": [
-              "presentation_segment"
-            ]
-          },
-          {
-            "source_title": "Miami Vice: The Director’s Final Cut – New 4K Restoration",
-            "matcher_title": "Miami Vice: The Director’s Final Cut",
-            "rules": [
-              "presentation_segment"
-            ]
-          }
-        ]
+        "matcher_cleanup_samples": []
       },
       "series": {
         "identity_count": 0,
         "samples": []
       },
-      "entity_kind_counts": {
-        "feature_film": 5
-      },
-      "identities": [
-        {
-          "source_identity_key": "id:fargo-in-35mm",
-          "source_title": "Fargo in 35mm",
-          "adapter_identity_title": null,
-          "matcher_title": "Fargo in",
-          "program_series": null,
-          "runtime_min": 98,
-          "release_year": 1996,
-          "eligibility": "eligible",
-          "entity_kind": "feature_film",
-          "adapter_cleanup": false,
-          "matcher_cleanup": true,
-          "normalization_rules": [
-            "presentation_trailing_atoms"
-          ]
-        },
-        {
-          "source_identity_key": "id:its-a-wonderful-life",
-          "source_title": "It's a Wonderful Life in 35mm",
-          "adapter_identity_title": null,
-          "matcher_title": "It's a Wonderful Life in",
-          "program_series": null,
-          "runtime_min": 130,
-          "release_year": 1946,
-          "eligibility": "eligible",
-          "entity_kind": "feature_film",
-          "adapter_cleanup": false,
-          "matcher_cleanup": true,
-          "normalization_rules": [
-            "presentation_trailing_atoms"
-          ]
-        },
-        {
-          "source_identity_key": "id:love-exposure-new-4k-restoration",
-          "source_title": "Love Exposure – New 4K Restoration",
-          "adapter_identity_title": null,
-          "matcher_title": "Love Exposure",
-          "program_series": null,
-          "runtime_min": 237,
-          "release_year": 2008,
-          "eligibility": "eligible",
-          "entity_kind": "feature_film",
-          "adapter_cleanup": false,
-          "matcher_cleanup": true,
-          "normalization_rules": [
-            "presentation_segment"
-          ]
-        },
-        {
-          "source_identity_key": "id:miami-vice-the-directors-final-cut-new-4k-restoration",
-          "source_title": "Miami Vice: The Director’s Final Cut – New 4K Restoration",
-          "adapter_identity_title": null,
-          "matcher_title": "Miami Vice: The Director’s Final Cut",
-          "program_series": null,
-          "runtime_min": 133,
-          "release_year": null,
-          "eligibility": "eligible",
-          "entity_kind": "feature_film",
-          "adapter_cleanup": false,
-          "matcher_cleanup": true,
-          "normalization_rules": [
-            "presentation_segment"
-          ]
-        },
-        {
-          "source_identity_key": "id:nirvanna-the-band-the-show-the-movie-the-35mm-print",
-          "source_title": "Nirvanna the Band the Show the Movie the 35mm print",
-          "adapter_identity_title": null,
-          "matcher_title": "Nirvanna the Band the Show the Movie the 35mm print",
-          "program_series": null,
-          "runtime_min": 100,
-          "release_year": 2026,
-          "eligibility": "eligible",
-          "entity_kind": "feature_film",
-          "adapter_cleanup": false,
-          "matcher_cleanup": false,
-          "normalization_rules": [
-            "normalized_source_fallback"
-          ]
-        }
-      ]
+      "entity_kind_counts": {},
+      "identities": []
     },
     "tasveer": {
       "status": "ok",
       "latest_log": "data/daily_logs/2026-12-14_tasveer.json",
-      "generated_at": "2026-12-14T12:24:19-08:00",
+      "generated_at": "2026-12-14T16:20:51-08:00",
       "record_count": 45,
       "malformed_record_count": 0,
       "warning_count": 0,
@@ -3442,8 +3360,8 @@
     "anderson_school": {
       "status": "ok",
       "latest_log": "data/daily_logs/2026-12-14_anderson_school.json",
-      "generated_at": "2026-12-14T12:24:21-08:00",
-      "record_count": 48,
+      "generated_at": "2026-12-14T16:20:53-08:00",
+      "record_count": 46,
       "malformed_record_count": 0,
       "warning_count": 0,
       "error_count": 0,
@@ -3799,8 +3717,8 @@
     "majestic_bay": {
       "status": "ok",
       "latest_log": "data/daily_logs/2026-12-14_majestic_bay.json",
-      "generated_at": "2026-12-14T12:24:22-08:00",
-      "record_count": 67,
+      "generated_at": "2026-12-14T16:20:54-08:00",
+      "record_count": 88,
       "malformed_record_count": 0,
       "warning_count": 0,
       "error_count": 0,
@@ -3977,7 +3895,7 @@
     "wflm": {
       "status": "ok",
       "latest_log": "data/daily_logs/2026-12-14_wflm.json",
-      "generated_at": "2026-12-14T12:24:22-08:00",
+      "generated_at": "2026-12-14T16:20:54-08:00",
       "record_count": 13,
       "malformed_record_count": 0,
       "warning_count": 4,
@@ -4257,7 +4175,6 @@
       "beacon",
       "nwff",
       "central_cinema",
-      "grand_illusion",
       "stg"
     ],
     "sources_where_listing_does_not_expose_release_year": [
