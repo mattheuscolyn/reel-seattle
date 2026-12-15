@@ -1,12 +1,12 @@
 {
   "schema_version": "1.4.0",
-  "generated_at": "2026-12-14T16:32:42-08:00",
+  "generated_at": "2026-12-15T10:36:56-08:00",
   "timezone": "America/Los_Angeles",
   "window": {
-    "start_date": "2026-12-14",
-    "end_date": "2027-03-14",
+    "start_date": "2026-12-15",
+    "end_date": "2027-03-15",
     "days": 90,
-    "current_availability_cutoff": "2026-12-21",
+    "current_availability_cutoff": "2026-12-22",
     "current_availability_days": 7
   },
   "method": {
@@ -17,19 +17,19 @@
   "sources": {
     "amc_coming_soon_catalog": {
       "available": true,
-      "generated_at": "2026-12-14T16:32:39-08:00",
+      "generated_at": "2026-12-15T10:36:54-08:00",
       "fetch_status": "success",
       "movies": 256
     },
     "tmdb_us_theatrical": {
       "available": true,
-      "generated_at": "2026-12-14T16:32:39-08:00",
+      "generated_at": "2026-12-15T10:36:54-08:00",
       "fetch_status": "success",
-      "candidates": 182
+      "candidates": 187
     },
     "reel_seattle_showtimes": {
       "available": true,
-      "generated_at": "2026-12-14T16:22:05-08:00",
+      "generated_at": "2026-12-15T10:23:53-08:00",
       "published_window_end": "2027-07-08"
     },
     "amc_theater_bookings": {
@@ -38,67 +38,67 @@
     }
   },
   "stats": {
-    "entry_count": 172,
-    "user_visible_count": 172,
+    "entry_count": 174,
+    "user_visible_count": 174,
     "hidden_count": 0,
     "classification_counts": {
       "confirmed_local": 56,
-      "amc_announced": 116
+      "amc_announced": 118
     },
     "relevance_tier_counts": {
       "confirmed_local": 56,
       "locally_announced": 0,
       "strongly_expected": 10,
-      "weak_national_only": 106
+      "weak_national_only": 108
     },
     "evidence_counts": {
-      "amc_coming_soon_catalog": 130,
+      "amc_coming_soon_catalog": 132,
       "amc_theater_booking": 16,
-      "tmdb_us_theatrical": 60,
+      "tmdb_us_theatrical": 61,
       "reel_seattle_scheduled": 56
     },
     "presentation_kind_counts": {
-      "film": 172
+      "film": 174
     },
     "presentation_source_counts": {
-      "amc_catalog": 100,
-      "confirmed_enrichment": 7,
+      "amc_catalog": 96,
+      "confirmed_enrichment": 12,
       "fallback": 38,
-      "inferred_tmdb": 27
+      "inferred_tmdb": 28
     },
-    "entries_with_poster": 69,
+    "entries_with_poster": 71,
     "engagement_count": 18,
-    "synthetic_film_group_count": 5,
+    "synthetic_film_group_count": 6,
     "horizon_counts": {
-      "30_days": 68,
-      "60_days": 144,
-      "90_days": 172
+      "30_days": 71,
+      "60_days": 146,
+      "90_days": 174
     },
     "earliest_expected_release_date": "2026-12-16",
     "latest_expected_release_date": "2027-03-12",
-    "entries_with_confirmed_film_id": 7,
-    "entries_without_confirmed_film_id": 165,
-    "entries_with_tmdb_id": 62,
+    "entries_with_confirmed_film_id": 12,
+    "entries_without_confirmed_film_id": 162,
+    "entries_with_tmdb_id": 65,
     "ambiguous_identity_count": 0,
     "duplicate_film_id_count": 0,
     "duplicate_join_key_count": 0,
-    "merged_candidate_count": 480,
+    "merged_candidate_count": 479,
     "collapsed_event_variants": 0,
     "excluded_counts": {
-      "currently_available": 83,
-      "expected_release_date_outside_window": 81,
+      "currently_available": 79,
+      "expected_release_date_outside_window": 79,
       "no_expected_release_date": 0,
       "insufficient_evidence": 0,
       "presentation_filter": 13
     },
     "recommended_count": 66,
-    "all_releases_count": 172,
+    "all_releases_count": 174,
     "analysis": {
       "path": "data/audits/coming_soon_candidates_current.json",
-      "entry_count": 316,
-      "tmdb_only_count": 119,
-      "weak_national_only_count": 122,
-      "low_relevance_no_local_evidence_count": 36,
+      "entry_count": 321,
+      "tmdb_only_count": 122,
+      "weak_national_only_count": 124,
+      "low_relevance_no_local_evidence_count": 37,
       "popularity_threshold": 5.0,
       "presentation_filtered_count": 13,
       "local_programming_excluded_count": 7,
@@ -352,7 +352,7 @@
           "source_title": "Love Bite",
           "has_scheduled_showtimes": true,
           "online_ticket_availability_date_utc": "2026-12-18T06:00:00Z",
-          "earliest_showing_utc": "2026-12-17T21:45:00Z",
+          "earliest_showing_utc": "2026-12-17T13:00:00Z",
           "runtime_min": 143,
           "mpaa_rating": "NR",
           "genre": "COMEDY",
@@ -456,6 +456,92 @@
     },
     {
       "film_id": null,
+      "title": "The Watcher",
+      "join_key": "watcher",
+      "parent_film_keys": [
+        "watcher"
+      ],
+      "showtime_film_keys": [],
+      "tmdb_id": null,
+      "amc_movie_id": "85936",
+      "amc_movie_ids": [
+        "85936"
+      ],
+      "expected_release_date": "2026-12-18",
+      "expected_release_date_source": "amc_catalog_release_date",
+      "amc_catalog_release_date": "2026-12-18",
+      "tmdb_us_release_date": null,
+      "first_local_screening_date": null,
+      "first_local_screening_source": null,
+      "local_status": "not_announced",
+      "local_theater_ids": [],
+      "local_theaters": [],
+      "local_theater_count": 0,
+      "local_showtime_count": 0,
+      "evidence": {
+        "amc_coming_soon_catalog": true,
+        "amc_theater_booking": false,
+        "tmdb_us_theatrical": false,
+        "reel_seattle_scheduled": false
+      },
+      "classification": "amc_announced",
+      "relevance_tier": "weak_national_only",
+      "user_visible": true,
+      "tmdb_popularity": null,
+      "local_evidence_strength": "weak",
+      "relevance_reason": "national_amc_without_tmdb",
+      "popularity_threshold_applied": null,
+      "local_booking_kind": null,
+      "engagements": [],
+      "presentation": {
+        "kind": "film",
+        "source": "amc_catalog",
+        "poster_url": null,
+        "poster_path": null,
+        "backdrop_url": null,
+        "backdrop_path": null,
+        "overview": "A voyeuristic photographer gets a taste of his own medicine when he falls victim to a mysterious female stalker who appears in his photos. The man descends into a desperate journey to uncover her identity before she destroys his life.",
+        "runtime_minutes": 109,
+        "rating": "NR",
+        "release_year": 2026
+      },
+      "identity": {
+        "method": "amc_movie_id",
+        "film_id_confirmed": false,
+        "tmdb_id_inferred": false,
+        "ambiguous": false,
+        "synthetic_film_group": false,
+        "variant_titles": [
+          "The Watcher"
+        ],
+        "contributing_sources": [
+          "amc_catalog"
+        ]
+      },
+      "source_metadata": {
+        "amc": {
+          "amc_movie_id": "85936",
+          "source_title": "The Watcher",
+          "has_scheduled_showtimes": false,
+          "online_ticket_availability_date_utc": "2026-12-18T06:00:00Z",
+          "earliest_showing_utc": null,
+          "runtime_min": 109,
+          "mpaa_rating": "NR",
+          "genre": "SUSPENSE",
+          "slug": "the-watcher-85936",
+          "synopsis": "A voyeuristic photographer gets a taste of his own medicine when he falls victim to a mysterious female stalker who appears in his photos. The man descends into a desperate journey to uncover her identity before she destroys his life.",
+          "poster_url": null,
+          "hero_desktop_url": null,
+          "hero_mobile_url": null,
+          "presentation_category": "standard",
+          "is_special_presentation": false
+        },
+        "tmdb": null
+      },
+      "in_recommended": false
+    },
+    {
+      "film_id": null,
       "title": "Tholi Prema Katha",
       "join_key": "tholi-prema-katha",
       "parent_film_keys": [
@@ -542,230 +628,6 @@
     },
     {
       "film_id": null,
-      "title": "Donovan'S Reef",
-      "join_key": "donovan-s-reef",
-      "parent_film_keys": [
-        "donovan-s-reef"
-      ],
-      "showtime_film_keys": [
-        "donovan-s-reef"
-      ],
-      "tmdb_id": null,
-      "amc_movie_id": null,
-      "amc_movie_ids": [],
-      "expected_release_date": "2026-12-22",
-      "expected_release_date_source": "reel_seattle_first_local_screening",
-      "amc_catalog_release_date": null,
-      "tmdb_us_release_date": null,
-      "first_local_screening_date": "2026-12-22",
-      "first_local_screening_source": "reel_seattle_showtimes",
-      "local_status": "scheduled",
-      "local_theater_ids": [
-        "the-beacon"
-      ],
-      "local_theaters": [
-        {
-          "theater_id": "the-beacon",
-          "name": "The Beacon"
-        }
-      ],
-      "local_theater_count": 1,
-      "local_showtime_count": 1,
-      "evidence": {
-        "amc_coming_soon_catalog": false,
-        "amc_theater_booking": false,
-        "tmdb_us_theatrical": false,
-        "reel_seattle_scheduled": true
-      },
-      "classification": "confirmed_local",
-      "relevance_tier": "confirmed_local",
-      "user_visible": true,
-      "tmdb_popularity": null,
-      "local_evidence_strength": "strong",
-      "relevance_reason": "confirmed_local_ambiguous_retained",
-      "popularity_threshold_applied": null,
-      "local_booking_kind": "ambiguous_retained",
-      "engagements": [],
-      "presentation": {
-        "kind": "film",
-        "source": "fallback",
-        "poster_url": null,
-        "poster_path": null,
-        "backdrop_url": null,
-        "backdrop_path": null,
-        "overview": null,
-        "runtime_minutes": null,
-        "rating": null,
-        "release_year": 2026
-      },
-      "identity": {
-        "method": "join_key",
-        "film_id_confirmed": false,
-        "tmdb_id_inferred": false,
-        "ambiguous": false,
-        "synthetic_film_group": false,
-        "variant_titles": [
-          "Donovan'S Reef"
-        ],
-        "contributing_sources": [
-          "reel_seattle"
-        ]
-      },
-      "source_metadata": {
-        "amc": null,
-        "tmdb": null
-      },
-      "in_recommended": true
-    },
-    {
-      "film_id": "tmdb:1300926",
-      "title": "The Angry Birds Movie 3",
-      "join_key": "angry-birds-movie-3",
-      "parent_film_keys": [
-        "angry-birds-movie-3",
-        "angry-birds-movie-3-private-theatre-rental"
-      ],
-      "showtime_film_keys": [
-        "angry-birds-movie-3",
-        "angry-birds-movie-3-sensory-friendly-screening"
-      ],
-      "tmdb_id": 1300926,
-      "amc_movie_id": "79467",
-      "amc_movie_ids": [
-        "79467",
-        "84903",
-        "85777"
-      ],
-      "expected_release_date": "2026-12-22",
-      "expected_release_date_source": "reel_seattle_first_local_screening",
-      "amc_catalog_release_date": "2026-12-23",
-      "tmdb_us_release_date": "2026-12-23",
-      "first_local_screening_date": "2026-12-22",
-      "first_local_screening_source": "amc_theater_booking",
-      "local_status": "scheduled",
-      "local_theater_ids": [
-        "amc-alderwood-mall-16",
-        "amc-factoria-8",
-        "amc-kent-station-14",
-        "amc-pacific-place-11",
-        "amc-southcenter-16",
-        "amc-woodinville-12"
-      ],
-      "local_theaters": [
-        {
-          "theater_id": "amc-alderwood-mall-16",
-          "name": "AMC Alderwood Mall 16"
-        },
-        {
-          "theater_id": "amc-factoria-8",
-          "name": "AMC Factoria 8"
-        },
-        {
-          "theater_id": "amc-kent-station-14",
-          "name": "AMC Kent Station 14"
-        },
-        {
-          "theater_id": "amc-pacific-place-11",
-          "name": "AMC Pacific Place 11"
-        },
-        {
-          "theater_id": "amc-southcenter-16",
-          "name": "AMC Southcenter 16"
-        },
-        {
-          "theater_id": "amc-woodinville-12",
-          "name": "AMC Woodinville 12"
-        }
-      ],
-      "local_theater_count": 6,
-      "local_showtime_count": 502,
-      "evidence": {
-        "amc_coming_soon_catalog": true,
-        "amc_theater_booking": true,
-        "tmdb_us_theatrical": true,
-        "reel_seattle_scheduled": true
-      },
-      "classification": "confirmed_local",
-      "relevance_tier": "confirmed_local",
-      "user_visible": true,
-      "tmdb_popularity": 19.723,
-      "local_evidence_strength": "strong",
-      "relevance_reason": "confirmed_local_release_like",
-      "popularity_threshold_applied": null,
-      "local_booking_kind": "release_like",
-      "engagements": [
-        {
-          "kind": "other_engagement",
-          "title": "The Angry Birds Movie 3: Sensory Friendly Screening",
-          "amc_movie_id": "85777"
-        }
-      ],
-      "presentation": {
-        "kind": "film",
-        "source": "confirmed_enrichment",
-        "poster_url": "https://image.tmdb.org/t/p/w500/xyml31x5gu23tOMIFJ43XO4aTD6.jpg",
-        "poster_path": "/xyml31x5gu23tOMIFJ43XO4aTD6.jpg",
-        "backdrop_url": "https://image.tmdb.org/t/p/w780/ieAytQ8YcWEZGQpbBy7vHVddwd.jpg",
-        "backdrop_path": "/ieAytQ8YcWEZGQpbBy7vHVddwd.jpg",
-        "overview": "Red faces his greatest challenge yet—surviving fatherhood… while saving the world.",
-        "runtime_minutes": 96,
-        "rating": "PG",
-        "release_year": 2026
-      },
-      "identity": {
-        "method": "film_id",
-        "film_id_confirmed": true,
-        "tmdb_id_inferred": false,
-        "ambiguous": false,
-        "synthetic_film_group": false,
-        "variant_titles": [
-          "The Angry Birds Movie 3",
-          "The Angry Birds Movie 3 : Private Theatre Rental",
-          "The Angry Birds Movie 3: Sensory Friendly Screening"
-        ],
-        "contributing_sources": [
-          "amc_booking",
-          "amc_catalog",
-          "reel_seattle",
-          "tmdb"
-        ]
-      },
-      "source_metadata": {
-        "amc": {
-          "amc_movie_id": "79467",
-          "source_title": "The Angry Birds Movie 3",
-          "has_scheduled_showtimes": true,
-          "online_ticket_availability_date_utc": "2026-12-23T06:00:00Z",
-          "earliest_showing_utc": "2026-12-22T09:15:00Z",
-          "runtime_min": 98,
-          "mpaa_rating": "PG",
-          "genre": "ANIMATION",
-          "slug": "the-angry-birds-movie-3-79467",
-          "synopsis": "This holiday season, one angry bird will face his greatest challenge yet, surviving fatherhood - while saving the world!",
-          "poster_url": "https://amc-theatres-res.cloudinary.com/v1789643093/amc-cdn/production/2/movies/79500/79467/Poster/365700R1.jpg",
-          "hero_desktop_url": "https://amc-theatres-res.cloudinary.com/v1789643092/amc-cdn/production/2/movies/79500/79467/MovieStills/163925R9.jpg",
-          "hero_mobile_url": "https://amc-theatres-res.cloudinary.com/v1789643092/amc-cdn/production/2/movies/79500/79467/MovieStills/163925R9.jpg",
-          "presentation_category": "standard",
-          "is_special_presentation": false
-        },
-        "tmdb": {
-          "tmdb_id": 1300926,
-          "original_title": "The Angry Birds Movie 3",
-          "original_language": "en",
-          "popularity": 19.723,
-          "vote_count": 0,
-          "poster_path": "/xyml31x5gu23tOMIFJ43XO4aTD6.jpg",
-          "backdrop_path": null,
-          "overview": "Red faces his greatest challenge yet—surviving fatherhood… while saving the world.",
-          "has_poster": true,
-          "has_overview": true,
-          "quality_flags": []
-        }
-      },
-      "in_recommended": true
-    },
-    {
-      "film_id": null,
       "title": "Ghost Stories For Christmas",
       "join_key": "ghost-stories-for-christmas",
       "parent_film_keys": [
@@ -842,7 +704,7 @@
       "in_recommended": true
     },
     {
-      "film_id": null,
+      "film_id": "tmdb:1145110",
       "title": "King",
       "join_key": "king",
       "parent_film_keys": [
@@ -909,7 +771,7 @@
       "classification": "confirmed_local",
       "relevance_tier": "confirmed_local",
       "user_visible": true,
-      "tmdb_popularity": 11.036,
+      "tmdb_popularity": 10.954,
       "local_evidence_strength": "strong",
       "relevance_reason": "confirmed_local_release_like",
       "popularity_threshold_applied": null,
@@ -917,20 +779,20 @@
       "engagements": [],
       "presentation": {
         "kind": "film",
-        "source": "amc_catalog",
-        "poster_url": "https://amc-theatres-res.cloudinary.com/v1796333744/amc-cdn/content/general/xx40qlkr6ettk9skf1m3.jpg",
-        "poster_path": null,
-        "backdrop_url": null,
-        "backdrop_path": null,
-        "overview": "A deadly assassin navigates the underworld while confronting high-stakes emotional conflicts and a romantic relationship.",
+        "source": "confirmed_enrichment",
+        "poster_url": "https://image.tmdb.org/t/p/w500/Aq5J3pzesN7WJLIzEkWD2b4FqV9.jpg",
+        "poster_path": "/Aq5J3pzesN7WJLIzEkWD2b4FqV9.jpg",
+        "backdrop_url": "https://image.tmdb.org/t/p/w780/tInyP783MTHruydmJMSo7mfag1U.jpg",
+        "backdrop_path": "/tInyP783MTHruydmJMSo7mfag1U.jpg",
+        "overview": "Mentor and disciple embark on a perilous journey, pushing their survival skills to the limit against overwhelming odds and unforgiving environments.",
         "runtime_minutes": 197,
         "rating": "NR",
         "release_year": 2026
       },
       "identity": {
-        "method": "amc_movie_id",
-        "film_id_confirmed": false,
-        "tmdb_id_inferred": true,
+        "method": "film_id",
+        "film_id_confirmed": true,
+        "tmdb_id_inferred": false,
         "ambiguous": false,
         "synthetic_film_group": false,
         "variant_titles": [
@@ -965,9 +827,9 @@
           "tmdb_id": 1145110,
           "original_title": "किंग",
           "original_language": "hi",
-          "popularity": 11.036,
+          "popularity": 10.954,
           "vote_count": 0,
-          "poster_path": "/uc5E71MoVfDv1FqnU9Sbg5Wxf5d.jpg",
+          "poster_path": "/74fHULlTBMGGLusfFBVAkMAZbce.jpg",
           "backdrop_path": null,
           "overview": "Mentor and disciple embark on a perilous journey, pushing their survival skills to the limit against overwhelming odds and unforgiving environments.",
           "has_poster": true,
@@ -1065,6 +927,83 @@
     },
     {
       "film_id": null,
+      "title": "How the Grinch Stole Christmas",
+      "join_key": "how-the-grinch-stole-christmas",
+      "parent_film_keys": [
+        "how-the-grinch-stole-christmas"
+      ],
+      "showtime_film_keys": [
+        "how-the-grinch-stole-christmas"
+      ],
+      "tmdb_id": null,
+      "amc_movie_id": null,
+      "amc_movie_ids": [],
+      "expected_release_date": "2026-12-24",
+      "expected_release_date_source": "reel_seattle_first_local_screening",
+      "amc_catalog_release_date": null,
+      "tmdb_us_release_date": null,
+      "first_local_screening_date": "2026-12-24",
+      "first_local_screening_source": "reel_seattle_showtimes",
+      "local_status": "scheduled",
+      "local_theater_ids": [
+        "majestic-bay"
+      ],
+      "local_theaters": [
+        {
+          "theater_id": "majestic-bay",
+          "name": "Majestic Bay Theatres"
+        }
+      ],
+      "local_theater_count": 1,
+      "local_showtime_count": 6,
+      "evidence": {
+        "amc_coming_soon_catalog": false,
+        "amc_theater_booking": false,
+        "tmdb_us_theatrical": false,
+        "reel_seattle_scheduled": true
+      },
+      "classification": "confirmed_local",
+      "relevance_tier": "confirmed_local",
+      "user_visible": true,
+      "tmdb_popularity": null,
+      "local_evidence_strength": "strong",
+      "relevance_reason": "confirmed_local_ambiguous_retained",
+      "popularity_threshold_applied": null,
+      "local_booking_kind": "ambiguous_retained",
+      "engagements": [],
+      "presentation": {
+        "kind": "film",
+        "source": "fallback",
+        "poster_url": null,
+        "poster_path": null,
+        "backdrop_url": null,
+        "backdrop_path": null,
+        "overview": null,
+        "runtime_minutes": null,
+        "rating": null,
+        "release_year": 2026
+      },
+      "identity": {
+        "method": "join_key",
+        "film_id_confirmed": false,
+        "tmdb_id_inferred": false,
+        "ambiguous": false,
+        "synthetic_film_group": false,
+        "variant_titles": [
+          "How the Grinch Stole Christmas"
+        ],
+        "contributing_sources": [
+          "reel_seattle"
+        ]
+      },
+      "source_metadata": {
+        "amc": null,
+        "tmdb": null
+      },
+      "in_recommended": true
+    },
+    {
+      "film_id": null,
       "title": "Jumanji: Open World",
       "join_key": "jumanji-open-world",
       "parent_film_keys": [
@@ -1136,7 +1075,7 @@
       "classification": "confirmed_local",
       "relevance_tier": "confirmed_local",
       "user_visible": true,
-      "tmdb_popularity": 27.403,
+      "tmdb_popularity": 27.908,
       "local_evidence_strength": "strong",
       "relevance_reason": "confirmed_local_release_like",
       "popularity_threshold_applied": null,
@@ -1199,7 +1138,7 @@
           "tmdb_id": 1260649,
           "original_title": "Jumanji: Open World",
           "original_language": "en",
-          "popularity": 27.403,
+          "popularity": 27.908,
           "vote_count": 0,
           "poster_path": "/ntjF2gemedf3ZcWzARGt6cuZlnJ.jpg",
           "backdrop_path": null,
@@ -1235,6 +1174,7 @@
       "local_status": "scheduled",
       "local_theater_ids": [
         "amc-alderwood-mall-16",
+        "amc-factoria-8",
         "amc-kent-station-14",
         "amc-pacific-place-11",
         "amc-southcenter-16",
@@ -1244,6 +1184,10 @@
         {
           "theater_id": "amc-alderwood-mall-16",
           "name": "AMC Alderwood Mall 16"
+        },
+        {
+          "theater_id": "amc-factoria-8",
+          "name": "AMC Factoria 8"
         },
         {
           "theater_id": "amc-kent-station-14",
@@ -1262,8 +1206,8 @@
           "name": "AMC Woodinville 12"
         }
       ],
-      "local_theater_count": 5,
-      "local_showtime_count": 331,
+      "local_theater_count": 6,
+      "local_showtime_count": 370,
       "evidence": {
         "amc_coming_soon_catalog": true,
         "amc_theater_booking": true,
@@ -1273,7 +1217,7 @@
       "classification": "confirmed_local",
       "relevance_tier": "confirmed_local",
       "user_visible": true,
-      "tmdb_popularity": 7.266,
+      "tmdb_popularity": 7.797,
       "local_evidence_strength": "strong",
       "relevance_reason": "confirmed_local_release_like",
       "popularity_threshold_applied": null,
@@ -1329,7 +1273,7 @@
           "tmdb_id": 1372443,
           "original_title": "Mr. Irrelevant",
           "original_language": "en",
-          "popularity": 7.266,
+          "popularity": 7.797,
           "vote_count": 0,
           "poster_path": "/v9xESDLVKXw9CqzbzA7MNWs1ROT.jpg",
           "backdrop_path": null,
@@ -1475,7 +1419,7 @@
         }
       ],
       "local_theater_count": 6,
-      "local_showtime_count": 410,
+      "local_showtime_count": 425,
       "evidence": {
         "amc_coming_soon_catalog": true,
         "amc_theater_booking": true,
@@ -1602,7 +1546,7 @@
         }
       ],
       "local_theater_count": 7,
-      "local_showtime_count": 428,
+      "local_showtime_count": 444,
       "evidence": {
         "amc_coming_soon_catalog": true,
         "amc_theater_booking": true,
@@ -1612,7 +1556,7 @@
       "classification": "confirmed_local",
       "relevance_tier": "confirmed_local",
       "user_visible": true,
-      "tmdb_popularity": 16.063,
+      "tmdb_popularity": 18.106,
       "local_evidence_strength": "strong",
       "relevance_reason": "confirmed_local_release_like",
       "popularity_threshold_applied": null,
@@ -1668,7 +1612,7 @@
           "tmdb_id": 1421903,
           "original_title": "Werwulf",
           "original_language": "en",
-          "popularity": 16.063,
+          "popularity": 18.106,
           "vote_count": 0,
           "poster_path": "/imnkSt4PSQpxIuyiRpJCiLk3SZz.jpg",
           "backdrop_path": null,
@@ -1836,7 +1780,7 @@
           "source_title": "Athimanoharam",
           "has_scheduled_showtimes": true,
           "online_ticket_availability_date_utc": "2026-12-24T06:00:00Z",
-          "earliest_showing_utc": "2026-12-23T22:00:00Z",
+          "earliest_showing_utc": "2026-12-23T21:30:00Z",
           "runtime_min": 178,
           "mpaa_rating": "NR",
           "genre": "COMEDY",
@@ -1885,7 +1829,7 @@
       "classification": "amc_announced",
       "relevance_tier": "weak_national_only",
       "user_visible": true,
-      "tmdb_popularity": 2.459,
+      "tmdb_popularity": 2.568,
       "local_evidence_strength": "proxy",
       "relevance_reason": "amc_tmdb_proxy_below_popularity_threshold",
       "popularity_threshold_applied": 5.0,
@@ -1939,7 +1883,7 @@
           "tmdb_id": 1494621,
           "original_title": "దాదా",
           "original_language": "te",
-          "popularity": 2.459,
+          "popularity": 2.568,
           "vote_count": 0,
           "poster_path": "/qrxrHMOzgaHHVUYyT3jYCYHBwwz.jpg",
           "backdrop_path": null,
@@ -2140,7 +2084,7 @@
       "classification": "amc_announced",
       "relevance_tier": "strongly_expected",
       "user_visible": true,
-      "tmdb_popularity": 12.279,
+      "tmdb_popularity": 13.121,
       "local_evidence_strength": "proxy",
       "relevance_reason": "amc_tmdb_proxy_meets_popularity",
       "popularity_threshold_applied": 5.0,
@@ -2194,7 +2138,7 @@
           "tmdb_id": 1437981,
           "original_title": "Les Braves",
           "original_language": "fr",
-          "popularity": 12.279,
+          "popularity": 13.121,
           "vote_count": 39,
           "poster_path": "/zNXWZSpkcPIfhVuLcRFq9Pe1JU0.jpg",
           "backdrop_path": null,
@@ -2645,107 +2589,6 @@
           "is_special_presentation": true
         },
         "tmdb": null
-      },
-      "in_recommended": false
-    },
-    {
-      "film_id": null,
-      "title": "The Greatest Showdown",
-      "join_key": "greatest-showdown",
-      "parent_film_keys": [
-        "greatest-showdown"
-      ],
-      "showtime_film_keys": [],
-      "tmdb_id": 1726370,
-      "amc_movie_id": "85924",
-      "amc_movie_ids": [
-        "85924"
-      ],
-      "expected_release_date": "2026-12-25",
-      "expected_release_date_source": "amc_catalog_release_date",
-      "amc_catalog_release_date": "2026-12-25",
-      "tmdb_us_release_date": "2026-12-22",
-      "first_local_screening_date": null,
-      "first_local_screening_source": null,
-      "local_status": "not_announced",
-      "local_theater_ids": [],
-      "local_theaters": [],
-      "local_theater_count": 0,
-      "local_showtime_count": 0,
-      "evidence": {
-        "amc_coming_soon_catalog": true,
-        "amc_theater_booking": false,
-        "tmdb_us_theatrical": true,
-        "reel_seattle_scheduled": false
-      },
-      "classification": "amc_announced",
-      "relevance_tier": "weak_national_only",
-      "user_visible": true,
-      "tmdb_popularity": 2.197,
-      "local_evidence_strength": "proxy",
-      "relevance_reason": "amc_tmdb_proxy_below_popularity_threshold",
-      "popularity_threshold_applied": 5.0,
-      "local_booking_kind": null,
-      "engagements": [],
-      "presentation": {
-        "kind": "film",
-        "source": "inferred_tmdb",
-        "poster_url": "https://image.tmdb.org/t/p/w500/sPGkHD6mF3IFmNHfSw7EkjbGw2F.jpg",
-        "poster_path": "/sPGkHD6mF3IFmNHfSw7EkjbGw2F.jpg",
-        "backdrop_url": null,
-        "backdrop_path": null,
-        "overview": "\"Fate has a funny way of playing with people. Rival neighbors and sworn enemies, Queenie and Kingston, dream of finally getting away from each other. \n\nTheir chance comes when they both buy a new house, only to discover that they bought the same property and were both victims of a scam.\n\nForced to share the same home, they must set their differences aside and work together to get their money back.\nBut before they can finally part ways for good, can they survive living with the one person they hate the most?\"",
-        "runtime_minutes": null,
-        "rating": "NR",
-        "release_year": 2026
-      },
-      "identity": {
-        "method": "amc_movie_id",
-        "film_id_confirmed": false,
-        "tmdb_id_inferred": true,
-        "ambiguous": false,
-        "synthetic_film_group": false,
-        "variant_titles": [
-          "The Greatest Showdown"
-        ],
-        "contributing_sources": [
-          "amc_catalog",
-          "tmdb"
-        ]
-      },
-      "source_metadata": {
-        "amc": {
-          "amc_movie_id": "85924",
-          "source_title": "The Greatest Showdown",
-          "has_scheduled_showtimes": false,
-          "online_ticket_availability_date_utc": "2026-12-25T06:00:00Z",
-          "earliest_showing_utc": null,
-          "runtime_min": null,
-          "mpaa_rating": "NR",
-          "genre": "COMEDY",
-          "slug": "the-greatest-showdown-85924",
-          "synopsis": "\"Fate has a funny way of playing with people. Rival neighbors and sworn enemies, Queenie and Kingston, dream of finally getting away from each other. \n\nTheir chance comes when they both buy a new house, only to discover that they bought the same property and were both victims of a scam.\n\nForced to share the same home, they must set their differences aside and work together to get their money back.\nBut before they can finally part ways for good, can they survive living with the one person they hate the most?\"",
-          "poster_url": null,
-          "hero_desktop_url": null,
-          "hero_mobile_url": null,
-          "presentation_category": "standard",
-          "is_special_presentation": false
-        },
-        "tmdb": {
-          "tmdb_id": 1726370,
-          "original_title": "The Greatest Showdown",
-          "original_language": "tl",
-          "popularity": 2.197,
-          "vote_count": 0,
-          "poster_path": "/sPGkHD6mF3IFmNHfSw7EkjbGw2F.jpg",
-          "backdrop_path": null,
-          "overview": "After an explosive first encounter, two business owners become rivals. Their all-out war may cost them everything they've worked for.",
-          "has_poster": true,
-          "has_overview": true,
-          "quality_flags": [
-            "no_votes_and_low_popularity"
-          ]
-        }
       },
       "in_recommended": false
     },
@@ -3558,7 +3401,7 @@
       "classification": "amc_announced",
       "relevance_tier": "strongly_expected",
       "user_visible": true,
-      "tmdb_popularity": 5.836,
+      "tmdb_popularity": 5.179,
       "local_evidence_strength": "proxy",
       "relevance_reason": "amc_tmdb_proxy_meets_popularity",
       "popularity_threshold_applied": 5.0,
@@ -3612,7 +3455,7 @@
           "tmdb_id": 1591675,
           "original_title": "ルックバック",
           "original_language": "ja",
-          "popularity": 5.836,
+          "popularity": 5.179,
           "vote_count": 85,
           "poster_path": "/sxiJhMNTBRvQgMnB9H4VIVdQfW9.jpg",
           "backdrop_path": null,
@@ -3620,6 +3463,133 @@
           "has_poster": true,
           "has_overview": true,
           "quality_flags": []
+        }
+      },
+      "in_recommended": true
+    },
+    {
+      "film_id": null,
+      "title": "Pendulum",
+      "join_key": "pendulum",
+      "parent_film_keys": [
+        "pendulum"
+      ],
+      "showtime_film_keys": [
+        "pendulum"
+      ],
+      "tmdb_id": 1380163,
+      "amc_movie_id": "82510",
+      "amc_movie_ids": [
+        "82510"
+      ],
+      "expected_release_date": "2026-12-31",
+      "expected_release_date_source": "reel_seattle_first_local_screening",
+      "amc_catalog_release_date": "2027-01-01",
+      "tmdb_us_release_date": "2027-01-01",
+      "first_local_screening_date": "2026-12-31",
+      "first_local_screening_source": "amc_theater_booking",
+      "local_status": "scheduled",
+      "local_theater_ids": [
+        "amc-alderwood-mall-16",
+        "amc-kent-station-14",
+        "amc-southcenter-16",
+        "amc-woodinville-12"
+      ],
+      "local_theaters": [
+        {
+          "theater_id": "amc-alderwood-mall-16",
+          "name": "AMC Alderwood Mall 16"
+        },
+        {
+          "theater_id": "amc-kent-station-14",
+          "name": "AMC Kent Station 14"
+        },
+        {
+          "theater_id": "amc-southcenter-16",
+          "name": "AMC Southcenter 16"
+        },
+        {
+          "theater_id": "amc-woodinville-12",
+          "name": "AMC Woodinville 12"
+        }
+      ],
+      "local_theater_count": 4,
+      "local_showtime_count": 28,
+      "evidence": {
+        "amc_coming_soon_catalog": true,
+        "amc_theater_booking": true,
+        "tmdb_us_theatrical": true,
+        "reel_seattle_scheduled": true
+      },
+      "classification": "confirmed_local",
+      "relevance_tier": "confirmed_local",
+      "user_visible": true,
+      "tmdb_popularity": 2.67,
+      "local_evidence_strength": "strong",
+      "relevance_reason": "confirmed_local_release_like",
+      "popularity_threshold_applied": null,
+      "local_booking_kind": "release_like",
+      "engagements": [],
+      "presentation": {
+        "kind": "film",
+        "source": "amc_catalog",
+        "poster_url": "https://amc-theatres-res.cloudinary.com/v1796832942/amc-cdn/content/general/n6zzzofcfmfiakyowvww.jpg",
+        "poster_path": null,
+        "backdrop_url": "https://amc-theatres-res.cloudinary.com/v1794053492/amc-cdn/production/2/movies/82500/82510/MovieStills/379126R2.jpg",
+        "backdrop_path": null,
+        "overview": "Married couple Patrick (Gordon-Levitt) and Abigail (Dynevor) travel to a secluded New Mexico retreat seeking healing after a traumatic event. But as Abigail falls deeper under the influence of the retreat's enigmatic leader (Weaver), Patrick begins to suspect something far more sinister lurks beneath the group's spiritual promises. As paranoia spirals into terror, the couple uncovers a horrifying truth that may consume them both before they can escape.",
+        "runtime_minutes": 109,
+        "rating": "R",
+        "release_year": 2026
+      },
+      "identity": {
+        "method": "amc_movie_id",
+        "film_id_confirmed": false,
+        "tmdb_id_inferred": true,
+        "ambiguous": false,
+        "synthetic_film_group": false,
+        "variant_titles": [
+          "Pendulum"
+        ],
+        "contributing_sources": [
+          "amc_booking",
+          "amc_catalog",
+          "reel_seattle",
+          "tmdb"
+        ]
+      },
+      "source_metadata": {
+        "amc": {
+          "amc_movie_id": "82510",
+          "source_title": "Pendulum",
+          "has_scheduled_showtimes": true,
+          "online_ticket_availability_date_utc": "2027-01-01T06:00:00Z",
+          "earliest_showing_utc": "2026-12-31T12:00:00Z",
+          "runtime_min": 109,
+          "mpaa_rating": "R",
+          "genre": "HORROR",
+          "slug": "pendulum-82510",
+          "synopsis": "Married couple Patrick (Gordon-Levitt) and Abigail (Dynevor) travel to a secluded New Mexico retreat seeking healing after a traumatic event. But as Abigail falls deeper under the influence of the retreat's enigmatic leader (Weaver), Patrick begins to suspect something far more sinister lurks beneath the group's spiritual promises. As paranoia spirals into terror, the couple uncovers a horrifying truth that may consume them both before they can escape.",
+          "poster_url": "https://amc-theatres-res.cloudinary.com/v1796832942/amc-cdn/content/general/n6zzzofcfmfiakyowvww.jpg",
+          "hero_desktop_url": "https://amc-theatres-res.cloudinary.com/v1794053492/amc-cdn/production/2/movies/82500/82510/MovieStills/379126R2.jpg",
+          "hero_mobile_url": "https://amc-theatres-res.cloudinary.com/v1794053492/amc-cdn/production/2/movies/82500/82510/MovieStills/379126R2.jpg",
+          "presentation_category": "standard",
+          "is_special_presentation": false
+        },
+        "tmdb": {
+          "tmdb_id": 1380163,
+          "original_title": "Pendulum",
+          "original_language": "en",
+          "popularity": 2.67,
+          "vote_count": 0,
+          "poster_path": "/zspiaAnb9UPvmo3q1tPbqNSR0NI.jpg",
+          "backdrop_path": null,
+          "overview": "As Abigail falls under the spell of a new-age retreat leader, Patrick's paranoia and fear intensifies. Is he losing his wife to a cult, or losing his mind? He must determine what's real before it’s too late.",
+          "has_poster": true,
+          "has_overview": true,
+          "quality_flags": [
+            "no_votes_and_low_popularity"
+          ]
         }
       },
       "in_recommended": true
@@ -4047,21 +4017,21 @@
     },
     {
       "film_id": null,
-      "title": "Pendulum",
-      "join_key": "pendulum",
+      "title": "VISA - Vintara Saradaga",
+      "join_key": "visa-vintara-saradaga",
       "parent_film_keys": [
-        "pendulum"
+        "visa-vintara-saradaga"
       ],
       "showtime_film_keys": [],
-      "tmdb_id": 1380163,
-      "amc_movie_id": "82510",
+      "tmdb_id": null,
+      "amc_movie_id": "85937",
       "amc_movie_ids": [
-        "82510"
+        "85937"
       ],
       "expected_release_date": "2027-01-01",
       "expected_release_date_source": "amc_catalog_release_date",
       "amc_catalog_release_date": "2027-01-01",
-      "tmdb_us_release_date": "2027-01-01",
+      "tmdb_us_release_date": null,
       "first_local_screening_date": null,
       "first_local_screening_source": null,
       "local_status": "not_announced",
@@ -4072,86 +4042,71 @@
       "evidence": {
         "amc_coming_soon_catalog": true,
         "amc_theater_booking": false,
-        "tmdb_us_theatrical": true,
+        "tmdb_us_theatrical": false,
         "reel_seattle_scheduled": false
       },
       "classification": "amc_announced",
       "relevance_tier": "weak_national_only",
       "user_visible": true,
-      "tmdb_popularity": 2.358,
-      "local_evidence_strength": "proxy",
-      "relevance_reason": "amc_tmdb_proxy_below_popularity_threshold",
-      "popularity_threshold_applied": 5.0,
+      "tmdb_popularity": null,
+      "local_evidence_strength": "weak",
+      "relevance_reason": "national_amc_without_tmdb",
+      "popularity_threshold_applied": null,
       "local_booking_kind": null,
       "engagements": [],
       "presentation": {
         "kind": "film",
         "source": "amc_catalog",
-        "poster_url": "https://amc-theatres-res.cloudinary.com/v1796832942/amc-cdn/content/general/n6zzzofcfmfiakyowvww.jpg",
+        "poster_url": null,
         "poster_path": null,
-        "backdrop_url": "https://amc-theatres-res.cloudinary.com/v1794053492/amc-cdn/production/2/movies/82500/82510/MovieStills/379126R2.jpg",
+        "backdrop_url": null,
         "backdrop_path": null,
-        "overview": "Married couple Patrick (Gordon-Levitt) and Abigail (Dynevor) travel to a secluded New Mexico retreat seeking healing after a traumatic event. But as Abigail falls deeper under the influence of the retreat's enigmatic leader (Weaver), Patrick begins to suspect something far more sinister lurks beneath the group's spiritual promises. As paranoia spirals into terror, the couple uncovers a horrifying truth that may consume them both before they can escape.",
-        "runtime_minutes": 109,
-        "rating": "R",
+        "overview": "VISA ? Vintara Saradaga is a youthful romantic comedy entertainer set against the backdrop of the United States, exploring the lives, relationships, aspirations and challenges of Indian students living abroad. Featuring Ashok Galla, Sri Gouri Priya, Rahul Vijay and Shivathmika Rajasekhar, the film blends relatable humor, romance and emotional storytelling.",
+        "runtime_minutes": 150,
+        "rating": "NR",
         "release_year": 2027
       },
       "identity": {
         "method": "amc_movie_id",
         "film_id_confirmed": false,
-        "tmdb_id_inferred": true,
+        "tmdb_id_inferred": false,
         "ambiguous": false,
         "synthetic_film_group": false,
         "variant_titles": [
-          "Pendulum"
+          "VISA - Vintara Saradaga"
         ],
         "contributing_sources": [
-          "amc_catalog",
-          "tmdb"
+          "amc_catalog"
         ]
       },
       "source_metadata": {
         "amc": {
-          "amc_movie_id": "82510",
-          "source_title": "Pendulum",
-          "has_scheduled_showtimes": true,
+          "amc_movie_id": "85937",
+          "source_title": "VISA - Vintara Saradaga",
+          "has_scheduled_showtimes": false,
           "online_ticket_availability_date_utc": "2027-01-01T06:00:00Z",
-          "earliest_showing_utc": "2026-12-31T12:00:00Z",
-          "runtime_min": 109,
-          "mpaa_rating": "R",
-          "genre": "HORROR",
-          "slug": "pendulum-82510",
-          "synopsis": "Married couple Patrick (Gordon-Levitt) and Abigail (Dynevor) travel to a secluded New Mexico retreat seeking healing after a traumatic event. But as Abigail falls deeper under the influence of the retreat's enigmatic leader (Weaver), Patrick begins to suspect something far more sinister lurks beneath the group's spiritual promises. As paranoia spirals into terror, the couple uncovers a horrifying truth that may consume them both before they can escape.",
-          "poster_url": "https://amc-theatres-res.cloudinary.com/v1796832942/amc-cdn/content/general/n6zzzofcfmfiakyowvww.jpg",
-          "hero_desktop_url": "https://amc-theatres-res.cloudinary.com/v1794053492/amc-cdn/production/2/movies/82500/82510/MovieStills/379126R2.jpg",
-          "hero_mobile_url": "https://amc-theatres-res.cloudinary.com/v1794053492/amc-cdn/production/2/movies/82500/82510/MovieStills/379126R2.jpg",
+          "earliest_showing_utc": null,
+          "runtime_min": 150,
+          "mpaa_rating": "NR",
+          "genre": "COMEDY",
+          "slug": "visa-vintara-saradaga-85937",
+          "synopsis": "VISA ? Vintara Saradaga is a youthful romantic comedy entertainer set against the backdrop of the United States, exploring the lives, relationships, aspirations and challenges of Indian students living abroad. Featuring Ashok Galla, Sri Gouri Priya, Rahul Vijay and Shivathmika Rajasekhar, the film blends relatable humor, romance and emotional storytelling.",
+          "poster_url": null,
+          "hero_desktop_url": null,
+          "hero_mobile_url": null,
           "presentation_category": "standard",
           "is_special_presentation": false
         },
-        "tmdb": {
-          "tmdb_id": 1380163,
-          "original_title": "Pendulum",
-          "original_language": "en",
-          "popularity": 2.358,
-          "vote_count": 0,
-          "poster_path": "/zspiaAnb9UPvmo3q1tPbqNSR0NI.jpg",
-          "backdrop_path": null,
-          "overview": "As Abigail falls under the spell of a new-age retreat leader, Patrick's paranoia and fear intensifies. Is he losing his wife to a cult, or losing his mind? He must determine what's real before it’s too late.",
-          "has_poster": true,
-          "has_overview": true,
-          "quality_flags": [
-            "no_votes_and_low_popularity"
-          ]
-        }
+        "tmdb": null
       },
       "in_recommended": false
     },
     {
       "film_id": null,
-      "title": "Puella Magi Madoka Magica the Movie Part III: The Rebellion Story (2013)",
-      "join_key": "puella-magi-madoka-magica-the-movie-part-iii-the-rebellion-story-2013",
+      "title": "Puella Magi Madoka Magica the Movie -Rebellion-",
+      "join_key": "puella-magi-madoka-magica-the-movie-rebellion",
       "parent_film_keys": [
-        "amc-movie-85840"
+        "puella-magi-madoka-magica-the-movie-rebellion"
       ],
       "showtime_film_keys": [],
       "tmdb_id": null,
@@ -4184,11 +4139,17 @@
       "relevance_reason": "national_amc_without_tmdb",
       "popularity_threshold_applied": null,
       "local_booking_kind": null,
-      "engagements": [],
+      "engagements": [
+        {
+          "kind": "other_engagement",
+          "title": "Puella Magi Madoka Magica the Movie -Rebellion-",
+          "amc_movie_id": "85840"
+        }
+      ],
       "presentation": {
         "kind": "film",
         "source": "amc_catalog",
-        "poster_url": null,
+        "poster_url": "https://amc-theatres-res.cloudinary.com/v1797354298/amc-cdn/content/general/izibpgjw3w9qqxddcrgo.webp",
         "poster_path": null,
         "backdrop_url": null,
         "backdrop_path": null,
@@ -4202,9 +4163,9 @@
         "film_id_confirmed": false,
         "tmdb_id_inferred": false,
         "ambiguous": false,
-        "synthetic_film_group": false,
+        "synthetic_film_group": true,
         "variant_titles": [
-          "Puella Magi Madoka Magica the Movie Part III: The Rebellion Story (2013)"
+          "Puella Magi Madoka Magica the Movie -Rebellion-"
         ],
         "contributing_sources": [
           "amc_catalog"
@@ -4213,20 +4174,20 @@
       "source_metadata": {
         "amc": {
           "amc_movie_id": "85840",
-          "source_title": "Puella Magi Madoka Magica the Movie Part III: The Rebellion Story (2013)",
+          "source_title": "Puella Magi Madoka Magica the Movie -Rebellion-",
           "has_scheduled_showtimes": false,
           "online_ticket_availability_date_utc": "2027-01-02T06:00:00Z",
           "earliest_showing_utc": null,
           "runtime_min": 116,
           "mpaa_rating": "NR",
           "genre": "ANIMATION",
-          "slug": "puella-magi-madoka-magica-the-movie-part-iii-the-rebellion-story-2013-85840",
+          "slug": "puella-magi-madoka-magica-the-movie-rebellion-85840",
           "synopsis": "Coming from a happy life, Madoka transforms into a higher being who guides the magical warriors, saving them from despair. Their sacrifice breaks the cycle of cruel fate that kept them tied, freeing them from tragedy.",
-          "poster_url": null,
+          "poster_url": "https://amc-theatres-res.cloudinary.com/v1797354298/amc-cdn/content/general/izibpgjw3w9qqxddcrgo.webp",
           "hero_desktop_url": null,
           "hero_mobile_url": null,
-          "presentation_category": "standard",
-          "is_special_presentation": false
+          "presentation_category": "concert_or_event",
+          "is_special_presentation": true
         },
         "tmdb": null
       },
@@ -4435,7 +4396,7 @@
       "classification": "confirmed_local",
       "relevance_tier": "confirmed_local",
       "user_visible": true,
-      "tmdb_popularity": 2.222,
+      "tmdb_popularity": 2.173,
       "local_evidence_strength": "strong",
       "relevance_reason": "confirmed_local_release_like",
       "popularity_threshold_applied": null,
@@ -4473,7 +4434,7 @@
           "tmdb_id": 1498915,
           "original_title": "그녀가 돌아온 날",
           "original_language": "ko",
-          "popularity": 2.222,
+          "popularity": 2.173,
           "vote_count": 8,
           "poster_path": "/18Ba4BbB9AgDVBTAPw0DNXSJXTr.jpg",
           "backdrop_path": null,
@@ -4939,7 +4900,7 @@
       "classification": "amc_announced",
       "relevance_tier": "weak_national_only",
       "user_visible": true,
-      "tmdb_popularity": 1.945,
+      "tmdb_popularity": 1.678,
       "local_evidence_strength": "proxy",
       "relevance_reason": "amc_tmdb_proxy_below_popularity_threshold",
       "popularity_threshold_applied": 5.0,
@@ -4993,7 +4954,7 @@
           "tmdb_id": 1029639,
           "original_title": "Billy Knight",
           "original_language": "en",
-          "popularity": 1.945,
+          "popularity": 1.678,
           "vote_count": 0,
           "poster_path": "/aiva43A64GM59u2rUYc9HK02NP7.jpg",
           "backdrop_path": null,
@@ -5127,7 +5088,7 @@
       "classification": "amc_announced",
       "relevance_tier": "weak_national_only",
       "user_visible": true,
-      "tmdb_popularity": 2.844,
+      "tmdb_popularity": 3.236,
       "local_evidence_strength": "proxy",
       "relevance_reason": "amc_tmdb_proxy_below_popularity_threshold",
       "popularity_threshold_applied": 5.0,
@@ -5172,7 +5133,7 @@
           "source_title": "Cloud Girl",
           "has_scheduled_showtimes": true,
           "online_ticket_availability_date_utc": "2027-01-08T06:00:00Z",
-          "earliest_showing_utc": "2027-01-08T13:15:00Z",
+          "earliest_showing_utc": "2027-01-08T12:00:00Z",
           "runtime_min": 87,
           "mpaa_rating": "PG",
           "genre": "ANIMATION",
@@ -5188,7 +5149,7 @@
           "tmdb_id": 1151265,
           "original_title": "La Fille dans les nuages",
           "original_language": "fr",
-          "popularity": 2.844,
+          "popularity": 3.236,
           "vote_count": 1,
           "poster_path": "/5cyVbwgVNFzCEfqxQ0ZikyUTCUR.jpg",
           "backdrop_path": null,
@@ -5233,7 +5194,7 @@
       "classification": "amc_announced",
       "relevance_tier": "weak_national_only",
       "user_visible": true,
-      "tmdb_popularity": 3.14,
+      "tmdb_popularity": 3.669,
       "local_evidence_strength": "proxy",
       "relevance_reason": "amc_tmdb_proxy_below_popularity_threshold",
       "popularity_threshold_applied": 5.0,
@@ -5287,7 +5248,7 @@
           "tmdb_id": 1214368,
           "original_title": "गोलमाल ५",
           "original_language": "hi",
-          "popularity": 3.14,
+          "popularity": 3.669,
           "vote_count": 0,
           "poster_path": "/c6AME5gEwnEyEaoz7rwuMs6N7aN.jpg",
           "backdrop_path": null,
@@ -5332,7 +5293,7 @@
       "classification": "amc_announced",
       "relevance_tier": "weak_national_only",
       "user_visible": true,
-      "tmdb_popularity": 1.473,
+      "tmdb_popularity": 1.385,
       "local_evidence_strength": "proxy",
       "relevance_reason": "amc_tmdb_proxy_below_popularity_threshold",
       "popularity_threshold_applied": 5.0,
@@ -5386,7 +5347,7 @@
           "tmdb_id": 1091227,
           "original_title": "Hurricanna",
           "original_language": "en",
-          "popularity": 1.473,
+          "popularity": 1.385,
           "vote_count": 0,
           "poster_path": "/a2plpf491COUX1j3vei3wkgZmlo.jpg",
           "backdrop_path": null,
@@ -5433,7 +5394,7 @@
       "classification": "amc_announced",
       "relevance_tier": "weak_national_only",
       "user_visible": true,
-      "tmdb_popularity": 0.854,
+      "tmdb_popularity": 0.999,
       "local_evidence_strength": "proxy",
       "relevance_reason": "amc_tmdb_proxy_below_popularity_threshold",
       "popularity_threshold_applied": 5.0,
@@ -5487,7 +5448,7 @@
           "tmdb_id": 1601885,
           "original_title": "寒夜灯柱",
           "original_language": "zh",
-          "popularity": 0.854,
+          "popularity": 0.999,
           "vote_count": 0,
           "poster_path": "/7G9LpBvpUQXz0IlAodOLMb7zawq.jpg",
           "backdrop_path": null,
@@ -5622,7 +5583,7 @@
       "classification": "amc_announced",
       "relevance_tier": "strongly_expected",
       "user_visible": true,
-      "tmdb_popularity": 12.606,
+      "tmdb_popularity": 12.465,
       "local_evidence_strength": "proxy",
       "relevance_reason": "amc_tmdb_proxy_meets_popularity",
       "popularity_threshold_applied": 5.0,
@@ -5683,7 +5644,7 @@
           "tmdb_id": 1440769,
           "original_title": "The Beekeeper 2",
           "original_language": "en",
-          "popularity": 12.606,
+          "popularity": 12.465,
           "vote_count": 0,
           "poster_path": "/xlutnD8qZkrZmaDVyzIRCJlrUPp.jpg",
           "backdrop_path": null,
@@ -5882,7 +5843,7 @@
       "classification": "amc_announced",
       "relevance_tier": "weak_national_only",
       "user_visible": true,
-      "tmdb_popularity": 1.52,
+      "tmdb_popularity": 1.39,
       "local_evidence_strength": "proxy",
       "relevance_reason": "amc_tmdb_proxy_below_popularity_threshold",
       "popularity_threshold_applied": 5.0,
@@ -5920,7 +5881,7 @@
           "source_title": "January 12 Vidudala",
           "has_scheduled_showtimes": true,
           "online_ticket_availability_date_utc": "2027-01-12T06:00:00Z",
-          "earliest_showing_utc": "2027-01-11T12:15:00Z",
+          "earliest_showing_utc": "2027-01-11T11:00:00Z",
           "runtime_min": 150,
           "mpaa_rating": "NR",
           "genre": "COMEDY",
@@ -5936,7 +5897,7 @@
           "tmdb_id": 1632665,
           "original_title": "జనవరి 12 విడుదల",
           "original_language": "te",
-          "popularity": 1.52,
+          "popularity": 1.39,
           "vote_count": 0,
           "poster_path": "/m6QQ7RcgG0Hw8jyvBDFfVmIx5Qd.jpg",
           "backdrop_path": null,
@@ -6342,7 +6303,7 @@
       "classification": "confirmed_local",
       "relevance_tier": "confirmed_local",
       "user_visible": true,
-      "tmdb_popularity": 2.305,
+      "tmdb_popularity": 2.1,
       "local_evidence_strength": "strong",
       "relevance_reason": "confirmed_local_release_like",
       "popularity_threshold_applied": null,
@@ -6398,7 +6359,7 @@
           "tmdb_id": 1450980,
           "original_title": "FING!",
           "original_language": "en",
-          "popularity": 2.305,
+          "popularity": 2.1,
           "vote_count": 0,
           "poster_path": "/elU9AqbqBnMFv3wbvBbJkQnUGWC.jpg",
           "backdrop_path": null,
@@ -6500,6 +6461,92 @@
     },
     {
       "film_id": null,
+      "title": "Pocket Novel",
+      "join_key": "pocket-novel",
+      "parent_film_keys": [
+        "pocket-novel"
+      ],
+      "showtime_film_keys": [],
+      "tmdb_id": null,
+      "amc_movie_id": "85934",
+      "amc_movie_ids": [
+        "85934"
+      ],
+      "expected_release_date": "2027-01-14",
+      "expected_release_date_source": "amc_catalog_release_date",
+      "amc_catalog_release_date": "2027-01-14",
+      "tmdb_us_release_date": null,
+      "first_local_screening_date": null,
+      "first_local_screening_source": null,
+      "local_status": "not_announced",
+      "local_theater_ids": [],
+      "local_theaters": [],
+      "local_theater_count": 0,
+      "local_showtime_count": 0,
+      "evidence": {
+        "amc_coming_soon_catalog": true,
+        "amc_theater_booking": false,
+        "tmdb_us_theatrical": false,
+        "reel_seattle_scheduled": false
+      },
+      "classification": "amc_announced",
+      "relevance_tier": "weak_national_only",
+      "user_visible": true,
+      "tmdb_popularity": null,
+      "local_evidence_strength": "weak",
+      "relevance_reason": "national_amc_without_tmdb",
+      "popularity_threshold_applied": null,
+      "local_booking_kind": null,
+      "engagements": [],
+      "presentation": {
+        "kind": "film",
+        "source": "amc_catalog",
+        "poster_url": null,
+        "poster_path": null,
+        "backdrop_url": null,
+        "backdrop_path": null,
+        "overview": null,
+        "runtime_minutes": 160,
+        "rating": "NR",
+        "release_year": 2027
+      },
+      "identity": {
+        "method": "amc_movie_id",
+        "film_id_confirmed": false,
+        "tmdb_id_inferred": false,
+        "ambiguous": false,
+        "synthetic_film_group": false,
+        "variant_titles": [
+          "Pocket Novel"
+        ],
+        "contributing_sources": [
+          "amc_catalog"
+        ]
+      },
+      "source_metadata": {
+        "amc": {
+          "amc_movie_id": "85934",
+          "source_title": "Pocket Novel",
+          "has_scheduled_showtimes": false,
+          "online_ticket_availability_date_utc": "2027-01-14T06:00:00Z",
+          "earliest_showing_utc": null,
+          "runtime_min": 160,
+          "mpaa_rating": "NR",
+          "genre": "SUSPENSE",
+          "slug": "pocket-novel-85934",
+          "synopsis": null,
+          "poster_url": null,
+          "hero_desktop_url": null,
+          "hero_mobile_url": null,
+          "presentation_category": "standard",
+          "is_special_presentation": false
+        },
+        "tmdb": null
+      },
+      "in_recommended": false
+    },
+    {
+      "film_id": null,
       "title": "Children of Blood and Bone",
       "join_key": "children-of-blood-and-bone",
       "parent_film_keys": [
@@ -6534,7 +6581,7 @@
       "classification": "amc_announced",
       "relevance_tier": "strongly_expected",
       "user_visible": true,
-      "tmdb_popularity": 6.247,
+      "tmdb_popularity": 6.606,
       "local_evidence_strength": "proxy",
       "relevance_reason": "amc_tmdb_proxy_meets_popularity",
       "popularity_threshold_applied": 5.0,
@@ -6596,7 +6643,7 @@
           "tmdb_id": 621304,
           "original_title": "Children of Blood and Bone",
           "original_language": "en",
-          "popularity": 6.247,
+          "popularity": 6.606,
           "vote_count": 0,
           "poster_path": "/2Sh2uCJNwlaMxYqBO0Yu8Yd5DeE.jpg",
           "backdrop_path": null,
@@ -7157,7 +7204,7 @@
       "classification": "amc_announced",
       "relevance_tier": "weak_national_only",
       "user_visible": true,
-      "tmdb_popularity": 4.161,
+      "tmdb_popularity": 4.352,
       "local_evidence_strength": "proxy",
       "relevance_reason": "amc_tmdb_proxy_below_popularity_threshold",
       "popularity_threshold_applied": 5.0,
@@ -7211,7 +7258,7 @@
           "tmdb_id": 1520592,
           "original_title": "River",
           "original_language": "en",
-          "popularity": 4.161,
+          "popularity": 4.352,
           "vote_count": 0,
           "poster_path": "/xe9V5utoUjyb92g5eBWbro1MSKd.jpg",
           "backdrop_path": null,
@@ -7452,7 +7499,7 @@
       "classification": "confirmed_local",
       "relevance_tier": "confirmed_local",
       "user_visible": true,
-      "tmdb_popularity": 10.207,
+      "tmdb_popularity": 9.717,
       "local_evidence_strength": "strong",
       "relevance_reason": "confirmed_local_release_like",
       "popularity_threshold_applied": null,
@@ -7520,7 +7567,7 @@
           "tmdb_id": 822653,
           "original_title": "劇場版 魔法少女まどか☆マギカ〈ワルプルギスの廻天〉",
           "original_language": "ja",
-          "popularity": 10.207,
+          "popularity": 9.717,
           "vote_count": 13,
           "poster_path": "/g4kCd4rMuN7G3VQQDUT6mLbrBqQ.jpg",
           "backdrop_path": null,
@@ -7533,7 +7580,7 @@
       "in_recommended": true
     },
     {
-      "film_id": null,
+      "film_id": "tmdb:11299",
       "title": "Cowboy Bebop: The Movie",
       "join_key": "cowboy-bebop-the-movie",
       "parent_film_keys": [
@@ -7542,7 +7589,7 @@
       "showtime_film_keys": [
         "cowboy-bebop-the-movie"
       ],
-      "tmdb_id": null,
+      "tmdb_id": 11299,
       "amc_movie_id": "85850",
       "amc_movie_ids": [
         "85850"
@@ -7592,19 +7639,19 @@
       "engagements": [],
       "presentation": {
         "kind": "film",
-        "source": "amc_catalog",
-        "poster_url": null,
-        "poster_path": null,
-        "backdrop_url": null,
-        "backdrop_path": null,
-        "overview": "Guests under 17 must be accompanied by a guardian who is 21 or older. Please be prepared to show ID at the theatre. Mars is under siege! Just before Halloween 2071, a terrorist bomb destroys a tanker truck on Highway One, close to a densely populated crater city. There are casualties up to half a mile from the blast. 500 killed or injured by what appears to be a biochemical weapon. The rewards for the bombers capture is massive and there are four humans and a dog who really need the money. Down on their luck as usual, the crew of the Bebop get on the case.",
-        "runtime_minutes": 118,
-        "rating": null,
-        "release_year": 2027
+        "source": "confirmed_enrichment",
+        "poster_url": "https://image.tmdb.org/t/p/w500/34H5bsNc0EPILVr49TfOYXj50qV.jpg",
+        "poster_path": "/34H5bsNc0EPILVr49TfOYXj50qV.jpg",
+        "backdrop_url": "https://image.tmdb.org/t/p/w780/19EKawKy1Z7nUJMhQE28XBL6Guc.jpg",
+        "backdrop_path": "/19EKawKy1Z7nUJMhQE28XBL6Guc.jpg",
+        "overview": "The year is 2071. Following a terrorist bombing, a deadly virus is released on the populace of Mars and the government has issued the largest bounty in history, for the capture of whoever is behind it. The bounty hunter crew of the spaceship Bebop; Spike, Faye, Jet and Ed, take the case with hopes of cashing in the bounty. However, the mystery surrounding the man responsible, Vincent, goes deeper than they ever imagined, and they aren't the only ones hunting him.",
+        "runtime_minutes": 115,
+        "rating": "R",
+        "release_year": 2001
       },
       "identity": {
-        "method": "amc_movie_id",
-        "film_id_confirmed": false,
+        "method": "film_id",
+        "film_id_confirmed": true,
         "tmdb_id_inferred": false,
         "ambiguous": false,
         "synthetic_film_group": false,
@@ -8120,7 +8167,7 @@
       "in_recommended": true
     },
     {
-      "film_id": null,
+      "film_id": "tmdb:1316999",
       "title": "Tangles",
       "join_key": "tangles",
       "parent_film_keys": [
@@ -8129,7 +8176,7 @@
       "showtime_film_keys": [
         "tangles"
       ],
-      "tmdb_id": null,
+      "tmdb_id": 1316999,
       "amc_movie_id": "85360",
       "amc_movie_ids": [
         "85360"
@@ -8179,19 +8226,19 @@
       "engagements": [],
       "presentation": {
         "kind": "film",
-        "source": "amc_catalog",
-        "poster_url": "https://amc-theatres-res.cloudinary.com/v1795459092/amc-cdn/content/general/yyecojgscsscngjqsvck.jpg",
-        "poster_path": null,
-        "backdrop_url": "https://amc-theatres-res.cloudinary.com/v1795694892/amc-cdn/production/2/movies/85400/85360/MovieStills/359753R8.jpg",
-        "backdrop_path": null,
-        "overview": "A young woman is forced to return to the conservative small town where her bizarre family lives to take care of her mother, having to deal with the cruel reality of her mom's Alzheimer disease and become the daughter they need.",
+        "source": "confirmed_enrichment",
+        "poster_url": "https://image.tmdb.org/t/p/w500/agQGw5Cux2CYaxI8UHlLbta2bgw.jpg",
+        "poster_path": "/agQGw5Cux2CYaxI8UHlLbta2bgw.jpg",
+        "backdrop_url": "https://image.tmdb.org/t/p/w780/aPhUs8mUaqyVwgYUI5Pk4kLch9k.jpg",
+        "backdrop_path": "/aPhUs8mUaqyVwgYUI5Pk4kLch9k.jpg",
+        "overview": "A young San Francisco artist is forced to return to the conservative small town where her dysfunctional family lives to take care of her mother, having to deal with the cruel reality of her mom's Alzheimer disease and become the daughter they need.",
         "runtime_minutes": 102,
         "rating": "R",
-        "release_year": 2027
+        "release_year": 2026
       },
       "identity": {
-        "method": "amc_movie_id",
-        "film_id_confirmed": false,
+        "method": "film_id",
+        "film_id_confirmed": true,
         "tmdb_id_inferred": false,
         "ambiguous": false,
         "synthetic_film_group": false,
@@ -8592,7 +8639,7 @@
       "classification": "amc_announced",
       "relevance_tier": "weak_national_only",
       "user_visible": true,
-      "tmdb_popularity": 1.511,
+      "tmdb_popularity": 1.73,
       "local_evidence_strength": "proxy",
       "relevance_reason": "amc_tmdb_proxy_below_popularity_threshold",
       "popularity_threshold_applied": 5.0,
@@ -8646,7 +8693,7 @@
           "tmdb_id": 1518403,
           "original_title": "Air Bud Returns",
           "original_language": "en",
-          "popularity": 1.511,
+          "popularity": 1.73,
           "vote_count": 0,
           "poster_path": "/jn9IycsqyLsLluBPVkcHDyWHdGb.jpg",
           "backdrop_path": null,
@@ -8779,7 +8826,7 @@
       "classification": "amc_announced",
       "relevance_tier": "weak_national_only",
       "user_visible": true,
-      "tmdb_popularity": 3.867,
+      "tmdb_popularity": 3.822,
       "local_evidence_strength": "proxy",
       "relevance_reason": "amc_tmdb_proxy_below_popularity_threshold",
       "popularity_threshold_applied": 5.0,
@@ -8833,9 +8880,9 @@
           "tmdb_id": 1630464,
           "original_title": "Clarissa",
           "original_language": "en",
-          "popularity": 3.867,
+          "popularity": 3.822,
           "vote_count": 0,
-          "poster_path": "/9qS8heXhQdLoyGsqZHHb3HkrK62.jpg",
+          "poster_path": "/dRa0MqKx6HHMsO0ju6KAp6F8fHK.jpg",
           "backdrop_path": null,
           "overview": "Across a single day in Lagos, Clarissa prepares to host a high society party at her home, as her complicated past begins to consume her, in the form of now-distant friends and loves from her youth. Simultaneously, Septimus, a young soldier, is haunted by his own memories of the horrors he has witnessed and endured. As perspectives traverse past and present, across the bourgeois and those too easily forgotten by society, a delicate portrait of contemporary Nigeria emerges.",
           "has_poster": true,
@@ -8939,7 +8986,7 @@
         "gods-don-t-give-gifts"
       ],
       "showtime_film_keys": [],
-      "tmdb_id": null,
+      "tmdb_id": 1736335,
       "amc_movie_id": "85439",
       "amc_movie_ids": [
         "85439"
@@ -8947,7 +8994,7 @@
       "expected_release_date": "2027-01-22",
       "expected_release_date_source": "amc_catalog_release_date",
       "amc_catalog_release_date": "2027-01-22",
-      "tmdb_us_release_date": null,
+      "tmdb_us_release_date": "2027-01-22",
       "first_local_screening_date": null,
       "first_local_screening_source": null,
       "local_status": "not_announced",
@@ -8958,23 +9005,23 @@
       "evidence": {
         "amc_coming_soon_catalog": true,
         "amc_theater_booking": false,
-        "tmdb_us_theatrical": false,
+        "tmdb_us_theatrical": true,
         "reel_seattle_scheduled": false
       },
       "classification": "amc_announced",
       "relevance_tier": "weak_national_only",
       "user_visible": true,
-      "tmdb_popularity": null,
-      "local_evidence_strength": "weak",
-      "relevance_reason": "national_amc_without_tmdb",
-      "popularity_threshold_applied": null,
+      "tmdb_popularity": 1.669,
+      "local_evidence_strength": "proxy",
+      "relevance_reason": "amc_tmdb_proxy_below_popularity_threshold",
+      "popularity_threshold_applied": 5.0,
       "local_booking_kind": null,
       "engagements": [],
       "presentation": {
         "kind": "film",
-        "source": "amc_catalog",
-        "poster_url": null,
-        "poster_path": null,
+        "source": "inferred_tmdb",
+        "poster_url": "https://image.tmdb.org/t/p/w500/okncenYPZPIYjXEuuC4FSMtgR0o.jpg",
+        "poster_path": "/okncenYPZPIYjXEuuC4FSMtgR0o.jpg",
         "backdrop_url": null,
         "backdrop_path": null,
         "overview": "On NiiroCradle, where bodies are disposable and consciousness has been commoditized, four characters collide with the horrifying consequences of humanity?s attempt to transcend the flesh.",
@@ -8985,14 +9032,15 @@
       "identity": {
         "method": "amc_movie_id",
         "film_id_confirmed": false,
-        "tmdb_id_inferred": false,
+        "tmdb_id_inferred": true,
         "ambiguous": false,
         "synthetic_film_group": false,
         "variant_titles": [
           "Gods Don't Give Gifts"
         ],
         "contributing_sources": [
-          "amc_catalog"
+          "amc_catalog",
+          "tmdb"
         ]
       },
       "source_metadata": {
@@ -9013,7 +9061,21 @@
           "presentation_category": "standard",
           "is_special_presentation": false
         },
-        "tmdb": null
+        "tmdb": {
+          "tmdb_id": 1736335,
+          "original_title": "Gods Don't Give Gifts",
+          "original_language": "en",
+          "popularity": 1.669,
+          "vote_count": 0,
+          "poster_path": "/okncenYPZPIYjXEuuC4FSMtgR0o.jpg",
+          "backdrop_path": null,
+          "overview": "\"Gods Don't Give Gifts\" traces the fallout of humanity besting earthly limitations like death and memory through technology and how it grapples with humanity as a result.",
+          "has_poster": true,
+          "has_overview": true,
+          "quality_flags": [
+            "no_votes_and_low_popularity"
+          ]
+        }
       },
       "in_recommended": false
     },
@@ -9050,7 +9112,7 @@
       "classification": "amc_announced",
       "relevance_tier": "weak_national_only",
       "user_visible": true,
-      "tmdb_popularity": 3.987,
+      "tmdb_popularity": 4.208,
       "local_evidence_strength": "proxy",
       "relevance_reason": "amc_tmdb_proxy_below_popularity_threshold",
       "popularity_threshold_applied": 5.0,
@@ -9104,7 +9166,7 @@
           "tmdb_id": 1124006,
           "original_title": "Lords of War",
           "original_language": "en",
-          "popularity": 3.987,
+          "popularity": 4.208,
           "vote_count": 0,
           "poster_path": "/jwQhMsRwZcCEqNZcnrTmUZect3u.jpg",
           "backdrop_path": null,
@@ -9290,6 +9352,107 @@
     },
     {
       "film_id": null,
+      "title": "The Greatest Showdown",
+      "join_key": "greatest-showdown",
+      "parent_film_keys": [
+        "greatest-showdown"
+      ],
+      "showtime_film_keys": [],
+      "tmdb_id": 1726370,
+      "amc_movie_id": "85924",
+      "amc_movie_ids": [
+        "85924"
+      ],
+      "expected_release_date": "2027-01-22",
+      "expected_release_date_source": "amc_catalog_release_date",
+      "amc_catalog_release_date": "2027-01-22",
+      "tmdb_us_release_date": "2026-12-22",
+      "first_local_screening_date": null,
+      "first_local_screening_source": null,
+      "local_status": "not_announced",
+      "local_theater_ids": [],
+      "local_theaters": [],
+      "local_theater_count": 0,
+      "local_showtime_count": 0,
+      "evidence": {
+        "amc_coming_soon_catalog": true,
+        "amc_theater_booking": false,
+        "tmdb_us_theatrical": true,
+        "reel_seattle_scheduled": false
+      },
+      "classification": "amc_announced",
+      "relevance_tier": "weak_national_only",
+      "user_visible": true,
+      "tmdb_popularity": 1.913,
+      "local_evidence_strength": "proxy",
+      "relevance_reason": "amc_tmdb_proxy_below_popularity_threshold",
+      "popularity_threshold_applied": 5.0,
+      "local_booking_kind": null,
+      "engagements": [],
+      "presentation": {
+        "kind": "film",
+        "source": "inferred_tmdb",
+        "poster_url": "https://image.tmdb.org/t/p/w500/sPGkHD6mF3IFmNHfSw7EkjbGw2F.jpg",
+        "poster_path": "/sPGkHD6mF3IFmNHfSw7EkjbGw2F.jpg",
+        "backdrop_url": null,
+        "backdrop_path": null,
+        "overview": "\"Fate has a funny way of playing with people. Rival neighbors and sworn enemies, Queenie and Kingston, dream of finally getting away from each other. \n\nTheir chance comes when they both buy a new house, only to discover that they bought the same property and were both victims of a scam.\n\nForced to share the same home, they must set their differences aside and work together to get their money back.\nBut before they can finally part ways for good, can they survive living with the one person they hate the most?\"",
+        "runtime_minutes": null,
+        "rating": "NR",
+        "release_year": 2027
+      },
+      "identity": {
+        "method": "amc_movie_id",
+        "film_id_confirmed": false,
+        "tmdb_id_inferred": true,
+        "ambiguous": false,
+        "synthetic_film_group": false,
+        "variant_titles": [
+          "The Greatest Showdown"
+        ],
+        "contributing_sources": [
+          "amc_catalog",
+          "tmdb"
+        ]
+      },
+      "source_metadata": {
+        "amc": {
+          "amc_movie_id": "85924",
+          "source_title": "The Greatest Showdown",
+          "has_scheduled_showtimes": false,
+          "online_ticket_availability_date_utc": "2027-01-22T06:00:00Z",
+          "earliest_showing_utc": null,
+          "runtime_min": null,
+          "mpaa_rating": "NR",
+          "genre": "COMEDY",
+          "slug": "the-greatest-showdown-85924",
+          "synopsis": "\"Fate has a funny way of playing with people. Rival neighbors and sworn enemies, Queenie and Kingston, dream of finally getting away from each other. \n\nTheir chance comes when they both buy a new house, only to discover that they bought the same property and were both victims of a scam.\n\nForced to share the same home, they must set their differences aside and work together to get their money back.\nBut before they can finally part ways for good, can they survive living with the one person they hate the most?\"",
+          "poster_url": null,
+          "hero_desktop_url": null,
+          "hero_mobile_url": null,
+          "presentation_category": "standard",
+          "is_special_presentation": false
+        },
+        "tmdb": {
+          "tmdb_id": 1726370,
+          "original_title": "The Greatest Showdown",
+          "original_language": "tl",
+          "popularity": 1.913,
+          "vote_count": 0,
+          "poster_path": "/sPGkHD6mF3IFmNHfSw7EkjbGw2F.jpg",
+          "backdrop_path": null,
+          "overview": "After an explosive first encounter, two business owners become rivals. Their all-out war may cost them everything they've worked for.",
+          "has_poster": true,
+          "has_overview": true,
+          "quality_flags": [
+            "no_votes_and_low_popularity"
+          ]
+        }
+      },
+      "in_recommended": false
+    },
+    {
+      "film_id": null,
       "title": "The Third Parent",
       "join_key": "third-parent",
       "parent_film_keys": [
@@ -9321,7 +9484,7 @@
       "classification": "amc_announced",
       "relevance_tier": "weak_national_only",
       "user_visible": true,
-      "tmdb_popularity": 1.301,
+      "tmdb_popularity": 1.177,
       "local_evidence_strength": "proxy",
       "relevance_reason": "amc_tmdb_proxy_below_popularity_threshold",
       "popularity_threshold_applied": 5.0,
@@ -9375,7 +9538,7 @@
           "tmdb_id": 1206628,
           "original_title": "The Third Parent",
           "original_language": "en",
-          "popularity": 1.301,
+          "popularity": 1.177,
           "vote_count": 0,
           "poster_path": "/2FRqRFMpNLdn38N5AGux6uwhEuj.jpg",
           "backdrop_path": null,
@@ -9732,7 +9895,7 @@
       "in_recommended": true
     },
     {
-      "film_id": null,
+      "film_id": "tmdb:1666864",
       "title": "Rehearsals for a Revolution",
       "join_key": "rehearsals-for-a-revolution",
       "parent_film_keys": [
@@ -9773,7 +9936,7 @@
       "classification": "confirmed_local",
       "relevance_tier": "confirmed_local",
       "user_visible": true,
-      "tmdb_popularity": 1.785,
+      "tmdb_popularity": 1.703,
       "local_evidence_strength": "strong",
       "relevance_reason": "confirmed_local_release_like",
       "popularity_threshold_applied": null,
@@ -9781,20 +9944,20 @@
       "engagements": [],
       "presentation": {
         "kind": "film",
-        "source": "amc_catalog",
-        "poster_url": "https://amc-theatres-res.cloudinary.com/v1796665199/amc-cdn/content/general/spzgthnfuvnyn3hpwumu.jpg",
-        "poster_path": null,
-        "backdrop_url": "https://amc-theatres-res.cloudinary.com/v1793445047/amc-cdn/production/2/movies/85100/85123/MovieStills/415690R4.jpg",
-        "backdrop_path": null,
-        "overview": "Through five portraits of her loved ones, each a figure of resistance, Pegah Ahangarani traces the intimate story of her life. Drawing on her personal archives, family videos, images of demonstrations, press articles, and sound recordings, she traverses more than forty years of Iranian history. From the first stirrings of 1979 to the war that erupted in 2026, she weaves a dialogue between individual memory and collective history, painting a portrait of a country marked by political repression but relentlessly driven by the desire for freedom and the hope of revolution.",
-        "runtime_minutes": 102,
-        "rating": "PG13",
-        "release_year": 2027
+        "source": "confirmed_enrichment",
+        "poster_url": "https://image.tmdb.org/t/p/w500/mzocxy2wpTGoStwUlqcfHaNSxm2.jpg",
+        "poster_path": "/mzocxy2wpTGoStwUlqcfHaNSxm2.jpg",
+        "backdrop_url": "https://image.tmdb.org/t/p/w780/vMZSG9ppXdHHSW7zXoThi4EvU6o.jpg",
+        "backdrop_path": "/vMZSG9ppXdHHSW7zXoThi4EvU6o.jpg",
+        "overview": "Through five portraits of relatives and mentors, five expressions of resistance, Pegah Ahangarani sketches her life story. Drawing from personal archives, home videos, street protests footage, newspapers, and recorded voices, she retraces more than 40 years of Iran’s history. From the early days of 1979, until the war that began in 2026, she pieces together intimate and collective memories, forming the portrait of a country shaped by political repression and in constant hope for a revolution.",
+        "runtime_minutes": 101,
+        "rating": "PG-13",
+        "release_year": 2026
       },
       "identity": {
-        "method": "amc_movie_id",
-        "film_id_confirmed": false,
-        "tmdb_id_inferred": true,
+        "method": "film_id",
+        "film_id_confirmed": true,
+        "tmdb_id_inferred": false,
         "ambiguous": false,
         "synthetic_film_group": false,
         "variant_titles": [
@@ -9812,7 +9975,7 @@
           "tmdb_id": 1666864,
           "original_title": "تمرین‌هایی برای یک انقلاب",
           "original_language": "fa",
-          "popularity": 1.785,
+          "popularity": 1.703,
           "vote_count": 0,
           "poster_path": "/mzocxy2wpTGoStwUlqcfHaNSxm2.jpg",
           "backdrop_path": null,
@@ -9888,7 +10051,7 @@
       "classification": "confirmed_local",
       "relevance_tier": "confirmed_local",
       "user_visible": true,
-      "tmdb_popularity": 0.113,
+      "tmdb_popularity": 0.101,
       "local_evidence_strength": "strong",
       "relevance_reason": "confirmed_local_release_like",
       "popularity_threshold_applied": null,
@@ -9945,7 +10108,7 @@
           "tmdb_id": 1825013,
           "original_title": "SHEN YUN UNBROKEN: The Battle Beyond the Stage",
           "original_language": "zh",
-          "popularity": 0.113,
+          "popularity": 0.101,
           "vote_count": 0,
           "poster_path": "/ptVo8Mht8XdZqtnVjftJlj1OhE2.jpg",
           "backdrop_path": null,
@@ -10002,7 +10165,7 @@
       "classification": "confirmed_local",
       "relevance_tier": "confirmed_local",
       "user_visible": true,
-      "tmdb_popularity": 0.846,
+      "tmdb_popularity": 0.851,
       "local_evidence_strength": "strong",
       "relevance_reason": "confirmed_local_release_like",
       "popularity_threshold_applied": null,
@@ -10057,7 +10220,7 @@
           "tmdb_id": 1500774,
           "original_title": "Ugly Cry",
           "original_language": "en",
-          "popularity": 0.846,
+          "popularity": 0.851,
           "vote_count": 0,
           "poster_path": "/byW94YVuob0xT96XIXRT1zfddZZ.jpg",
           "backdrop_path": null,
@@ -10182,7 +10345,7 @@
       "classification": "amc_announced",
       "relevance_tier": "strongly_expected",
       "user_visible": true,
-      "tmdb_popularity": 5.458,
+      "tmdb_popularity": 5.414,
       "local_evidence_strength": "proxy",
       "relevance_reason": "amc_tmdb_proxy_meets_popularity",
       "popularity_threshold_applied": 5.0,
@@ -10236,7 +10399,7 @@
           "tmdb_id": 1442761,
           "original_title": "Slayground",
           "original_language": "en",
-          "popularity": 5.458,
+          "popularity": 5.414,
           "vote_count": 0,
           "poster_path": "/tddu1x7RGU4GVWCsnGIeo7UHYL.jpg",
           "backdrop_path": null,
@@ -10281,7 +10444,7 @@
       "classification": "amc_announced",
       "relevance_tier": "weak_national_only",
       "user_visible": true,
-      "tmdb_popularity": 1.287,
+      "tmdb_popularity": 1.268,
       "local_evidence_strength": "proxy",
       "relevance_reason": "amc_tmdb_proxy_below_popularity_threshold",
       "popularity_threshold_applied": 5.0,
@@ -10335,7 +10498,7 @@
           "tmdb_id": 1451238,
           "original_title": "Drag",
           "original_language": "en",
-          "popularity": 1.287,
+          "popularity": 1.268,
           "vote_count": 0,
           "poster_path": "/38jCspfdHx1VbJmMQc2NhOPibyo.jpg",
           "backdrop_path": null,
@@ -10468,7 +10631,7 @@
       "classification": "amc_announced",
       "relevance_tier": "weak_national_only",
       "user_visible": true,
-      "tmdb_popularity": 3.373,
+      "tmdb_popularity": 2.856,
       "local_evidence_strength": "proxy",
       "relevance_reason": "amc_tmdb_proxy_below_popularity_threshold",
       "popularity_threshold_applied": 5.0,
@@ -10522,7 +10685,7 @@
           "tmdb_id": 1096831,
           "original_title": "Maserati: The Brothers",
           "original_language": "en",
-          "popularity": 3.373,
+          "popularity": 2.856,
           "vote_count": 2,
           "poster_path": "/uMqSH5wp4BaKBPKPv87BTgcg0cQ.jpg",
           "backdrop_path": null,
@@ -10739,7 +10902,7 @@
       "classification": "amc_announced",
       "relevance_tier": "weak_national_only",
       "user_visible": true,
-      "tmdb_popularity": 2.18,
+      "tmdb_popularity": 2.302,
       "local_evidence_strength": "proxy",
       "relevance_reason": "amc_tmdb_proxy_below_popularity_threshold",
       "popularity_threshold_applied": 5.0,
@@ -10793,7 +10956,7 @@
           "tmdb_id": 1425472,
           "original_title": "The Rescue",
           "original_language": "en",
-          "popularity": 2.18,
+          "popularity": 2.302,
           "vote_count": 0,
           "poster_path": "/nb7NUk2fOqeA8FLlRqG2LqKezPW.jpg",
           "backdrop_path": null,
@@ -10926,7 +11089,7 @@
       "classification": "amc_announced",
       "relevance_tier": "weak_national_only",
       "user_visible": true,
-      "tmdb_popularity": 3.634,
+      "tmdb_popularity": 3.595,
       "local_evidence_strength": "proxy",
       "relevance_reason": "amc_tmdb_proxy_below_popularity_threshold",
       "popularity_threshold_applied": 5.0,
@@ -10980,7 +11143,7 @@
           "tmdb_id": 920167,
           "original_title": "魔法使いの夜",
           "original_language": "ja",
-          "popularity": 3.634,
+          "popularity": 3.595,
           "vote_count": 1,
           "poster_path": "/iJtcWNvcTPgfzJP1k0U7fbQ1HDZ.jpg",
           "backdrop_path": null,
@@ -11257,7 +11420,7 @@
       "classification": "amc_announced",
       "relevance_tier": "weak_national_only",
       "user_visible": true,
-      "tmdb_popularity": 1.212,
+      "tmdb_popularity": 1.362,
       "local_evidence_strength": "proxy",
       "relevance_reason": "amc_tmdb_proxy_below_popularity_threshold",
       "popularity_threshold_applied": 5.0,
@@ -11319,7 +11482,7 @@
           "tmdb_id": 1821892,
           "original_title": "Twice: This Is for... You",
           "original_language": "ko",
-          "popularity": 1.212,
+          "popularity": 1.362,
           "vote_count": 0,
           "poster_path": null,
           "backdrop_path": null,
@@ -11335,7 +11498,7 @@
       "in_recommended": false
     },
     {
-      "film_id": null,
+      "film_id": "tmdb:947493",
       "title": "Iron Boy",
       "join_key": "iron-boy",
       "parent_film_keys": [
@@ -11376,7 +11539,7 @@
       "classification": "confirmed_local",
       "relevance_tier": "confirmed_local",
       "user_visible": true,
-      "tmdb_popularity": 4.506,
+      "tmdb_popularity": 4.175,
       "local_evidence_strength": "strong",
       "relevance_reason": "confirmed_local_release_like",
       "popularity_threshold_applied": null,
@@ -11384,20 +11547,20 @@
       "engagements": [],
       "presentation": {
         "kind": "film",
-        "source": "amc_catalog",
-        "poster_url": "https://amc-theatres-res.cloudinary.com/v1796667383/amc-cdn/content/general/uxfxb0ihnuihb3japmrz.jpg",
-        "poster_path": null,
-        "backdrop_url": "https://amc-theatres-res.cloudinary.com/v1793445032/amc-cdn/production/2/movies/85100/85085/MovieStills/394477R9.jpg",
-        "backdrop_path": null,
-        "overview": "The film follows 11-year-old Christophe in rural France, as he tries to live up to his rigid and distant father on the family farm. But the young boy starts to lean over and collapse without warning -- on the tractor, at school, at dinner... A doctor finds the solution: Christophe must wear an iron corset to keep himself upright. Forced to reinvent his life away from the farm, Christophe discovers a new passion for music, meets a new friend, and follows her into his first mischief. But will any of this really fix what is out of balance?",
+        "source": "confirmed_enrichment",
+        "poster_url": "https://image.tmdb.org/t/p/w500/ltn7a7pfb7bXTEg1YEwVeAHs9GY.jpg",
+        "poster_path": "/ltn7a7pfb7bXTEg1YEwVeAHs9GY.jpg",
+        "backdrop_url": "https://image.tmdb.org/t/p/w780/15xJ819H4W6bBt5buS9wHJ86HTp.jpg",
+        "backdrop_path": "/15xJ819H4W6bBt5buS9wHJ86HTp.jpg",
+        "overview": "11-year-old Christophe tries to live up to his rigid and distant father on the family farm in rural France. But the young boy starts to lean over and collapse without warning — on the tractor, at school, at dinner... A doctor finds the solution: Christophe must wear an iron corset to keep himself upright. Forced to reinvent his life away from the farm, Christophe discovers a new passion for music, meets a new friend, and follows her into his first mischief.",
         "runtime_minutes": 90,
         "rating": "PG",
-        "release_year": 2027
+        "release_year": 2026
       },
       "identity": {
-        "method": "amc_movie_id",
-        "film_id_confirmed": false,
-        "tmdb_id_inferred": true,
+        "method": "film_id",
+        "film_id_confirmed": true,
+        "tmdb_id_inferred": false,
         "ambiguous": false,
         "synthetic_film_group": false,
         "variant_titles": [
@@ -11415,8 +11578,8 @@
           "tmdb_id": 947493,
           "original_title": "Le Corset",
           "original_language": "fr",
-          "popularity": 4.506,
-          "vote_count": 69,
+          "popularity": 4.175,
+          "vote_count": 70,
           "poster_path": "/ltn7a7pfb7bXTEg1YEwVeAHs9GY.jpg",
           "backdrop_path": null,
           "overview": "11-year-old Christophe tries to live up to his rigid and distant father on the family farm in rural France. But the young boy starts to lean over and collapse without warning — on the tractor, at school, at dinner... A doctor finds the solution: Christophe must wear an iron corset to keep himself upright. Forced to reinvent his life away from the farm, Christophe discovers a new passion for music, meets a new friend, and follows her into his first mischief.",
@@ -11505,7 +11668,7 @@
       "in_recommended": true
     },
     {
-      "film_id": null,
+      "film_id": "tmdb:1035190",
       "title": "The VelociPastor 2",
       "join_key": "velocipastor-2",
       "parent_film_keys": [
@@ -11551,7 +11714,7 @@
       "classification": "confirmed_local",
       "relevance_tier": "confirmed_local",
       "user_visible": true,
-      "tmdb_popularity": 1.662,
+      "tmdb_popularity": 1.491,
       "local_evidence_strength": "strong",
       "relevance_reason": "confirmed_local_release_like",
       "popularity_threshold_applied": null,
@@ -11559,20 +11722,20 @@
       "engagements": [],
       "presentation": {
         "kind": "film",
-        "source": "amc_catalog",
-        "poster_url": "https://amc-theatres-res.cloudinary.com/v1796916318/amc-cdn/content/general/btlleuxp5j6uqx8qdpsl.png",
-        "poster_path": null,
-        "backdrop_url": null,
-        "backdrop_path": null,
-        "overview": "A Priest that can turn into a Dinosaur and his Hooker-Doctor-Lawyer girlfriend travel to the port city of Milan (in Italy), where they have to solve a series of murders committed by a Sex Maniac Killer at an Italian Fertility Festival. Also Soviet Spies because it's the 80s.",
+        "source": "confirmed_enrichment",
+        "poster_url": "https://image.tmdb.org/t/p/w500/7Pi6992fISxYN2RONVt870JDwzq.jpg",
+        "poster_path": "/7Pi6992fISxYN2RONVt870JDwzq.jpg",
+        "backdrop_url": "https://image.tmdb.org/t/p/w780/ef9s8ZJsRyCnzC8r8KKfu5cieYE.jpg",
+        "backdrop_path": "/ef9s8ZJsRyCnzC8r8KKfu5cieYE.jpg",
+        "overview": "A Priest who can turn into a Dinosaur and his Hooker-Doctor-Lawyer girlfriend travel to the port city of Milan (in Italy), where they have to solve a series of murders committed by a Sex Maniac Killer at an Italian Fertility Festival. Also Soviet Spies because it’s the 80s.",
         "runtime_minutes": 87,
         "rating": "NR",
         "release_year": 2027
       },
       "identity": {
-        "method": "amc_movie_id",
-        "film_id_confirmed": false,
-        "tmdb_id_inferred": true,
+        "method": "film_id",
+        "film_id_confirmed": true,
+        "tmdb_id_inferred": false,
         "ambiguous": false,
         "synthetic_film_group": false,
         "variant_titles": [
@@ -11607,7 +11770,7 @@
           "tmdb_id": 1035190,
           "original_title": "The VelociPastor 2",
           "original_language": "en",
-          "popularity": 1.662,
+          "popularity": 1.491,
           "vote_count": 0,
           "poster_path": "/7Pi6992fISxYN2RONVt870JDwzq.jpg",
           "backdrop_path": null,
@@ -11734,7 +11897,7 @@
       "classification": "amc_announced",
       "relevance_tier": "strongly_expected",
       "user_visible": true,
-      "tmdb_popularity": 13.2,
+      "tmdb_popularity": 12.559,
       "local_evidence_strength": "proxy",
       "relevance_reason": "amc_tmdb_proxy_meets_popularity",
       "popularity_threshold_applied": 5.0,
@@ -11796,7 +11959,7 @@
           "tmdb_id": 1384758,
           "original_title": "Ice Age: Boiling Point",
           "original_language": "en",
-          "popularity": 13.2,
+          "popularity": 12.559,
           "vote_count": 0,
           "poster_path": "/h90ZGL00jrbCIwRoQJ86xN8Wdov.jpg",
           "backdrop_path": null,
@@ -11841,7 +12004,7 @@
       "classification": "amc_announced",
       "relevance_tier": "strongly_expected",
       "user_visible": true,
-      "tmdb_popularity": 5.141,
+      "tmdb_popularity": 5.414,
       "local_evidence_strength": "proxy",
       "relevance_reason": "amc_tmdb_proxy_meets_popularity",
       "popularity_threshold_applied": 5.0,
@@ -11895,7 +12058,7 @@
           "tmdb_id": 1425859,
           "original_title": "Remain",
           "original_language": "en",
-          "popularity": 5.141,
+          "popularity": 5.414,
           "vote_count": 0,
           "poster_path": "/5hPNq5h2y8Ux6nPBRMEwZ8npVTp.jpg",
           "backdrop_path": null,
@@ -11912,10 +12075,11 @@
       "title": "Karoshi",
       "join_key": "karoshi",
       "parent_film_keys": [
+        "kar-shi",
         "karoshi"
       ],
       "showtime_film_keys": [],
-      "tmdb_id": null,
+      "tmdb_id": 1340208,
       "amc_movie_id": "84178",
       "amc_movie_ids": [
         "84178"
@@ -11923,7 +12087,7 @@
       "expected_release_date": "2027-02-05",
       "expected_release_date_source": "amc_catalog_release_date",
       "amc_catalog_release_date": "2027-02-05",
-      "tmdb_us_release_date": null,
+      "tmdb_us_release_date": "2027-02-05",
       "first_local_screening_date": null,
       "first_local_screening_source": null,
       "local_status": "not_announced",
@@ -11934,16 +12098,16 @@
       "evidence": {
         "amc_coming_soon_catalog": true,
         "amc_theater_booking": false,
-        "tmdb_us_theatrical": false,
+        "tmdb_us_theatrical": true,
         "reel_seattle_scheduled": false
       },
       "classification": "amc_announced",
       "relevance_tier": "weak_national_only",
       "user_visible": true,
-      "tmdb_popularity": null,
-      "local_evidence_strength": "weak",
-      "relevance_reason": "national_amc_without_tmdb",
-      "popularity_threshold_applied": null,
+      "tmdb_popularity": 2.809,
+      "local_evidence_strength": "proxy",
+      "relevance_reason": "amc_tmdb_proxy_below_popularity_threshold",
+      "popularity_threshold_applied": 5.0,
       "local_booking_kind": null,
       "engagements": [],
       "presentation": {
@@ -11961,14 +12125,16 @@
       "identity": {
         "method": "amc_movie_id",
         "film_id_confirmed": false,
-        "tmdb_id_inferred": false,
+        "tmdb_id_inferred": true,
         "ambiguous": false,
         "synthetic_film_group": false,
         "variant_titles": [
-          "Karoshi"
+          "Karoshi",
+          "Karōshi"
         ],
         "contributing_sources": [
-          "amc_catalog"
+          "amc_catalog",
+          "tmdb"
         ]
       },
       "source_metadata": {
@@ -11989,7 +12155,21 @@
           "presentation_category": "standard",
           "is_special_presentation": false
         },
-        "tmdb": null
+        "tmdb": {
+          "tmdb_id": 1340208,
+          "original_title": "Karōshi",
+          "original_language": "en",
+          "popularity": 2.809,
+          "vote_count": 0,
+          "poster_path": "/xOwetUoCyca3yYlqZ5rlElgXiTV.jpg",
+          "backdrop_path": null,
+          "overview": "In a near-future Manhattan, corporate loyalty and cultural tradition have reshaped everyday life. When a mysterious outsider infiltrates a powerful company after a worker's death, he exposes the violent system hidden beneath its polished surface.",
+          "has_poster": true,
+          "has_overview": true,
+          "quality_flags": [
+            "no_votes_and_low_popularity"
+          ]
+        }
       },
       "in_recommended": false
     },
@@ -12026,7 +12206,7 @@
       "classification": "amc_announced",
       "relevance_tier": "weak_national_only",
       "user_visible": true,
-      "tmdb_popularity": 3.49,
+      "tmdb_popularity": 3.789,
       "local_evidence_strength": "proxy",
       "relevance_reason": "amc_tmdb_proxy_below_popularity_threshold",
       "popularity_threshold_applied": 5.0,
@@ -12080,7 +12260,7 @@
           "tmdb_id": 1466228,
           "original_title": "The Comeback King",
           "original_language": "en",
-          "popularity": 3.49,
+          "popularity": 3.789,
           "vote_count": 0,
           "poster_path": "/dHMQSBUsIh3epsx9MbFzG6RfsGK.jpg",
           "backdrop_path": null,
@@ -12289,7 +12469,7 @@
       "classification": "amc_announced",
       "relevance_tier": "weak_national_only",
       "user_visible": true,
-      "tmdb_popularity": 0.128,
+      "tmdb_popularity": 0.155,
       "local_evidence_strength": "proxy",
       "relevance_reason": "amc_tmdb_proxy_below_popularity_threshold",
       "popularity_threshold_applied": 5.0,
@@ -12344,7 +12524,7 @@
           "tmdb_id": 1825006,
           "original_title": "Kristina Kuzmić: Hope & Humor",
           "original_language": "en",
-          "popularity": 0.128,
+          "popularity": 0.155,
           "vote_count": 0,
           "poster_path": "/qLRYO4AY7kIQ1wdB7kmsrSHjCAp.jpg",
           "backdrop_path": null,
@@ -12392,7 +12572,7 @@
       "classification": "amc_announced",
       "relevance_tier": "weak_national_only",
       "user_visible": true,
-      "tmdb_popularity": 3.466,
+      "tmdb_popularity": 3.091,
       "local_evidence_strength": "proxy",
       "relevance_reason": "amc_tmdb_proxy_below_popularity_threshold",
       "popularity_threshold_applied": 5.0,
@@ -12446,7 +12626,7 @@
           "tmdb_id": 1514328,
           "original_title": "Wishful Thinking",
           "original_language": "en",
-          "popularity": 3.466,
+          "popularity": 3.091,
           "vote_count": 0,
           "poster_path": "/36vsIO0FkNNm9CfzDQargqWjktC.jpg",
           "backdrop_path": null,
@@ -12492,7 +12672,7 @@
       "classification": "amc_announced",
       "relevance_tier": "strongly_expected",
       "user_visible": true,
-      "tmdb_popularity": 8.138,
+      "tmdb_popularity": 8.865,
       "local_evidence_strength": "proxy",
       "relevance_reason": "amc_tmdb_proxy_meets_popularity",
       "popularity_threshold_applied": 5.0,
@@ -12553,9 +12733,9 @@
           "tmdb_id": 1147572,
           "original_title": "Narnia: The Magician's Nephew",
           "original_language": "en",
-          "popularity": 8.138,
+          "popularity": 8.865,
           "vote_count": 0,
-          "poster_path": "/yrqR0qquy4JOfqZCsFJV7vJoOSh.jpg",
+          "poster_path": "/vDGjpD6pzHGzVUV37EAfBahNGXh.jpg",
           "backdrop_path": null,
           "overview": "Two children discover a wood full of pools leading to other worlds. One takes them to a dead city beneath a dying sun, where they wake a queen who exterminated its population and accidentally bring her back to London.",
           "has_poster": true,
@@ -12770,7 +12950,7 @@
       "classification": "amc_announced",
       "relevance_tier": "weak_national_only",
       "user_visible": true,
-      "tmdb_popularity": 0.622,
+      "tmdb_popularity": 0.58,
       "local_evidence_strength": "proxy",
       "relevance_reason": "amc_tmdb_proxy_below_popularity_threshold",
       "popularity_threshold_applied": 5.0,
@@ -12824,7 +13004,7 @@
           "tmdb_id": 1804306,
           "original_title": "Ghosted",
           "original_language": "en",
-          "popularity": 0.622,
+          "popularity": 0.58,
           "vote_count": 0,
           "poster_path": "/xzMjSRC0DzPStS244WlDNZF1LT8.jpg",
           "backdrop_path": null,
@@ -12958,7 +13138,7 @@
       "classification": "amc_announced",
       "relevance_tier": "weak_national_only",
       "user_visible": true,
-      "tmdb_popularity": 0.962,
+      "tmdb_popularity": 0.909,
       "local_evidence_strength": "proxy",
       "relevance_reason": "amc_tmdb_proxy_below_popularity_threshold",
       "popularity_threshold_applied": 5.0,
@@ -13012,7 +13192,7 @@
           "tmdb_id": 1491387,
           "original_title": "If You Should Leave Before Me",
           "original_language": "en",
-          "popularity": 0.962,
+          "popularity": 0.909,
           "vote_count": 0,
           "poster_path": "/rBwjNvNw8EA63kWds8oifQI5pgr.jpg",
           "backdrop_path": null,
@@ -13060,7 +13240,7 @@
       "classification": "amc_announced",
       "relevance_tier": "weak_national_only",
       "user_visible": true,
-      "tmdb_popularity": 2.37,
+      "tmdb_popularity": 2.297,
       "local_evidence_strength": "proxy",
       "relevance_reason": "amc_tmdb_proxy_below_popularity_threshold",
       "popularity_threshold_applied": 5.0,
@@ -13115,7 +13295,7 @@
           "tmdb_id": 1321883,
           "original_title": "In a Violent Nature: Part 2",
           "original_language": "en",
-          "popularity": 2.37,
+          "popularity": 2.297,
           "vote_count": 0,
           "poster_path": "/scxO00Kj3JglUyKYODEywmRM9fx.jpg",
           "backdrop_path": null,
@@ -13248,7 +13428,7 @@
       "classification": "amc_announced",
       "relevance_tier": "weak_national_only",
       "user_visible": true,
-      "tmdb_popularity": 3.304,
+      "tmdb_popularity": 3.136,
       "local_evidence_strength": "proxy",
       "relevance_reason": "amc_tmdb_proxy_below_popularity_threshold",
       "popularity_threshold_applied": 5.0,
@@ -13302,7 +13482,7 @@
           "tmdb_id": 1290000,
           "original_title": "Wife & Dog",
           "original_language": "en",
-          "popularity": 3.304,
+          "popularity": 3.136,
           "vote_count": 0,
           "poster_path": "/aRgu6xEsq3T7LcX0t0NzV6O5eYZ.jpg",
           "backdrop_path": null,
@@ -13510,7 +13690,7 @@
       "classification": "amc_announced",
       "relevance_tier": "weak_national_only",
       "user_visible": true,
-      "tmdb_popularity": 1.362,
+      "tmdb_popularity": 1.385,
       "local_evidence_strength": "proxy",
       "relevance_reason": "amc_tmdb_proxy_below_popularity_threshold",
       "popularity_threshold_applied": 5.0,
@@ -13564,7 +13744,7 @@
           "tmdb_id": 1537546,
           "original_title": "Babies",
           "original_language": "en",
-          "popularity": 1.362,
+          "popularity": 1.385,
           "vote_count": 0,
           "poster_path": "/qthjxiZ2cNvyQvVbbJz6rfUCEgk.jpg",
           "backdrop_path": null,
@@ -13612,7 +13792,7 @@
       "classification": "amc_announced",
       "relevance_tier": "weak_national_only",
       "user_visible": true,
-      "tmdb_popularity": 3.81,
+      "tmdb_popularity": 3.756,
       "local_evidence_strength": "proxy",
       "relevance_reason": "amc_tmdb_proxy_below_popularity_threshold",
       "popularity_threshold_applied": 5.0,
@@ -13673,7 +13853,7 @@
           "tmdb_id": 1480503,
           "original_title": "CoComelon: The Movie",
           "original_language": "en",
-          "popularity": 3.81,
+          "popularity": 3.756,
           "vote_count": 0,
           "poster_path": "/hLkIFdfDq0LuHDfRUzSU2DRiPW4.jpg",
           "backdrop_path": null,
@@ -13890,7 +14070,7 @@
       "classification": "amc_announced",
       "relevance_tier": "weak_national_only",
       "user_visible": true,
-      "tmdb_popularity": 1.411,
+      "tmdb_popularity": 1.463,
       "local_evidence_strength": "proxy",
       "relevance_reason": "amc_tmdb_proxy_below_popularity_threshold",
       "popularity_threshold_applied": 5.0,
@@ -13944,7 +14124,7 @@
           "tmdb_id": 1135582,
           "original_title": "Dao",
           "original_language": "fr",
-          "popularity": 1.411,
+          "popularity": 1.463,
           "vote_count": 5,
           "poster_path": "/ehsdt10j3GBcQWlzUb00egBqHYh.jpg",
           "backdrop_path": null,
@@ -14247,7 +14427,7 @@
       "classification": "confirmed_local",
       "relevance_tier": "confirmed_local",
       "user_visible": true,
-      "tmdb_popularity": 0.724,
+      "tmdb_popularity": 0.687,
       "local_evidence_strength": "strong",
       "relevance_reason": "confirmed_local_release_like",
       "popularity_threshold_applied": null,
@@ -14303,7 +14483,7 @@
           "tmdb_id": 1657967,
           "original_title": "Live Like That",
           "original_language": "en",
-          "popularity": 0.724,
+          "popularity": 0.687,
           "vote_count": 0,
           "poster_path": "/sMuftfrHQjORPWW4YdoHu9CGMuC.jpg",
           "backdrop_path": null,
@@ -14351,7 +14531,7 @@
       "classification": "amc_announced",
       "relevance_tier": "weak_national_only",
       "user_visible": true,
-      "tmdb_popularity": 4.052,
+      "tmdb_popularity": 4.571,
       "local_evidence_strength": "proxy",
       "relevance_reason": "amc_tmdb_proxy_below_popularity_threshold",
       "popularity_threshold_applied": 5.0,
@@ -14406,7 +14586,7 @@
           "tmdb_id": 1517333,
           "original_title": "K-POP: The Debut",
           "original_language": "en",
-          "popularity": 4.052,
+          "popularity": 4.571,
           "vote_count": 0,
           "poster_path": "/9MED2GFhwsMJvYKEc9Wt7aB0S2a.jpg",
           "backdrop_path": null,
@@ -14537,7 +14717,7 @@
       "classification": "amc_announced",
       "relevance_tier": "weak_national_only",
       "user_visible": true,
-      "tmdb_popularity": 0.473,
+      "tmdb_popularity": 0.459,
       "local_evidence_strength": "proxy",
       "relevance_reason": "amc_tmdb_proxy_below_popularity_threshold",
       "popularity_threshold_applied": 5.0,
@@ -14591,7 +14771,7 @@
           "tmdb_id": 1687928,
           "original_title": "The Flood: End of Mankind",
           "original_language": "en",
-          "popularity": 0.473,
+          "popularity": 0.459,
           "vote_count": 0,
           "poster_path": "/gJqTt8XxaORFx9pfTngY6pY9Bap.jpg",
           "backdrop_path": null,
@@ -14639,7 +14819,7 @@
       "classification": "amc_announced",
       "relevance_tier": "weak_national_only",
       "user_visible": true,
-      "tmdb_popularity": 1.69,
+      "tmdb_popularity": 1.852,
       "local_evidence_strength": "proxy",
       "relevance_reason": "amc_tmdb_proxy_below_popularity_threshold",
       "popularity_threshold_applied": 5.0,
@@ -14693,7 +14873,7 @@
           "tmdb_id": 1533611,
           "original_title": "The Revenge of La Llorona",
           "original_language": "en",
-          "popularity": 1.69,
+          "popularity": 1.852,
           "vote_count": 0,
           "poster_path": "/tkfqRt8bmBbZl2LSzJRxB0LK0QT.jpg",
           "backdrop_path": null,
@@ -14818,7 +14998,7 @@
       "classification": "amc_announced",
       "relevance_tier": "strongly_expected",
       "user_visible": true,
-      "tmdb_popularity": 8.627,
+      "tmdb_popularity": 8.802,
       "local_evidence_strength": "proxy",
       "relevance_reason": "amc_tmdb_proxy_meets_popularity",
       "popularity_threshold_applied": 5.0,
@@ -14879,7 +15059,7 @@
           "tmdb_id": 1497464,
           "original_title": "Gatto",
           "original_language": "en",
-          "popularity": 8.627,
+          "popularity": 8.802,
           "vote_count": 0,
           "poster_path": "/jNDWZ8hV7LHATIhaA3pDV5iWWcZ.jpg",
           "backdrop_path": null,
@@ -14924,7 +15104,7 @@
       "classification": "amc_announced",
       "relevance_tier": "weak_national_only",
       "user_visible": true,
-      "tmdb_popularity": 1.402,
+      "tmdb_popularity": 1.302,
       "local_evidence_strength": "proxy",
       "relevance_reason": "amc_tmdb_proxy_below_popularity_threshold",
       "popularity_threshold_applied": 5.0,
@@ -14978,7 +15158,7 @@
           "tmdb_id": 1470198,
           "original_title": "Bedford Park",
           "original_language": "en",
-          "popularity": 1.402,
+          "popularity": 1.302,
           "vote_count": 0,
           "poster_path": "/esWMJcc1rUCHKyqtfaFUgUg9AAV.jpg",
           "backdrop_path": null,
@@ -15198,7 +15378,7 @@
       "classification": "amc_announced",
       "relevance_tier": "weak_national_only",
       "user_visible": true,
-      "tmdb_popularity": 3.308,
+      "tmdb_popularity": 3.842,
       "local_evidence_strength": "proxy",
       "relevance_reason": "amc_tmdb_proxy_below_popularity_threshold",
       "popularity_threshold_applied": 5.0,
@@ -15259,7 +15439,7 @@
           "tmdb_id": 615121,
           "original_title": "The Thomas Crown Affair",
           "original_language": "en",
-          "popularity": 3.308,
+          "popularity": 3.842,
           "vote_count": 0,
           "poster_path": "/sT1TQeAy1PdRfPIb6rrM2DB7DB.jpg",
           "backdrop_path": null,
@@ -15468,7 +15648,7 @@
       "classification": "amc_announced",
       "relevance_tier": "strongly_expected",
       "user_visible": true,
-      "tmdb_popularity": 5.436,
+      "tmdb_popularity": 5.674,
       "local_evidence_strength": "proxy",
       "relevance_reason": "amc_tmdb_proxy_meets_popularity",
       "popularity_threshold_applied": 5.0,
@@ -15529,7 +15709,7 @@
           "tmdb_id": 1297467,
           "original_title": "The Exorcist: Martyrs",
           "original_language": "en",
-          "popularity": 5.436,
+          "popularity": 5.674,
           "vote_count": 0,
           "poster_path": "/nituVk6sSSyOk1Q3SWjs5DmefVU.jpg",
           "backdrop_path": null,
@@ -15574,7 +15754,7 @@
       "classification": "amc_announced",
       "relevance_tier": "weak_national_only",
       "user_visible": true,
-      "tmdb_popularity": 0.745,
+      "tmdb_popularity": 0.728,
       "local_evidence_strength": "proxy",
       "relevance_reason": "amc_tmdb_proxy_below_popularity_threshold",
       "popularity_threshold_applied": 5.0,
@@ -15628,7 +15808,7 @@
           "tmdb_id": 1563867,
           "original_title": "Basic",
           "original_language": "en",
-          "popularity": 0.745,
+          "popularity": 0.728,
           "vote_count": 0,
           "poster_path": "/jofbAQFvyBuMts0khiAIqV3r5Ul.jpg",
           "backdrop_path": null,
@@ -15848,7 +16028,7 @@
       "classification": "amc_announced",
       "relevance_tier": "weak_national_only",
       "user_visible": true,
-      "tmdb_popularity": 3.043,
+      "tmdb_popularity": 2.816,
       "local_evidence_strength": "proxy",
       "relevance_reason": "amc_tmdb_proxy_below_popularity_threshold",
       "popularity_threshold_applied": 5.0,
@@ -15902,14 +16082,16 @@
           "tmdb_id": 1487395,
           "original_title": "The Chosen Crucifixion",
           "original_language": "en",
-          "popularity": 3.043,
+          "popularity": 2.816,
           "vote_count": 0,
           "poster_path": "/heyWwbBS7AArLLSN8Hh3Oitaod7.jpg",
           "backdrop_path": null,
           "overview": "This was always the plan: by sundown, Jesus will be dead. Yet He stays resolute, meeting His loved ones' grief with conviction and His captors' cruelty with forgiveness. Then, at the foot of the cross, friend and foe alike face a moment that will change them forever.",
           "has_poster": true,
           "has_overview": true,
-          "quality_flags": []
+          "quality_flags": [
+            "no_votes_and_low_popularity"
+          ]
         }
       },
       "in_recommended": false

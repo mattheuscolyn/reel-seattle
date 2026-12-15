@@ -1,16 +1,16 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-14T16:22:05-08:00",
+  "generated_at": "2026-12-15T10:23:53-08:00",
   "status": "success",
   "window": {
-    "start_date": "2026-12-14",
+    "start_date": "2026-12-15",
     "end_date": "2027-07-08"
   },
   "sources": {
     "amc": {
       "status": "success",
-      "showtime_count": 7268,
-      "film_count": 73,
+      "showtime_count": 7357,
+      "film_count": 71,
       "theater_count": 7,
       "last_successful_run": "2026-12-15",
       "warnings": [
@@ -20,24 +20,30 @@
     },
     "siff": {
       "status": "success",
-      "showtime_count": 270,
-      "film_count": 27,
+      "showtime_count": 303,
+      "film_count": 25,
       "theater_count": 2,
       "last_successful_run": "2026-12-15",
       "warnings": [
-        "No daily scrape log found for siff on 2026-12-15; diagnostics may be incomplete."
+        "SIFF parent/series page with no direct showtimes: programs-and-events/celluloid-screenings",
+        "SIFF parent/series page with no direct showtimes: programs-and-events/community-screenings",
+        "SIFF parent/series page with no direct showtimes: programs-and-events/holiday-favorites",
+        "SIFF parent/series page with no direct showtimes: programs-and-events/noir-city",
+        "SIFF parent/series page with no direct showtimes: programs-and-events/siff-book-club",
+        "SIFF parent/series page with no direct showtimes: programs-and-events/siff-movie-club",
+        "SIFF parent/series page with no direct showtimes: programs-and-events/the-godfather-trilogy",
+        "SIFF parent/series page with no direct showtimes: programs-and-events/the-godfather-trilogy/the-godfather-part-ii",
+        "SIFF parent/series page with no direct showtimes: programs-and-events/the-open-road"
       ],
       "errors": []
     },
     "beacon": {
       "status": "success",
-      "showtime_count": 35,
-      "film_count": 23,
+      "showtime_count": 33,
+      "film_count": 22,
       "theater_count": 1,
       "last_successful_run": "2026-12-15",
-      "warnings": [
-        "No daily scrape log found for beacon on 2026-12-15; diagnostics may be incomplete."
-      ],
+      "warnings": [],
       "errors": []
     },
     "nwff": {
@@ -46,53 +52,43 @@
       "film_count": 26,
       "theater_count": 1,
       "last_successful_run": "2026-12-15",
-      "warnings": [
-        "No daily scrape log found for nwff on 2026-12-15; diagnostics may be incomplete."
-      ],
+      "warnings": [],
       "errors": []
     },
     "central_cinema": {
       "status": "success",
-      "showtime_count": 7,
+      "showtime_count": 6,
       "film_count": 5,
       "theater_count": 1,
       "last_successful_run": "2026-12-15",
-      "warnings": [
-        "No daily scrape log found for central_cinema on 2026-12-15; diagnostics may be incomplete."
-      ],
+      "warnings": [],
       "errors": []
     },
     "grand_illusion": {
       "status": "success",
-      "showtime_count": 10,
-      "film_count": 5,
+      "showtime_count": 9,
+      "film_count": 4,
       "theater_count": 2,
-      "last_successful_run": "2026-12-14",
-      "warnings": [
-        "No daily scrape log found for grand_illusion on 2026-12-15; diagnostics may be incomplete."
-      ],
+      "last_successful_run": "2026-12-15",
+      "warnings": [],
       "errors": []
     },
     "tasveer": {
       "status": "success",
-      "showtime_count": 45,
+      "showtime_count": 44,
       "film_count": 7,
       "theater_count": 1,
       "last_successful_run": "2026-12-15",
-      "warnings": [
-        "No daily scrape log found for tasveer on 2026-12-15; diagnostics may be incomplete."
-      ],
+      "warnings": [],
       "errors": []
     },
     "anderson_school": {
       "status": "success",
-      "showtime_count": 48,
+      "showtime_count": 46,
       "film_count": 2,
       "theater_count": 1,
       "last_successful_run": "2026-12-15",
-      "warnings": [
-        "No daily scrape log found for anderson_school on 2026-12-15; diagnostics may be incomplete."
-      ],
+      "warnings": [],
       "errors": []
     },
     "stg": {
@@ -108,30 +104,32 @@
     },
     "majestic_bay": {
       "status": "success",
-      "showtime_count": 91,
-      "film_count": 8,
+      "showtime_count": 103,
+      "film_count": 9,
       "theater_count": 1,
       "last_successful_run": "2026-12-15",
-      "warnings": [
-        "No daily scrape log found for majestic_bay on 2026-12-15; diagnostics may be incomplete."
-      ],
+      "warnings": [],
       "errors": []
     },
     "wflm": {
       "status": "success",
-      "showtime_count": 13,
+      "showtime_count": 14,
       "film_count": 13,
       "theater_count": 1,
-      "last_successful_run": "2026-12-14",
+      "last_successful_run": "2026-12-15",
       "warnings": [
-        "No daily scrape log found for wflm on 2026-12-15; diagnostics may be incomplete."
+        "unconfirmed_listing: WFLM announcement not yet timed: 01.24 // Tickets to be announced soon",
+        "unconfirmed_listing: WFLM announcement not yet timed: 01.29 // to be announced",
+        "unconfirmed_listing: WFLM announcement not yet timed: 01.29 // To be announced",
+        "unresolved_wflm_listing: THU // 01.07// 7:00 PM // SFCS Awards and Screening of WILDWOOD (https://www.strangertickets.com/events/189972323/seattle-film-critics-society-awards): expected weekday, date and time",
+        "WFLM gallery partial: confirmed screenings added; prior rows retained."
       ],
       "errors": []
     }
   },
   "totals": {
-    "showtime_count": 7874,
-    "film_count": 171,
+    "showtime_count": 8002,
+    "film_count": 166,
     "theater_count": 17
   },
   "messages": [],
@@ -144,15 +142,15 @@
     "outcome": "promoted",
     "artifacts_written_this_run": true,
     "artifacts_retained_from_prior": false,
-    "reported_at": "2026-12-14T16:32:38-08:00",
-    "last_successful_build_at": "2026-12-14T16:31:14-08:00",
+    "reported_at": "2026-12-15T10:36:53-08:00",
+    "last_successful_build_at": "2026-12-15T10:35:31-08:00",
     "message": "AMC source catalog: promoted",
     "warnings": [],
     "errors": [],
     "refresh": {
-      "active_ids": 74,
-      "selected": 74,
-      "success": 74,
+      "active_ids": 72,
+      "selected": 72,
+      "success": 72,
       "failed": 0,
       "invalid": 0
     },
@@ -163,8 +161,8 @@
         "exists": true,
         "valid": true,
         "schema_version": "1.0.0",
-        "generated_at": "2026-12-14T16:31:14-08:00",
-        "record_count": 516,
+        "generated_at": "2026-12-15T10:35:31-08:00",
+        "record_count": 517,
         "written_this_run": true,
         "retained_from_prior": false,
         "warnings": [],
@@ -176,8 +174,8 @@
         "exists": true,
         "valid": true,
         "schema_version": "1.0.0",
-        "generated_at": "2026-12-14T16:31:14-08:00",
-        "record_count": 449,
+        "generated_at": "2026-12-15T10:35:31-08:00",
+        "record_count": 450,
         "written_this_run": true,
         "retained_from_prior": false,
         "warnings": [],
@@ -185,25 +183,25 @@
       }
     },
     "products_summary": {
-      "total": 516,
-      "active": 74,
-      "inactive": 442,
-      "with_release_id": 499,
+      "total": 517,
+      "active": 72,
+      "inactive": 445,
+      "with_release_id": 500,
       "without_release_id": 17,
       "refresh_pending": 0,
-      "refresh_success": 516,
+      "refresh_success": 517,
       "refresh_stale": 0,
       "refresh_failed": 0,
       "refresh_invalid": 0,
       "refresh_status_missing": 0,
       "stored_stats": {
-        "products": 516,
-        "active_products": 74,
-        "inactive_products": 442,
-        "with_release_id": 499,
+        "products": 517,
+        "active_products": 72,
+        "inactive_products": 445,
+        "with_release_id": 500,
         "without_release_id": 17,
         "refresh_pending": 0,
-        "refresh_success": 516,
+        "refresh_success": 517,
         "refresh_stale": 0,
         "refresh_failed": 0,
         "refresh_invalid": 0,
@@ -211,14 +209,14 @@
       }
     },
     "releases_summary": {
-      "total": 449,
-      "singleton_groups": 425,
+      "total": 450,
+      "singleton_groups": 426,
       "multi_product_groups": 24,
-      "membership_references": 499,
+      "membership_references": 500,
       "unresolved_member_references": 0,
       "stored_stats": {
-        "release_observations": 449,
-        "singleton_groups": 425,
+        "release_observations": 450,
+        "singleton_groups": 426,
         "multi_product_groups": 24,
         "largest_group": 21
       }
