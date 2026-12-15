@@ -2,8 +2,6 @@
 
 from __future__ import annotations
 
-from datetime import datetime
-
 from reel_seattle.adapters.amc import (
     DEFAULT_CSV_PATH,
     allowlist_message,
@@ -14,21 +12,22 @@ from reel_seattle.adapters.amc import (
     write_legacy_csv,
 )
 from reel_seattle.adapters.scrape_log import daily_log_path, write_scrape_daily_log
+from reel_seattle.service_date import service_date
 
 CSV_FILENAME = str(DEFAULT_CSV_PATH)
-TODAY = datetime.today().date()
 
 
 def main() -> None:
+    run_date = service_date()
     print("Loading past AMC showtimes...")
-    past_rows = load_past_legacy_rows(CSV_FILENAME, before_date=TODAY)
+    past_rows = load_past_legacy_rows(CSV_FILENAME, before_date=run_date)
 
     print("Scraping all currently announced future AMC showtimes (full restate)...")
-    context = build_default_fetch_context(run_date=TODAY)
+    context = build_default_fetch_context(run_date=run_date)
     result = fetch_amc_showtimes(context)
     print(allowlist_message(result.stats))
 
-    json_path = daily_log_path(TODAY, "amc")
+    json_path = daily_log_path(run_date, "amc")
     artifact = write_scrape_daily_log(json_path, "amc", result)
     print(
         f"Wrote normalized scrape log {json_path}: "

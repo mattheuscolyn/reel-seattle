@@ -6,6 +6,8 @@ from datetime import datetime
 
 import requests
 
+from reel_seattle.service_date import service_date
+
 from reel_seattle.adapters.anderson_school import fetch_anderson_school
 from reel_seattle.adapters.beacon import fetch_beacon_showtimes
 from reel_seattle.adapters.central_cinema import (
@@ -159,7 +161,7 @@ def collect_indie_showtimes(context):
 
 
 def main() -> None:
-    run_date = datetime.today().date()
+    run_date = service_date()
     session = requests.Session()
     session.headers.update(DEFAULT_HEADERS)
     context = build_default_indie_fetch_context(run_date=run_date, session=session)

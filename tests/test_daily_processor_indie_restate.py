@@ -3,7 +3,7 @@
 from __future__ import annotations
 
 import copy
-from datetime import datetime, timedelta
+from datetime import date, timedelta
 
 import pytest
 
@@ -52,7 +52,7 @@ def _indie_row(
 
 @pytest.fixture
 def today():
-    return datetime.now().date()
+    return date(2026, 6, 26)
 
 
 @pytest.fixture

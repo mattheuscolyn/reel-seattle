@@ -129,8 +129,6 @@ def _run_processor(tmp_path: Path, *, logs_dir: Path | None) -> list[dict]:
         amc_csv_path=str(amc_path),
         today=REFERENCE_TODAY,
         theater_index=theater_index,
-        today_date=REFERENCE_DATE,
-        run_date_iso=REFERENCE_TODAY,
         logs_dir=logs_dir or (tmp_path / "missing_logs"),
     )
     return history_data

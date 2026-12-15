@@ -8,11 +8,15 @@ from __future__ import annotations
 
 import argparse
 import json
-from datetime import date, datetime
+import sys
+from datetime import date
 from pathlib import Path
-from zoneinfo import ZoneInfo
 
-PACIFIC = ZoneInfo("America/Los_Angeles")
+PROJECT_ROOT = Path(__file__).resolve().parent.parent
+if str(PROJECT_ROOT) not in sys.path:
+    sys.path.insert(0, str(PROJECT_ROOT))
+
+from reel_seattle.service_date import service_date  # noqa: E402
 
 
 def check_freshness(report: dict, *, source: str, today: date, max_age_days: int = 2) -> tuple[int, str]:
@@ -53,7 +57,7 @@ def main(argv: list[str] | None = None) -> int:
     except (OSError, ValueError) as exc:
         print(f"::error::Cannot read pipeline report: {exc}")
         return 1
-    today = datetime.now(PACIFIC).date()
+    today = service_date()
     code, message = check_freshness(
         report, source=args.source, today=today, max_age_days=args.max_age_days
     )

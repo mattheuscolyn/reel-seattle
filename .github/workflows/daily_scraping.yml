@@ -75,6 +75,13 @@ jobs:
       - name: Restore complete showtime history
         run: python scripts/showtime_history_archive.py hydrate
 
+      - name: Pin the Seattle service date
+        # Keep the scrape, consumers, and post-publish guard on the same date.
+        run: |
+          service_date="$(python -m reel_seattle.service_date)"
+          test -n "$service_date"
+          echo "REEL_SEATTLE_SERVICE_DATE=$service_date" >> "$GITHUB_ENV"
+
       - name: Run daily scraping
         # Indie collection (SIFF, Beacon, NWFF, Central Cinema, Grand Illusion,
         # Tasveer, Anderson School, Majestic Bay) runs inside
@@ -103,6 +110,7 @@ jobs:
         run: |
           python scripts/run_daily_amc_source_catalog.py \
             --discovery-source auto \
+            --run-date "$REEL_SEATTLE_SERVICE_DATE" \
             --policy all-active \
             --products-path data/source_catalog/amc_movie_products.json \
             --releases-path data/source_catalog/amc_release_observations.json \
@@ -133,6 +141,8 @@ jobs:
         run: |
           python scripts/run_daily_coming_soon.py \
             --live \
+            --today "$REEL_SEATTLE_SERVICE_DATE" \
+            --run-date "$REEL_SEATTLE_SERVICE_DATE" \
             --catalog-path data/source_catalog/amc_coming_soon_catalog.json \
             --tmdb-candidates-path data/source_catalog/tmdb_us_theatrical_candidates.json \
             --output-path public/data/coming_soon_current.json \
@@ -235,7 +245,7 @@ jobs:
           if oversized:
               sys.exit("Generated files too large to publish safely: " + "; ".join(oversized))
           '
-          git commit -m "Daily showtime data update $(date +%Y-%m-%d)"
+          git commit -m "Daily showtime data update $REEL_SEATTLE_SERVICE_DATE"
           # Some generated scratch files are intentionally not staged above.
           # Preserve them in the runner's local stash so they cannot prevent
           # rebasing the already-validated, selectively committed artifacts.

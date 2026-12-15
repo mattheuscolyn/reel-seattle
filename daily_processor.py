@@ -2,13 +2,14 @@ import csv
 import json
 import os
 import sys
-from datetime import datetime, timedelta
+from datetime import date, datetime, timedelta
 from pathlib import Path
 
 from reel_seattle.history_keys import enrich_history_row_keys, load_theater_index
 from reel_seattle.history_nulls import normalize_history_optional_fields
 from reel_seattle.history_times import enrich_history_row_time
 from reel_seattle.normalize import resolve_theater
+from reel_seattle.service_date import service_date
 from reel_seattle.source_freshness import PAUSED_SOURCES
 from reel_seattle.adapters.scrape_log import (
     DEFAULT_DAILY_LOGS_DIR,
@@ -359,7 +360,7 @@ def process_indie_csv_data(
     future rows even when some showtimes were parsed. Option C sources (NWFF,
     Central Cinema) use final ``restate_safe`` (contract AND mapping AND stats).
     """
-    today_date = today_date or datetime.now().date()
+    today_date = today_date or date.fromisoformat(today)
     run_date_iso = run_date_iso or today
 
     for source in INDIE_RESTATE_SOURCES:
@@ -505,7 +506,7 @@ def process_amc_csv_data(
     Restate AMC showtimes for today and future from the latest scrape.
     Past AMC rows in history are kept for exploration.
     """
-    today_date = today_date or datetime.now().date()
+    today_date = today_date or date.fromisoformat(today)
     run_date_iso = run_date_iso or today
     current_data, input_label, input_kind, scrape_stats = resolve_amc_scrape_rows(
         run_date_iso,
@@ -573,7 +574,7 @@ def process_daily_core(
     logs_dir: Path | str = DEFAULT_DAILY_LOGS_DIR,
 ):
     """Run indie and AMC restate steps against in-memory history rows."""
-    today_date = today_date or datetime.now().date()
+    today_date = today_date or date.fromisoformat(today)
     run_date_iso = run_date_iso or today
     for row in history_data:
         enrich_history_row_keys(row, theater_index)
@@ -610,7 +611,7 @@ def get_newly_announced_movies(days_back=7, announcements_data=None, reference_d
 
     ref = reference_date
     if ref is None:
-        ref = datetime.now().date()
+        ref = service_date()
     elif isinstance(ref, datetime):
         ref = ref.date()
 
@@ -624,7 +625,8 @@ def get_newly_announced_movies(days_back=7, announcements_data=None, reference_d
     return new_movies
 
 def main():
-    today = datetime.now().strftime("%Y-%m-%d")
+    run_date = service_date()
+    today = run_date.isoformat()
     print(f"Starting daily data processing for {today}")
     
     # Create data directories if they do not exist
@@ -661,7 +663,7 @@ def main():
     from reel_seattle.emit.current import write_showtimes_current
     from reel_seattle.pipeline_report import write_pipeline_report
 
-    current_artifact = write_showtimes_current(history_rows=history_data)
+    current_artifact = write_showtimes_current(history_rows=history_data, reference_date=run_date)
 
     print("Discovering indie theater collections...")
     try:
@@ -734,6 +736,7 @@ def main():
     leaving_soon_result = publish_leaving_soon_current(
         current_artifact,
         registry=registry,
+        today=run_date,
     )
     if leaving_soon_result.get("published"):
         artifact = leaving_soon_result["artifact"]
@@ -754,6 +757,7 @@ def main():
     opening_artifact = write_opening_this_week_current(
         history_rows=history_data,
         current_artifact=current_artifact,
+        reference_date=run_date,
     )
     print(
         f"  {opening_artifact['stats']['entry_count']} openings / "

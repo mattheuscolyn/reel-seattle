@@ -3,7 +3,7 @@
 from __future__ import annotations
 
 import copy
-from datetime import date, datetime, timedelta
+from datetime import date, timedelta
 from pathlib import Path
 
 import pytest
@@ -50,7 +50,7 @@ def theater_index():
 
 @pytest.fixture
 def today():
-    return datetime.now().date()
+    return date(2026, 6, 26)
 
 
 @pytest.fixture

@@ -3,7 +3,7 @@
 from __future__ import annotations
 
 import copy
-from datetime import datetime, timedelta
+from datetime import date, timedelta
 
 import pytest
 
@@ -43,7 +43,7 @@ def _amc_row(show_date, film: str, *, time: str = "7:00PM") -> dict:
 
 @pytest.fixture
 def today():
-    return datetime.now().date()
+    return date(2026, 6, 26)
 
 
 @pytest.fixture
