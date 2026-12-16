@@ -1,6 +1,6 @@
 {
   "schema_version": "1.1.0",
-  "generated_at": "2026-12-15T17:55:16-08:00",
+  "generated_at": "2026-12-16T08:58:27-08:00",
   "timezone": "America/Los_Angeles",
   "week": {
     "start_date": "2026-12-14",
@@ -12,13 +12,13 @@
     "description": "Citywide opening_date is the earliest non-canceled scheduled Date across enabled Seattle theaters after collapsing variants to parent film identity. A film is a member when week_start <= opening_date <= week_end (Pacific Monday–Sunday). Current showtimes join visibility metadata only. opening_type is soft QA classification (theatrical/repertory/event/limited) and does not affect membership."
   },
   "stats": {
-    "entry_count": 26,
+    "entry_count": 27,
     "low_confidence_count": 7,
     "override_applied_count": 0,
     "earliest_opening_date": "2026-12-14",
     "latest_opening_date": "2026-12-20",
     "opening_type_counts": {
-      "repertory": 6,
+      "repertory": 7,
       "theatrical": 9,
       "event": 2,
       "limited": 9
@@ -66,7 +66,7 @@
         "central-cinema"
       ],
       "theater_count_on_opening_date": 1,
-      "visible_showtime_count": 6,
+      "visible_showtime_count": 4,
       "engagement_days": 4,
       "historical_screening_count": 4,
       "opening_type": "repertory",
@@ -100,7 +100,7 @@
         "amc-southcenter-16"
       ],
       "theater_count_on_opening_date": 1,
-      "visible_showtime_count": 4,
+      "visible_showtime_count": 2,
       "engagement_days": 3,
       "historical_screening_count": 3,
       "opening_type": "theatrical",
@@ -131,7 +131,7 @@
         "amc-alderwood-mall-16"
       ],
       "theater_count_on_opening_date": 1,
-      "visible_showtime_count": 8,
+      "visible_showtime_count": 4,
       "engagement_days": 3,
       "historical_screening_count": 6,
       "opening_type": "theatrical",
@@ -162,7 +162,7 @@
         "amc-pacific-place-11"
       ],
       "theater_count_on_opening_date": 1,
-      "visible_showtime_count": 445,
+      "visible_showtime_count": 444,
       "engagement_days": 15,
       "historical_screening_count": 223,
       "opening_type": "event",
@@ -200,7 +200,7 @@
         "siff-cinema-uptown"
       ],
       "theater_count_on_opening_date": 1,
-      "visible_showtime_count": 12,
+      "visible_showtime_count": 8,
       "engagement_days": 3,
       "historical_screening_count": 6,
       "opening_type": "theatrical",
@@ -234,7 +234,7 @@
         "amc-woodinville-12"
       ],
       "theater_count_on_opening_date": 4,
-      "visible_showtime_count": 64,
+      "visible_showtime_count": 30,
       "engagement_days": 2,
       "historical_screening_count": 32,
       "opening_type": "theatrical",
@@ -268,7 +268,7 @@
         "siff-film-center"
       ],
       "theater_count_on_opening_date": 1,
-      "visible_showtime_count": 2,
+      "visible_showtime_count": 0,
       "engagement_days": 1,
       "historical_screening_count": 1,
       "opening_type": "limited",
@@ -299,7 +299,7 @@
         "the-beacon"
       ],
       "theater_count_on_opening_date": 1,
-      "visible_showtime_count": 6,
+      "visible_showtime_count": 4,
       "engagement_days": 3,
       "historical_screening_count": 3,
       "opening_type": "repertory",
@@ -330,7 +330,7 @@
         "central-cinema"
       ],
       "theater_count_on_opening_date": 1,
-      "visible_showtime_count": 2,
+      "visible_showtime_count": 0,
       "engagement_days": 1,
       "historical_screening_count": 1,
       "opening_type": "limited",
@@ -463,9 +463,9 @@
         "tasveer-film-center"
       ],
       "theater_count_on_opening_date": 10,
-      "visible_showtime_count": 5710,
+      "visible_showtime_count": 5820,
       "engagement_days": 28,
-      "historical_screening_count": 2862,
+      "historical_screening_count": 2917,
       "opening_type": "theatrical",
       "confidence": "high",
       "evidence": {
@@ -514,9 +514,9 @@
         "siff-cinema-downtown"
       ],
       "theater_count_on_opening_date": 9,
-      "visible_showtime_count": 2658,
+      "visible_showtime_count": 2770,
       "engagement_days": 28,
-      "historical_screening_count": 1329,
+      "historical_screening_count": 1385,
       "opening_type": "theatrical",
       "confidence": "high",
       "evidence": {
@@ -665,6 +665,40 @@
         ],
         "sources": [
           "beacon"
+        ]
+      },
+      "override": null
+    },
+    {
+      "showtime_film_key": "die-hard",
+      "parent_film_key": "die-hard",
+      "film_id": null,
+      "film_title": "Die Hard",
+      "opening_date": "2026-12-18",
+      "theaters_on_opening_date": [
+        "central-cinema"
+      ],
+      "theater_count_on_opening_date": 1,
+      "visible_showtime_count": 4,
+      "engagement_days": 2,
+      "historical_screening_count": 2,
+      "opening_type": "repertory",
+      "confidence": "high",
+      "evidence": {
+        "identity_method": "showtime_film_key",
+        "variant_showtime_film_keys": [
+          "die-hard"
+        ],
+        "distinct_scheduled_dates": 2,
+        "bootstrap_theater_ids": [
+          "the-egyptian"
+        ],
+        "mature_theater_ids": [
+          "central-cinema"
+        ],
+        "sources": [
+          "central_cinema",
+          "wflm"
         ]
       },
       "override": null
@@ -909,7 +943,7 @@
         "the-egyptian"
       ],
       "theater_count_on_opening_date": 1,
-      "visible_showtime_count": 2,
+      "visible_showtime_count": 0,
       "engagement_days": 1,
       "historical_screening_count": 1,
       "opening_type": "limited",

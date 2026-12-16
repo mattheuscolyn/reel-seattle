@@ -1,32 +1,32 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-15T18:01:10-08:00",
+  "generated_at": "2026-12-16T09:04:46-08:00",
   "audit_kind": "film_pipeline_source_metadata",
   "logs_dir": "data/daily_logs",
   "sources": {
     "amc": {
       "status": "ok",
-      "latest_log": "data/daily_logs/2026-12-15_amc.json",
-      "generated_at": "2026-12-15T17:50:23-08:00",
-      "record_count": 7883,
+      "latest_log": "data/daily_logs/2026-12-16_amc.json",
+      "generated_at": "2026-12-16T08:53:32-08:00",
+      "record_count": 7756,
       "malformed_record_count": 0,
       "warning_count": 0,
       "error_count": 0,
-      "source_identity_count": 73,
-      "eligible_feature_count": 63,
+      "source_identity_count": 70,
+      "eligible_feature_count": 61,
       "title": {
-        "with_title": 73,
+        "with_title": 70,
         "missing": 0
       },
       "runtime": {
-        "eligible_features_with_runtime": 63,
+        "eligible_features_with_runtime": 61,
         "eligible_features_missing_runtime": 0,
         "missing_feature_samples": []
       },
       "release_year": {
         "strategy": "source_catalog_join",
         "eligible_features_with_year": 0,
-        "eligible_features_missing_year": 63,
+        "eligible_features_missing_year": 61,
         "missing_feature_samples": [
           "Avengers: Doomsday",
           "Disney's Hexed",
@@ -42,7 +42,7 @@
       },
       "cleanup": {
         "adapter_cleaned_identity_count": 0,
-        "matcher_cleaned_identity_count": 16,
+        "matcher_cleaned_identity_count": 15,
         "adapter_cleanup_samples": [],
         "matcher_cleanup_samples": [
           {
@@ -124,8 +124,7 @@
       },
       "entity_kind_counts": {
         "broadcast_event": 8,
-        "feature_film": 63,
-        "live_event": 1,
+        "feature_film": 61,
         "mystery_screening": 1
       },
       "identities": [
@@ -610,6 +609,22 @@
           ]
         },
         {
+          "source_identity_key": "id:84351",
+          "source_title": "Coward",
+          "adapter_identity_title": null,
+          "matcher_title": "Coward",
+          "program_series": null,
+          "runtime_min": 125,
+          "release_year": null,
+          "eligibility": "eligible",
+          "entity_kind": "feature_film",
+          "adapter_cleanup": false,
+          "matcher_cleanup": false,
+          "normalization_rules": [
+            "normalized_source_fallback"
+          ]
+        },
+        {
           "source_identity_key": "id:84366",
           "source_title": "La Bola Negra",
           "adapter_identity_title": null,
@@ -771,22 +786,6 @@
           ]
         },
         {
-          "source_identity_key": "id:84768",
-          "source_title": "Dune: Part Three Insider Screenings",
-          "adapter_identity_title": null,
-          "matcher_title": "Dune: Part Three Insider Screenings",
-          "program_series": null,
-          "runtime_min": 150,
-          "release_year": null,
-          "eligibility": "eligible",
-          "entity_kind": "feature_film",
-          "adapter_cleanup": false,
-          "matcher_cleanup": false,
-          "normalization_rules": [
-            "normalized_source_fallback"
-          ]
-        },
-        {
           "source_identity_key": "id:84880",
           "source_title": "Josephine",
           "adapter_identity_title": null,
@@ -809,22 +808,6 @@
           "matcher_title": "Artificial",
           "program_series": null,
           "runtime_min": 140,
-          "release_year": null,
-          "eligibility": "eligible",
-          "entity_kind": "feature_film",
-          "adapter_cleanup": false,
-          "matcher_cleanup": false,
-          "normalization_rules": [
-            "normalized_source_fallback"
-          ]
-        },
-        {
-          "source_identity_key": "id:85072",
-          "source_title": "Elf",
-          "adapter_identity_title": null,
-          "matcher_title": "Elf",
-          "program_series": null,
-          "runtime_min": 100,
           "release_year": null,
           "eligibility": "eligible",
           "entity_kind": "feature_film",
@@ -876,22 +859,6 @@
           "release_year": null,
           "eligibility": "eligible",
           "entity_kind": "feature_film",
-          "adapter_cleanup": false,
-          "matcher_cleanup": false,
-          "normalization_rules": [
-            "normalized_source_fallback"
-          ]
-        },
-        {
-          "source_identity_key": "id:85107",
-          "source_title": "Andre Rieu's 2026 Christmas Concert: Let it Snow!",
-          "adapter_identity_title": null,
-          "matcher_title": "Andre Rieu's 2026 Christmas Concert: Let it Snow!",
-          "program_series": null,
-          "runtime_min": 165,
-          "release_year": null,
-          "eligibility": "non_film",
-          "entity_kind": "live_event",
           "adapter_cleanup": false,
           "matcher_cleanup": false,
           "normalization_rules": [
@@ -1075,12 +1042,12 @@
           ]
         },
         {
-          "source_identity_key": "id:85653",
-          "source_title": "End Of The Century: The Story of the Ramones",
+          "source_identity_key": "id:85655",
+          "source_title": "Makkal Kaavalan",
           "adapter_identity_title": null,
-          "matcher_title": "End Of The Century: The Story of the Ramones",
+          "matcher_title": "Makkal Kaavalan",
           "program_series": null,
-          "runtime_min": 90,
+          "runtime_min": 160,
           "release_year": null,
           "eligibility": "eligible",
           "entity_kind": "feature_film",
@@ -1091,12 +1058,12 @@
           ]
         },
         {
-          "source_identity_key": "id:85655",
-          "source_title": "Makkal Kaavalan",
+          "source_identity_key": "id:85656",
+          "source_title": "Billy Knight",
           "adapter_identity_title": null,
-          "matcher_title": "Makkal Kaavalan",
+          "matcher_title": "Billy Knight",
           "program_series": null,
-          "runtime_min": 160,
+          "runtime_min": 90,
           "release_year": null,
           "eligibility": "eligible",
           "entity_kind": "feature_film",
@@ -1251,22 +1218,6 @@
           ]
         },
         {
-          "source_identity_key": "id:85856",
-          "source_title": "Artificial Early Access",
-          "adapter_identity_title": null,
-          "matcher_title": "Artificial",
-          "program_series": null,
-          "runtime_min": 140,
-          "release_year": null,
-          "eligibility": "eligible",
-          "entity_kind": "feature_film",
-          "adapter_cleanup": false,
-          "matcher_cleanup": true,
-          "normalization_rules": [
-            "event_suffix"
-          ]
-        },
-        {
           "source_identity_key": "id:85877",
           "source_title": "The Spiral",
           "adapter_identity_title": null,
@@ -1302,20 +1253,20 @@
     },
     "siff": {
       "status": "ok",
-      "latest_log": "data/daily_logs/2026-12-15_siff.json",
-      "generated_at": "2026-12-15T17:49:36-08:00",
-      "record_count": 301,
+      "latest_log": "data/daily_logs/2026-12-16_siff.json",
+      "generated_at": "2026-12-16T08:52:48-08:00",
+      "record_count": 295,
       "malformed_record_count": 0,
-      "warning_count": 8,
+      "warning_count": 7,
       "error_count": 0,
-      "source_identity_count": 25,
-      "eligible_feature_count": 25,
+      "source_identity_count": 23,
+      "eligible_feature_count": 23,
       "title": {
-        "with_title": 25,
+        "with_title": 23,
         "missing": 0
       },
       "runtime": {
-        "eligible_features_with_runtime": 24,
+        "eligible_features_with_runtime": 22,
         "eligible_features_missing_runtime": 1,
         "missing_feature_samples": [
           "The Debut"
@@ -1323,7 +1274,7 @@
       },
       "release_year": {
         "strategy": "source_page_metadata",
-        "eligible_features_with_year": 25,
+        "eligible_features_with_year": 23,
         "eligible_features_missing_year": 0,
         "missing_feature_samples": []
       },
@@ -1446,7 +1397,7 @@
         ]
       },
       "series": {
-        "identity_count": 12,
+        "identity_count": 10,
         "samples": [
           {
             "source_title": "Holiday Favorites: Fiddler on the Roof Sing-along",
@@ -1491,7 +1442,7 @@
         ]
       },
       "entity_kind_counts": {
-        "feature_film": 25
+        "feature_film": 23
       },
       "identities": [
         {
@@ -1865,46 +1816,14 @@
             "program_series:siff-movie-club",
             "format_or_accessibility_paren"
           ]
-        },
-        {
-          "source_identity_key": "id:programs-and-events/the-godfather-trilogy/the-godfather",
-          "source_title": "The Godfather",
-          "adapter_identity_title": null,
-          "matcher_title": "The Godfather",
-          "program_series": "The Godfather Trilogy",
-          "runtime_min": 175,
-          "release_year": 1972,
-          "eligibility": "eligible",
-          "entity_kind": "feature_film",
-          "adapter_cleanup": false,
-          "matcher_cleanup": false,
-          "normalization_rules": [
-            "normalized_source_fallback"
-          ]
-        },
-        {
-          "source_identity_key": "id:programs-and-events/the-godfather-trilogy/the-godfather-coda-the-death-of-michael-corleone",
-          "source_title": "The Godfather Coda: The Death of Michael Corleone",
-          "adapter_identity_title": null,
-          "matcher_title": "The Godfather Coda: The Death of Michael Corleone",
-          "program_series": "The Godfather Trilogy",
-          "runtime_min": 158,
-          "release_year": 1990,
-          "eligibility": "eligible",
-          "entity_kind": "feature_film",
-          "adapter_cleanup": false,
-          "matcher_cleanup": false,
-          "normalization_rules": [
-            "normalized_source_fallback"
-          ]
         }
       ]
     },
     "beacon": {
       "status": "ok",
-      "latest_log": "data/daily_logs/2026-12-15_beacon.json",
-      "generated_at": "2026-12-15T17:49:36-08:00",
-      "record_count": 32,
+      "latest_log": "data/daily_logs/2026-12-16_beacon.json",
+      "generated_at": "2026-12-16T08:52:48-08:00",
+      "record_count": 31,
       "malformed_record_count": 0,
       "warning_count": 0,
       "error_count": 0,
@@ -2302,8 +2221,8 @@
     },
     "nwff": {
       "status": "ok",
-      "latest_log": "data/daily_logs/2026-12-15_nwff.json",
-      "generated_at": "2026-12-15T17:48:22-08:00",
+      "latest_log": "data/daily_logs/2026-12-16_nwff.json",
+      "generated_at": "2026-12-16T08:32:51-08:00",
       "record_count": 89,
       "malformed_record_count": 0,
       "warning_count": 0,
@@ -2935,44 +2854,41 @@
     },
     "central_cinema": {
       "status": "ok",
-      "latest_log": "data/daily_logs/2026-12-15_central_cinema.json",
-      "generated_at": "2026-12-15T17:48:43-08:00",
-      "record_count": 6,
+      "latest_log": "data/daily_logs/2026-12-16_central_cinema.json",
+      "generated_at": "2026-12-16T08:33:13-08:00",
+      "record_count": 7,
       "malformed_record_count": 0,
       "warning_count": 0,
       "error_count": 0,
-      "source_identity_count": 5,
-      "eligible_feature_count": 3,
+      "source_identity_count": 6,
+      "eligible_feature_count": 4,
       "title": {
-        "with_title": 5,
+        "with_title": 6,
         "missing": 0
       },
       "runtime": {
-        "eligible_features_with_runtime": 3,
+        "eligible_features_with_runtime": 4,
         "eligible_features_missing_runtime": 0,
         "missing_feature_samples": []
       },
       "release_year": {
         "strategy": "source_page_when_published",
         "eligible_features_with_year": 0,
-        "eligible_features_missing_year": 3,
+        "eligible_features_missing_year": 4,
         "missing_feature_samples": [
           "Baron Von Terror presents: Rare Exports",
-          "CInemancy: The Green Knight",
+          "Die Hard",
+          "Elf",
           "Home Alone"
         ]
       },
       "cleanup": {
-        "adapter_cleaned_identity_count": 2,
-        "matcher_cleaned_identity_count": 2,
+        "adapter_cleaned_identity_count": 1,
+        "matcher_cleaned_identity_count": 1,
         "adapter_cleanup_samples": [
           {
             "source_title": "Baron Von Terror presents: Rare Exports",
             "identity_title": "Rare Exports"
-          },
-          {
-            "source_title": "CInemancy: The Green Knight",
-            "identity_title": "The Green Knight"
           }
         ],
         "matcher_cleanup_samples": [
@@ -2982,31 +2898,20 @@
             "rules": [
               "program_series:baron-von-terror-presents"
             ]
-          },
-          {
-            "source_title": "CInemancy: The Green Knight",
-            "matcher_title": "The Green Knight",
-            "rules": [
-              "program_series:cinemancy"
-            ]
           }
         ]
       },
       "series": {
-        "identity_count": 2,
+        "identity_count": 1,
         "samples": [
           {
             "source_title": "Baron Von Terror presents: Rare Exports",
             "program_series": "Baron Von Terror presents"
-          },
-          {
-            "source_title": "CInemancy: The Green Knight",
-            "program_series": "Cinemancy"
           }
         ]
       },
       "entity_kind_counts": {
-        "feature_film": 3,
+        "feature_film": 4,
         "unknown_program": 2
       },
       "identities": [
@@ -3043,19 +2948,35 @@
           ]
         },
         {
-          "source_identity_key": "id:cinemancy-the-green-knight",
-          "source_title": "CInemancy: The Green Knight",
-          "adapter_identity_title": "The Green Knight",
-          "matcher_title": "The Green Knight",
-          "program_series": "Cinemancy",
-          "runtime_min": 130,
+          "source_identity_key": "id:die-hard",
+          "source_title": "Die Hard",
+          "adapter_identity_title": null,
+          "matcher_title": "Die Hard",
+          "program_series": null,
+          "runtime_min": 132,
           "release_year": null,
           "eligibility": "eligible",
           "entity_kind": "feature_film",
-          "adapter_cleanup": true,
-          "matcher_cleanup": true,
+          "adapter_cleanup": false,
+          "matcher_cleanup": false,
           "normalization_rules": [
-            "program_series:cinemancy"
+            "normalized_source_fallback"
+          ]
+        },
+        {
+          "source_identity_key": "id:elf",
+          "source_title": "Elf",
+          "adapter_identity_title": null,
+          "matcher_title": "Elf",
+          "program_series": null,
+          "runtime_min": 97,
+          "release_year": null,
+          "eligibility": "eligible",
+          "entity_kind": "feature_film",
+          "adapter_cleanup": false,
+          "matcher_cleanup": false,
+          "normalization_rules": [
+            "normalized_source_fallback"
           ]
         },
         {
@@ -3094,145 +3015,47 @@
     },
     "grand_illusion": {
       "status": "ok",
-      "latest_log": "data/daily_logs/2026-12-15_grand_illusion.json",
-      "generated_at": "2026-12-15T17:49:33-08:00",
-      "record_count": 9,
+      "latest_log": "data/daily_logs/2026-12-16_grand_illusion.json",
+      "generated_at": "2026-12-16T08:52:45-08:00",
+      "record_count": 0,
       "malformed_record_count": 0,
       "warning_count": 0,
       "error_count": 0,
-      "source_identity_count": 4,
-      "eligible_feature_count": 4,
+      "source_identity_count": 0,
+      "eligible_feature_count": 0,
       "title": {
-        "with_title": 4,
+        "with_title": 0,
         "missing": 0
       },
       "runtime": {
-        "eligible_features_with_runtime": 4,
+        "eligible_features_with_runtime": 0,
         "eligible_features_missing_runtime": 0,
         "missing_feature_samples": []
       },
       "release_year": {
         "strategy": "source_page_when_published",
-        "eligible_features_with_year": 3,
-        "eligible_features_missing_year": 1,
-        "missing_feature_samples": [
-          "Miami Vice: The Director’s Final Cut – New 4K Restoration"
-        ]
+        "eligible_features_with_year": 0,
+        "eligible_features_missing_year": 0,
+        "missing_feature_samples": []
       },
       "cleanup": {
         "adapter_cleaned_identity_count": 0,
-        "matcher_cleaned_identity_count": 4,
+        "matcher_cleaned_identity_count": 0,
         "adapter_cleanup_samples": [],
-        "matcher_cleanup_samples": [
-          {
-            "source_title": "Fargo in 35mm",
-            "matcher_title": "Fargo in",
-            "rules": [
-              "presentation_trailing_atoms"
-            ]
-          },
-          {
-            "source_title": "It's a Wonderful Life in 35mm",
-            "matcher_title": "It's a Wonderful Life in",
-            "rules": [
-              "presentation_trailing_atoms"
-            ]
-          },
-          {
-            "source_title": "Love Exposure – New 4K Restoration",
-            "matcher_title": "Love Exposure",
-            "rules": [
-              "presentation_segment"
-            ]
-          },
-          {
-            "source_title": "Miami Vice: The Director’s Final Cut – New 4K Restoration",
-            "matcher_title": "Miami Vice: The Director’s Final Cut",
-            "rules": [
-              "presentation_segment"
-            ]
-          }
-        ]
+        "matcher_cleanup_samples": []
       },
       "series": {
         "identity_count": 0,
         "samples": []
       },
-      "entity_kind_counts": {
-        "feature_film": 4
-      },
-      "identities": [
-        {
-          "source_identity_key": "id:fargo-in-35mm",
-          "source_title": "Fargo in 35mm",
-          "adapter_identity_title": null,
-          "matcher_title": "Fargo in",
-          "program_series": null,
-          "runtime_min": 98,
-          "release_year": 1996,
-          "eligibility": "eligible",
-          "entity_kind": "feature_film",
-          "adapter_cleanup": false,
-          "matcher_cleanup": true,
-          "normalization_rules": [
-            "presentation_trailing_atoms"
-          ]
-        },
-        {
-          "source_identity_key": "id:its-a-wonderful-life",
-          "source_title": "It's a Wonderful Life in 35mm",
-          "adapter_identity_title": null,
-          "matcher_title": "It's a Wonderful Life in",
-          "program_series": null,
-          "runtime_min": 130,
-          "release_year": 1946,
-          "eligibility": "eligible",
-          "entity_kind": "feature_film",
-          "adapter_cleanup": false,
-          "matcher_cleanup": true,
-          "normalization_rules": [
-            "presentation_trailing_atoms"
-          ]
-        },
-        {
-          "source_identity_key": "id:love-exposure-new-4k-restoration",
-          "source_title": "Love Exposure – New 4K Restoration",
-          "adapter_identity_title": null,
-          "matcher_title": "Love Exposure",
-          "program_series": null,
-          "runtime_min": 237,
-          "release_year": 2008,
-          "eligibility": "eligible",
-          "entity_kind": "feature_film",
-          "adapter_cleanup": false,
-          "matcher_cleanup": true,
-          "normalization_rules": [
-            "presentation_segment"
-          ]
-        },
-        {
-          "source_identity_key": "id:miami-vice-the-directors-final-cut-new-4k-restoration",
-          "source_title": "Miami Vice: The Director’s Final Cut – New 4K Restoration",
-          "adapter_identity_title": null,
-          "matcher_title": "Miami Vice: The Director’s Final Cut",
-          "program_series": null,
-          "runtime_min": 133,
-          "release_year": null,
-          "eligibility": "eligible",
-          "entity_kind": "feature_film",
-          "adapter_cleanup": false,
-          "matcher_cleanup": true,
-          "normalization_rules": [
-            "presentation_segment"
-          ]
-        }
-      ]
+      "entity_kind_counts": {},
+      "identities": []
     },
     "tasveer": {
       "status": "ok",
-      "latest_log": "data/daily_logs/2026-12-15_tasveer.json",
-      "generated_at": "2026-12-15T17:49:34-08:00",
-      "record_count": 47,
+      "latest_log": "data/daily_logs/2026-12-16_tasveer.json",
+      "generated_at": "2026-12-16T08:52:45-08:00",
+      "record_count": 43,
       "malformed_record_count": 0,
       "warning_count": 0,
       "error_count": 0,
@@ -3420,9 +3243,9 @@
     },
     "anderson_school": {
       "status": "ok",
-      "latest_log": "data/daily_logs/2026-12-15_anderson_school.json",
-      "generated_at": "2026-12-15T17:49:36-08:00",
-      "record_count": 44,
+      "latest_log": "data/daily_logs/2026-12-16_anderson_school.json",
+      "generated_at": "2026-12-16T08:52:47-08:00",
+      "record_count": 43,
       "malformed_record_count": 0,
       "warning_count": 0,
       "error_count": 0,
@@ -3756,9 +3579,9 @@
     },
     "majestic_bay": {
       "status": "ok",
-      "latest_log": "data/daily_logs/2026-12-15_majestic_bay.json",
-      "generated_at": "2026-12-15T17:49:36-08:00",
-      "record_count": 100,
+      "latest_log": "data/daily_logs/2026-12-16_majestic_bay.json",
+      "generated_at": "2026-12-16T08:52:47-08:00",
+      "record_count": 97,
       "malformed_record_count": 0,
       "warning_count": 0,
       "error_count": 0,
@@ -3951,21 +3774,21 @@
     },
     "wflm": {
       "status": "ok",
-      "latest_log": "data/daily_logs/2026-12-15_wflm.json",
-      "generated_at": "2026-12-15T17:49:36-08:00",
-      "record_count": 13,
+      "latest_log": "data/daily_logs/2026-12-16_wflm.json",
+      "generated_at": "2026-12-16T08:52:48-08:00",
+      "record_count": 12,
       "malformed_record_count": 0,
       "warning_count": 4,
       "error_count": 0,
-      "source_identity_count": 13,
-      "eligible_feature_count": 13,
+      "source_identity_count": 12,
+      "eligible_feature_count": 12,
       "title": {
-        "with_title": 13,
+        "with_title": 12,
         "missing": 0
       },
       "runtime": {
         "eligible_features_with_runtime": 0,
-        "eligible_features_missing_runtime": 13,
+        "eligible_features_missing_runtime": 12,
         "missing_feature_samples": [
           "Die Hard",
           "Digger",
@@ -3982,7 +3805,7 @@
       "release_year": {
         "strategy": "not_exposed_by_listing",
         "eligible_features_with_year": 0,
-        "eligible_features_missing_year": 13,
+        "eligible_features_missing_year": 12,
         "missing_feature_samples": [
           "Die Hard",
           "Digger",
@@ -4007,7 +3830,7 @@
         "samples": []
       },
       "entity_kind_counts": {
-        "feature_film": 13
+        "feature_film": 12
       },
       "identities": [
         {
@@ -4187,22 +4010,6 @@
           ]
         },
         {
-          "source_identity_key": "id:classified-cinema",
-          "source_title": "Classified Cinema: Secret Movie",
-          "adapter_identity_title": null,
-          "matcher_title": "Classified Cinema: Secret Movie",
-          "program_series": null,
-          "runtime_min": null,
-          "release_year": null,
-          "eligibility": "eligible",
-          "entity_kind": "feature_film",
-          "adapter_cleanup": false,
-          "matcher_cleanup": false,
-          "normalization_rules": [
-            "normalized_source_fallback"
-          ]
-        },
-        {
           "source_identity_key": "id:www.strangertickets.com/events/189956050/2001-a-space-odyssey",
           "source_title": "2001: A Space Odyssey",
           "adapter_identity_title": null,
@@ -4232,7 +4039,6 @@
       "beacon",
       "nwff",
       "central_cinema",
-      "grand_illusion",
       "stg"
     ],
     "sources_where_listing_does_not_expose_release_year": [
