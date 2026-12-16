@@ -1,32 +1,32 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-15T10:36:53-08:00",
+  "generated_at": "2026-12-15T18:01:10-08:00",
   "audit_kind": "film_pipeline_source_metadata",
   "logs_dir": "data/daily_logs",
   "sources": {
     "amc": {
       "status": "ok",
       "latest_log": "data/daily_logs/2026-12-15_amc.json",
-      "generated_at": "2026-12-15T10:23:09-08:00",
-      "record_count": 7366,
+      "generated_at": "2026-12-15T17:50:23-08:00",
+      "record_count": 7883,
       "malformed_record_count": 0,
       "warning_count": 0,
       "error_count": 0,
-      "source_identity_count": 72,
-      "eligible_feature_count": 62,
+      "source_identity_count": 73,
+      "eligible_feature_count": 63,
       "title": {
-        "with_title": 72,
+        "with_title": 73,
         "missing": 0
       },
       "runtime": {
-        "eligible_features_with_runtime": 62,
+        "eligible_features_with_runtime": 63,
         "eligible_features_missing_runtime": 0,
         "missing_feature_samples": []
       },
       "release_year": {
         "strategy": "source_catalog_join",
         "eligible_features_with_year": 0,
-        "eligible_features_missing_year": 62,
+        "eligible_features_missing_year": 63,
         "missing_feature_samples": [
           "Avengers: Doomsday",
           "Disney's Hexed",
@@ -124,7 +124,7 @@
       },
       "entity_kind_counts": {
         "broadcast_event": 8,
-        "feature_film": 62,
+        "feature_film": 63,
         "live_event": 1,
         "mystery_screening": 1
       },
@@ -915,6 +915,22 @@
           ]
         },
         {
+          "source_identity_key": "id:85251",
+          "source_title": "Dada",
+          "adapter_identity_title": null,
+          "matcher_title": "Dada",
+          "program_series": null,
+          "runtime_min": 157,
+          "release_year": null,
+          "eligibility": "eligible",
+          "entity_kind": "feature_film",
+          "adapter_cleanup": false,
+          "matcher_cleanup": false,
+          "normalization_rules": [
+            "normalized_source_fallback"
+          ]
+        },
+        {
           "source_identity_key": "id:85358",
           "source_title": "The Holiday - 20th Anniversary",
           "adapter_identity_title": null,
@@ -1287,10 +1303,10 @@
     "siff": {
       "status": "ok",
       "latest_log": "data/daily_logs/2026-12-15_siff.json",
-      "generated_at": "2026-12-15T10:22:18-08:00",
-      "record_count": 303,
+      "generated_at": "2026-12-15T17:49:36-08:00",
+      "record_count": 301,
       "malformed_record_count": 0,
-      "warning_count": 9,
+      "warning_count": 8,
       "error_count": 0,
       "source_identity_count": 25,
       "eligible_feature_count": 25,
@@ -1887,25 +1903,25 @@
     "beacon": {
       "status": "ok",
       "latest_log": "data/daily_logs/2026-12-15_beacon.json",
-      "generated_at": "2026-12-15T10:22:18-08:00",
-      "record_count": 33,
+      "generated_at": "2026-12-15T17:49:36-08:00",
+      "record_count": 32,
       "malformed_record_count": 0,
       "warning_count": 0,
       "error_count": 0,
-      "source_identity_count": 22,
-      "eligible_feature_count": 20,
+      "source_identity_count": 21,
+      "eligible_feature_count": 19,
       "title": {
-        "with_title": 22,
+        "with_title": 21,
         "missing": 0
       },
       "runtime": {
-        "eligible_features_with_runtime": 20,
+        "eligible_features_with_runtime": 19,
         "eligible_features_missing_runtime": 0,
         "missing_feature_samples": []
       },
       "release_year": {
         "strategy": "source_page_when_published",
-        "eligible_features_with_year": 18,
+        "eligible_features_with_year": 17,
         "eligible_features_missing_year": 2,
         "missing_feature_samples": [
           "FIVE MINUTES TO LIVE!",
@@ -1941,7 +1957,7 @@
         ]
       },
       "entity_kind_counts": {
-        "feature_film": 20,
+        "feature_film": 19,
         "multi_feature_program": 1,
         "mystery_screening": 1
       },
@@ -1954,22 +1970,6 @@
           "program_series": null,
           "runtime_min": 81,
           "release_year": 1977,
-          "eligibility": "eligible",
-          "entity_kind": "feature_film",
-          "adapter_cleanup": false,
-          "matcher_cleanup": false,
-          "normalization_rules": [
-            "normalized_source_fallback"
-          ]
-        },
-        {
-          "source_identity_key": "id:2046",
-          "source_title": "2046",
-          "adapter_identity_title": null,
-          "matcher_title": "2046",
-          "program_series": null,
-          "runtime_min": 129,
-          "release_year": 2004,
           "eligibility": "eligible",
           "entity_kind": "feature_film",
           "adapter_cleanup": false,
@@ -2303,25 +2303,25 @@
     "nwff": {
       "status": "ok",
       "latest_log": "data/daily_logs/2026-12-15_nwff.json",
-      "generated_at": "2026-12-15T10:21:10-08:00",
-      "record_count": 87,
+      "generated_at": "2026-12-15T17:48:22-08:00",
+      "record_count": 89,
       "malformed_record_count": 0,
       "warning_count": 0,
       "error_count": 0,
-      "source_identity_count": 26,
-      "eligible_feature_count": 24,
+      "source_identity_count": 28,
+      "eligible_feature_count": 26,
       "title": {
-        "with_title": 26,
+        "with_title": 28,
         "missing": 0
       },
       "runtime": {
-        "eligible_features_with_runtime": 24,
+        "eligible_features_with_runtime": 26,
         "eligible_features_missing_runtime": 0,
         "missing_feature_samples": []
       },
       "release_year": {
         "strategy": "source_page_when_published",
-        "eligible_features_with_year": 22,
+        "eligible_features_with_year": 24,
         "eligible_features_missing_year": 2,
         "missing_feature_samples": [
           "23rd Annual Animation Show of Shows",
@@ -2478,7 +2478,7 @@
         ]
       },
       "entity_kind_counts": {
-        "feature_film": 24,
+        "feature_film": 26,
         "shorts_program": 2
       },
       "identities": [
@@ -2554,6 +2554,38 @@
           "program_series": null,
           "runtime_min": 75,
           "release_year": 1964,
+          "eligibility": "eligible",
+          "entity_kind": "feature_film",
+          "adapter_cleanup": false,
+          "matcher_cleanup": false,
+          "normalization_rules": [
+            "normalized_source_fallback"
+          ]
+        },
+        {
+          "source_identity_key": "id:every-contact-leaves-a-trace",
+          "source_title": "Every Contact Leaves a Trace",
+          "adapter_identity_title": null,
+          "matcher_title": "Every Contact Leaves a Trace",
+          "program_series": null,
+          "runtime_min": 83,
+          "release_year": 2026,
+          "eligibility": "eligible",
+          "entity_kind": "feature_film",
+          "adapter_cleanup": false,
+          "matcher_cleanup": false,
+          "normalization_rules": [
+            "normalized_source_fallback"
+          ]
+        },
+        {
+          "source_identity_key": "id:film-about-a-father-who",
+          "source_title": "Film About A Father Who",
+          "adapter_identity_title": null,
+          "matcher_title": "Film About A Father Who",
+          "program_series": null,
+          "runtime_min": 74,
+          "release_year": 2020,
           "eligibility": "eligible",
           "entity_kind": "feature_film",
           "adapter_cleanup": false,
@@ -2904,7 +2936,7 @@
     "central_cinema": {
       "status": "ok",
       "latest_log": "data/daily_logs/2026-12-15_central_cinema.json",
-      "generated_at": "2026-12-15T10:21:27-08:00",
+      "generated_at": "2026-12-15T17:48:43-08:00",
       "record_count": 6,
       "malformed_record_count": 0,
       "warning_count": 0,
@@ -3063,7 +3095,7 @@
     "grand_illusion": {
       "status": "ok",
       "latest_log": "data/daily_logs/2026-12-15_grand_illusion.json",
-      "generated_at": "2026-12-15T10:22:14-08:00",
+      "generated_at": "2026-12-15T17:49:33-08:00",
       "record_count": 9,
       "malformed_record_count": 0,
       "warning_count": 0,
@@ -3199,8 +3231,8 @@
     "tasveer": {
       "status": "ok",
       "latest_log": "data/daily_logs/2026-12-15_tasveer.json",
-      "generated_at": "2026-12-15T10:22:15-08:00",
-      "record_count": 44,
+      "generated_at": "2026-12-15T17:49:34-08:00",
+      "record_count": 47,
       "malformed_record_count": 0,
       "warning_count": 0,
       "error_count": 0,
@@ -3389,41 +3421,36 @@
     "anderson_school": {
       "status": "ok",
       "latest_log": "data/daily_logs/2026-12-15_anderson_school.json",
-      "generated_at": "2026-12-15T10:22:17-08:00",
-      "record_count": 46,
+      "generated_at": "2026-12-15T17:49:36-08:00",
+      "record_count": 44,
       "malformed_record_count": 0,
       "warning_count": 0,
       "error_count": 0,
-      "source_identity_count": 4,
-      "eligible_feature_count": 4,
+      "source_identity_count": 3,
+      "eligible_feature_count": 3,
       "title": {
-        "with_title": 4,
+        "with_title": 3,
         "missing": 0
       },
       "runtime": {
-        "eligible_features_with_runtime": 4,
+        "eligible_features_with_runtime": 3,
         "eligible_features_missing_runtime": 0,
         "missing_feature_samples": []
       },
       "release_year": {
         "strategy": "not_exposed_by_listing",
         "eligible_features_with_year": 0,
-        "eligible_features_missing_year": 4,
+        "eligible_features_missing_year": 3,
         "missing_feature_samples": [
           "Ray Gunn",
-          "Ray Gunn OCAP",
           "Avengers: Doomsday",
           "Avengers: Doomsday OCAP"
         ]
       },
       "cleanup": {
-        "adapter_cleaned_identity_count": 2,
+        "adapter_cleaned_identity_count": 1,
         "matcher_cleaned_identity_count": 0,
         "adapter_cleanup_samples": [
-          {
-            "source_title": "Ray Gunn OCAP",
-            "identity_title": "Ray Gunn"
-          },
           {
             "source_title": "Avengers: Doomsday OCAP",
             "identity_title": "Avengers: Doomsday"
@@ -3436,7 +3463,7 @@
         "samples": []
       },
       "entity_kind_counts": {
-        "feature_film": 4
+        "feature_film": 3
       },
       "identities": [
         {
@@ -3450,22 +3477,6 @@
           "eligibility": "eligible",
           "entity_kind": "feature_film",
           "adapter_cleanup": false,
-          "matcher_cleanup": false,
-          "normalization_rules": [
-            "normalized_source_fallback"
-          ]
-        },
-        {
-          "source_identity_key": "id:ST00003332",
-          "source_title": "Ray Gunn OCAP",
-          "adapter_identity_title": "Ray Gunn",
-          "matcher_title": "Ray Gunn OCAP",
-          "program_series": null,
-          "runtime_min": 119,
-          "release_year": null,
-          "eligibility": "eligible",
-          "entity_kind": "feature_film",
-          "adapter_cleanup": true,
           "matcher_cleanup": false,
           "normalization_rules": [
             "normalized_source_fallback"
@@ -3746,8 +3757,8 @@
     "majestic_bay": {
       "status": "ok",
       "latest_log": "data/daily_logs/2026-12-15_majestic_bay.json",
-      "generated_at": "2026-12-15T10:22:18-08:00",
-      "record_count": 103,
+      "generated_at": "2026-12-15T17:49:36-08:00",
+      "record_count": 100,
       "malformed_record_count": 0,
       "warning_count": 0,
       "error_count": 0,
@@ -3941,7 +3952,7 @@
     "wflm": {
       "status": "ok",
       "latest_log": "data/daily_logs/2026-12-15_wflm.json",
-      "generated_at": "2026-12-15T10:22:18-08:00",
+      "generated_at": "2026-12-15T17:49:36-08:00",
       "record_count": 13,
       "malformed_record_count": 0,
       "warning_count": 4,
