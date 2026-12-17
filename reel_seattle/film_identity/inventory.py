@@ -24,7 +24,6 @@ from reel_seattle.film_identity.eligibility import classify_eligibility, normali
 from reel_seattle.film_identity.ids import fallback_film_id
 from reel_seattle.film_identity.normalize_text import parse_person_names
 from reel_seattle.film_identity.presentation import interpret_source_years
-from reel_seattle.normalize import extract_year_hint
 from reel_seattle.validate import PROJECT_ROOT
 
 DEFAULT_SHOWTIMES_REL = "public/data/showtimes_current.json"
@@ -153,7 +152,7 @@ def inventory_source_identities(
             )
             release_year = year_info.scoring_year()
             program_series = source_program_series or year_info.program_series
-            year_hint = release_year or extract_year_hint(source_title)
+            year_hint = release_year
             eligibility = classify_eligibility(
                 source_title=source_title,
                 screening_variant_type=_opt_str(

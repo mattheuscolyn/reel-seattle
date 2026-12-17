@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import re
 import unicodedata
+from collections import Counter
 from dataclasses import dataclass
 from typing import Any
 
@@ -21,6 +22,7 @@ _ANNIVERSARY_RE = re.compile(
     re.IGNORECASE,
 )
 _YEAR_RE = re.compile(r"\b((?:19|20)\d{2})\b")
+_PAREN_YEAR_ANNOTATION_RE = re.compile(r"\(\s*((?:19|20)\d{2})(?=\s*[,\)])")
 _FEST_OR_PROGRAM_RE = re.compile(
     r"\b(shorts?\s+program|short\s+film\s+fest(?:ival)?|"
     r"film\s+festival|catvideofest|programs?)\b|\bfest\b",
@@ -331,7 +333,24 @@ def interpret_source_years(
     extracted = extract_match_title(title, source=source)
     labels = list(extracted.presentation_labels) or _presentation_labels(title)
     base = extracted.base_title
-    title_years = tuple(int(m.group(1)) for m in _YEAR_RE.finditer(title))
+    # A number that remains in the film title is not a release annotation.
+    # Count occurrences so "2001: A Space Odyssey (1968)" retains only 1968,
+    # and a separate annotation repeating a numeral is still evidence.
+    # Some sources retain metadata such as "(2026, US, English)" in
+    # the search title; a delimited year there is still an annotation.
+    base_without_annotations = _PAREN_YEAR_ANNOTATION_RE.sub("", base or title)
+    base_years = Counter(int(m.group(1)) for m in _YEAR_RE.finditer(base_without_annotations))
+    explicit_positions = {m.start(1) for m in _PAREN_YEAR_ANNOTATION_RE.finditer(title)}
+    annotations = []
+    for match in _YEAR_RE.finditer(title):
+        number = int(match.group(1))
+        if match.start(1) in explicit_positions:
+            annotations.append(number)
+        elif base_years[number]:
+            base_years[number] -= 1
+        else:
+            annotations.append(number)
+    title_years = tuple(annotations)
 
     anniversary = None
     ann_match = _ANNIVERSARY_RE.search(title)
@@ -364,9 +383,7 @@ def interpret_source_years(
     anniversary_derived = False
     anniversary_original = None
     if anniversary is not None:
-        # A title number that survived cleanup (e.g. 2001) is not a year annotation.
-        base_years = {int(m.group(1)) for m in _YEAR_RE.finditer(base or "")}
-        annotated = tuple(year for year in title_years if year not in base_years)
+        annotated = title_years
         supplied = (*annotated, product_year)
         event_year = next((
             year for year in supplied

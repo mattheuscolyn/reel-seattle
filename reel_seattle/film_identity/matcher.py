@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import re
 from datetime import datetime, timezone
 from typing import Any, Mapping, Sequence
 
@@ -45,7 +46,7 @@ from reel_seattle.film_identity.scoring import (
     score_candidate,
     top_candidate_margin,
 )
-from reel_seattle.film_identity.presentation import interpret_source_years
+from reel_seattle.film_identity.presentation import interpret_source_years, normalize_match_title
 from reel_seattle.film_identity.normalize_text import parse_person_names
 from reel_seattle.collections.matcher_hook import (
     BLOCKED_CONFLICT,
@@ -105,6 +106,23 @@ def plan_tmdb_search_queries(
             }
         )
     return queries[:3]
+
+
+_FORMAT_RETRY_SUFFIX = re.compile(
+    r"(?:\s+in\s+(?:16|35|70)mm"
+    r"|\s*\(\s*(?:16|35|70)mm\s*\)"
+    r"|\s*\(\s*(?:2|4)k\s+restoration\s*\))\s*$",
+    re.IGNORECASE,
+)
+
+
+def _format_retry_title(source_title: str, search_title: str, source: str) -> str | None:
+    """Remove a complete, known trailing format phrase only for a retry."""
+    stripped, removed = _FORMAT_RETRY_SUFFIX.subn("", source_title)
+    if not removed:
+        return None
+    cleaned = normalize_match_title(stripped, source=source)
+    return cleaned if cleaned and cleaned.casefold() != search_title.casefold() else None
 
 
 def _top_search_tmdb_id(client: TmdbClient, title: str, year: int | None) -> int | None:
@@ -445,6 +463,19 @@ def match_source_identity(
             queries,
             rerelease_ambiguous=event_relaxed,
         )
+        if not results and len(executed_queries) < 3:
+            retry_title = _format_retry_title(str(identity.get("source_title") or ""), str(search_title), source)
+            if retry_title and all(
+                q["title"].casefold() != retry_title.casefold() for q in executed_queries
+            ):
+                results, retry_queries = collect_search_candidates(
+                    client,
+                    [{"title": retry_title, "year": year, "reason": "format_suffix_retry"}],
+                    max_requests=1,
+                )
+                executed_queries += retry_queries
+                if results:
+                    search_title = retry_title
         base["provenance"] = {
             **base["provenance"],
             "tmdb_search_queries": executed_queries,
