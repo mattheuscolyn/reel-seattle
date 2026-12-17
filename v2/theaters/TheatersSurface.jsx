@@ -21,6 +21,7 @@ import {
 } from '../stores/favoriteTheatersStore.js';
 import { resolveTheatersPagePresentation } from './resolveTheatersPagePresentation.js';
 import { TheaterVenueImage } from './TheaterVenueImage.jsx';
+import { sortTheatersByFavoriteAndDistance, THEATER_SORT_ZIP } from './theaterListOrder.js';
 
 function getBrowserStorage() {
   try {
@@ -256,7 +257,7 @@ export default function TheatersSurface({
   onOpenTheaterDetail,
   onOpenShowtimesBrowse,
 }) {
-  const { presentation } = resolveTheatersPagePresentation({ homeData });
+  const { presentation } = useMemo(() => resolveTheatersPagePresentation({ homeData }), [homeData]);
   const stubStatusId = useId();
   const [stubMessage, setStubMessage] = useState(null);
   const [expandedTheaterId, setExpandedTheaterId] = useState(null);
@@ -294,6 +295,10 @@ export default function TheatersSurface({
     return ids;
   }, [presentation.theaters, favoriteRevision]);
 
+  const rankedTheaters = presentation.source === 'home-data'
+    ? sortTheatersByFavoriteAndDistance(presentation.theaters, favoriteIds, homeData?.theatersById)
+    : presentation.theaters;
+
   const handleToggleFavorite = (theater) => {
     const result = toggleFavoriteTheater(
       getBrowserStorage(),
@@ -329,7 +334,11 @@ export default function TheatersSurface({
         <h1 id="v2-theaters-page-title" className="v2-theaters-page-title">
           {presentation.pageTitle}
         </h1>
-        <p className="v2-theaters-page-tagline">{presentation.pageTagline}</p>
+        <p className="v2-theaters-page-tagline">
+          {presentation.source === 'home-data'
+            ? `Favorites first, then by straight-line distance from ${THEATER_SORT_ZIP}.`
+            : presentation.pageTagline}
+        </p>
       </header>
 
       <div
@@ -352,7 +361,7 @@ export default function TheatersSurface({
         data-theaters-section="theaterList"
         role="list"
       >
-        {presentation.theaters.map((theater) => {
+        {rankedTheaters.map((theater) => {
           const expanded = expandedTheaterId === theater.id;
           const panelId = `v2-theaters-expand-${theater.id}`;
           return (
