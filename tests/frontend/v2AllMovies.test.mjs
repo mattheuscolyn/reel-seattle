@@ -3,6 +3,9 @@ import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { saveFilm } from '../../v2/stores/savedFilmsStore.js';
+import { markFilmSeen } from '../../v2/stores/seenFilmsStore.js';
+import { markFilmNotInterested } from '../../v2/stores/notInterestedFilmsStore.js';
 import { buildHomeData } from '../../v2/adapters/buildHomeData.js';
 import { buildEnrichmentIndex } from '../../v2/enrichment/enrichmentIndex.js';
 import { composeFilmDetailPresentation } from '../../v2/filmDetail/composeFilmDetailPresentation.js';
@@ -612,4 +615,45 @@ test('Today uses Seattle dates and midnight finish does not include after-midnig
     screeningFilters: { dateMode: 'today', latest: '00:00' },
   });
   assert.deepEqual(page.films.map((row) => row.filmKey), ['alpha']);
+});
+
+test('movie status uses existing marks, overrides discovery hiding, and combines with screenings and search', () => {
+  const backing = new Map();
+  const storage = {
+    getItem: (key) => backing.get(key) ?? null,
+    setItem: (key, value) => backing.set(key, value),
+    removeItem: (key) => backing.delete(key),
+  };
+  const ref = (key, id) => ({ showtimeFilmKey: key, filmId: `tmdb:${id}` });
+  markFilmSeen(storage, ref('old-alpha-key', 101));
+  markFilmNotInterested(storage, ref('beta', 102));
+  saveFilm(storage, ref('old-alpha-key', 101));
+  saveFilm(storage, ref('gamma', 103));
+
+  const data = home([
+    film(),
+    film({ filmKey: 'beta', filmId: 'tmdb:102', title: 'Beta' }),
+    film({ filmKey: 'gamma', filmId: 'tmdb:103', title: 'Gamma' }),
+    film({ filmKey: 'no-show', filmId: 'tmdb:104', title: 'No Show' }),
+  ], [
+    opp(),
+    opp({ filmKey: 'beta', localDate: LATER }),
+    opp({ filmKey: 'gamma' }),
+  ]);
+  saveFilm(storage, ref('no-show', 104));
+  const show = (options) => composeAllMoviesPresentation(data, {
+    now: NOW,
+    storage,
+    visibilityPreferences: { hideSeen: true, hideNotInterested: true },
+    ...options,
+  });
+  const keys = (options) => show(options).films.map((row) => row.filmKey);
+  assert.deepEqual(keys({}), ['gamma']);
+  assert.deepEqual(keys({ movieStatus: 'seen' }), ['alpha']);
+  assert.deepEqual(keys({ movieStatus: 'not-interested' }), ['beta']);
+  assert.deepEqual(keys({ movieStatus: 'saved' }), ['alpha', 'gamma']);
+  assert.deepEqual(keys({ movieStatus: 'saved', query: 'gamma' }), ['gamma']);
+  assert.deepEqual(keys({ movieStatus: 'saved', screeningFilters: { from: LATER } }), []);
+  assert.equal(show({ movieStatus: 'seen', storage: null }).emptyAction.id, 'clear-status');
+  assert.equal(normalizeAllMoviesUi({ movieStatus: 'invalid' }).movieStatus, undefined);
 });

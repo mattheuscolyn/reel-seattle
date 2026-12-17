@@ -51,6 +51,7 @@ import {
   normalizeMovieScreeningFilters,
 } from './movieScreeningFilters.js';
 import { filterVisibleFilms } from '../visibility/filmVisibility.js';
+import { filterMoviesByStatus, MOVIE_STATUS_OPTIONS, normalizeMovieStatus } from './movieStatusFilters.js';
 
 export const ALL_MOVIES_PAGE_TITLE = 'Movies';
 export const ALL_MOVIES_PAGE_TAGLINE =
@@ -218,7 +219,9 @@ export function normalizeAllMoviesUi(ui) {
     typeof ui?.query === 'string' ? normalizeSearchQuery(ui.query) : '';
   const genreKeys = normalizeAllMoviesGenreKeys(ui?.genreKeys);
   const screeningFilters = normalizeMovieScreeningFilters(ui?.screeningFilters);
-  return { query, availability, sort, genreKeys, ...(screeningFilters ? { screeningFilters } : {}) };
+  const movieStatus = normalizeMovieStatus(ui?.movieStatus);
+  return { query, availability, sort, genreKeys, ...(screeningFilters ? { screeningFilters } : {}),
+    ...(movieStatus ? { movieStatus } : {}) };
 }
 
 /**
@@ -802,7 +805,9 @@ export function composeAllMoviesPresentation(homeData, options = {}) {
     });
   });
 
-  const rows = filterVisibleFilms(rawRows, visibilityOptions);
+  // An explicit status is intentional: it can surface films hidden in normal discovery.
+  const browseRows = ui.movieStatus ? rawRows : filterVisibleFilms(rawRows, visibilityOptions);
+  const rows = filterMoviesByStatus(browseRows, ui.movieStatus, visibilityOptions.storage);
 
   const compared = ui.sort === 'az' ? compareAllMoviesAz : compareAllMoviesSoonest;
   const searched = ui.query
@@ -853,10 +858,10 @@ export function composeAllMoviesPresentation(homeData, options = {}) {
     });
   }
 
-  const totalCount = rows.length;
+  const totalCount = browseRows.length;
   const visibleCount = filtered.length;
   const hasRestrictingFilter =
-    Boolean(ui.query) || ui.availability !== 'all' || ui.genreKeys.length > 0 || hasScreeningFilters;
+    Boolean(ui.query) || ui.availability !== 'all' || ui.genreKeys.length > 0 || hasScreeningFilters || Boolean(ui.movieStatus);
   const countLabel = hasRestrictingFilter
     ? `${visibleCount} of ${totalCount} ${totalCount === 1 ? 'movie' : 'movies'}`
     : `${totalCount} ${totalCount === 1 ? 'movie' : 'movies'}`;
@@ -867,6 +872,10 @@ export function composeAllMoviesPresentation(homeData, options = {}) {
   if (totalCount === 0) {
     state = 'empty';
     emptyMessage = 'No upcoming Seattle showtimes are available.';
+  } else if (ui.movieStatus && rows.length === 0) {
+    state = 'filter-empty';
+    emptyMessage = MOVIE_STATUS_OPTIONS.find(({ id }) => id === ui.movieStatus).empty;
+    emptyAction = { id: 'clear-status', label: 'Clear movie status' };
   } else if (ui.query && searched.length === 0) {
     state = 'search-empty';
     emptyMessage = `No movies match ‘${ui.query}’.`;
