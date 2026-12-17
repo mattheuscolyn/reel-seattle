@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import json
 from dataclasses import asdict, dataclass, field
+from datetime import date
 from pathlib import Path
 from typing import Any, Mapping
 
@@ -70,6 +71,10 @@ def load_json(path: Path) -> dict[str, Any]:
     return data
 
 
+def _listing_group_key(source: str, source_film_id: str | None, film_key: str | None) -> str:
+    return f"{source}|id|{source_film_id}" if source_film_id else f"{source}|key|{film_key}"
+
+
 def inventory_source_identities(
     *,
     showtimes_path: Path | None = None,
@@ -98,8 +103,24 @@ def inventory_source_identities(
 
     collection_titles = _collection_identity_titles(base)
 
+    rows = showtimes_doc.get("showtimes") or []
+    screening_years_by_group: dict[str, set[int]] = {}
+    for row in rows:
+        if not isinstance(row, Mapping):
+            continue
+        try:
+            year = date.fromisoformat(row.get("date")).year
+        except (TypeError, ValueError):
+            continue
+        key = _listing_group_key(
+            str(row.get("source") or "").strip(),
+            _opt_str(row.get("source_film_id")),
+            _opt_str(row.get("showtime_film_key")),
+        )
+        screening_years_by_group.setdefault(key, set()).add(year)
+
     grouped: dict[str, SourceIdentityRecord] = {}
-    for row in showtimes_doc.get("showtimes") or []:
+    for row in rows:
         if not isinstance(row, Mapping):
             continue
         source = str(row.get("source") or "").strip()
@@ -111,11 +132,7 @@ def inventory_source_identities(
         identity_title = _opt_str(row.get("identity_title"))
         source_release_year = _opt_int(row.get("release_year"))
         source_program_series = _opt_str(row.get("program_series"))
-        group_key = (
-            f"{source}|id|{source_film_id}"
-            if source_film_id
-            else f"{source}|key|{showtime_film_key}"
-        )
+        group_key = _listing_group_key(source, source_film_id, showtime_film_key)
         film = films.get(showtime_film_key) or {}
         product = products_by_id.get(source_film_id or "") if source == "amc" else None
 
@@ -131,6 +148,7 @@ def inventory_source_identities(
                 source_title=source_title,
                 product_year=product_year,
                 explicit_canonical_year=source_release_year,
+                screening_years=tuple(sorted(screening_years_by_group.get(group_key, ()))),
                 source=source,
             )
             release_year = year_info.scoring_year()

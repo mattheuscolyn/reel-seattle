@@ -219,11 +219,12 @@ class YearInterpretation:
     anniversary_years: int | None = None
     product_year: int | None = None
     title_years: tuple[int, ...] = ()
-    year_confidence: str = "none"  # none|explicit|derived|product|title
+    year_confidence: str = "none"  # none|explicit|derived|product|title|product_original
     presentation_labels: tuple[str, ...] = ()
     base_title: str | None = None
     event_year_not_canonical: bool = False
     anniversary_year_derived: bool = False
+    screening_years: tuple[int, ...] = ()
     product_year_weak: bool = False
     warnings: tuple[str, ...] = ()
     removed_phrases: tuple[str, ...] = ()
@@ -280,6 +281,7 @@ class YearInterpretation:
             "base_title": self.base_title,
             "event_year_not_canonical": self.event_year_not_canonical,
             "anniversary_year_derived": self.anniversary_year_derived,
+            **({"screening_years": list(self.screening_years)} if self.anniversary_years is not None else {}),
             "product_year_weak": self.product_year_weak,
             "year_mismatch_relaxed": self.year_mismatch_relaxed(),
             "warnings": list(self.warnings),
@@ -312,13 +314,14 @@ def interpret_source_years(
     source_title: str | None,
     product_year: int | None = None,
     explicit_canonical_year: int | None = None,
+    screening_years: tuple[int, ...] = (),
     source: str | None = None,
 ) -> YearInterpretation:
     """Separate event/presentation years from a canonical film year candidate.
 
     Scoring-year precedence:
     1. explicit canonical/original year
-    2. anniversary-derived original year
+    2. dated anniversary: preserved original year or a single subtraction
     3. title-embedded year (beats AMC product/rerelease year)
     4. product year only when no stronger original-film evidence exists
        (weak evidence; mismatches are relaxed, not hard conflicts)
@@ -359,27 +362,47 @@ def interpret_source_years(
 
     derived = None
     anniversary_derived = False
-    if (
-        anniversary is not None
-        and event_year is not None
-        and 1888 <= event_year <= 2100
-        and 5 <= anniversary <= 120
-    ):
-        candidate = event_year - anniversary
-        if 1888 <= candidate <= 2100:
-            derived = candidate
-            anniversary_derived = True
-        else:
-            warnings.append("implausible_anniversary_arithmetic")
+    anniversary_original = None
+    if anniversary is not None:
+        # A title number that survived cleanup (e.g. 2001) is not a year annotation.
+        base_years = {int(m.group(1)) for m in _YEAR_RE.finditer(base or "")}
+        annotated = tuple(year for year in title_years if year not in base_years)
+        supplied = (*annotated, product_year)
+        event_year = next((
+            year for year in supplied
+            if year is not None and any(abs(year - show_year) <= 1 for show_year in screening_years)
+        ), None)
+        if screening_years:
+            anniversary_original = next((
+                year for year in supplied
+                if year is not None and 1888 <= year < min(screening_years) - 1
+            ), None)
+        if (
+            explicit_canonical_year is None and anniversary_original is None
+            and event_year is not None
+        ):
+            candidate = event_year - anniversary
+            if 1888 <= candidate <= 2100:
+                derived = candidate
+                anniversary_derived = True
+            else:
+                warnings.append("implausible_anniversary_arithmetic")
+        if not screening_years:
+            warnings.append("anniversary_screening_year_missing")
 
     canonical = explicit_canonical_year
     confidence = "none"
     product_year_weak = False
     if canonical is not None:
         confidence = "explicit"
-    elif derived is not None:
-        canonical = derived
-        confidence = "derived"
+    elif anniversary is not None:
+        canonical = anniversary_original if anniversary_original is not None else derived
+        if canonical is not None:
+            confidence = (
+                "derived" if anniversary_derived
+                else "title" if canonical in annotated
+                else "product_original"
+            )
     elif title_years and not has_presentation:
         # Title-embedded year beats AMC product/rerelease year.
         canonical = title_years[0]
@@ -412,13 +435,15 @@ def interpret_source_years(
     ):
         event_year = event_year or product_year
         event_not_canonical = True
+    if anniversary is not None and canonical is None:
+        event_not_canonical = True  # do not fall back to an unanchored event-like year
     if event_not_canonical:
         warnings.append("event_year_not_canonical")
     if anniversary_derived:
         warnings.append("anniversary_year_derived")
 
     # Product year on anniversary/re-release presentations is event-like.
-    if has_presentation and product_year is not None and canonical != product_year:
+    if anniversary is None and has_presentation and product_year is not None and canonical != product_year:
         event_year = event_year or product_year
         if "event_year_not_canonical" not in warnings:
             warnings.append("event_year_not_canonical")
@@ -435,6 +460,7 @@ def interpret_source_years(
         base_title=base,
         event_year_not_canonical=event_not_canonical,
         anniversary_year_derived=anniversary_derived,
+        screening_years=screening_years,
         product_year_weak=product_year_weak,
         warnings=tuple(dict.fromkeys(warnings)),
         removed_phrases=extracted.removed_phrases,

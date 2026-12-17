@@ -134,7 +134,7 @@ def test_anniversary_derived_year_and_search_title_remain():
         ("Wicked Early Access", "Wicked", None),
     ]
     for title, search, year in cases:
-        years = interpret_source_years(source_title=title, product_year=2026, source="amc")
+        years = interpret_source_years(source_title=title, product_year=2026, screening_years=(2026,), source="amc")
         elig = classify_eligibility(source_title=title, source="amc")
         assert elig.status == ELIGIBLE, title
         assert years.base_title == search, title

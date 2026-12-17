@@ -204,12 +204,22 @@ def match_source_identity(
     identity_release_year = identity.get("release_year")
     identity_year_hint = identity.get("year_hint")
     is_amc = source == "amc"
-    year_info = interpret_source_years(
-        source_title=identity.get("source_title"),
-        product_year=(identity_release_year or identity_year_hint) if is_amc else None,
-        explicit_canonical_year=identity_release_year if not is_amc else None,
-        source=identity.get("source"),
-    ).to_dict()
+    inventory_years = identity.get("year_interpretation")
+    if (
+        isinstance(inventory_years, Mapping)
+        and inventory_years.get("anniversary_years") is not None
+        and "screening_years" in inventory_years
+    ):
+        # Inventory already interpreted the raw product year against dated
+        # screenings. Do not reinterpret (and possibly subtract from) its result.
+        year_info = dict(inventory_years)
+    else:
+        year_info = interpret_source_years(
+            source_title=identity.get("source_title"),
+            product_year=(identity_release_year or identity_year_hint) if is_amc else None,
+            explicit_canonical_year=identity_release_year if not is_amc else None,
+            source=identity.get("source"),
+        ).to_dict()
     scoring_year = year_info.get("scoring_year")
     if scoring_year is None and not (
         year_info.get("event_year_not_canonical") or year_info.get("product_year_weak")

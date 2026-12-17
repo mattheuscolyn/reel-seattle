@@ -24,7 +24,7 @@ def _load_cases():
 
 def test_only_yesterday_year_and_score_without_hard_conflict():
     title = "Only Yesterday 35th Anniversary - Studio Ghibli Fest 2026"
-    years = interpret_source_years(source_title=title, product_year=2026)
+    years = interpret_source_years(source_title=title, product_year=2026, screening_years=(2026,))
     assert years.canonical_year_candidate == 1991
     assert years.event_year == 2026
     assert years.anniversary_years == 35
@@ -186,6 +186,7 @@ def test_reviewed_fixture_corpus():
         years = interpret_source_years(
             source_title=title,
             product_year=case.get("product_year"),
+            screening_years=tuple(case.get("screening_years") or ()),
         )
         elig = classify_eligibility(source_title=title)
         if "normalized_title" in expected:
