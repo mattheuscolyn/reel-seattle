@@ -224,24 +224,19 @@ test('Film Detail bestWay and today times keep per-performance ticketUrl', () =>
   );
   assert.equal(best.ticketUrl, 'https://example.com/tickets/1');
 
-  // Force "today" by rewriting localDate on sinners opps.
-  const todayHome = structuredClone(home);
-  const now = new Date('2026-06-28T00:00:00-07:00');
-  const today = new Intl.DateTimeFormat('en-CA', {
-    timeZone: 'America/Los_Angeles',
-    year: 'numeric',
-    month: '2-digit',
-    day: '2-digit',
-  }).format(now);
-  for (const opp of todayHome.opportunities) {
-    if (opp.filmKey === 'sinners') opp.localDate = today;
-  }
-  const todayRows = buildTodaysShowtimes(todayHome, 'sinners', null, { now });
-  const times = todayRows.rows.flatMap((row) => row.times);
-  assert.ok(times.length >= 2);
-  const urls = times.map((t) => t.ticketUrl);
-  assert.ok(urls.includes('https://example.com/tickets/1'));
-  assert.ok(urls.includes(null));
+  const saturday = buildTodaysShowtimes(home, 'sinners', null, {
+    now: new Date('2026-06-27T12:00:00-07:00'),
+  });
+  const sunday = buildTodaysShowtimes(home, 'sinners', null, {
+    now: new Date('2026-06-28T12:00:00-07:00'),
+  });
+  const saturdayTimes = saturday.rows.flatMap((row) => row.times);
+  const sundayTimes = sunday.rows.flatMap((row) => row.times);
+  assert.ok(saturdayTimes.some((time) =>
+    time.ticketUrl === 'https://example.com/tickets/1' && time.localDate === '2026-06-28',
+  ));
+  assert.ok(sundayTimes.some((time) => time.ticketUrl === null));
+  assert.ok(sundayTimes.every((time) => time.ticketUrl !== 'https://example.com/tickets/1'));
 });
 
 test('inline quick detail carries ticketUrl without requiring a ticket control', () => {
