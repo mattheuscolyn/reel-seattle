@@ -3,6 +3,7 @@
  * Centralized so Film Detail / Theater Detail can reuse later.
  */
 
+import { formatDisplayClock } from '../stores/scheduleSettingsStore.js';
 import {
   addIsoDays,
   pacificDateString,
@@ -51,6 +52,31 @@ export function parseLocalTimeMinutes(localTime) {
     return null;
   }
   return hours * 60 + minutes;
+}
+
+// Group late-night screenings with the evening they follow. Never change the
+// opportunity's real local date, sortable timestamp, or booking identity.
+export const MOVIE_NIGHT_CUTOFF_MINUTES = 4 * 60;
+
+export function isAfterMidnightScreening(opportunity) {
+  const minutes = parseLocalTimeMinutes(opportunity?.localTime);
+  return minutes != null && minutes < MOVIE_NIGHT_CUTOFF_MINUTES;
+}
+
+export function screeningBrowseDate(opportunity) {
+  const date = opportunity?.localDate;
+  if (typeof date !== 'string' || !/^\d{4}-\d{2}-\d{2}$/.test(date)) return null;
+  return isAfterMidnightScreening(opportunity) ? addIsoDays(date, -1) : date;
+}
+
+export function seattleMovieNight(now = new Date()) {
+  const clock = pacificSortableDateTime(now);
+  return screeningBrowseDate({ localDate: clock.slice(0, 10), localTime: clock.slice(11) });
+}
+
+export function formatScreeningBrowseTime(opportunity, timeFormatId) {
+  const time = formatDisplayClock(opportunity?.timeDisplay ?? opportunity?.localTime ?? '', timeFormatId);
+  return time && isAfterMidnightScreening(opportunity) ? `${time} (next day)` : time;
 }
 
 /**
@@ -105,7 +131,7 @@ export function opportunityDedupeKey(opportunity) {
  * @param {Date | (() => Date)} [now]
  */
 export function resolveShowtimesBrowseDateWindow(dateMode, now = new Date()) {
-  const today = pacificDateString(resolveNow(now));
+  const today = seattleMovieNight(now);
   const tomorrow = addIsoDays(today, 1);
   const weekEnd = addIsoDays(today, 6);
   if (dateMode === 'tomorrow') {
@@ -135,8 +161,8 @@ export function getBrowseOpportunityDateHorizon(homeData) {
   /** @type {string | null} */
   let maxDate = null;
   for (const opp of opportunities) {
-    const localDate = opp?.localDate;
-    if (typeof localDate !== 'string' || !/^\d{4}-\d{2}-\d{2}$/.test(localDate)) {
+    const localDate = screeningBrowseDate(opp);
+    if (!localDate) {
       continue;
     }
     if (!minDate || localDate < minDate) minDate = localDate;
@@ -151,7 +177,7 @@ export function getBrowseOpportunityDateHorizon(homeData) {
  * @returns {BrowseDateBounds}
  */
 export function resolveBrowseDateBounds(dateSelection, now = new Date()) {
-  const today = pacificDateString(resolveNow(now));
+  const today = seattleMovieNight(now);
   const mode =
     typeof dateSelection?.mode === 'string' ? dateSelection.mode : 'today';
   if (mode === 'tomorrow') {
@@ -230,22 +256,19 @@ export function isEligibleBrowseOpportunityForDateBounds(opportunity, options) {
       : filmsByKey?.[filmKey];
   if (!film) return false;
 
-  const localDate = opportunity.localDate;
-  if (typeof localDate !== 'string' || !/^\d{4}-\d{2}-\d{2}$/.test(localDate)) {
+  const localDate = screeningBrowseDate(opportunity);
+  if (!localDate) {
     return false;
   }
 
   const sortable = opportunitySortableKey(opportunity);
   if (!sortable) return false;
 
-  const { startDate, endDate, today } = options;
+  const { startDate, endDate } = options;
   if (localDate < startDate || localDate > endDate) return false;
 
   const nowKey = pacificSortableDateTime(options.now);
-  if (localDate === today && sortable < nowKey) return false;
-  if (localDate < today) return false;
-
-  return true;
+  return sortable >= nowKey;
 }
 
 /**

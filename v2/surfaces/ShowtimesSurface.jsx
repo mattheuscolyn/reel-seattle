@@ -191,7 +191,7 @@ export default function ShowtimesSurface({
         opportunityKey: time.opportunityKey,
         filmKey,
         filmTitle: presentation.title,
-        localDate: presentation.selectedDate,
+        localDate: time.localDate ?? presentation.selectedDate,
         localTime: time.localTime,
         timeDisplay: time.timeDisplay,
         theaterName: group.theaterName,

@@ -20,14 +20,16 @@ import { normalizeExternalTicketUrl } from '../ticket/externalTicketUrl.js';
 import { resolveTheaterPresentation } from '../theaters/resolveTheaterPresentation.js';
 import {
   opportunitySortableKey,
-  parseLocalTimeMinutes,
+  screeningBrowseDate,
+  seattleMovieNight,
+  formatScreeningBrowseTime,
 } from './showtimeEligibility.js';
 import { isActionableScreening } from './canonicalScreening.js';
 import {
   SHOWTIMES_BROWSE_TIME_RANGES,
   normalizeBrowseFormat,
+  opportunityMatchesTimeRange,
 } from './showtimesBrowseModel.js';
-import { formatDisplayClock } from '../stores/scheduleSettingsStore.js';
 
 export const FILM_SHOWTIMES_SORT_OPTIONS = Object.freeze([
   Object.freeze({ id: 'time', label: 'By time' }),
@@ -58,7 +60,9 @@ export function composeFilmShowtimesPresentation(
     typeof options.now === 'function'
       ? options.now
       : () => options.now ?? new Date();
-  const today = pacificDateString(nowFn());
+  const now = nowFn();
+  const today = seattleMovieNight(now);
+  const calendarToday = pacificDateString(now);
   const enrichmentIndex = options.enrichmentIndex ?? null;
   const timeFormatId =
     typeof options.timeFormatId === 'string' && options.timeFormatId
@@ -111,7 +115,7 @@ export function composeFilmShowtimesPresentation(
     eligibleOpps.push(opp);
   }
 
-  const dates = [...new Set(eligibleOpps.map((o) => o.localDate))].sort();
+  const dates = [...new Set(eligibleOpps.map(screeningBrowseDate))].sort();
   const requestedDate =
     typeof options.selectedDate === 'string' &&
     /^\d{4}-\d{2}-\d{2}$/.test(options.selectedDate)
@@ -119,11 +123,12 @@ export function composeFilmShowtimesPresentation(
       : null;
   let selectedDate = requestedDate;
   if (!selectedDate || !dates.includes(selectedDate)) {
-    selectedDate = dates.includes(today) ? today : dates[0] ?? null;
+    const entry = eligibleOpps.find((opp) => opp.opportunityKey === options.opportunityKey);
+    selectedDate = (entry && screeningBrowseDate(entry)) ?? (dates.includes(today) ? today : dates[0] ?? null);
   }
 
   const dateChips = dates.map((iso) => {
-    const isToday = iso === today;
+    const isToday = iso === calendarToday;
     return {
       id: iso,
       label: isToday ? 'Today' : formatLocalDateLabel(iso) ?? iso,
@@ -135,7 +140,7 @@ export function composeFilmShowtimesPresentation(
   const theaterOptions = collectTheaterOptions(eligibleOpps);
 
   const dayUnfiltered = eligibleOpps.filter(
-    (o) => o.localDate === selectedDate,
+    (o) => screeningBrowseDate(o) === selectedDate,
   );
   let dayOpps = dayUnfiltered;
   if (filterTheaterId) {
@@ -151,13 +156,7 @@ export function composeFilmShowtimesPresentation(
     );
   }
   if (timeRangeId !== 'any') {
-    const range = SHOWTIMES_BROWSE_TIME_RANGES.find((r) => r.id === timeRangeId);
-    if (range && Number.isFinite(range.minMin) && Number.isFinite(range.maxMin)) {
-      dayOpps = dayOpps.filter((o) => {
-        const mins = parseLocalTimeMinutes(o.localTime);
-        return mins != null && mins >= range.minMin && mins <= range.maxMin;
-      });
-    }
+    dayOpps = dayOpps.filter((o) => opportunityMatchesTimeRange(o, timeRangeId));
   }
 
   const filtersActive =
@@ -469,10 +468,8 @@ function buildTheaterGroups(dayOpps, opts) {
       id: opp.opportunityKey,
       opportunityKey: opp.opportunityKey,
       filmKey: opp.filmKey,
-      timeDisplay: formatDisplayClock(
-        opp.timeDisplay ?? opp.localTime ?? '',
-        timeFormatId,
-      ),
+      timeDisplay: formatScreeningBrowseTime(opp, timeFormatId),
+      localDate: opp.localDate ?? null,
       localTime: opp.localTime ?? null,
       formatLabel: format,
       variantLabel: variant,

@@ -12,10 +12,12 @@ import { normalizeExternalTicketUrl } from '../ticket/externalTicketUrl.js';
 import {
   opportunitySortableKey,
   parseLocalTimeMinutes,
+  screeningBrowseDate,
+  formatScreeningBrowseTime,
+  MOVIE_NIGHT_CUTOFF_MINUTES,
   resolveBrowseDateBounds,
 } from './showtimeEligibility.js';
 import { enrichHomeFilm } from '../enrichment/enrichHomeFilm.js';
-import { formatDisplayClock } from '../stores/scheduleSettingsStore.js';
 import {
   countActiveBrowseFilterDimensions,
   evaluateBrowseFilters,
@@ -35,7 +37,7 @@ export const SHOWTIMES_BROWSE_DATE_MODES = Object.freeze([
 
 export const SHOWTIMES_BROWSE_TIME_RANGES = Object.freeze([
   Object.freeze({ id: 'any', label: 'Any time' }),
-  Object.freeze({ id: 'morning', label: 'Before noon', minMin: 0, maxMin: 11 * 60 + 59 }),
+  Object.freeze({ id: 'morning', label: 'Before noon', minMin: MOVIE_NIGHT_CUTOFF_MINUTES, maxMin: 11 * 60 + 59 }),
   Object.freeze({
     id: 'afternoon',
     label: 'Afternoon',
@@ -52,7 +54,7 @@ export const SHOWTIMES_BROWSE_TIME_RANGES = Object.freeze([
     id: 'late',
     label: 'Late night',
     minMin: 21 * 60,
-    maxMin: 23 * 60 + 59,
+    maxMin: 24 * 60 + MOVIE_NIGHT_CUTOFF_MINUTES - 1,
   }),
 ]);
 
@@ -226,7 +228,8 @@ export function opportunityMatchesTimeRange(opportunity, timeRangeId) {
   if (!range || range.minMin == null) return true;
   const mins = parseLocalTimeMinutes(opportunity.localTime);
   if (mins == null) return false;
-  return mins >= range.minMin && mins <= range.maxMin;
+  const movieNightMinutes = mins < MOVIE_NIGHT_CUTOFF_MINUTES ? mins + 24 * 60 : mins;
+  return movieNightMinutes >= range.minMin && movieNightMinutes <= range.maxMin;
 }
 
 /**
@@ -357,10 +360,8 @@ function toShowtimeRow(opportunity, filmsByKey, timeFormatId = '12h') {
     theaterName: opportunity.theaterName ?? 'Theater',
     localDate: opportunity.localDate,
     localTime: opportunity.localTime,
-    timeDisplay: formatDisplayClock(
-      opportunity.timeDisplay ?? opportunity.localTime ?? '',
-      timeFormatId,
-    ),
+    browseDate: screeningBrowseDate(opportunity),
+    timeDisplay: formatScreeningBrowseTime(opportunity, timeFormatId),
     sortableKey: opportunitySortableKey(opportunity),
     formatLabels: uniqueFormats.map((f) => f.label),
     formatKeys: uniqueFormats.map((f) => f.key),
@@ -416,9 +417,9 @@ export function groupBrowseOpportunitiesByFilm(
     /** @type {Map<string, object[]>} */
     const byDate = new Map();
     for (const row of rows) {
-      const bucket = byDate.get(row.localDate) ?? [];
+      const bucket = byDate.get(row.browseDate) ?? [];
       bucket.push(row);
-      byDate.set(row.localDate, bucket);
+      byDate.set(row.browseDate, bucket);
     }
 
     const dateGroups = [...byDate.entries()]

@@ -129,8 +129,7 @@ export function resolveShowtimeActionSheetState({
         'Untitled',
       dateLabel: localDate ? formatCompactDateLabel(localDate) : null,
       timeLabel:
-        row?.timeDisplay ??
-        (localTime ? formatDisplayClock(localTime, timeFormatId) : null),
+        localTime ? formatDisplayClock(localTime, timeFormatId) : row?.timeDisplay ?? null,
       theaterName:
         opportunity.theaterName ??
         row?.theaterName ??

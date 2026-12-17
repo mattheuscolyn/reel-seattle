@@ -21,7 +21,7 @@ import {
 import {
   groupBrowseOpportunitiesByFilm,
   normalizeBrowseFormat,
-  SHOWTIMES_BROWSE_TIME_RANGES,
+  opportunityMatchesTimeRange,
 } from './showtimesBrowseModel.js';
 import { filterVisibleOpportunities } from '../visibility/filmVisibility.js';
 import { getVisibilityPreferences } from '../stores/visibilityPreferencesStore.js';
@@ -87,9 +87,7 @@ export function opportunityMatchesBrowseTime(opportunity, time) {
     return true;
   }
 
-  const range = SHOWTIMES_BROWSE_TIME_RANGES.find((r) => r.id === time.preset);
-  if (!range || range.minMin == null || range.maxMin == null) return true;
-  return mins >= range.minMin && mins <= range.maxMin;
+  return opportunityMatchesTimeRange(opportunity, time.preset);
 }
 
 /**

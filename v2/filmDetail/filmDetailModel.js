@@ -14,7 +14,7 @@ import {
   scheduleScreeningState,
 } from '../showtimes/canonicalScreening.js';
 import { isAccessibilityFormatLabel } from '../formatsExperiences/formatNormalize.js';
-import { formatDisplayClock } from '../stores/scheduleSettingsStore.js';
+import { formatScreeningBrowseTime, screeningBrowseDate, seattleMovieNight } from '../showtimes/showtimeEligibility.js';
 import { unresolvedProgramLabel } from './unresolvedProgramLabels.js';
 import {
   buildDepartureTimingPresentation,
@@ -583,13 +583,9 @@ export function buildVenueMark(theaterName, theaterId = null) {
  */
 export function selectVisibleShowtimes(times, limit = 3) {
   if (!Array.isArray(times) || times.length === 0) return [];
-  const sorted = times
-    .slice()
-    .sort((a, b) =>
-      String(a.localTime ?? a.timeDisplay ?? '').localeCompare(
-        String(b.localTime ?? b.timeDisplay ?? ''),
-      ),
-    );
+  const sortKey = (time) => `${time.localDate ?? ''}T${time.localTime ?? time.timeDisplay ?? ''}`;
+  const compareTimes = (a, b) => sortKey(a).localeCompare(sortKey(b));
+  const sorted = times.slice().sort(compareTimes);
   if (sorted.length <= limit) return sorted;
 
   const actionable = sorted.filter((time) => time.actionable !== false);
@@ -600,11 +596,7 @@ export function selectVisibleShowtimes(times, limit = 3) {
 
   const need = limit - actionable.length;
   const fillers = started.slice(Math.max(0, started.length - need));
-  return [...fillers, ...actionable].sort((a, b) =>
-    String(a.localTime ?? a.timeDisplay ?? '').localeCompare(
-      String(b.localTime ?? b.timeDisplay ?? ''),
-    ),
-  );
+  return [...fillers, ...actionable].sort(compareTimes);
 }
 
 /**
@@ -629,9 +621,9 @@ export function buildShowtimesForDate(
   const date =
     typeof localDate === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(localDate)
       ? localDate
-      : pacificDateString(resolveClock(options.now));
+      : seattleMovieNight(options.now);
   const opps = listFilmOpportunities(homeData, filmKey)
-    .filter((o) => o.localDate === date)
+    .filter((o) => screeningBrowseDate(o) === date)
     .slice()
     .sort(compareScreeningsByStart);
   const byTheater = new Map();
@@ -651,12 +643,9 @@ export function buildShowtimesForDate(
     row.times.push({
       opportunityKey: opp.opportunityKey,
       screeningId: opp.screeningId ?? opp.opportunityKey,
-      timeDisplay: formatDisplayClock(
-        opp.timeDisplay ?? opp.localTime,
-        timeFormatId,
-      ),
+      timeDisplay: formatScreeningBrowseTime(opp, timeFormatId),
       localTime: opp.localTime ?? null,
-      localDate: date,
+      localDate: opp.localDate,
       emphasized:
         state.actionable && opp.opportunityKey === emphasizedOpportunityKey,
       ticketUrl: state.actionable ? opp.ticketUrl ?? null : null,
@@ -673,9 +662,7 @@ export function buildShowtimesForDate(
   const rows = [...byTheater.values()]
     .map((row) => {
       const mark = buildVenueMark(row.theaterName, row.theaterId);
-      const sortedTimes = row.times.sort((a, b) =>
-        String(a.localTime ?? '').localeCompare(String(b.localTime ?? '')),
-      );
+      const sortedTimes = row.times;
       const sharedChips = computeSharedShowtimeChips(sortedTimes);
       const sharedSet = new Set(sharedChips);
       const timesWithDetail = sortedTimes.map((time) => {
@@ -747,10 +734,13 @@ export function composeFilmDetailTodaySection(
   options = {},
 ) {
   const now = resolveClock(options.now);
-  const today = pacificDateString(now);
-  const tomorrow = addIsoDays(today, 1);
+  const movieNight = seattleMovieNight(now);
   const allOpps = listFilmOpportunities(homeData, filmKey);
   const actionable = allOpps.filter((opp) => isActionableScreening(opp, now));
+  const today = actionable.some((opp) => screeningBrowseDate(opp) === movieNight)
+    ? movieNight
+    : pacificDateString(now);
+  const tomorrow = addIsoDays(today, 1);
 
   if (actionable.length === 0) {
     return {
@@ -763,7 +753,7 @@ export function composeFilmDetailTodaySection(
     };
   }
 
-  const actionableToday = actionable.filter((opp) => opp.localDate === today);
+  const actionableToday = actionable.filter((opp) => screeningBrowseDate(opp) === today);
   if (actionableToday.length > 0) {
     const built = buildShowtimesForDate(
       homeData,
@@ -784,7 +774,7 @@ export function composeFilmDetailTodaySection(
 
   const emptyTodayMessage = 'No more showtimes today';
   const actionableTomorrow = actionable.filter(
-    (opp) => opp.localDate === tomorrow,
+    (opp) => screeningBrowseDate(opp) === tomorrow,
   );
   if (actionableTomorrow.length > 0) {
     const built = buildShowtimesForDate(
@@ -804,13 +794,13 @@ export function composeFilmDetailTodaySection(
       fallback: {
         kind: 'tomorrow',
         localDate: tomorrow,
-        title: `Tomorrow, ${monthDay}`,
+        title: tomorrow === pacificDateString(now) ? `Later today, ${monthDay}` : `Tomorrow, ${monthDay}`,
         rows: built.rows,
       },
     };
   }
 
-  const nextDate = [...new Set(actionable.map((opp) => opp.localDate))]
+  const nextDate = [...new Set(actionable.map(screeningBrowseDate))]
     .filter((date) => typeof date === 'string')
     .sort()[0];
   const built = buildShowtimesForDate(

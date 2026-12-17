@@ -392,17 +392,14 @@ test('production activates supported schedule fields', () => {
   assert.ok(presentation.bestWay.whenLabel);
 });
 
-test('mixed ticket URLs stay distinct on today rows when dates match today', () => {
+test('mixed ticket URLs stay distinct within the same screening night', () => {
   const home = structuredClone(homeData());
-  const now = new Date('2026-06-28T00:00:00-07:00');
-  const today = new Intl.DateTimeFormat('en-CA', {
-    timeZone: 'America/Los_Angeles',
-    year: 'numeric',
-    month: '2-digit',
-    day: '2-digit',
-  }).format(now);
+  const now = new Date('2026-06-27T12:00:00-07:00');
   for (const opp of home.opportunities) {
-    if (opp.filmKey === 'sinners') opp.localDate = today;
+    if (opp.filmKey !== 'sinners' || opp.localTime < '04:00') continue;
+    opp.localDate = '2026-06-27';
+    opp.sortableLocalDateTime = `2026-06-27T${opp.localTime}`;
+    opp.startsAtMs = Date.parse(`2026-06-27T${opp.localTime}:00-07:00`);
   }
   const presentation = composeFilmDetailPresentation(home, 'sinners', null, {
     now,

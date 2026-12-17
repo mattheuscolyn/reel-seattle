@@ -11,7 +11,8 @@ import {
   formatUserFacingFormatLabel,
 } from '../topOpportunities/topOpportunityFormat.js';
 import { enrichHomeFilm } from '../enrichment/enrichHomeFilm.js';
-import { addIsoDays, pacificDateString } from '../explore/exploreCatalog.js';
+import { addIsoDays } from '../explore/exploreCatalog.js';
+import { isAfterMidnightScreening, screeningBrowseDate, seattleMovieNight } from '../showtimes/showtimeEligibility.js';
 import { resolveTheaterImagery } from './resolveTheaterImagery.js';
 import { shouldShowFilm } from '../visibility/filmVisibility.js';
 
@@ -224,7 +225,7 @@ export function buildTheaterNowShowing(homeData, theaterId, options = {}) {
     context: 'theater-detail',
     now: options.now,
   };
-  const today = pacificDateString(options.now ?? new Date());
+  const today = seattleMovieNight(options.now);
   const windowEnd = addIsoDays(today, daySpan - 1);
 
   /** @type {Map<string, object>} */
@@ -244,8 +245,8 @@ export function buildTheaterNowShowing(homeData, theaterId, options = {}) {
     ? homeData.opportunities
     : []) {
     if (opp?.theaterId !== id) continue;
-    const localDate = asTheaterTrimmedString(opp.localDate);
-    if (!localDate || localDate < today || localDate > windowEnd) continue;
+    const browseDate = screeningBrowseDate(opp);
+    if (!browseDate || browseDate < today || browseDate > windowEnd) continue;
 
     const filmKey = asTheaterTrimmedString(opp.filmKey);
     if (!filmKey) continue;
@@ -257,7 +258,7 @@ export function buildTheaterNowShowing(homeData, theaterId, options = {}) {
 
     const sortKey =
       asTheaterTrimmedString(opp.sortableLocalDateTime) ??
-      `${localDate}${asTheaterTrimmedString(opp.localTime) ?? ''}`;
+      `${opp.localDate}${asTheaterTrimmedString(opp.localTime) ?? ''}`;
     const existing = byIdentity.get(identityKey);
     if (existing && existing.sortKey <= sortKey) continue;
 
@@ -286,7 +287,7 @@ export function buildTheaterNowShowing(homeData, theaterId, options = {}) {
         asTheaterTrimmedString(film?.title) ??
         asTheaterTrimmedString(opp.title) ??
         filmKey,
-      detailLabel: formatLocalDateLabel(localDate),
+      detailLabel: [formatLocalDateLabel(browseDate), isAfterMidnightScreening(opp) ? 'After midnight' : null].filter(Boolean).join(' · '),
       posterUrl: enriched.posterUrl,
       formatLabel,
       opportunityKey: asTheaterTrimmedString(opp.opportunityKey),

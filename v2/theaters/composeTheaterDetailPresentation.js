@@ -20,7 +20,7 @@ import {
 } from '../stores/savedFilmsStore.js';
 import { enrichHomeFilm } from '../enrichment/enrichHomeFilm.js';
 import { addIsoDays, pacificDateString } from '../explore/exploreCatalog.js';
-import { formatDisplayClock } from '../stores/scheduleSettingsStore.js';
+import { formatScreeningBrowseTime, screeningBrowseDate, seattleMovieNight } from '../showtimes/showtimeEligibility.js';
 import { scheduleScreeningState } from '../showtimes/canonicalScreening.js';
 import {
   SHOWTIMES_BROWSE_TIME_RANGES,
@@ -272,17 +272,19 @@ function buildTodaysShowtimes(
     typeof options.now === 'function'
       ? options.now
       : () => options.now ?? new Date();
-  const today = pacificDateString(nowFn());
+  const now = nowFn();
+  const today = pacificDateString(now);
+  const movieNight = seattleMovieNight(now);
   const timeFormatId =
     typeof options.timeFormatId === 'string' && options.timeFormatId
       ? options.timeFormatId
       : '12h';
-  const dateChips = buildTheaterDateChips(today);
+  const dateChips = buildTheaterDateChips(movieNight, today);
   const requested =
     typeof options.selectedDate === 'string' &&
     dateChips.some((chip) => chip.id === options.selectedDate)
       ? options.selectedDate
-      : today;
+      : movieNight;
   const selectedChip = dateChips.find((chip) => chip.id === requested) ?? dateChips[0];
   const formatKeys = Array.isArray(options.formatKeys)
     ? options.formatKeys.filter((key) => typeof key === 'string' && key)
@@ -328,9 +330,9 @@ function buildTodaysShowtimes(
     );
 
   const windowDates = new Set(dateChips.map((chip) => chip.id));
-  const windowOpps = opps.filter((opp) => windowDates.has(opp.localDate));
+  const windowOpps = opps.filter((opp) => windowDates.has(screeningBrowseDate(opp)));
   const formatOptions = collectTheaterFormatOptions(windowOpps);
-  const dayUnfiltered = windowOpps.filter((opp) => opp.localDate === requested);
+  const dayUnfiltered = windowOpps.filter((opp) => screeningBrowseDate(opp) === requested);
   const wantedFormats = new Set(formatKeys);
   const dayOppsRaw = dayUnfiltered.filter((opp) => {
     if (wantedFormats.size > 0) {
@@ -408,14 +410,8 @@ function buildTodaysShowtimes(
       groupKey = `key:${showtimeKey}`;
     }
 
-    const rawTime =
-      typeof opp.localTime === 'string' && opp.localTime
-        ? opp.localTime
-        : typeof opp.timeDisplay === 'string'
-          ? opp.timeDisplay
-          : '';
     const timeLabel =
-      formatDisplayClock(rawTime, timeFormatId) ||
+      formatScreeningBrowseTime(opp, timeFormatId) ||
       formatLocalDateLabel(opp.localDate) ||
       'Showtime';
     const formatLabel =
@@ -437,7 +433,7 @@ function buildTodaysShowtimes(
       opportunityKey: opp.opportunityKey ?? null,
       filmKey: showtimeKey,
       screeningId: opp.screeningId ?? opp.opportunityKey ?? null,
-      localDate: requested,
+      localDate: opp.localDate,
       localTime: opp.localTime ?? null,
       past: state.past,
       actionable: state.actionable,
@@ -557,13 +553,13 @@ function buildTodaysShowtimes(
 /**
  * @param {string} today
  */
-function buildTheaterDateChips(today) {
+function buildTheaterDateChips(movieNight, today) {
   return Array.from({ length: THEATER_DETAIL_DATE_WINDOW_DAYS }, (_, offset) => {
-    const iso = addIsoDays(today, offset);
+    const iso = addIsoDays(movieNight, offset);
     return {
       id: iso,
       label: theaterDateChipLabel(iso, today),
-      isToday: offset === 0,
+      isToday: iso === today,
     };
   });
 }
