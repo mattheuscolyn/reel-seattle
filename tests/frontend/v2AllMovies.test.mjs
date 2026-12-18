@@ -617,7 +617,7 @@ test('Today uses Seattle dates and midnight finish does not include after-midnig
   assert.deepEqual(page.films.map((row) => row.filmKey), ['alpha']);
 });
 
-test('movie status uses existing marks, overrides discovery hiding, and combines with screenings and search', () => {
+test('movie status exclusions work independently, together, and with saved and screening filters', () => {
   const backing = new Map();
   const storage = {
     getItem: (key) => backing.get(key) ?? null,
@@ -648,12 +648,19 @@ test('movie status uses existing marks, overrides discovery hiding, and combines
     ...options,
   });
   const keys = (options) => show(options).films.map((row) => row.filmKey);
+  const showAllPrefs = { hideSeen: false, hideNotInterested: false };
+  const browse = (options) => keys({ visibilityPreferences: showAllPrefs, ...options });
   assert.deepEqual(keys({}), ['gamma']);
-  assert.deepEqual(keys({ movieStatus: 'seen' }), ['alpha']);
-  assert.deepEqual(keys({ movieStatus: 'not-interested' }), ['beta']);
-  assert.deepEqual(keys({ movieStatus: 'saved' }), ['alpha', 'gamma']);
-  assert.deepEqual(keys({ movieStatus: 'saved', query: 'gamma' }), ['gamma']);
-  assert.deepEqual(keys({ movieStatus: 'saved', screeningFilters: { from: LATER } }), []);
-  assert.equal(show({ movieStatus: 'seen', storage: null }).emptyAction.id, 'clear-status');
-  assert.equal(normalizeAllMoviesUi({ movieStatus: 'invalid' }).movieStatus, undefined);
+  assert.deepEqual(browse({}), ['alpha', 'gamma', 'beta']);
+  assert.deepEqual(browse({ hideSeen: true }), ['gamma', 'beta']);
+  assert.deepEqual(browse({ hideNotInterested: true }), ['alpha', 'gamma']);
+  assert.deepEqual(browse({ hideSeen: true, hideNotInterested: true }), ['gamma']);
+  assert.deepEqual(keys({ savedOnly: true }), ['alpha', 'gamma']);
+  assert.deepEqual(keys({ savedOnly: true, hideSeen: true, hideNotInterested: true }), ['gamma']);
+  assert.deepEqual(keys({ savedOnly: true, query: 'gamma' }), ['gamma']);
+  assert.deepEqual(browse({ hideSeen: true, screeningFilters: { from: LATER } }), ['beta']);
+  assert.deepEqual(browse({ hideNotInterested: true, screeningFilters: { from: LATER } }), []);
+  assert.equal(show({ savedOnly: true, storage: null }).emptyAction.id, 'clear-status');
+  assert.equal(normalizeAllMoviesUi({ hideSeen: 'true', hideNotInterested: false }).hideSeen, undefined);
+  assert.equal(normalizeAllMoviesUi({ hideSeen: true }).hideSeen, true);
 });

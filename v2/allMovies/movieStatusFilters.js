@@ -4,26 +4,31 @@ import { getNotInterestedFilms } from '../stores/notInterestedFilmsStore.js';
 import { filmRefFromHomeFilm } from '../save/filmRefFromFilm.js';
 
 export const MOVIE_STATUS_OPTIONS = Object.freeze([
-  { id: '', label: 'Browse' },
-  { id: 'saved', label: 'Saved', empty: 'None of your saved movies have upcoming showtimes.' },
-  { id: 'seen', label: 'Seen', empty: 'None of the movies you’ve marked as seen have upcoming showtimes.' },
-  { id: 'not-interested', label: 'Not interested', empty: 'None of the movies you’ve marked as not interested have upcoming showtimes.' },
+  { id: 'hideSeen', label: 'Hide seen' },
+  { id: 'hideNotInterested', label: 'Hide not interested' },
+  { id: 'savedOnly', label: 'Saved only' },
 ]);
 
-export function normalizeMovieStatus(value) {
-  return MOVIE_STATUS_OPTIONS.some(({ id }) => id === value) ? value : '';
+export const CLEAR_MOVIE_STATUS_FILTERS = Object.freeze(
+  Object.fromEntries(MOVIE_STATUS_OPTIONS.map(({ id }) => [id, false])),
+);
+
+export function normalizeMovieStatusFilters(ui) {
+  return Object.fromEntries(
+    MOVIE_STATUS_OPTIONS.filter(({ id }) => ui?.[id] === true).map(({ id }) => [id, true]),
+  );
 }
 
-export function filterMoviesByStatus(rows, status, storage) {
-  const items = status === 'saved' ? getSavedFilms(storage)
-    : status === 'seen' ? getSeenFilms(storage)
-    : status === 'not-interested' ? getNotInterestedFilms(storage)
-    : null;
-  if (!items) return rows;
+export function filterMoviesByStatus(rows, ui, storage) {
+  if (!ui.hideSeen && !ui.hideNotInterested && !ui.savedOnly) return rows;
+  const seen = ui.hideSeen ? getSeenFilms(storage) : [];
+  const notInterested = ui.hideNotInterested ? getNotInterestedFilms(storage) : [];
+  const saved = ui.savedOnly ? getSavedFilms(storage) : [];
   return rows.filter((row) => {
     const ref = filmRefFromHomeFilm(row);
-    if (!ref) return false;
+    if (!ref) return !ui.savedOnly;
     const groupRef = { ...ref, aliasKeys: row.memberFilmKeys };
-    return items.some((item) => savedFilmRefsEqual(item.filmRef, groupRef));
+    const includes = (items) => items.some((item) => savedFilmRefsEqual(item.filmRef, groupRef));
+    return (!ui.savedOnly || includes(saved)) && !includes(seen) && !includes(notInterested);
   });
 }

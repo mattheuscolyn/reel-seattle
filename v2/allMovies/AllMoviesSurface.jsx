@@ -22,7 +22,7 @@ import {
   normalizeAllMoviesUi,
 } from './composeAllMoviesPresentation.js';
 import { readAllMoviesPresentation } from './allMoviesPresentationCache.js';
-import { MOVIE_STATUS_OPTIONS } from './movieStatusFilters.js';
+import { CLEAR_MOVIE_STATUS_FILTERS, MOVIE_STATUS_OPTIONS } from './movieStatusFilters.js';
 import './movieStatusFilters.css';
 import { useDiscoveryVisibility } from '../visibility/useDiscoveryVisibility.js';
 import {
@@ -135,11 +135,11 @@ function MovieFilterDialog({ id, ui, theaters, genres, previewCount, onChange, o
           <legend>Movie status</legend>
           <div className="v2-am-filter-presets v2-am-status-presets">
             {MOVIE_STATUS_OPTIONS.map(({ id: status, label }) => (
-              <button type="button" key={status} aria-pressed={(ui.movieStatus ?? '') === status}
-                onClick={() => onChange({ movieStatus: status })}>{label}</button>
+              <button type="button" key={status} aria-pressed={ui[status] === true}
+                onClick={() => onChange({ [status]: !ui[status] })}>{label}</button>
             ))}
           </div>
-          <p className="v2-am-filter-hint">Browse uses your visibility settings. Choose a status to see only those movies.</p>
+          <p className="v2-am-filter-hint">Hide movies you’ve marked, or narrow the list to saved movies. You can combine these filters.</p>
         </fieldset>
         <fieldset>
           <legend>Dates</legend>
@@ -264,6 +264,8 @@ export default function AllMoviesSurface({
 
   const genreKeySig = normalized.genreKeys.join('\0');
   const screeningFilterSig = JSON.stringify(normalized.screeningFilters ?? null);
+  const activeStatusFilters = MOVIE_STATUS_OPTIONS.filter(({ id }) => normalized[id]);
+  const statusFilterSig = activeStatusFilters.map(({ id }) => id).join(',');
   const filtersOpen = draftFilters !== null;
   const filterTrigger = useRef(null);
   const contentRevealed = useDestinationReveal('all-movies');
@@ -273,7 +275,7 @@ export default function AllMoviesSurface({
       ...normalized, loadStatus, enrichmentIndex, timeFormatId, storage, visibilityPreferences: preferences,
     });
     // Personal statuses can change in Film Detail while this surface is unmounted.
-    if (normalized.movieStatus) return build();
+    if (statusFilterSig) return build();
     return readAllMoviesPresentation(
       {
         homeData,
@@ -299,6 +301,7 @@ export default function AllMoviesSurface({
     normalized,
     genreKeySig,
     screeningFilterSig,
+    statusFilterSig,
     enrichmentIndex,
     timeFormatId,
     storage,
@@ -314,7 +317,7 @@ export default function AllMoviesSurface({
   const shownMovieCount = useProgressiveCount(movieTotal, {
     initial: 18,
     step: 48,
-    resetKey: `${normalized.query}\0${normalized.availability}\0${normalized.sort}\0${genreKeySig}\0${screeningFilterSig}\0${normalized.movieStatus ?? ''}`,
+    resetKey: `${normalized.query}\0${normalized.availability}\0${normalized.sort}\0${genreKeySig}\0${screeningFilterSig}\0${statusFilterSig}`,
     revealAll: listRestore != null,
   });
   const shownSections = presentation
@@ -370,14 +373,14 @@ export default function AllMoviesSurface({
 
   const handleEmptyAction = (actionId) => {
     if (actionId === 'clear-search') commitUi({ query: '' });
-    if (actionId === 'clear-status') commitUi({ movieStatus: '' });
+    if (actionId === 'clear-status') commitUi(CLEAR_MOVIE_STATUS_FILTERS);
     if (actionId === 'clear-genres') commitUi({ genreKeys: [] });
     if (actionId === 'show-later') commitUi({ availability: 'later' });
     if (actionId === 'show-all') commitUi({ availability: 'all' });
     if (actionId === 'clear-filters') commitUi(clearFilters);
   };
 
-  const clearFilters = { availability: 'all', genreKeys: [], screeningFilters: undefined, movieStatus: undefined };
+  const clearFilters = { availability: 'all', genreKeys: [], screeningFilters: undefined, ...CLEAR_MOVIE_STATUS_FILTERS };
   const openFilters = () => { setSortOpen(false); setDraftFilters(normalized); };
   const closeFilters = () => { setDraftFilters(null); requestAnimationFrame(() => filterTrigger.current?.focus()); };
   const theaters = useMemo(() => filtersOpen
@@ -390,12 +393,12 @@ export default function AllMoviesSurface({
     : null, [draftFilters, homeData, loadStatus, enrichmentIndex, timeFormatId, storage, preferences, revision]);
   const f = normalized.screeningFilters ?? {};
   const patchScreenings = (patch) => commitUi({ screeningFilters: { ...f, ...patch } });
-  const filterCount = countMovieScreeningFilters(f) + Number(normalized.availability !== 'all') + Number(normalized.genreKeys.length > 0) + Number(Boolean(normalized.movieStatus));
+  const filterCount = countMovieScreeningFilters(f) + Number(normalized.availability !== 'all') + Number(normalized.genreKeys.length > 0) + activeStatusFilters.length;
   const dates = f.from && f.through
     ? `${formatCompactDateLabel(f.from)} – ${formatCompactDateLabel(f.through)}`
     : f.from ? `From ${formatCompactDateLabel(f.from)}` : f.through ? `Through ${formatCompactDateLabel(f.through)}` : null;
   const chips = [
-    normalized.movieStatus ? [MOVIE_STATUS_OPTIONS.find(({ id }) => id === normalized.movieStatus).label, () => commitUi({ movieStatus: '' })] : null,
+    ...activeStatusFilters.map(({ id, label }) => [label, () => commitUi({ [id]: false })]),
     normalized.availability !== 'all' ? [normalized.availability === 'this-week' ? 'This Week' : 'Later', () => commitUi({ availability: 'all' })] : null,
     f.dateMode === 'today' || dates ? [dates ?? 'Today', () => patchScreenings({ dateMode: 'any', from: '', through: '' })] : null,
     f.earliest ? [`Starts after ${formatDisplayClock(f.earliest, timeFormatId)}`, () => patchScreenings({ earliest: '' })] : null,
@@ -586,7 +589,7 @@ export default function AllMoviesSurface({
           genres={draftPreview?.genreInventory ?? []} previewCount={draftPreview?.visibleCount ?? 0}
           onChange={(patch) => setDraftFilters((previous) => normalizeAllMoviesUi({ ...previous, ...patch }))}
           onClear={() => setDraftFilters((previous) => normalizeAllMoviesUi({ ...previous, ...clearFilters }))}
-          onApply={() => { commitUi({ ...draftFilters, screeningFilters: draftFilters.screeningFilters, movieStatus: draftFilters.movieStatus }); closeFilters(); }}
+          onApply={() => { commitUi({ ...CLEAR_MOVIE_STATUS_FILTERS, ...draftFilters, screeningFilters: draftFilters.screeningFilters }); closeFilters(); }}
           onClose={closeFilters} />
       ) : null}
     </section>

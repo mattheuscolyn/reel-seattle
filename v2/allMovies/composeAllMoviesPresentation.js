@@ -51,7 +51,7 @@ import {
   normalizeMovieScreeningFilters,
 } from './movieScreeningFilters.js';
 import { filterVisibleFilms } from '../visibility/filmVisibility.js';
-import { filterMoviesByStatus, MOVIE_STATUS_OPTIONS, normalizeMovieStatus } from './movieStatusFilters.js';
+import { filterMoviesByStatus, normalizeMovieStatusFilters } from './movieStatusFilters.js';
 
 export const ALL_MOVIES_PAGE_TITLE = 'Movies';
 export const ALL_MOVIES_PAGE_TAGLINE =
@@ -219,9 +219,8 @@ export function normalizeAllMoviesUi(ui) {
     typeof ui?.query === 'string' ? normalizeSearchQuery(ui.query) : '';
   const genreKeys = normalizeAllMoviesGenreKeys(ui?.genreKeys);
   const screeningFilters = normalizeMovieScreeningFilters(ui?.screeningFilters);
-  const movieStatus = normalizeMovieStatus(ui?.movieStatus);
   return { query, availability, sort, genreKeys, ...(screeningFilters ? { screeningFilters } : {}),
-    ...(movieStatus ? { movieStatus } : {}) };
+    ...normalizeMovieStatusFilters(ui) };
 }
 
 /**
@@ -805,9 +804,11 @@ export function composeAllMoviesPresentation(homeData, options = {}) {
     });
   });
 
-  // An explicit status is intentional: it can surface films hidden in normal discovery.
-  const browseRows = ui.movieStatus ? rawRows : filterVisibleFilms(rawRows, visibilityOptions);
-  const rows = filterMoviesByStatus(browseRows, ui.movieStatus, visibilityOptions.storage);
+  // Saved only still includes saved films outside normal discovery unless
+  // explicitly hidden by a Movies-page filter.
+  const browseRows = ui.savedOnly ? rawRows : filterVisibleFilms(rawRows, visibilityOptions);
+  const rows = filterMoviesByStatus(browseRows, ui, visibilityOptions.storage);
+  const hasStatusFilters = Boolean(ui.savedOnly || ui.hideSeen || ui.hideNotInterested);
 
   const compared = ui.sort === 'az' ? compareAllMoviesAz : compareAllMoviesSoonest;
   const searched = ui.query
@@ -861,7 +862,7 @@ export function composeAllMoviesPresentation(homeData, options = {}) {
   const totalCount = browseRows.length;
   const visibleCount = filtered.length;
   const hasRestrictingFilter =
-    Boolean(ui.query) || ui.availability !== 'all' || ui.genreKeys.length > 0 || hasScreeningFilters || Boolean(ui.movieStatus);
+    Boolean(ui.query) || ui.availability !== 'all' || ui.genreKeys.length > 0 || hasScreeningFilters || hasStatusFilters;
   const countLabel = hasRestrictingFilter
     ? `${visibleCount} of ${totalCount} ${totalCount === 1 ? 'movie' : 'movies'}`
     : `${totalCount} ${totalCount === 1 ? 'movie' : 'movies'}`;
@@ -872,10 +873,12 @@ export function composeAllMoviesPresentation(homeData, options = {}) {
   if (totalCount === 0) {
     state = 'empty';
     emptyMessage = 'No upcoming Seattle showtimes are available.';
-  } else if (ui.movieStatus && rows.length === 0) {
+  } else if (hasStatusFilters && rows.length === 0) {
     state = 'filter-empty';
-    emptyMessage = MOVIE_STATUS_OPTIONS.find(({ id }) => id === ui.movieStatus).empty;
-    emptyAction = { id: 'clear-status', label: 'Clear movie status' };
+    emptyMessage = ui.savedOnly && !ui.hideSeen && !ui.hideNotInterested
+      ? 'None of your saved movies have upcoming showtimes.'
+      : 'No movies match these movie status filters.';
+    emptyAction = { id: 'clear-status', label: 'Clear movie status filters' };
   } else if (ui.query && searched.length === 0) {
     state = 'search-empty';
     emptyMessage = `No movies match ‘${ui.query}’.`;
