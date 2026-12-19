@@ -1,7 +1,7 @@
 {
   "by_segment": {
     "ordinary": {
-      "brier": 0.29251753562681243,
+      "brier": 0.28345163481287733,
       "calibration": [
         {
           "actual_final_week": 0.0,
@@ -9,8 +9,8 @@
             0,
             0.25
           ],
-          "mean_predicted": 0.029880029248702984,
-          "n": 221
+          "mean_predicted": 0.028321259076809973,
+          "n": 245
         },
         {
           "actual_final_week": 0.5555555555555556,
@@ -40,11 +40,11 @@
           "n": 51
         }
       ],
-      "final_week_actual_rate": 0.36492890995260663,
-      "final_week_pairwise_accuracy": 0.9429824561403509,
-      "final_week_predicted_rate": 0.32951003530319833,
-      "log_loss": 0.7449345796474854,
-      "n": 422,
+      "final_week_actual_rate": 0.3452914798206278,
+      "final_week_pairwise_accuracy": 0.9474110032362459,
+      "final_week_predicted_rate": 0.31253017243902415,
+      "log_loss": 0.7190497081765529,
+      "n": 446,
       "unique_films": 49,
       "unique_programming_weeks": 6
     },
@@ -110,7 +110,7 @@
     }
   },
   "clean": {
-    "brier": 0.32165280460223167,
+    "brier": 0.31423083555931286,
     "calibration": [
       {
         "actual_final_week": 0.0,
@@ -118,8 +118,8 @@
           0,
           0.25
         ],
-        "mean_predicted": 0.029880029248702984,
-        "n": 221
+        "mean_predicted": 0.028321259076809973,
+        "n": 245
       },
       {
         "actual_final_week": 0.5434782608695652,
@@ -149,25 +149,25 @@
         "n": 220
       }
     ],
-    "final_week_actual_rate": 0.4926829268292683,
-    "final_week_pairwise_accuracy": 0.889689978370584,
-    "final_week_predicted_rate": 0.5146829651974377,
-    "log_loss": 0.7318582169887992,
-    "n": 615,
+    "final_week_actual_rate": 0.47417840375586856,
+    "final_week_pairwise_accuracy": 0.8933797909407666,
+    "final_week_predicted_rate": 0.49587675368744816,
+    "log_loss": 0.714282598878897,
+    "n": 639,
     "unique_films": 76,
     "unique_programming_weeks": 6
   },
   "diagnostics": {
     "important": "Performance is not a causal evaluation of actual A-List decisions; eligibility, interest, scheduling, and the four-credit reset still need an offline replay",
-    "quality_degraded_resolved": 43,
-    "unresolved_or_censored": 1053
+    "quality_degraded_resolved": 57,
+    "unresolved_or_censored": 1027
   },
-  "generated_at": "2026-12-18T17:08:55.550873+00:00",
+  "generated_at": "2026-12-19T16:17:44.395005+00:00",
   "model_sha256": "f3376368dad1a01b920a19933b84c99b986cc230c94ecabc2eb6263b7c99f498",
   "model_version": "remaining_run_market_v3_prospective_1",
-  "newly_verified": 0,
+  "newly_verified": 38,
   "overall": {
-    "brier": 0.3237449539459627,
+    "brier": 0.31136544601478033,
     "calibration": [
       {
         "actual_final_week": 0.0,
@@ -175,8 +175,8 @@
           0,
           0.25
         ],
-        "mean_predicted": 0.030881287665638732,
-        "n": 233
+        "mean_predicted": 0.028156145254289625,
+        "n": 271
       },
       {
         "actual_final_week": 0.54,
@@ -206,12 +206,12 @@
         "n": 235
       }
     ],
-    "final_week_actual_rate": 0.49848024316109424,
-    "final_week_pairwise_accuracy": 0.8886215194224819,
-    "final_week_predicted_rate": 0.5152367992239978,
-    "log_loss": 0.7261502162365707,
-    "n": 658,
-    "unique_films": 77,
+    "final_week_actual_rate": 0.47126436781609193,
+    "final_week_pairwise_accuracy": 0.8946341463414634,
+    "final_week_predicted_rate": 0.4877310190046111,
+    "log_loss": 0.6985127376184197,
+    "n": 696,
+    "unique_films": 79,
     "unique_programming_weeks": 6
   },
   "promotion": {
@@ -243,9 +243,9 @@
     "precision_at_four": 0.85,
     "weeks": 5
   },
-  "saved_forecasts": 1755,
-  "strict_clean": 615,
-  "strict_resolved": 658,
+  "saved_forecasts": 1767,
+  "strict_clean": 639,
+  "strict_resolved": 696,
   "thursday": {
     "brier": 0.35079896635056834,
     "calibration": [
@@ -294,5 +294,5 @@
     "unique_films": 76,
     "unique_programming_weeks": 5
   },
-  "valid_postfreeze_forecasts": 1711
+  "valid_postfreeze_forecasts": 1723
 }
