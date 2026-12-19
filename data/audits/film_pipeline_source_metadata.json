@@ -1,21 +1,21 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-18T04:03:21-08:00",
+  "generated_at": "2026-12-19T03:33:19-08:00",
   "audit_kind": "film_pipeline_source_metadata",
   "logs_dir": "data/daily_logs",
   "sources": {
     "amc": {
       "status": "ok",
-      "latest_log": "data/daily_logs/2026-12-18_amc.json",
-      "generated_at": "2026-12-18T03:52:21-08:00",
-      "record_count": 7270,
+      "latest_log": "data/daily_logs/2026-12-19_amc.json",
+      "generated_at": "2026-12-19T03:19:53-08:00",
+      "record_count": 6828,
       "malformed_record_count": 0,
       "warning_count": 0,
       "error_count": 0,
-      "source_identity_count": 50,
+      "source_identity_count": 51,
       "eligible_feature_count": 41,
       "title": {
-        "with_title": 50,
+        "with_title": 51,
         "missing": 0
       },
       "runtime": {
@@ -124,6 +124,7 @@
       },
       "entity_kind_counts": {
         "broadcast_event": 8,
+        "composite_event": 1,
         "feature_film": 41,
         "mystery_screening": 1
       },
@@ -928,25 +929,41 @@
           "normalization_rules": [
             "normalized_source_fallback"
           ]
+        },
+        {
+          "source_identity_key": "id:85956",
+          "source_title": "ARTIFICIAL Featuring a Q&A Livestream From London with Composer + Songwriter Damon Albarn",
+          "adapter_identity_title": null,
+          "matcher_title": "ARTIFICIAL Featuring a Q&A Livestream From London with Composer + Songwriter Damon Albarn",
+          "program_series": null,
+          "runtime_min": 180,
+          "release_year": null,
+          "eligibility": "non_film",
+          "entity_kind": "composite_event",
+          "adapter_cleanup": false,
+          "matcher_cleanup": false,
+          "normalization_rules": [
+            "normalized_source_fallback"
+          ]
         }
       ]
     },
     "siff": {
       "status": "ok",
-      "latest_log": "data/daily_logs/2026-12-18_siff.json",
-      "generated_at": "2026-12-18T03:51:43-08:00",
-      "record_count": 294,
+      "latest_log": "data/daily_logs/2026-12-19_siff.json",
+      "generated_at": "2026-12-19T03:19:19-08:00",
+      "record_count": 287,
       "malformed_record_count": 0,
-      "warning_count": 8,
+      "warning_count": 7,
       "error_count": 0,
-      "source_identity_count": 30,
-      "eligible_feature_count": 29,
+      "source_identity_count": 31,
+      "eligible_feature_count": 30,
       "title": {
-        "with_title": 30,
+        "with_title": 31,
         "missing": 0
       },
       "runtime": {
-        "eligible_features_with_runtime": 28,
+        "eligible_features_with_runtime": 29,
         "eligible_features_missing_runtime": 1,
         "missing_feature_samples": [
           "The Debut"
@@ -954,13 +971,13 @@
       },
       "release_year": {
         "strategy": "source_page_metadata",
-        "eligible_features_with_year": 29,
+        "eligible_features_with_year": 30,
         "eligible_features_missing_year": 0,
         "missing_feature_samples": []
       },
       "cleanup": {
         "adapter_cleaned_identity_count": 9,
-        "matcher_cleaned_identity_count": 16,
+        "matcher_cleaned_identity_count": 17,
         "adapter_cleanup_samples": [
           {
             "source_title": "Holiday Favorites: Fiddler on the Roof Sing-along",
@@ -1006,6 +1023,13 @@
             "rules": [
               "format_or_accessibility_paren",
               "presentation_segment"
+            ]
+          },
+          {
+            "source_title": "Welcome Space Brothers w/ Q&A",
+            "matcher_title": "Welcome Space Brothers w",
+            "rules": [
+              "presentation_trailing_atoms"
             ]
           },
           {
@@ -1063,13 +1087,6 @@
             "rules": [
               "presentation_trailing_atoms"
             ]
-          },
-          {
-            "source_title": "SIFF Book Club: The Outsiders (35mm)",
-            "matcher_title": "SIFF Book Club: The Outsiders",
-            "rules": [
-              "format_or_accessibility_paren"
-            ]
           }
         ]
       },
@@ -1120,7 +1137,7 @@
       },
       "entity_kind_counts": {
         "broadcast_event": 1,
-        "feature_film": 29
+        "feature_film": 30
       },
       "identities": [
         {
@@ -1314,6 +1331,22 @@
           "normalization_rules": [
             "format_or_accessibility_paren",
             "presentation_segment"
+          ]
+        },
+        {
+          "source_identity_key": "id:cinema/in-theaters/welcome-space-brothers-w/-qanda",
+          "source_title": "Welcome Space Brothers w/ Q&A",
+          "adapter_identity_title": null,
+          "matcher_title": "Welcome Space Brothers w",
+          "program_series": null,
+          "runtime_min": 100,
+          "release_year": 2023,
+          "eligibility": "eligible",
+          "entity_kind": "feature_film",
+          "adapter_cleanup": false,
+          "matcher_cleanup": true,
+          "normalization_rules": [
+            "presentation_trailing_atoms"
           ]
         },
         {
@@ -1611,26 +1644,26 @@
     },
     "beacon": {
       "status": "ok",
-      "latest_log": "data/daily_logs/2026-12-18_beacon.json",
-      "generated_at": "2026-12-18T03:51:43-08:00",
-      "record_count": 27,
+      "latest_log": "data/daily_logs/2026-12-19_beacon.json",
+      "generated_at": "2026-12-19T03:19:19-08:00",
+      "record_count": 25,
       "malformed_record_count": 0,
       "warning_count": 0,
       "error_count": 0,
-      "source_identity_count": 18,
-      "eligible_feature_count": 16,
+      "source_identity_count": 16,
+      "eligible_feature_count": 14,
       "title": {
-        "with_title": 18,
+        "with_title": 16,
         "missing": 0
       },
       "runtime": {
-        "eligible_features_with_runtime": 16,
+        "eligible_features_with_runtime": 14,
         "eligible_features_missing_runtime": 0,
         "missing_feature_samples": []
       },
       "release_year": {
         "strategy": "source_page_when_published",
-        "eligible_features_with_year": 14,
+        "eligible_features_with_year": 12,
         "eligible_features_missing_year": 2,
         "missing_feature_samples": [
           "FIVE MINUTES TO LIVE!",
@@ -1666,7 +1699,7 @@
         ]
       },
       "entity_kind_counts": {
-        "feature_film": 16,
+        "feature_film": 14,
         "multi_feature_program": 1,
         "mystery_screening": 1
       },
@@ -1679,38 +1712,6 @@
           "program_series": null,
           "runtime_min": 81,
           "release_year": 1977,
-          "eligibility": "eligible",
-          "entity_kind": "feature_film",
-          "adapter_cleanup": false,
-          "matcher_cleanup": false,
-          "normalization_rules": [
-            "normalized_source_fallback"
-          ]
-        },
-        {
-          "source_identity_key": "id:a-pistol-for-ringo",
-          "source_title": "A PISTOL FOR RINGO",
-          "adapter_identity_title": null,
-          "matcher_title": "A Pistol For Ringo",
-          "program_series": null,
-          "runtime_min": 98,
-          "release_year": 1965,
-          "eligibility": "eligible",
-          "entity_kind": "feature_film",
-          "adapter_cleanup": false,
-          "matcher_cleanup": false,
-          "normalization_rules": [
-            "normalized_source_fallback"
-          ]
-        },
-        {
-          "source_identity_key": "id:detective-bureau-2-3-go-to-hell-bastards",
-          "source_title": "DETECTIVE BUREAU 2-3: GO TO HELL BASTARDS!",
-          "adapter_identity_title": null,
-          "matcher_title": "Detective Bureau 2-3: Go To Hell Bastards!",
-          "program_series": null,
-          "runtime_min": 89,
-          "release_year": 1963,
           "eligibility": "eligible",
           "entity_kind": "feature_film",
           "adapter_cleanup": false,
@@ -1963,8 +1964,8 @@
     },
     "nwff": {
       "status": "ok",
-      "latest_log": "data/daily_logs/2026-12-18_nwff.json",
-      "generated_at": "2026-12-18T03:50:52-08:00",
+      "latest_log": "data/daily_logs/2026-12-19_nwff.json",
+      "generated_at": "2026-12-19T03:18:09-08:00",
       "record_count": 89,
       "malformed_record_count": 0,
       "warning_count": 0,
@@ -2596,9 +2597,9 @@
     },
     "central_cinema": {
       "status": "ok",
-      "latest_log": "data/daily_logs/2026-12-18_central_cinema.json",
-      "generated_at": "2026-12-18T03:51:12-08:00",
-      "record_count": 9,
+      "latest_log": "data/daily_logs/2026-12-19_central_cinema.json",
+      "generated_at": "2026-12-19T03:18:27-08:00",
+      "record_count": 6,
       "malformed_record_count": 0,
       "warning_count": 0,
       "error_count": 0,
@@ -2672,9 +2673,9 @@
     },
     "grand_illusion": {
       "status": "ok",
-      "latest_log": "data/daily_logs/2026-12-18_grand_illusion.json",
-      "generated_at": "2026-12-18T03:51:40-08:00",
-      "record_count": 6,
+      "latest_log": "data/daily_logs/2026-12-19_grand_illusion.json",
+      "generated_at": "2026-12-19T03:19:16-08:00",
+      "record_count": 5,
       "malformed_record_count": 0,
       "warning_count": 0,
       "error_count": 0,
@@ -2760,28 +2761,30 @@
     },
     "tasveer": {
       "status": "ok",
-      "latest_log": "data/daily_logs/2026-12-18_tasveer.json",
-      "generated_at": "2026-12-18T03:51:41-08:00",
-      "record_count": 57,
+      "latest_log": "data/daily_logs/2026-12-19_tasveer.json",
+      "generated_at": "2026-12-19T03:19:16-08:00",
+      "record_count": 72,
       "malformed_record_count": 0,
       "warning_count": 0,
       "error_count": 0,
-      "source_identity_count": 5,
-      "eligible_feature_count": 5,
+      "source_identity_count": 6,
+      "eligible_feature_count": 6,
       "title": {
-        "with_title": 5,
+        "with_title": 6,
         "missing": 0
       },
       "runtime": {
-        "eligible_features_with_runtime": 5,
+        "eligible_features_with_runtime": 6,
         "eligible_features_missing_runtime": 0,
         "missing_feature_samples": []
       },
       "release_year": {
         "strategy": "source_title_when_present",
         "eligible_features_with_year": 5,
-        "eligible_features_missing_year": 0,
-        "missing_feature_samples": []
+        "eligible_features_missing_year": 1,
+        "missing_feature_samples": [
+          "All of a Sudden"
+        ]
       },
       "cleanup": {
         "adapter_cleaned_identity_count": 5,
@@ -2823,7 +2826,7 @@
         "samples": []
       },
       "entity_kind_counts": {
-        "feature_film": 5
+        "feature_film": 6
       },
       "identities": [
         {
@@ -2891,6 +2894,22 @@
           ]
         },
         {
+          "source_identity_key": "id:170726",
+          "source_title": "All of a Sudden",
+          "adapter_identity_title": null,
+          "matcher_title": "All of a Sudden",
+          "program_series": null,
+          "runtime_min": 197,
+          "release_year": null,
+          "eligibility": "eligible",
+          "entity_kind": "feature_film",
+          "adapter_cleanup": false,
+          "matcher_cleanup": false,
+          "normalization_rules": [
+            "normalized_source_fallback"
+          ]
+        },
+        {
           "source_identity_key": "id:170734",
           "source_title": "Christmas Pop-Up (2026, English, USA)",
           "adapter_identity_title": "Christmas Pop-Up",
@@ -2910,9 +2929,9 @@
     },
     "anderson_school": {
       "status": "ok",
-      "latest_log": "data/daily_logs/2026-12-18_anderson_school.json",
-      "generated_at": "2026-12-18T03:51:42-08:00",
-      "record_count": 39,
+      "latest_log": "data/daily_logs/2026-12-19_anderson_school.json",
+      "generated_at": "2026-12-19T03:19:18-08:00",
+      "record_count": 36,
       "malformed_record_count": 0,
       "warning_count": 0,
       "error_count": 0,
@@ -3229,33 +3248,36 @@
     },
     "majestic_bay": {
       "status": "ok",
-      "latest_log": "data/daily_logs/2026-12-18_majestic_bay.json",
-      "generated_at": "2026-12-18T03:51:43-08:00",
-      "record_count": 85,
+      "latest_log": "data/daily_logs/2026-12-19_majestic_bay.json",
+      "generated_at": "2026-12-19T03:19:18-08:00",
+      "record_count": 176,
       "malformed_record_count": 0,
       "warning_count": 0,
       "error_count": 0,
-      "source_identity_count": 5,
-      "eligible_feature_count": 5,
+      "source_identity_count": 8,
+      "eligible_feature_count": 8,
       "title": {
-        "with_title": 5,
+        "with_title": 8,
         "missing": 0
       },
       "runtime": {
-        "eligible_features_with_runtime": 5,
+        "eligible_features_with_runtime": 8,
         "eligible_features_missing_runtime": 0,
         "missing_feature_samples": []
       },
       "release_year": {
         "strategy": "not_exposed_by_listing",
         "eligible_features_with_year": 0,
-        "eligible_features_missing_year": 5,
+        "eligible_features_missing_year": 8,
         "missing_feature_samples": [
           "The Hunger Games: Sunrise on the Reaping",
           "Dune: Part Three",
           "Avengers: Doomsday",
           "Gremlins",
-          "How the Grinch Stole Christmas"
+          "The Last Picture Shows (live Q&A with filmmaker)",
+          "How the Grinch Stole Christmas",
+          "Steel Magnolias",
+          "Club Kid"
         ]
       },
       "cleanup": {
@@ -3269,7 +3291,7 @@
         "samples": []
       },
       "entity_kind_counts": {
-        "feature_film": 5
+        "feature_film": 8
       },
       "identities": [
         {
@@ -3337,6 +3359,22 @@
           ]
         },
         {
+          "source_identity_key": "id:0000001826",
+          "source_title": "The Last Picture Shows (live Q&A with filmmaker)",
+          "adapter_identity_title": null,
+          "matcher_title": "The Last Picture Shows (live Q&A with filmmaker)",
+          "program_series": null,
+          "runtime_min": 120,
+          "release_year": null,
+          "eligibility": "eligible",
+          "entity_kind": "feature_film",
+          "adapter_cleanup": false,
+          "matcher_cleanup": false,
+          "normalization_rules": [
+            "normalized_source_fallback"
+          ]
+        },
+        {
           "source_identity_key": "id:0000001829",
           "source_title": "How the Grinch Stole Christmas",
           "adapter_identity_title": null,
@@ -3351,54 +3389,86 @@
           "normalization_rules": [
             "normalized_source_fallback"
           ]
+        },
+        {
+          "source_identity_key": "id:0000001857",
+          "source_title": "Steel Magnolias",
+          "adapter_identity_title": null,
+          "matcher_title": "Steel Magnolias",
+          "program_series": null,
+          "runtime_min": 117,
+          "release_year": null,
+          "eligibility": "eligible",
+          "entity_kind": "feature_film",
+          "adapter_cleanup": false,
+          "matcher_cleanup": false,
+          "normalization_rules": [
+            "normalized_source_fallback"
+          ]
+        },
+        {
+          "source_identity_key": "id:0000001862",
+          "source_title": "Club Kid",
+          "adapter_identity_title": null,
+          "matcher_title": "Club Kid",
+          "program_series": null,
+          "runtime_min": 122,
+          "release_year": null,
+          "eligibility": "eligible",
+          "entity_kind": "feature_film",
+          "adapter_cleanup": false,
+          "matcher_cleanup": false,
+          "normalization_rules": [
+            "normalized_source_fallback"
+          ]
         }
       ]
     },
     "wflm": {
       "status": "ok",
-      "latest_log": "data/daily_logs/2026-12-18_wflm.json",
-      "generated_at": "2026-12-18T03:51:43-08:00",
-      "record_count": 13,
+      "latest_log": "data/daily_logs/2026-12-19_wflm.json",
+      "generated_at": "2026-12-19T03:19:19-08:00",
+      "record_count": 11,
       "malformed_record_count": 0,
       "warning_count": 4,
       "error_count": 0,
-      "source_identity_count": 13,
-      "eligible_feature_count": 13,
+      "source_identity_count": 11,
+      "eligible_feature_count": 11,
       "title": {
-        "with_title": 13,
+        "with_title": 11,
         "missing": 0
       },
       "runtime": {
         "eligible_features_with_runtime": 0,
-        "eligible_features_missing_runtime": 13,
+        "eligible_features_missing_runtime": 11,
         "missing_feature_samples": [
           "Die Hard",
           "Digger",
-          "Hausu",
-          "Home Alone",
           "In the Mouth of Madness",
           "Deadly Games",
           "Party Monster",
           "REX",
           "Speed",
-          "The Devils"
+          "The Devils",
+          "The Mummy 1999",
+          "To All the Books"
         ]
       },
       "release_year": {
         "strategy": "not_exposed_by_listing",
         "eligible_features_with_year": 0,
-        "eligible_features_missing_year": 13,
+        "eligible_features_missing_year": 11,
         "missing_feature_samples": [
           "Die Hard",
           "Digger",
-          "Hausu",
-          "Home Alone",
           "In the Mouth of Madness",
           "Deadly Games",
           "Party Monster",
           "REX",
           "Speed",
-          "The Devils"
+          "The Devils",
+          "The Mummy 1999",
+          "To All the Books"
         ]
       },
       "cleanup": {
@@ -3412,7 +3482,7 @@
         "samples": []
       },
       "entity_kind_counts": {
-        "feature_film": 13
+        "feature_film": 11
       },
       "identities": [
         {
@@ -3436,38 +3506,6 @@
           "source_title": "Digger",
           "adapter_identity_title": null,
           "matcher_title": "Digger",
-          "program_series": null,
-          "runtime_min": null,
-          "release_year": null,
-          "eligibility": "eligible",
-          "entity_kind": "feature_film",
-          "adapter_cleanup": false,
-          "matcher_cleanup": false,
-          "normalization_rules": [
-            "normalized_source_fallback"
-          ]
-        },
-        {
-          "source_identity_key": "id:app.promotix.com/events/details/hausu-tickets",
-          "source_title": "Hausu",
-          "adapter_identity_title": null,
-          "matcher_title": "Hausu",
-          "program_series": null,
-          "runtime_min": null,
-          "release_year": null,
-          "eligibility": "eligible",
-          "entity_kind": "feature_film",
-          "adapter_cleanup": false,
-          "matcher_cleanup": false,
-          "normalization_rules": [
-            "normalized_source_fallback"
-          ]
-        },
-        {
-          "source_identity_key": "id:app.promotix.com/events/details/home-alone-tickets-2",
-          "source_title": "Home Alone",
-          "adapter_identity_title": null,
-          "matcher_title": "Home Alone",
           "program_series": null,
           "runtime_min": null,
           "release_year": null,
@@ -3637,6 +3675,7 @@
       "beacon",
       "nwff",
       "central_cinema",
+      "tasveer",
       "stg"
     ],
     "sources_where_listing_does_not_expose_release_year": [
