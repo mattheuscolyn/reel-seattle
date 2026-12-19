@@ -1,17 +1,17 @@
 # Film identity live match summary
 
 - schema_version: `1.0.0`
-- generated_at: `2026-12-18T13:29:31+00:00`
-- total_unique_source_identities: **155**
+- generated_at: `2026-12-19T12:51:35+00:00`
+- total_unique_source_identities: **157**
 - confirmed_automatic: **95**
 - confirmed_manual: **6**
 - review_required: **25**
-- unmatched: **15**
-- non_film: **14**
+- unmatched: **16**
+- non_film: **15**
 - deferred: **0**
 - rejected: **0**
 - errors: **0**
-- fallback_usage: **54**
+- fallback_usage: **56**
 - review_queue_size: **25**
 - tmdb_auth_mode: `bearer`
 
@@ -19,16 +19,16 @@
 
 | source | total | auto | manual | review | unmatched | non_film | errors |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| amc | 50 | 26 | 4 | 8 | 3 | 9 | 0 |
+| amc | 51 | 26 | 4 | 8 | 3 | 10 | 0 |
 | anderson_school | 2 | 0 | 0 | 2 | 0 | 0 | 0 |
-| beacon | 18 | 11 | 0 | 2 | 3 | 2 | 0 |
+| beacon | 16 | 9 | 0 | 2 | 3 | 2 | 0 |
 | central_cinema | 2 | 2 | 0 | 0 | 0 | 0 | 0 |
 | grand_illusion | 2 | 2 | 0 | 0 | 0 | 0 | 0 |
-| majestic_bay | 5 | 3 | 0 | 2 | 0 | 0 | 0 |
+| majestic_bay | 8 | 4 | 0 | 3 | 1 | 0 | 0 |
 | nwff | 28 | 20 | 0 | 3 | 3 | 2 | 0 |
-| siff | 30 | 25 | 0 | 0 | 4 | 1 | 0 |
-| tasveer | 5 | 5 | 0 | 0 | 0 | 0 | 0 |
-| wflm | 13 | 1 | 2 | 8 | 2 | 0 | 0 |
+| siff | 31 | 25 | 0 | 0 | 5 | 1 | 0 |
+| tasveer | 6 | 6 | 0 | 0 | 0 | 0 | 0 |
+| wflm | 11 | 1 | 2 | 7 | 1 | 0 | 0 |
 
 ## Generated path changes
 
