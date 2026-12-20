@@ -1,14 +1,14 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-19T03:33:19-08:00",
+  "generated_at": "2026-12-20T04:01:20-08:00",
   "audit_kind": "film_pipeline_source_metadata",
   "logs_dir": "data/daily_logs",
   "sources": {
     "amc": {
       "status": "ok",
-      "latest_log": "data/daily_logs/2026-12-19_amc.json",
-      "generated_at": "2026-12-19T03:19:53-08:00",
-      "record_count": 6828,
+      "latest_log": "data/daily_logs/2026-12-20_amc.json",
+      "generated_at": "2026-12-20T03:48:02-08:00",
+      "record_count": 6401,
       "malformed_record_count": 0,
       "warning_count": 0,
       "error_count": 0,
@@ -950,20 +950,20 @@
     },
     "siff": {
       "status": "ok",
-      "latest_log": "data/daily_logs/2026-12-19_siff.json",
-      "generated_at": "2026-12-19T03:19:19-08:00",
-      "record_count": 287,
+      "latest_log": "data/daily_logs/2026-12-20_siff.json",
+      "generated_at": "2026-12-20T03:47:24-08:00",
+      "record_count": 275,
       "malformed_record_count": 0,
       "warning_count": 7,
       "error_count": 0,
-      "source_identity_count": 31,
-      "eligible_feature_count": 30,
+      "source_identity_count": 30,
+      "eligible_feature_count": 29,
       "title": {
-        "with_title": 31,
+        "with_title": 30,
         "missing": 0
       },
       "runtime": {
-        "eligible_features_with_runtime": 29,
+        "eligible_features_with_runtime": 28,
         "eligible_features_missing_runtime": 1,
         "missing_feature_samples": [
           "The Debut"
@@ -971,7 +971,7 @@
       },
       "release_year": {
         "strategy": "source_page_metadata",
-        "eligible_features_with_year": 30,
+        "eligible_features_with_year": 29,
         "eligible_features_missing_year": 0,
         "missing_feature_samples": []
       },
@@ -1137,7 +1137,7 @@
       },
       "entity_kind_counts": {
         "broadcast_event": 1,
-        "feature_film": 30
+        "feature_film": 29
       },
       "identities": [
         {
@@ -1179,22 +1179,6 @@
           "matcher_title": "Behemoth!",
           "program_series": null,
           "runtime_min": 127,
-          "release_year": 2026,
-          "eligibility": "eligible",
-          "entity_kind": "feature_film",
-          "adapter_cleanup": false,
-          "matcher_cleanup": false,
-          "normalization_rules": [
-            "normalized_source_fallback"
-          ]
-        },
-        {
-          "source_identity_key": "id:cinema/in-theaters/christmas-pop-up",
-          "source_title": "Christmas Pop-Up",
-          "adapter_identity_title": null,
-          "matcher_title": "Christmas Pop-Up",
-          "program_series": null,
-          "runtime_min": 93,
           "release_year": 2026,
           "eligibility": "eligible",
           "entity_kind": "feature_film",
@@ -1644,16 +1628,16 @@
     },
     "beacon": {
       "status": "ok",
-      "latest_log": "data/daily_logs/2026-12-19_beacon.json",
-      "generated_at": "2026-12-19T03:19:19-08:00",
-      "record_count": 25,
+      "latest_log": "data/daily_logs/2026-12-20_beacon.json",
+      "generated_at": "2026-12-20T03:47:24-08:00",
+      "record_count": 23,
       "malformed_record_count": 0,
       "warning_count": 0,
       "error_count": 0,
-      "source_identity_count": 16,
+      "source_identity_count": 15,
       "eligible_feature_count": 14,
       "title": {
-        "with_title": 16,
+        "with_title": 15,
         "missing": 0
       },
       "runtime": {
@@ -1700,8 +1684,7 @@
       },
       "entity_kind_counts": {
         "feature_film": 14,
-        "multi_feature_program": 1,
-        "mystery_screening": 1
+        "multi_feature_program": 1
       },
       "identities": [
         {
@@ -1943,29 +1926,13 @@
           "normalization_rules": [
             "program_series:tv-party"
           ]
-        },
-        {
-          "source_identity_key": "id:vhs-ber-alles-presents",
-          "source_title": "VHS ÜBER ALLES PRESENTS",
-          "adapter_identity_title": null,
-          "matcher_title": "Vhs Über Alles Presents",
-          "program_series": null,
-          "runtime_min": 89,
-          "release_year": 1989,
-          "eligibility": "non_film",
-          "entity_kind": "mystery_screening",
-          "adapter_cleanup": false,
-          "matcher_cleanup": false,
-          "normalization_rules": [
-            "normalized_source_fallback"
-          ]
         }
       ]
     },
     "nwff": {
       "status": "ok",
-      "latest_log": "data/daily_logs/2026-12-19_nwff.json",
-      "generated_at": "2026-12-19T03:18:09-08:00",
+      "latest_log": "data/daily_logs/2026-12-20_nwff.json",
+      "generated_at": "2026-12-20T03:27:26-08:00",
       "record_count": 89,
       "malformed_record_count": 0,
       "warning_count": 0,
@@ -2597,30 +2564,31 @@
     },
     "central_cinema": {
       "status": "ok",
-      "latest_log": "data/daily_logs/2026-12-19_central_cinema.json",
-      "generated_at": "2026-12-19T03:18:27-08:00",
-      "record_count": 6,
+      "latest_log": "data/daily_logs/2026-12-20_central_cinema.json",
+      "generated_at": "2026-12-20T03:27:46-08:00",
+      "record_count": 5,
       "malformed_record_count": 0,
       "warning_count": 0,
       "error_count": 0,
-      "source_identity_count": 2,
-      "eligible_feature_count": 2,
+      "source_identity_count": 3,
+      "eligible_feature_count": 3,
       "title": {
-        "with_title": 2,
+        "with_title": 3,
         "missing": 0
       },
       "runtime": {
-        "eligible_features_with_runtime": 2,
+        "eligible_features_with_runtime": 3,
         "eligible_features_missing_runtime": 0,
         "missing_feature_samples": []
       },
       "release_year": {
         "strategy": "source_page_when_published",
         "eligible_features_with_year": 0,
-        "eligible_features_missing_year": 2,
+        "eligible_features_missing_year": 3,
         "missing_feature_samples": [
           "Die Hard",
-          "Elf"
+          "Elf",
+          "Hecklevision: Die Hard"
         ]
       },
       "cleanup": {
@@ -2634,7 +2602,7 @@
         "samples": []
       },
       "entity_kind_counts": {
-        "feature_film": 2
+        "feature_film": 3
       },
       "identities": [
         {
@@ -2668,102 +2636,68 @@
           "normalization_rules": [
             "normalized_source_fallback"
           ]
+        },
+        {
+          "source_identity_key": "id:hecklevision-die-hard",
+          "source_title": "Hecklevision: Die Hard",
+          "adapter_identity_title": null,
+          "matcher_title": "Hecklevision: Die Hard",
+          "program_series": null,
+          "runtime_min": 112,
+          "release_year": null,
+          "eligibility": "eligible",
+          "entity_kind": "feature_film",
+          "adapter_cleanup": false,
+          "matcher_cleanup": false,
+          "normalization_rules": [
+            "normalized_source_fallback"
+          ]
         }
       ]
     },
     "grand_illusion": {
       "status": "ok",
-      "latest_log": "data/daily_logs/2026-12-19_grand_illusion.json",
-      "generated_at": "2026-12-19T03:19:16-08:00",
-      "record_count": 5,
+      "latest_log": "data/daily_logs/2026-12-20_grand_illusion.json",
+      "generated_at": "2026-12-20T03:47:20-08:00",
+      "record_count": 0,
       "malformed_record_count": 0,
       "warning_count": 0,
       "error_count": 0,
-      "source_identity_count": 2,
-      "eligible_feature_count": 2,
+      "source_identity_count": 0,
+      "eligible_feature_count": 0,
       "title": {
-        "with_title": 2,
+        "with_title": 0,
         "missing": 0
       },
       "runtime": {
-        "eligible_features_with_runtime": 2,
+        "eligible_features_with_runtime": 0,
         "eligible_features_missing_runtime": 0,
         "missing_feature_samples": []
       },
       "release_year": {
         "strategy": "source_page_when_published",
-        "eligible_features_with_year": 2,
+        "eligible_features_with_year": 0,
         "eligible_features_missing_year": 0,
         "missing_feature_samples": []
       },
       "cleanup": {
         "adapter_cleaned_identity_count": 0,
-        "matcher_cleaned_identity_count": 2,
+        "matcher_cleaned_identity_count": 0,
         "adapter_cleanup_samples": [],
-        "matcher_cleanup_samples": [
-          {
-            "source_title": "It's a Wonderful Life in 35mm",
-            "matcher_title": "It's a Wonderful Life in",
-            "rules": [
-              "presentation_trailing_atoms"
-            ]
-          },
-          {
-            "source_title": "Love Exposure – New 4K Restoration",
-            "matcher_title": "Love Exposure",
-            "rules": [
-              "presentation_segment"
-            ]
-          }
-        ]
+        "matcher_cleanup_samples": []
       },
       "series": {
         "identity_count": 0,
         "samples": []
       },
-      "entity_kind_counts": {
-        "feature_film": 2
-      },
-      "identities": [
-        {
-          "source_identity_key": "id:its-a-wonderful-life",
-          "source_title": "It's a Wonderful Life in 35mm",
-          "adapter_identity_title": null,
-          "matcher_title": "It's a Wonderful Life in",
-          "program_series": null,
-          "runtime_min": 130,
-          "release_year": 1946,
-          "eligibility": "eligible",
-          "entity_kind": "feature_film",
-          "adapter_cleanup": false,
-          "matcher_cleanup": true,
-          "normalization_rules": [
-            "presentation_trailing_atoms"
-          ]
-        },
-        {
-          "source_identity_key": "id:love-exposure-new-4k-restoration",
-          "source_title": "Love Exposure – New 4K Restoration",
-          "adapter_identity_title": null,
-          "matcher_title": "Love Exposure",
-          "program_series": null,
-          "runtime_min": 237,
-          "release_year": 2008,
-          "eligibility": "eligible",
-          "entity_kind": "feature_film",
-          "adapter_cleanup": false,
-          "matcher_cleanup": true,
-          "normalization_rules": [
-            "presentation_segment"
-          ]
-        }
-      ]
+      "entity_kind_counts": {},
+      "identities": []
     },
     "tasveer": {
       "status": "ok",
-      "latest_log": "data/daily_logs/2026-12-19_tasveer.json",
-      "generated_at": "2026-12-19T03:19:16-08:00",
-      "record_count": 72,
+      "latest_log": "data/daily_logs/2026-12-20_tasveer.json",
+      "generated_at": "2026-12-20T03:47:21-08:00",
+      "record_count": 68,
       "malformed_record_count": 0,
       "warning_count": 0,
       "error_count": 0,
@@ -2929,9 +2863,9 @@
     },
     "anderson_school": {
       "status": "ok",
-      "latest_log": "data/daily_logs/2026-12-19_anderson_school.json",
-      "generated_at": "2026-12-19T03:19:18-08:00",
-      "record_count": 36,
+      "latest_log": "data/daily_logs/2026-12-20_anderson_school.json",
+      "generated_at": "2026-12-20T03:47:22-08:00",
+      "record_count": 33,
       "malformed_record_count": 0,
       "warning_count": 0,
       "error_count": 0,
@@ -3248,9 +3182,9 @@
     },
     "majestic_bay": {
       "status": "ok",
-      "latest_log": "data/daily_logs/2026-12-19_majestic_bay.json",
-      "generated_at": "2026-12-19T03:19:18-08:00",
-      "record_count": 176,
+      "latest_log": "data/daily_logs/2026-12-20_majestic_bay.json",
+      "generated_at": "2026-12-20T03:47:23-08:00",
+      "record_count": 173,
       "malformed_record_count": 0,
       "warning_count": 0,
       "error_count": 0,
@@ -3426,49 +3360,49 @@
     },
     "wflm": {
       "status": "ok",
-      "latest_log": "data/daily_logs/2026-12-19_wflm.json",
-      "generated_at": "2026-12-19T03:19:19-08:00",
-      "record_count": 11,
+      "latest_log": "data/daily_logs/2026-12-20_wflm.json",
+      "generated_at": "2026-12-20T03:47:24-08:00",
+      "record_count": 10,
       "malformed_record_count": 0,
-      "warning_count": 4,
+      "warning_count": 5,
       "error_count": 0,
-      "source_identity_count": 11,
-      "eligible_feature_count": 11,
+      "source_identity_count": 10,
+      "eligible_feature_count": 10,
       "title": {
-        "with_title": 11,
+        "with_title": 10,
         "missing": 0
       },
       "runtime": {
         "eligible_features_with_runtime": 0,
-        "eligible_features_missing_runtime": 11,
+        "eligible_features_missing_runtime": 10,
         "missing_feature_samples": [
           "Die Hard",
           "Digger",
-          "In the Mouth of Madness",
-          "Deadly Games",
           "Party Monster",
-          "REX",
           "Speed",
           "The Devils",
           "The Mummy 1999",
-          "To All the Books"
+          "2001: A Space Odyssey",
+          "Rebelle",
+          "Welcome to the Dollhouse",
+          "Tremors"
         ]
       },
       "release_year": {
         "strategy": "not_exposed_by_listing",
         "eligible_features_with_year": 0,
-        "eligible_features_missing_year": 11,
+        "eligible_features_missing_year": 10,
         "missing_feature_samples": [
           "Die Hard",
           "Digger",
-          "In the Mouth of Madness",
-          "Deadly Games",
           "Party Monster",
-          "REX",
           "Speed",
           "The Devils",
           "The Mummy 1999",
-          "To All the Books"
+          "2001: A Space Odyssey",
+          "Rebelle",
+          "Welcome to the Dollhouse",
+          "Tremors"
         ]
       },
       "cleanup": {
@@ -3482,7 +3416,7 @@
         "samples": []
       },
       "entity_kind_counts": {
-        "feature_film": 11
+        "feature_film": 10
       },
       "identities": [
         {
@@ -3518,58 +3452,10 @@
           ]
         },
         {
-          "source_identity_key": "id:app.promotix.com/events/details/in-the-mouth-of-madness-tickets",
-          "source_title": "In the Mouth of Madness",
-          "adapter_identity_title": null,
-          "matcher_title": "In the Mouth of Madness",
-          "program_series": null,
-          "runtime_min": null,
-          "release_year": null,
-          "eligibility": "eligible",
-          "entity_kind": "feature_film",
-          "adapter_cleanup": false,
-          "matcher_cleanup": false,
-          "normalization_rules": [
-            "normalized_source_fallback"
-          ]
-        },
-        {
-          "source_identity_key": "id:app.promotix.com/events/details/midnight-movie---deadly-games-tickets",
-          "source_title": "Deadly Games",
-          "adapter_identity_title": null,
-          "matcher_title": "Deadly Games",
-          "program_series": null,
-          "runtime_min": null,
-          "release_year": null,
-          "eligibility": "eligible",
-          "entity_kind": "feature_film",
-          "adapter_cleanup": false,
-          "matcher_cleanup": false,
-          "normalization_rules": [
-            "normalized_source_fallback"
-          ]
-        },
-        {
           "source_identity_key": "id:app.promotix.com/events/details/midnight-movie---party-monster-tickets",
           "source_title": "Party Monster",
           "adapter_identity_title": null,
           "matcher_title": "Party Monster",
-          "program_series": null,
-          "runtime_min": null,
-          "release_year": null,
-          "eligibility": "eligible",
-          "entity_kind": "feature_film",
-          "adapter_cleanup": false,
-          "matcher_cleanup": false,
-          "normalization_rules": [
-            "normalized_source_fallback"
-          ]
-        },
-        {
-          "source_identity_key": "id:app.promotix.com/events/details/rex-tickets",
-          "source_title": "REX",
-          "adapter_identity_title": null,
-          "matcher_title": "REX",
           "program_series": null,
           "runtime_min": null,
           "release_year": null,
@@ -3630,10 +3516,10 @@
           ]
         },
         {
-          "source_identity_key": "id:app.promotix.com/events/details/to-all-the-books-tickets",
-          "source_title": "To All the Books",
+          "source_identity_key": "id:www.strangertickets.com/events/189956050/2001-a-space-odyssey",
+          "source_title": "2001: A Space Odyssey",
           "adapter_identity_title": null,
-          "matcher_title": "To All the Books",
+          "matcher_title": "2001: A Space Odyssey",
           "program_series": null,
           "runtime_min": null,
           "release_year": null,
@@ -3646,10 +3532,42 @@
           ]
         },
         {
-          "source_identity_key": "id:www.strangertickets.com/events/189956050/2001-a-space-odyssey",
-          "source_title": "2001: A Space Odyssey",
+          "source_identity_key": "id:www.strangertickets.com/events/190035605/rebelle",
+          "source_title": "Rebelle",
           "adapter_identity_title": null,
-          "matcher_title": "2001: A Space Odyssey",
+          "matcher_title": "Rebelle",
+          "program_series": null,
+          "runtime_min": null,
+          "release_year": null,
+          "eligibility": "eligible",
+          "entity_kind": "feature_film",
+          "adapter_cleanup": false,
+          "matcher_cleanup": false,
+          "normalization_rules": [
+            "normalized_source_fallback"
+          ]
+        },
+        {
+          "source_identity_key": "id:www.strangertickets.com/events/190061400/welcome-to-the-dollhouse",
+          "source_title": "Welcome to the Dollhouse",
+          "adapter_identity_title": null,
+          "matcher_title": "Welcome to the Dollhouse",
+          "program_series": null,
+          "runtime_min": null,
+          "release_year": null,
+          "eligibility": "eligible",
+          "entity_kind": "feature_film",
+          "adapter_cleanup": false,
+          "matcher_cleanup": false,
+          "normalization_rules": [
+            "normalized_source_fallback"
+          ]
+        },
+        {
+          "source_identity_key": "id:www.strangertickets.com/events/190067157/tremors",
+          "source_title": "Tremors",
+          "adapter_identity_title": null,
+          "matcher_title": "Tremors",
           "program_series": null,
           "runtime_min": null,
           "release_year": null,
