@@ -1,12 +1,12 @@
 {
   "catalog_path": "data/film_identity/film_identity_catalog.json",
   "collisions": 0,
-  "coverage_rate": 0.6518518518518519,
-  "generated_at": "2026-12-21T13:56:56+00:00",
-  "index_size": 100,
+  "coverage_rate": 0.6444444444444445,
+  "generated_at": "2026-12-21T16:25:02+00:00",
+  "index_size": 96,
   "invalid_identities": 0,
-  "mapping_misses": 47,
-  "non_null_film_id": 88,
+  "mapping_misses": 48,
+  "non_null_film_id": 87,
   "notes": [
     "Public film_id emits confirmed tmdb:<id> only; unmatched/program → null.",
     "Mapping key is source_identity_key (source|id|sid preferred).",
@@ -14,7 +14,7 @@
     "Saved/Seen/NI readers prefer filmId with showtimeFilmKey aliases (T-FILMID-03).",
     "Film Detail / Home / Search join enrichment by exact filmId only."
   ],
-  "null_film_id": 47,
+  "null_film_id": 48,
   "per_source": {
     "amc": {
       "films": 50,
@@ -58,25 +58,16 @@
     },
     "wflm": {
       "films": 10,
-      "null_film_id": 7,
-      "with_film_id": 3
+      "null_film_id": 8,
+      "with_film_id": 2
     }
-  },
-  "performance_identity": {
-    "ambiguous": 0,
-    "inherited_from_registry": 0,
-    "matched": 0,
-    "registry_path": "data/performance_identity/performance_identity_current.json",
-    "registry_persisted": false,
-    "registry_upserts": 0,
-    "unmatched_gi": 0
   },
   "repeated_canonical_across_films": 4,
   "schema_version": "1.0.0",
   "source_fallback_emitted": 0,
   "status": "ok",
   "total_public_films": 135,
-  "unique_tmdb_ids": 84,
+  "unique_tmdb_ids": 83,
   "warning_count": 0,
   "warnings": []
 }
