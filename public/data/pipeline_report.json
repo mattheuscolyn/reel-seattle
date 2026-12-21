@@ -1,18 +1,18 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-20T03:48:41-08:00",
+  "generated_at": "2026-12-21T05:56:54-08:00",
   "status": "success",
   "window": {
-    "start_date": "2026-12-20",
+    "start_date": "2026-12-21",
     "end_date": "2027-07-08"
   },
   "sources": {
     "amc": {
       "status": "success",
-      "showtime_count": 6379,
-      "film_count": 51,
+      "showtime_count": 5894,
+      "film_count": 50,
       "theater_count": 7,
-      "last_successful_run": "2026-12-20",
+      "last_successful_run": "2026-12-21",
       "warnings": [
         "AMC allowlist: 2 disabled registry matches skipped: AMC Kitsap 8, AMC Lakewood Mall 12"
       ],
@@ -20,10 +20,10 @@
     },
     "siff": {
       "status": "success",
-      "showtime_count": 275,
+      "showtime_count": 263,
       "film_count": 30,
       "theater_count": 3,
-      "last_successful_run": "2026-12-20",
+      "last_successful_run": "2026-12-21",
       "warnings": [
         "SIFF parent/series page with no direct showtimes: programs-and-events/celluloid-screenings",
         "SIFF parent/series page with no direct showtimes: programs-and-events/community-screenings",
@@ -37,10 +37,10 @@
     },
     "beacon": {
       "status": "success",
-      "showtime_count": 23,
-      "film_count": 15,
+      "showtime_count": 21,
+      "film_count": 14,
       "theater_count": 1,
-      "last_successful_run": "2026-12-20",
+      "last_successful_run": "2026-12-21",
       "warnings": [],
       "errors": []
     },
@@ -49,43 +49,45 @@
       "showtime_count": 89,
       "film_count": 28,
       "theater_count": 1,
-      "last_successful_run": "2026-12-20",
+      "last_successful_run": "2026-12-21",
       "warnings": [],
       "errors": []
     },
     "central_cinema": {
       "status": "success",
-      "showtime_count": 5,
+      "showtime_count": 6,
       "film_count": 3,
       "theater_count": 1,
-      "last_successful_run": "2026-12-20",
+      "last_successful_run": "2026-12-21",
       "warnings": [],
       "errors": []
     },
     "grand_illusion": {
-      "status": "success",
-      "showtime_count": 3,
-      "film_count": 2,
-      "theater_count": 2,
-      "last_successful_run": "2026-12-19",
-      "warnings": [],
+      "status": "stale",
+      "showtime_count": 0,
+      "film_count": 0,
+      "theater_count": 0,
+      "last_successful_run": "2026-12-20",
+      "warnings": [
+        "No daily scrape log found for grand_illusion on 2026-12-21; diagnostics may be incomplete."
+      ],
       "errors": []
     },
     "tasveer": {
       "status": "success",
-      "showtime_count": 68,
+      "showtime_count": 63,
       "film_count": 6,
       "theater_count": 1,
-      "last_successful_run": "2026-12-20",
+      "last_successful_run": "2026-12-21",
       "warnings": [],
       "errors": []
     },
     "anderson_school": {
       "status": "success",
-      "showtime_count": 33,
+      "showtime_count": 30,
       "film_count": 1,
       "theater_count": 1,
-      "last_successful_run": "2026-12-20",
+      "last_successful_run": "2026-12-21",
       "warnings": [],
       "errors": []
     },
@@ -102,33 +104,32 @@
     },
     "majestic_bay": {
       "status": "success",
-      "showtime_count": 173,
+      "showtime_count": 161,
       "film_count": 8,
       "theater_count": 1,
-      "last_successful_run": "2026-12-20",
+      "last_successful_run": "2026-12-21",
       "warnings": [],
       "errors": []
     },
     "wflm": {
       "status": "success",
-      "showtime_count": 11,
-      "film_count": 11,
+      "showtime_count": 10,
+      "film_count": 10,
       "theater_count": 1,
-      "last_successful_run": "2026-12-20",
+      "last_successful_run": "2026-12-21",
       "warnings": [
         "unconfirmed_listing: WFLM announcement not yet timed: 01.24 // Tickets to be announced soon",
         "unconfirmed_listing: WFLM announcement not yet timed: 01.29 // to be announced",
         "unconfirmed_listing: WFLM announcement not yet timed: 01.29 // To be announced",
         "unresolved_wflm_listing: THU // 01.07// 7:00 PM // SFCS Awards and Screening of WILDWOOD (https://www.strangertickets.com/events/189972323/seattle-film-critics-society-awards): expected weekday, date and time",
-        "unresolved_wflm_listing: Stylized 2027 calendar graphic with a black background, white lettering, beige date grid, and orange \"VIEW\" text. (https://www.strangertickets.com/189983131/egyptian-2027-calendar): no supported event-specific ticket link",
         "WFLM gallery partial: confirmed screenings added; prior rows retained."
       ],
       "errors": []
     }
   },
   "totals": {
-    "showtime_count": 7059,
-    "film_count": 139,
+    "showtime_count": 6537,
+    "film_count": 135,
     "theater_count": 17
   },
   "messages": [],
@@ -141,15 +142,15 @@
     "outcome": "promoted",
     "artifacts_written_this_run": true,
     "artifacts_retained_from_prior": false,
-    "reported_at": "2026-12-20T04:01:20-08:00",
-    "last_successful_build_at": "2026-12-20T04:00:21-08:00",
+    "reported_at": "2026-12-21T06:07:00-08:00",
+    "last_successful_build_at": "2026-12-21T06:06:01-08:00",
     "message": "AMC source catalog: promoted",
     "warnings": [],
     "errors": [],
     "refresh": {
-      "active_ids": 51,
-      "selected": 51,
-      "success": 51,
+      "active_ids": 50,
+      "selected": 50,
+      "success": 50,
       "failed": 0,
       "invalid": 0
     },
@@ -160,7 +161,7 @@
         "exists": true,
         "valid": true,
         "schema_version": "1.0.0",
-        "generated_at": "2026-12-20T04:00:21-08:00",
+        "generated_at": "2026-12-21T06:06:01-08:00",
         "record_count": 524,
         "written_this_run": true,
         "retained_from_prior": false,
@@ -173,7 +174,7 @@
         "exists": true,
         "valid": true,
         "schema_version": "1.0.0",
-        "generated_at": "2026-12-20T04:00:21-08:00",
+        "generated_at": "2026-12-21T06:06:01-08:00",
         "record_count": 453,
         "written_this_run": true,
         "retained_from_prior": false,
@@ -183,8 +184,8 @@
     },
     "products_summary": {
       "total": 524,
-      "active": 51,
-      "inactive": 473,
+      "active": 50,
+      "inactive": 474,
       "with_release_id": 503,
       "without_release_id": 21,
       "refresh_pending": 0,
@@ -195,8 +196,8 @@
       "refresh_status_missing": 0,
       "stored_stats": {
         "products": 524,
-        "active_products": 51,
-        "inactive_products": 473,
+        "active_products": 50,
+        "inactive_products": 474,
         "with_release_id": 503,
         "without_release_id": 21,
         "refresh_pending": 0,
