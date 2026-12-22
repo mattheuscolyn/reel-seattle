@@ -1,32 +1,32 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-21T06:07:00-08:00",
+  "generated_at": "2026-12-22T05:29:45-08:00",
   "audit_kind": "film_pipeline_source_metadata",
   "logs_dir": "data/daily_logs",
   "sources": {
     "amc": {
       "status": "ok",
-      "latest_log": "data/daily_logs/2026-12-21_amc.json",
-      "generated_at": "2026-12-21T05:56:27-08:00",
-      "record_count": 5913,
+      "latest_log": "data/daily_logs/2026-12-22_amc.json",
+      "generated_at": "2026-12-22T05:17:53-08:00",
+      "record_count": 6033,
       "malformed_record_count": 0,
       "warning_count": 0,
       "error_count": 0,
       "source_identity_count": 50,
-      "eligible_feature_count": 40,
+      "eligible_feature_count": 41,
       "title": {
         "with_title": 50,
         "missing": 0
       },
       "runtime": {
-        "eligible_features_with_runtime": 40,
+        "eligible_features_with_runtime": 41,
         "eligible_features_missing_runtime": 0,
         "missing_feature_samples": []
       },
       "release_year": {
         "strategy": "source_catalog_join",
         "eligible_features_with_year": 0,
-        "eligible_features_missing_year": 40,
+        "eligible_features_missing_year": 41,
         "missing_feature_samples": [
           "Avengers: Doomsday",
           "Disney's Hexed",
@@ -124,8 +124,7 @@
       "entity_kind_counts": {
         "broadcast_event": 8,
         "composite_event": 1,
-        "feature_film": 40,
-        "mystery_screening": 1
+        "feature_film": 41
       },
       "identities": [
         {
@@ -785,22 +784,6 @@
           ]
         },
         {
-          "source_identity_key": "id:85615",
-          "source_title": "AMC Scream Unseen: December 21",
-          "adapter_identity_title": null,
-          "matcher_title": "AMC Scream Unseen: December 21",
-          "program_series": null,
-          "runtime_min": 115,
-          "release_year": null,
-          "eligibility": "non_film",
-          "entity_kind": "mystery_screening",
-          "adapter_cleanup": false,
-          "matcher_cleanup": false,
-          "normalization_rules": [
-            "normalized_source_fallback"
-          ]
-        },
-        {
           "source_identity_key": "id:85656",
           "source_title": "Billy Knight",
           "adapter_identity_title": null,
@@ -844,6 +827,22 @@
           "entity_kind": "feature_film",
           "adapter_cleanup": false,
           "matcher_cleanup": true,
+          "normalization_rules": [
+            "normalized_source_fallback"
+          ]
+        },
+        {
+          "source_identity_key": "id:85773",
+          "source_title": "Shen Yun Unbroken: The Battle Beyond the Stage",
+          "adapter_identity_title": null,
+          "matcher_title": "Shen Yun Unbroken: The Battle Beyond the Stage",
+          "program_series": null,
+          "runtime_min": 104,
+          "release_year": null,
+          "eligibility": "eligible",
+          "entity_kind": "feature_film",
+          "adapter_cleanup": false,
+          "matcher_cleanup": false,
           "normalization_rules": [
             "normalized_source_fallback"
           ]
@@ -932,9 +931,9 @@
     },
     "siff": {
       "status": "ok",
-      "latest_log": "data/daily_logs/2026-12-21_siff.json",
-      "generated_at": "2026-12-21T05:55:52-08:00",
-      "record_count": 263,
+      "latest_log": "data/daily_logs/2026-12-22_siff.json",
+      "generated_at": "2026-12-22T05:17:14-08:00",
+      "record_count": 255,
       "malformed_record_count": 0,
       "warning_count": 7,
       "error_count": 0,
@@ -1610,26 +1609,26 @@
     },
     "beacon": {
       "status": "ok",
-      "latest_log": "data/daily_logs/2026-12-21_beacon.json",
-      "generated_at": "2026-12-21T05:55:52-08:00",
-      "record_count": 21,
+      "latest_log": "data/daily_logs/2026-12-22_beacon.json",
+      "generated_at": "2026-12-22T05:17:14-08:00",
+      "record_count": 19,
       "malformed_record_count": 0,
       "warning_count": 0,
       "error_count": 0,
-      "source_identity_count": 14,
-      "eligible_feature_count": 14,
+      "source_identity_count": 13,
+      "eligible_feature_count": 13,
       "title": {
-        "with_title": 14,
+        "with_title": 13,
         "missing": 0
       },
       "runtime": {
-        "eligible_features_with_runtime": 14,
+        "eligible_features_with_runtime": 13,
         "eligible_features_missing_runtime": 0,
         "missing_feature_samples": []
       },
       "release_year": {
         "strategy": "source_page_when_published",
-        "eligible_features_with_year": 12,
+        "eligible_features_with_year": 11,
         "eligible_features_missing_year": 2,
         "missing_feature_samples": [
           "FIVE MINUTES TO LIVE!",
@@ -1647,7 +1646,7 @@
         "samples": []
       },
       "entity_kind_counts": {
-        "feature_film": 14
+        "feature_film": 13
       },
       "identities": [
         {
@@ -1779,22 +1778,6 @@
           ]
         },
         {
-          "source_identity_key": "id:midnight",
-          "source_title": "MIDNIGHT",
-          "adapter_identity_title": null,
-          "matcher_title": "Midnight",
-          "program_series": null,
-          "runtime_min": 94,
-          "release_year": 1939,
-          "eligibility": "eligible",
-          "entity_kind": "feature_film",
-          "adapter_cleanup": false,
-          "matcher_cleanup": false,
-          "normalization_rules": [
-            "normalized_source_fallback"
-          ]
-        },
-        {
           "source_identity_key": "id:ordet",
           "source_title": "ORDET",
           "adapter_identity_title": null,
@@ -1878,8 +1861,8 @@
     },
     "nwff": {
       "status": "ok",
-      "latest_log": "data/daily_logs/2026-12-21_nwff.json",
-      "generated_at": "2026-12-21T05:55:12-08:00",
+      "latest_log": "data/daily_logs/2026-12-22_nwff.json",
+      "generated_at": "2026-12-22T05:16:13-08:00",
       "record_count": 89,
       "malformed_record_count": 0,
       "warning_count": 0,
@@ -2511,9 +2494,9 @@
     },
     "central_cinema": {
       "status": "ok",
-      "latest_log": "data/daily_logs/2026-12-21_central_cinema.json",
-      "generated_at": "2026-12-21T05:55:32-08:00",
-      "record_count": 6,
+      "latest_log": "data/daily_logs/2026-12-22_central_cinema.json",
+      "generated_at": "2026-12-22T05:16:33-08:00",
+      "record_count": 5,
       "malformed_record_count": 0,
       "warning_count": 0,
       "error_count": 0,
@@ -2533,8 +2516,8 @@
         "eligible_features_with_year": 0,
         "eligible_features_missing_year": 3,
         "missing_feature_samples": [
+          "Closed for Santa",
           "Elf",
-          "Hecklevision: Die Hard",
           "The Totally Holiday Sing Along"
         ]
       },
@@ -2561,12 +2544,12 @@
       },
       "identities": [
         {
-          "source_identity_key": "id:elf",
-          "source_title": "Elf",
+          "source_identity_key": "id:closed-for-santa",
+          "source_title": "Closed for Santa",
           "adapter_identity_title": null,
-          "matcher_title": "Elf",
+          "matcher_title": "Closed for Santa",
           "program_series": null,
-          "runtime_min": 97,
+          "runtime_min": 300,
           "release_year": null,
           "eligibility": "eligible",
           "entity_kind": "feature_film",
@@ -2577,12 +2560,12 @@
           ]
         },
         {
-          "source_identity_key": "id:hecklevision-die-hard",
-          "source_title": "Hecklevision: Die Hard",
+          "source_identity_key": "id:elf",
+          "source_title": "Elf",
           "adapter_identity_title": null,
-          "matcher_title": "Hecklevision: Die Hard",
+          "matcher_title": "Elf",
           "program_series": null,
-          "runtime_min": 112,
+          "runtime_min": 97,
           "release_year": null,
           "eligibility": "eligible",
           "entity_kind": "feature_film",
@@ -2650,9 +2633,9 @@
     },
     "tasveer": {
       "status": "ok",
-      "latest_log": "data/daily_logs/2026-12-21_tasveer.json",
-      "generated_at": "2026-12-21T05:55:50-08:00",
-      "record_count": 63,
+      "latest_log": "data/daily_logs/2026-12-22_tasveer.json",
+      "generated_at": "2026-12-22T05:17:12-08:00",
+      "record_count": 58,
       "malformed_record_count": 0,
       "warning_count": 0,
       "error_count": 0,
@@ -2818,9 +2801,9 @@
     },
     "anderson_school": {
       "status": "ok",
-      "latest_log": "data/daily_logs/2026-12-21_anderson_school.json",
-      "generated_at": "2026-12-21T05:55:52-08:00",
-      "record_count": 30,
+      "latest_log": "data/daily_logs/2026-12-22_anderson_school.json",
+      "generated_at": "2026-12-22T05:17:13-08:00",
+      "record_count": 27,
       "malformed_record_count": 0,
       "warning_count": 0,
       "error_count": 0,
@@ -3137,27 +3120,27 @@
     },
     "majestic_bay": {
       "status": "ok",
-      "latest_log": "data/daily_logs/2026-12-21_majestic_bay.json",
-      "generated_at": "2026-12-21T05:55:52-08:00",
-      "record_count": 161,
+      "latest_log": "data/daily_logs/2026-12-22_majestic_bay.json",
+      "generated_at": "2026-12-22T05:17:14-08:00",
+      "record_count": 163,
       "malformed_record_count": 0,
       "warning_count": 0,
       "error_count": 0,
-      "source_identity_count": 8,
-      "eligible_feature_count": 8,
+      "source_identity_count": 11,
+      "eligible_feature_count": 11,
       "title": {
-        "with_title": 8,
+        "with_title": 11,
         "missing": 0
       },
       "runtime": {
-        "eligible_features_with_runtime": 8,
+        "eligible_features_with_runtime": 11,
         "eligible_features_missing_runtime": 0,
         "missing_feature_samples": []
       },
       "release_year": {
         "strategy": "not_exposed_by_listing",
         "eligible_features_with_year": 0,
-        "eligible_features_missing_year": 8,
+        "eligible_features_missing_year": 11,
         "missing_feature_samples": [
           "The Hunger Games: Sunrise on the Reaping",
           "Dune: Part Three",
@@ -3166,7 +3149,9 @@
           "The Last Picture Shows (live Q&A with filmmaker)",
           "How the Grinch Stole Christmas",
           "Steel Magnolias",
-          "Club Kid"
+          "The Debut",
+          "Club Kid",
+          "Best in Show"
         ]
       },
       "cleanup": {
@@ -3180,7 +3165,7 @@
         "samples": []
       },
       "entity_kind_counts": {
-        "feature_film": 8
+        "feature_film": 11
       },
       "identities": [
         {
@@ -3296,6 +3281,22 @@
           ]
         },
         {
+          "source_identity_key": "id:0000001860",
+          "source_title": "The Debut",
+          "adapter_identity_title": null,
+          "matcher_title": "The Debut",
+          "program_series": null,
+          "runtime_min": 105,
+          "release_year": null,
+          "eligibility": "eligible",
+          "entity_kind": "feature_film",
+          "adapter_cleanup": false,
+          "matcher_cleanup": false,
+          "normalization_rules": [
+            "normalized_source_fallback"
+          ]
+        },
+        {
           "source_identity_key": "id:0000001862",
           "source_title": "Club Kid",
           "adapter_identity_title": null,
@@ -3310,26 +3311,58 @@
           "normalization_rules": [
             "normalized_source_fallback"
           ]
+        },
+        {
+          "source_identity_key": "id:0000001865",
+          "source_title": "Best in Show",
+          "adapter_identity_title": null,
+          "matcher_title": "Best in Show",
+          "program_series": null,
+          "runtime_min": 90,
+          "release_year": null,
+          "eligibility": "eligible",
+          "entity_kind": "feature_film",
+          "adapter_cleanup": false,
+          "matcher_cleanup": false,
+          "normalization_rules": [
+            "normalized_source_fallback"
+          ]
+        },
+        {
+          "source_identity_key": "id:0000001867",
+          "source_title": "Groundhog Day",
+          "adapter_identity_title": null,
+          "matcher_title": "Groundhog Day",
+          "program_series": null,
+          "runtime_min": 101,
+          "release_year": null,
+          "eligibility": "eligible",
+          "entity_kind": "feature_film",
+          "adapter_cleanup": false,
+          "matcher_cleanup": false,
+          "normalization_rules": [
+            "normalized_source_fallback"
+          ]
         }
       ]
     },
     "wflm": {
       "status": "ok",
-      "latest_log": "data/daily_logs/2026-12-21_wflm.json",
-      "generated_at": "2026-12-21T05:55:52-08:00",
-      "record_count": 10,
+      "latest_log": "data/daily_logs/2026-12-22_wflm.json",
+      "generated_at": "2026-12-22T05:17:14-08:00",
+      "record_count": 11,
       "malformed_record_count": 0,
-      "warning_count": 4,
+      "warning_count": 5,
       "error_count": 0,
-      "source_identity_count": 10,
-      "eligible_feature_count": 10,
+      "source_identity_count": 11,
+      "eligible_feature_count": 11,
       "title": {
-        "with_title": 10,
+        "with_title": 11,
         "missing": 0
       },
       "runtime": {
         "eligible_features_with_runtime": 0,
-        "eligible_features_missing_runtime": 10,
+        "eligible_features_missing_runtime": 11,
         "missing_feature_samples": [
           "Die Hard",
           "Digger",
@@ -3346,7 +3379,7 @@
       "release_year": {
         "strategy": "not_exposed_by_listing",
         "eligible_features_with_year": 0,
-        "eligible_features_missing_year": 10,
+        "eligible_features_missing_year": 11,
         "missing_feature_samples": [
           "Die Hard",
           "Digger",
@@ -3371,7 +3404,7 @@
         "samples": []
       },
       "entity_kind_counts": {
-        "feature_film": 10
+        "feature_film": 11
       },
       "identities": [
         {
@@ -3523,6 +3556,22 @@
           "source_title": "Tremors",
           "adapter_identity_title": null,
           "matcher_title": "Tremors",
+          "program_series": null,
+          "runtime_min": null,
+          "release_year": null,
+          "eligibility": "eligible",
+          "entity_kind": "feature_film",
+          "adapter_cleanup": false,
+          "matcher_cleanup": false,
+          "normalization_rules": [
+            "normalized_source_fallback"
+          ]
+        },
+        {
+          "source_identity_key": "id:www.strangertickets.com/events/190100183/nirvanna-the-band-the-show-the-movie-commentary-track",
+          "source_title": "Nirvanna the Band the Show the Movie Commentary Track",
+          "adapter_identity_title": null,
+          "matcher_title": "Nirvanna the Band the Show the Movie Commentary Track",
           "program_series": null,
           "runtime_min": null,
           "release_year": null,

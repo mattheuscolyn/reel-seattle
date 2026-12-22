@@ -1,6 +1,6 @@
 {
   "schema_version": "1.1.0",
-  "generated_at": "2026-12-21T06:01:20-08:00",
+  "generated_at": "2026-12-22T05:23:08-08:00",
   "timezone": "America/Los_Angeles",
   "week": {
     "start_date": "2026-12-21",
@@ -12,13 +12,13 @@
     "description": "Citywide opening_date is the earliest non-canceled scheduled Date across enabled Seattle theaters after collapsing variants to parent film identity. A film is a member when week_start <= opening_date <= week_end (Pacific Monday–Sunday). Current showtimes join visibility metadata only. opening_type is soft QA classification (theatrical/repertory/event/limited) and does not affect membership."
   },
   "stats": {
-    "entry_count": 15,
+    "entry_count": 16,
     "low_confidence_count": 3,
     "override_applied_count": 0,
     "earliest_opening_date": "2026-12-21",
     "latest_opening_date": "2026-12-27",
     "opening_type_counts": {
-      "limited": 6,
+      "limited": 7,
       "repertory": 3,
       "theatrical": 6
     }
@@ -34,7 +34,7 @@
         "central-cinema"
       ],
       "theater_count_on_opening_date": 1,
-      "visible_showtime_count": 2,
+      "visible_showtime_count": 0,
       "engagement_days": 1,
       "historical_screening_count": 1,
       "opening_type": "limited",
@@ -65,7 +65,7 @@
         "the-beacon"
       ],
       "theater_count_on_opening_date": 1,
-      "visible_showtime_count": 4,
+      "visible_showtime_count": 2,
       "engagement_days": 2,
       "historical_screening_count": 2,
       "opening_type": "repertory",
@@ -128,13 +128,12 @@
         "amc-factoria-8",
         "amc-kent-station-14",
         "amc-pacific-place-11",
-        "amc-southcenter-16",
-        "amc-woodinville-12"
+        "amc-southcenter-16"
       ],
-      "theater_count_on_opening_date": 6,
-      "visible_showtime_count": 994,
+      "theater_count_on_opening_date": 5,
+      "visible_showtime_count": 998,
       "engagement_days": 18,
-      "historical_screening_count": 498,
+      "historical_screening_count": 500,
       "opening_type": "theatrical",
       "confidence": "high",
       "evidence": {
@@ -238,9 +237,9 @@
         "tasveer-film-center"
       ],
       "theater_count_on_opening_date": 6,
-      "visible_showtime_count": 92,
+      "visible_showtime_count": 96,
       "engagement_days": 9,
-      "historical_screening_count": 46,
+      "historical_screening_count": 48,
       "opening_type": "theatrical",
       "confidence": "high",
       "evidence": {
@@ -261,6 +260,37 @@
         "sources": [
           "amc",
           "tasveer"
+        ]
+      },
+      "override": null
+    },
+    {
+      "showtime_film_key": "closed-for-santa",
+      "parent_film_key": "closed-for-santa",
+      "film_id": null,
+      "film_title": "Closed for Santa",
+      "opening_date": "2026-12-24",
+      "theaters_on_opening_date": [
+        "central-cinema"
+      ],
+      "theater_count_on_opening_date": 1,
+      "visible_showtime_count": 2,
+      "engagement_days": 1,
+      "historical_screening_count": 1,
+      "opening_type": "limited",
+      "confidence": "high",
+      "evidence": {
+        "identity_method": "showtime_film_key",
+        "variant_showtime_film_keys": [
+          "closed-for-santa"
+        ],
+        "distinct_scheduled_dates": 1,
+        "bootstrap_theater_ids": [],
+        "mature_theater_ids": [
+          "central-cinema"
+        ],
+        "sources": [
+          "central_cinema"
         ]
       },
       "override": null
@@ -312,9 +342,9 @@
         "amc-woodinville-12"
       ],
       "theater_count_on_opening_date": 7,
-      "visible_showtime_count": 1078,
+      "visible_showtime_count": 1236,
       "engagement_days": 21,
-      "historical_screening_count": 539,
+      "historical_screening_count": 618,
       "opening_type": "theatrical",
       "confidence": "high",
       "evidence": {
@@ -354,9 +384,9 @@
         "amc-woodinville-12"
       ],
       "theater_count_on_opening_date": 6,
-      "visible_showtime_count": 740,
+      "visible_showtime_count": 814,
       "engagement_days": 15,
-      "historical_screening_count": 370,
+      "historical_screening_count": 407,
       "opening_type": "theatrical",
       "confidence": "high",
       "evidence": {
@@ -421,14 +451,15 @@
         "amc-alderwood-mall-16",
         "amc-factoria-8",
         "amc-kent-station-14",
+        "amc-oak-tree-6",
         "amc-pacific-place-11",
         "amc-southcenter-16",
         "amc-woodinville-12"
       ],
-      "theater_count_on_opening_date": 6,
-      "visible_showtime_count": 900,
+      "theater_count_on_opening_date": 7,
+      "visible_showtime_count": 968,
       "engagement_days": 22,
-      "historical_screening_count": 450,
+      "historical_screening_count": 484,
       "opening_type": "theatrical",
       "confidence": "high",
       "evidence": {
@@ -442,6 +473,7 @@
           "amc-alderwood-mall-16",
           "amc-factoria-8",
           "amc-kent-station-14",
+          "amc-oak-tree-6",
           "amc-pacific-place-11",
           "amc-southcenter-16",
           "amc-woodinville-12",
