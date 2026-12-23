@@ -1,12 +1,12 @@
 {
   "catalog_path": "data/film_identity/film_identity_catalog.json",
   "collisions": 0,
-  "coverage_rate": 0.6423357664233577,
-  "generated_at": "2026-12-22T14:43:36+00:00",
+  "coverage_rate": 0.6231884057971014,
+  "generated_at": "2026-12-23T12:59:50+00:00",
   "index_size": 98,
   "invalid_identities": 0,
-  "mapping_misses": 49,
-  "non_null_film_id": 88,
+  "mapping_misses": 52,
+  "non_null_film_id": 86,
   "notes": [
     "Public film_id emits confirmed tmdb:<id> only; unmatched/program → null.",
     "Mapping key is source_identity_key (source|id|sid preferred).",
@@ -14,12 +14,12 @@
     "Saved/Seen/NI readers prefer filmId with showtimeFilmKey aliases (T-FILMID-03).",
     "Film Detail / Home / Search join enrichment by exact filmId only."
   ],
-  "null_film_id": 49,
+  "null_film_id": 52,
   "per_source": {
     "amc": {
-      "films": 50,
+      "films": 48,
       "null_film_id": 18,
-      "with_film_id": 32
+      "with_film_id": 30
     },
     "anderson_school": {
       "films": 1,
@@ -27,9 +27,9 @@
       "with_film_id": 1
     },
     "beacon": {
-      "films": 13,
+      "films": 12,
       "null_film_id": 5,
-      "with_film_id": 8
+      "with_film_id": 7
     },
     "central_cinema": {
       "films": 3,
@@ -47,8 +47,8 @@
       "with_film_id": 20
     },
     "siff": {
-      "films": 30,
-      "null_film_id": 6,
+      "films": 32,
+      "null_film_id": 8,
       "with_film_id": 24
     },
     "tasveer": {
@@ -62,12 +62,21 @@
       "with_film_id": 2
     }
   },
+  "performance_identity": {
+    "ambiguous": 0,
+    "inherited_from_registry": 0,
+    "matched": 0,
+    "registry_path": "data/performance_identity/performance_identity_current.json",
+    "registry_persisted": false,
+    "registry_upserts": 0,
+    "unmatched_gi": 0
+  },
   "repeated_canonical_across_films": 3,
   "schema_version": "1.0.0",
   "source_fallback_emitted": 0,
   "status": "ok",
-  "total_public_films": 137,
-  "unique_tmdb_ids": 85,
+  "total_public_films": 138,
+  "unique_tmdb_ids": 83,
   "warning_count": 0,
   "warnings": []
 }

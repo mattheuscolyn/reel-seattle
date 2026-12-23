@@ -1,32 +1,32 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-22T05:29:45-08:00",
+  "generated_at": "2026-12-23T05:11:01-08:00",
   "audit_kind": "film_pipeline_source_metadata",
   "logs_dir": "data/daily_logs",
   "sources": {
     "amc": {
       "status": "ok",
-      "latest_log": "data/daily_logs/2026-12-22_amc.json",
-      "generated_at": "2026-12-22T05:17:53-08:00",
-      "record_count": 6033,
+      "latest_log": "data/daily_logs/2026-12-23_amc.json",
+      "generated_at": "2026-12-23T04:59:04-08:00",
+      "record_count": 6654,
       "malformed_record_count": 0,
       "warning_count": 0,
       "error_count": 0,
-      "source_identity_count": 50,
-      "eligible_feature_count": 41,
+      "source_identity_count": 48,
+      "eligible_feature_count": 38,
       "title": {
-        "with_title": 50,
+        "with_title": 48,
         "missing": 0
       },
       "runtime": {
-        "eligible_features_with_runtime": 41,
+        "eligible_features_with_runtime": 38,
         "eligible_features_missing_runtime": 0,
         "missing_feature_samples": []
       },
       "release_year": {
         "strategy": "source_catalog_join",
         "eligible_features_with_year": 0,
-        "eligible_features_missing_year": 41,
+        "eligible_features_missing_year": 38,
         "missing_feature_samples": [
           "Avengers: Doomsday",
           "Disney's Hexed",
@@ -124,7 +124,8 @@
       "entity_kind_counts": {
         "broadcast_event": 8,
         "composite_event": 1,
-        "feature_film": 41
+        "double_feature": 1,
+        "feature_film": 38
       },
       "identities": [
         {
@@ -310,22 +311,6 @@
           "matcher_title": "Pendulum",
           "program_series": null,
           "runtime_min": 109,
-          "release_year": null,
-          "eligibility": "eligible",
-          "entity_kind": "feature_film",
-          "adapter_cleanup": false,
-          "matcher_cleanup": false,
-          "normalization_rules": [
-            "normalized_source_fallback"
-          ]
-        },
-        {
-          "source_identity_key": "id:82629",
-          "source_title": "Wildwood",
-          "adapter_identity_title": null,
-          "matcher_title": "Wildwood",
-          "program_series": null,
-          "runtime_min": 130,
           "release_year": null,
           "eligibility": "eligible",
           "entity_kind": "feature_film",
@@ -560,38 +545,6 @@
           ]
         },
         {
-          "source_identity_key": "id:84493",
-          "source_title": "Club Kid",
-          "adapter_identity_title": null,
-          "matcher_title": "Club Kid",
-          "program_series": null,
-          "runtime_min": 122,
-          "release_year": null,
-          "eligibility": "eligible",
-          "entity_kind": "feature_film",
-          "adapter_cleanup": false,
-          "matcher_cleanup": false,
-          "normalization_rules": [
-            "normalized_source_fallback"
-          ]
-        },
-        {
-          "source_identity_key": "id:84505",
-          "source_title": "Behemoth!",
-          "adapter_identity_title": null,
-          "matcher_title": "Behemoth!",
-          "program_series": null,
-          "runtime_min": 127,
-          "release_year": null,
-          "eligibility": "eligible",
-          "entity_kind": "feature_film",
-          "adapter_cleanup": false,
-          "matcher_cleanup": false,
-          "normalization_rules": [
-            "normalized_source_fallback"
-          ]
-        },
-        {
           "source_identity_key": "id:84718",
           "source_title": "King",
           "adapter_identity_title": null,
@@ -784,6 +737,22 @@
           ]
         },
         {
+          "source_identity_key": "id:85600",
+          "source_title": "Ringu & Ju-On: The Grudge Double Feature",
+          "adapter_identity_title": null,
+          "matcher_title": "Ringu & Ju-On: The Grudge Double Feature",
+          "program_series": null,
+          "runtime_min": 188,
+          "release_year": null,
+          "eligibility": "non_film",
+          "entity_kind": "double_feature",
+          "adapter_cleanup": false,
+          "matcher_cleanup": false,
+          "normalization_rules": [
+            "normalized_source_fallback"
+          ]
+        },
+        {
           "source_identity_key": "id:85656",
           "source_title": "Billy Knight",
           "adapter_identity_title": null,
@@ -931,16 +900,16 @@
     },
     "siff": {
       "status": "ok",
-      "latest_log": "data/daily_logs/2026-12-22_siff.json",
-      "generated_at": "2026-12-22T05:17:14-08:00",
-      "record_count": 255,
+      "latest_log": "data/daily_logs/2026-12-23_siff.json",
+      "generated_at": "2026-12-23T04:58:24-08:00",
+      "record_count": 253,
       "malformed_record_count": 0,
       "warning_count": 7,
       "error_count": 0,
-      "source_identity_count": 30,
+      "source_identity_count": 32,
       "eligible_feature_count": 29,
       "title": {
-        "with_title": 30,
+        "with_title": 32,
         "missing": 0
       },
       "runtime": {
@@ -958,7 +927,7 @@
       },
       "cleanup": {
         "adapter_cleaned_identity_count": 9,
-        "matcher_cleaned_identity_count": 17,
+        "matcher_cleaned_identity_count": 19,
         "adapter_cleanup_samples": [
           {
             "source_title": "Holiday Favorites: Fiddler on the Roof Sing-along",
@@ -1072,7 +1041,7 @@
         ]
       },
       "series": {
-        "identity_count": 17,
+        "identity_count": 19,
         "samples": [
           {
             "source_title": "Community Screening: Ferris Bueller's Day Off",
@@ -1117,7 +1086,7 @@
         ]
       },
       "entity_kind_counts": {
-        "broadcast_event": 1,
+        "broadcast_event": 3,
         "feature_film": 29
       },
       "identities": [
@@ -1604,31 +1573,63 @@
           "normalization_rules": [
             "program_series:nt-live"
           ]
+        },
+        {
+          "source_identity_key": "id:programs-and-events/stage-to-screen/nt-live-hay-fever",
+          "source_title": "NT Live: Hay Fever",
+          "adapter_identity_title": null,
+          "matcher_title": "Hay Fever",
+          "program_series": "Stage To Screen",
+          "runtime_min": 150,
+          "release_year": 2027,
+          "eligibility": "non_film",
+          "entity_kind": "broadcast_event",
+          "adapter_cleanup": false,
+          "matcher_cleanup": true,
+          "normalization_rules": [
+            "program_series:nt-live"
+          ]
+        },
+        {
+          "source_identity_key": "id:programs-and-events/stage-to-screen/nt-live-motive-and-the-cue",
+          "source_title": "NT Live: Motive and the Cue",
+          "adapter_identity_title": null,
+          "matcher_title": "Motive and the Cue",
+          "program_series": "Stage To Screen",
+          "runtime_min": 165,
+          "release_year": 2027,
+          "eligibility": "non_film",
+          "entity_kind": "broadcast_event",
+          "adapter_cleanup": false,
+          "matcher_cleanup": true,
+          "normalization_rules": [
+            "program_series:nt-live"
+          ]
         }
       ]
     },
     "beacon": {
       "status": "ok",
-      "latest_log": "data/daily_logs/2026-12-22_beacon.json",
-      "generated_at": "2026-12-22T05:17:14-08:00",
-      "record_count": 19,
+      "latest_log": "data/daily_logs/2026-12-23_beacon.json",
+      "generated_at": "2026-12-23T04:58:24-08:00",
+      "record_count": 18,
       "malformed_record_count": 0,
       "warning_count": 0,
       "error_count": 0,
-      "source_identity_count": 13,
-      "eligible_feature_count": 13,
+      "source_identity_count": 12,
+      "eligible_feature_count": 12,
       "title": {
-        "with_title": 13,
+        "with_title": 12,
         "missing": 0
       },
       "runtime": {
-        "eligible_features_with_runtime": 13,
+        "eligible_features_with_runtime": 12,
         "eligible_features_missing_runtime": 0,
         "missing_feature_samples": []
       },
       "release_year": {
         "strategy": "source_page_when_published",
-        "eligible_features_with_year": 11,
+        "eligible_features_with_year": 10,
         "eligible_features_missing_year": 2,
         "missing_feature_samples": [
           "FIVE MINUTES TO LIVE!",
@@ -1646,7 +1647,7 @@
         "samples": []
       },
       "entity_kind_counts": {
-        "feature_film": 13
+        "feature_film": 12
       },
       "identities": [
         {
@@ -1657,22 +1658,6 @@
           "program_series": null,
           "runtime_min": 81,
           "release_year": 1977,
-          "eligibility": "eligible",
-          "entity_kind": "feature_film",
-          "adapter_cleanup": false,
-          "matcher_cleanup": false,
-          "normalization_rules": [
-            "normalized_source_fallback"
-          ]
-        },
-        {
-          "source_identity_key": "id:donovan-s-reef",
-          "source_title": "DONOVAN'S REEF",
-          "adapter_identity_title": null,
-          "matcher_title": "Donovan'S Reef",
-          "program_series": null,
-          "runtime_min": 109,
-          "release_year": 1963,
           "eligibility": "eligible",
           "entity_kind": "feature_film",
           "adapter_cleanup": false,
@@ -1861,8 +1846,8 @@
     },
     "nwff": {
       "status": "ok",
-      "latest_log": "data/daily_logs/2026-12-22_nwff.json",
-      "generated_at": "2026-12-22T05:16:13-08:00",
+      "latest_log": "data/daily_logs/2026-12-23_nwff.json",
+      "generated_at": "2026-12-23T04:57:22-08:00",
       "record_count": 89,
       "malformed_record_count": 0,
       "warning_count": 0,
@@ -2494,9 +2479,9 @@
     },
     "central_cinema": {
       "status": "ok",
-      "latest_log": "data/daily_logs/2026-12-22_central_cinema.json",
-      "generated_at": "2026-12-22T05:16:33-08:00",
-      "record_count": 5,
+      "latest_log": "data/daily_logs/2026-12-23_central_cinema.json",
+      "generated_at": "2026-12-23T04:57:47-08:00",
+      "record_count": 4,
       "malformed_record_count": 0,
       "warning_count": 0,
       "error_count": 0,
@@ -2633,9 +2618,9 @@
     },
     "tasveer": {
       "status": "ok",
-      "latest_log": "data/daily_logs/2026-12-22_tasveer.json",
-      "generated_at": "2026-12-22T05:17:12-08:00",
-      "record_count": 58,
+      "latest_log": "data/daily_logs/2026-12-23_tasveer.json",
+      "generated_at": "2026-12-23T04:58:22-08:00",
+      "record_count": 54,
       "malformed_record_count": 0,
       "warning_count": 0,
       "error_count": 0,
@@ -2801,9 +2786,9 @@
     },
     "anderson_school": {
       "status": "ok",
-      "latest_log": "data/daily_logs/2026-12-22_anderson_school.json",
-      "generated_at": "2026-12-22T05:17:13-08:00",
-      "record_count": 27,
+      "latest_log": "data/daily_logs/2026-12-23_anderson_school.json",
+      "generated_at": "2026-12-23T04:58:23-08:00",
+      "record_count": 24,
       "malformed_record_count": 0,
       "warning_count": 0,
       "error_count": 0,
@@ -3120,9 +3105,9 @@
     },
     "majestic_bay": {
       "status": "ok",
-      "latest_log": "data/daily_logs/2026-12-22_majestic_bay.json",
-      "generated_at": "2026-12-22T05:17:14-08:00",
-      "record_count": 163,
+      "latest_log": "data/daily_logs/2026-12-23_majestic_bay.json",
+      "generated_at": "2026-12-23T04:58:24-08:00",
+      "record_count": 151,
       "malformed_record_count": 0,
       "warning_count": 0,
       "error_count": 0,
@@ -3348,8 +3333,8 @@
     },
     "wflm": {
       "status": "ok",
-      "latest_log": "data/daily_logs/2026-12-22_wflm.json",
-      "generated_at": "2026-12-22T05:17:14-08:00",
+      "latest_log": "data/daily_logs/2026-12-23_wflm.json",
+      "generated_at": "2026-12-23T04:58:24-08:00",
       "record_count": 11,
       "malformed_record_count": 0,
       "warning_count": 5,
