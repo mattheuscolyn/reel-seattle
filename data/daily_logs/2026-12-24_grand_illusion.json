@@ -1,0 +1,119 @@
+{
+  "schema_version": "1.0.0",
+  "generated_at": "2026-12-24T05:02:25-08:00",
+  "source": "grand_illusion",
+  "records": [],
+  "stats": {
+    "accepted_records": 0,
+    "rejected_records": 1,
+    "warning_count": 0,
+    "mapping_status": "unsafe",
+    "restate_safe": false,
+    "contract_restate_safe": false,
+    "record_count": 0,
+    "stale_retention_recommended": true
+  },
+  "warnings": [],
+  "errors": [
+    {
+      "code": "unknown_or_missing_venue",
+      "message": "missing_screening_location",
+      "source_program_id": "3-women",
+      "source_value": null,
+      "affects_completeness": true
+    }
+  ],
+  "independent_source_result": {
+    "contract_version": "1.0.0",
+    "identity": {
+      "program_strategy": "canonical_url_slug",
+      "showtime_strategy": "composite_program_theater_datetime"
+    },
+    "inspected_window": {
+      "complete": false,
+      "end": "2027-04-01",
+      "start": "2027-04-01"
+    },
+    "programs": [
+      {
+        "contract_version": "1.0.0",
+        "observed_at": "2026-12-24T05:02:11.570734-08:00",
+        "raw": {
+          "director": "Robert Altman",
+          "format_raw": "4K DCP",
+          "poster_url": "https://grandillusioncinema.org/wp-content/uploads/2024/07/3women-550x825.jpg",
+          "runtime_min": 124,
+          "screening_location_raw": null,
+          "ticket_url": "https://prod5.agileticketing.net/websales/pages/info.aspx?evtinfo=412380~db6ae971-a7a0-4ce7-8336-1f487b58723c&",
+          "wp_film_id": "5202",
+          "year_raw": "1977"
+        },
+        "source": "grand_illusion",
+        "source_program_id": "3-women",
+        "source_program_url": "https://grandillusioncinema.org/film/3-women/",
+        "source_title": "3 Women"
+      }
+    ],
+    "rejected_observations": [
+      {
+        "affects_completeness": true,
+        "code": "unknown_or_missing_venue",
+        "message": "missing_screening_location",
+        "source_program_id": "3-women",
+        "source_value": null
+      }
+    ],
+    "requested_window": {
+      "end": "2027-12-24",
+      "start": "2026-12-24"
+    },
+    "restate_safe": false,
+    "scraped_at": "2026-12-24T05:02:11.570734-08:00",
+    "showtimes": [],
+    "source": "grand_illusion",
+    "stats": {
+      "calendar_failures": 0,
+      "calendar_months_attempted": 13,
+      "calendar_occurrences_in_window": 1,
+      "film_failures": 0,
+      "film_pages_parsed": 1,
+      "program_count": 1,
+      "rejected_count": 1,
+      "showtime_count": 0,
+      "unique_wp_film_ids": 1
+    },
+    "status": "partial_failure",
+    "structural_validation": {
+      "checks": [
+        {
+          "code": "calendar_data_filmid_discovery",
+          "passed": true,
+          "severity": "error"
+        },
+        {
+          "code": "film_slug_identity",
+          "passed": true,
+          "severity": "error"
+        }
+      ],
+      "passed": true
+    },
+    "warnings": []
+  },
+  "mapping": {
+    "status": "unsafe",
+    "restate_safe": false,
+    "accepted_records": 0,
+    "rejected_records": 1,
+    "warnings": [],
+    "rejected": [
+      {
+        "code": "unknown_or_missing_venue",
+        "message": "missing_screening_location",
+        "source_program_id": "3-women",
+        "source_value": null,
+        "affects_completeness": true
+      }
+    ]
+  }
+}

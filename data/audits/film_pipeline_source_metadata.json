@@ -1,14 +1,14 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-23T05:11:01-08:00",
+  "generated_at": "2026-12-24T05:16:22-08:00",
   "audit_kind": "film_pipeline_source_metadata",
   "logs_dir": "data/daily_logs",
   "sources": {
     "amc": {
       "status": "ok",
-      "latest_log": "data/daily_logs/2026-12-23_amc.json",
-      "generated_at": "2026-12-23T04:59:04-08:00",
-      "record_count": 6654,
+      "latest_log": "data/daily_logs/2026-12-24_amc.json",
+      "generated_at": "2026-12-24T05:03:01-08:00",
+      "record_count": 6303,
       "malformed_record_count": 0,
       "warning_count": 0,
       "error_count": 0,
@@ -900,11 +900,11 @@
     },
     "siff": {
       "status": "ok",
-      "latest_log": "data/daily_logs/2026-12-23_siff.json",
-      "generated_at": "2026-12-23T04:58:24-08:00",
-      "record_count": 253,
+      "latest_log": "data/daily_logs/2026-12-24_siff.json",
+      "generated_at": "2026-12-24T05:02:27-08:00",
+      "record_count": 246,
       "malformed_record_count": 0,
-      "warning_count": 7,
+      "warning_count": 8,
       "error_count": 0,
       "source_identity_count": 32,
       "eligible_feature_count": 29,
@@ -1041,7 +1041,7 @@
         ]
       },
       "series": {
-        "identity_count": 19,
+        "identity_count": 20,
         "samples": [
           {
             "source_title": "Community Screening: Ferris Bueller's Day Off",
@@ -1178,22 +1178,6 @@
           "program_series": null,
           "runtime_min": 120,
           "release_year": 2027,
-          "eligibility": "eligible",
-          "entity_kind": "feature_film",
-          "adapter_cleanup": false,
-          "matcher_cleanup": false,
-          "normalization_rules": [
-            "normalized_source_fallback"
-          ]
-        },
-        {
-          "source_identity_key": "id:cinema/in-theaters/minotaur",
-          "source_title": "Minotaur",
-          "adapter_identity_title": null,
-          "matcher_title": "Minotaur",
-          "program_series": null,
-          "runtime_min": 141,
-          "release_year": 2026,
           "eligibility": "eligible",
           "entity_kind": "feature_film",
           "adapter_cleanup": false,
@@ -1605,35 +1589,57 @@
           "normalization_rules": [
             "program_series:nt-live"
           ]
+        },
+        {
+          "source_identity_key": "id:programs-and-events/stage-to-screen/sophocles-electra",
+          "source_title": "Sophocles' Electra",
+          "adapter_identity_title": null,
+          "matcher_title": "Sophocles' Electra",
+          "program_series": "Stage To Screen",
+          "runtime_min": 100,
+          "release_year": 2026,
+          "eligibility": "eligible",
+          "entity_kind": "feature_film",
+          "adapter_cleanup": false,
+          "matcher_cleanup": false,
+          "normalization_rules": [
+            "normalized_source_fallback"
+          ]
         }
       ]
     },
     "beacon": {
       "status": "ok",
-      "latest_log": "data/daily_logs/2026-12-23_beacon.json",
-      "generated_at": "2026-12-23T04:58:24-08:00",
-      "record_count": 18,
+      "latest_log": "data/daily_logs/2026-12-24_beacon.json",
+      "generated_at": "2026-12-24T05:02:27-08:00",
+      "record_count": 70,
       "malformed_record_count": 0,
       "warning_count": 0,
       "error_count": 0,
-      "source_identity_count": 12,
-      "eligible_feature_count": 12,
+      "source_identity_count": 42,
+      "eligible_feature_count": 42,
       "title": {
-        "with_title": 12,
+        "with_title": 42,
         "missing": 0
       },
       "runtime": {
-        "eligible_features_with_runtime": 12,
-        "eligible_features_missing_runtime": 0,
-        "missing_feature_samples": []
+        "eligible_features_with_runtime": 41,
+        "eligible_features_missing_runtime": 1,
+        "missing_feature_samples": [
+          "?????? CINEMA"
+        ]
       },
       "release_year": {
         "strategy": "source_page_when_published",
-        "eligible_features_with_year": 10,
-        "eligible_features_missing_year": 2,
+        "eligible_features_with_year": 36,
+        "eligible_features_missing_year": 6,
         "missing_feature_samples": [
+          "?????? CINEMA",
+          "DEATH TO THE MOUSE: UPA AND THE HUBLEYS",
+          "DRAWN TO LIFE: THE DAWN OF CARTOONS",
           "FIVE MINUTES TO LIVE!",
-          "GHOST STORIES FOR CHRISTMAS"
+          "FRITZ THE CAT AND OTHER NAUGHTY TOONS",
+          "RAT ACID: TRIPPY ANIMATION OF THE 70’S"
         ]
       },
       "cleanup": {
@@ -1647,7 +1653,7 @@
         "samples": []
       },
       "entity_kind_counts": {
-        "feature_film": 12
+        "feature_film": 42
       },
       "identities": [
         {
@@ -1658,6 +1664,214 @@
           "program_series": null,
           "runtime_min": 81,
           "release_year": 1977,
+          "eligibility": "eligible",
+          "entity_kind": "feature_film",
+          "adapter_cleanup": false,
+          "matcher_cleanup": false,
+          "normalization_rules": [
+            "normalized_source_fallback"
+          ]
+        },
+        {
+          "source_identity_key": "id:a-clockwork-orange",
+          "source_title": "A CLOCKWORK ORANGE",
+          "adapter_identity_title": null,
+          "matcher_title": "A Clockwork Orange",
+          "program_series": null,
+          "runtime_min": 136,
+          "release_year": 1971,
+          "eligibility": "eligible",
+          "entity_kind": "feature_film",
+          "adapter_cleanup": false,
+          "matcher_cleanup": false,
+          "normalization_rules": [
+            "normalized_source_fallback"
+          ]
+        },
+        {
+          "source_identity_key": "id:a-night-with-joanna-priestley-and-bill-plympton",
+          "source_title": "A NIGHT WITH JOANNA PRIESTLEY AND BILL PLYMPTON",
+          "adapter_identity_title": null,
+          "matcher_title": "A Night With Joanna Priestley And Bill Plympton",
+          "program_series": null,
+          "runtime_min": 100,
+          "release_year": 2027,
+          "eligibility": "eligible",
+          "entity_kind": "feature_film",
+          "adapter_cleanup": false,
+          "matcher_cleanup": false,
+          "normalization_rules": [
+            "normalized_source_fallback"
+          ]
+        },
+        {
+          "source_identity_key": "id:awakening-of-the-beast",
+          "source_title": "AWAKENING OF THE BEAST",
+          "adapter_identity_title": null,
+          "matcher_title": "Awakening Of The Beast",
+          "program_series": null,
+          "runtime_min": 93,
+          "release_year": 1970,
+          "eligibility": "eligible",
+          "entity_kind": "feature_film",
+          "adapter_cleanup": false,
+          "matcher_cleanup": false,
+          "normalization_rules": [
+            "normalized_source_fallback"
+          ]
+        },
+        {
+          "source_identity_key": "id:beware-of-a-holy-whore",
+          "source_title": "BEWARE OF A HOLY WHORE",
+          "adapter_identity_title": null,
+          "matcher_title": "Beware Of A Holy Whore",
+          "program_series": null,
+          "runtime_min": 103,
+          "release_year": 1971,
+          "eligibility": "eligible",
+          "entity_kind": "feature_film",
+          "adapter_cleanup": false,
+          "matcher_cleanup": false,
+          "normalization_rules": [
+            "normalized_source_fallback"
+          ]
+        },
+        {
+          "source_identity_key": "id:beyond-the-valley-of-the-dolls",
+          "source_title": "BEYOND THE VALLEY OF THE DOLLS",
+          "adapter_identity_title": null,
+          "matcher_title": "Beyond The Valley Of The Dolls",
+          "program_series": null,
+          "runtime_min": 109,
+          "release_year": 1970,
+          "eligibility": "eligible",
+          "entity_kind": "feature_film",
+          "adapter_cleanup": false,
+          "matcher_cleanup": false,
+          "normalization_rules": [
+            "normalized_source_fallback"
+          ]
+        },
+        {
+          "source_identity_key": "id:blindfold",
+          "source_title": "?????? CINEMA",
+          "adapter_identity_title": null,
+          "matcher_title": "?????? Cinema",
+          "program_series": null,
+          "runtime_min": null,
+          "release_year": null,
+          "eligibility": "eligible",
+          "entity_kind": "feature_film",
+          "adapter_cleanup": false,
+          "matcher_cleanup": false,
+          "normalization_rules": [
+            "normalized_source_fallback"
+          ]
+        },
+        {
+          "source_identity_key": "id:blue-sunshine",
+          "source_title": "BLUE SUNSHINE",
+          "adapter_identity_title": null,
+          "matcher_title": "Blue Sunshine",
+          "program_series": null,
+          "runtime_min": 95,
+          "release_year": 1977,
+          "eligibility": "eligible",
+          "entity_kind": "feature_film",
+          "adapter_cleanup": false,
+          "matcher_cleanup": false,
+          "normalization_rules": [
+            "normalized_source_fallback"
+          ]
+        },
+        {
+          "source_identity_key": "id:bone",
+          "source_title": "BONE",
+          "adapter_identity_title": null,
+          "matcher_title": "BONE",
+          "program_series": null,
+          "runtime_min": 95,
+          "release_year": 1972,
+          "eligibility": "eligible",
+          "entity_kind": "feature_film",
+          "adapter_cleanup": false,
+          "matcher_cleanup": false,
+          "normalization_rules": [
+            "normalized_source_fallback"
+          ]
+        },
+        {
+          "source_identity_key": "id:death-to-the-mouse-upa-and-the-hubleys",
+          "source_title": "DEATH TO THE MOUSE: UPA AND THE HUBLEYS",
+          "adapter_identity_title": null,
+          "matcher_title": "Death To The Mouse: Upa And The Hubleys",
+          "program_series": null,
+          "runtime_min": 78,
+          "release_year": null,
+          "eligibility": "eligible",
+          "entity_kind": "feature_film",
+          "adapter_cleanup": false,
+          "matcher_cleanup": false,
+          "normalization_rules": [
+            "normalized_source_fallback"
+          ]
+        },
+        {
+          "source_identity_key": "id:drawn-to-life-the-dawn-of-cartoons",
+          "source_title": "DRAWN TO LIFE: THE DAWN OF CARTOONS",
+          "adapter_identity_title": null,
+          "matcher_title": "Drawn To Life: The Dawn Of Cartoons",
+          "program_series": null,
+          "runtime_min": 80,
+          "release_year": null,
+          "eligibility": "eligible",
+          "entity_kind": "feature_film",
+          "adapter_cleanup": false,
+          "matcher_cleanup": false,
+          "normalization_rules": [
+            "normalized_source_fallback"
+          ]
+        },
+        {
+          "source_identity_key": "id:early-works",
+          "source_title": "EARLY WORKS",
+          "adapter_identity_title": null,
+          "matcher_title": "Early Works",
+          "program_series": null,
+          "runtime_min": 77,
+          "release_year": 1969,
+          "eligibility": "eligible",
+          "entity_kind": "feature_film",
+          "adapter_cleanup": false,
+          "matcher_cleanup": false,
+          "normalization_rules": [
+            "normalized_source_fallback"
+          ]
+        },
+        {
+          "source_identity_key": "id:eggshells",
+          "source_title": "EGGSHELLS",
+          "adapter_identity_title": null,
+          "matcher_title": "Eggshells",
+          "program_series": null,
+          "runtime_min": 89,
+          "release_year": 1969,
+          "eligibility": "eligible",
+          "entity_kind": "feature_film",
+          "adapter_cleanup": false,
+          "matcher_cleanup": false,
+          "normalization_rules": [
+            "normalized_source_fallback"
+          ]
+        },
+        {
+          "source_identity_key": "id:eros-massacre",
+          "source_title": "EROS + MASSACRE",
+          "adapter_identity_title": null,
+          "matcher_title": "Eros + Massacre",
+          "program_series": null,
+          "runtime_min": 216,
+          "release_year": 1970,
           "eligibility": "eligible",
           "entity_kind": "feature_film",
           "adapter_cleanup": false,
@@ -1715,13 +1929,61 @@
           ]
         },
         {
-          "source_identity_key": "id:ghost-stories-for-christmas",
-          "source_title": "GHOST STORIES FOR CHRISTMAS",
+          "source_identity_key": "id:fritz-the-cat-and-other-naughty-toons",
+          "source_title": "FRITZ THE CAT AND OTHER NAUGHTY TOONS",
           "adapter_identity_title": null,
-          "matcher_title": "Ghost Stories For Christmas",
+          "matcher_title": "Fritz The Cat And Other Naughty Toons",
           "program_series": null,
-          "runtime_min": 85,
+          "runtime_min": 95,
           "release_year": null,
+          "eligibility": "eligible",
+          "entity_kind": "feature_film",
+          "adapter_cleanup": false,
+          "matcher_cleanup": false,
+          "normalization_rules": [
+            "normalized_source_fallback"
+          ]
+        },
+        {
+          "source_identity_key": "id:gas-s-s-s",
+          "source_title": "GAS-S-S-S!",
+          "adapter_identity_title": null,
+          "matcher_title": "Gas-S-S-S!",
+          "program_series": null,
+          "runtime_min": 79,
+          "release_year": 1970,
+          "eligibility": "eligible",
+          "entity_kind": "feature_film",
+          "adapter_cleanup": false,
+          "matcher_cleanup": false,
+          "normalization_rules": [
+            "normalized_source_fallback"
+          ]
+        },
+        {
+          "source_identity_key": "id:gimme-shelter",
+          "source_title": "GIMME SHELTER",
+          "adapter_identity_title": null,
+          "matcher_title": "Gimme Shelter",
+          "program_series": null,
+          "runtime_min": 91,
+          "release_year": 1970,
+          "eligibility": "eligible",
+          "entity_kind": "feature_film",
+          "adapter_cleanup": false,
+          "matcher_cleanup": false,
+          "normalization_rules": [
+            "normalized_source_fallback"
+          ]
+        },
+        {
+          "source_identity_key": "id:hi-mom",
+          "source_title": "HI, MOM!",
+          "adapter_identity_title": null,
+          "matcher_title": "Hi, Mom!",
+          "program_series": null,
+          "runtime_min": 87,
+          "release_year": 1970,
           "eligibility": "eligible",
           "entity_kind": "feature_film",
           "adapter_cleanup": false,
@@ -1747,13 +2009,45 @@
           ]
         },
         {
-          "source_identity_key": "id:meet-me-in-st-louis",
-          "source_title": "MEET ME IN ST. LOUIS",
+          "source_identity_key": "id:little-murders",
+          "source_title": "LITTLE MURDERS",
           "adapter_identity_title": null,
-          "matcher_title": "Meet Me In St. Louis",
+          "matcher_title": "Little Murders",
           "program_series": null,
-          "runtime_min": 113,
-          "release_year": 1944,
+          "runtime_min": 108,
+          "release_year": 1971,
+          "eligibility": "eligible",
+          "entity_kind": "feature_film",
+          "adapter_cleanup": false,
+          "matcher_cleanup": false,
+          "normalization_rules": [
+            "normalized_source_fallback"
+          ]
+        },
+        {
+          "source_identity_key": "id:milestones",
+          "source_title": "MILESTONES",
+          "adapter_identity_title": null,
+          "matcher_title": "Milestones",
+          "program_series": null,
+          "runtime_min": 198,
+          "release_year": 1975,
+          "eligibility": "eligible",
+          "entity_kind": "feature_film",
+          "adapter_cleanup": false,
+          "matcher_cleanup": false,
+          "normalization_rules": [
+            "normalized_source_fallback"
+          ]
+        },
+        {
+          "source_identity_key": "id:only-angels-have-wings",
+          "source_title": "ONLY ANGELS HAVE WINGS",
+          "adapter_identity_title": null,
+          "matcher_title": "Only Angels Have Wings",
+          "program_series": null,
+          "runtime_min": 121,
+          "release_year": 1939,
           "eligibility": "eligible",
           "entity_kind": "feature_film",
           "adapter_cleanup": false,
@@ -1770,6 +2064,134 @@
           "program_series": null,
           "runtime_min": 126,
           "release_year": 1955,
+          "eligibility": "eligible",
+          "entity_kind": "feature_film",
+          "adapter_cleanup": false,
+          "matcher_cleanup": false,
+          "normalization_rules": [
+            "normalized_source_fallback"
+          ]
+        },
+        {
+          "source_identity_key": "id:pepe-le-moko",
+          "source_title": "PÉPÉ LE MOKO",
+          "adapter_identity_title": null,
+          "matcher_title": "Pépé Le Moko",
+          "program_series": null,
+          "runtime_min": 94,
+          "release_year": 1937,
+          "eligibility": "eligible",
+          "entity_kind": "feature_film",
+          "adapter_cleanup": false,
+          "matcher_cleanup": false,
+          "normalization_rules": [
+            "normalized_source_fallback"
+          ]
+        },
+        {
+          "source_identity_key": "id:performance",
+          "source_title": "PERFORMANCE",
+          "adapter_identity_title": null,
+          "matcher_title": "Performance",
+          "program_series": null,
+          "runtime_min": 105,
+          "release_year": 1970,
+          "eligibility": "eligible",
+          "entity_kind": "feature_film",
+          "adapter_cleanup": false,
+          "matcher_cleanup": false,
+          "normalization_rules": [
+            "normalized_source_fallback"
+          ]
+        },
+        {
+          "source_identity_key": "id:pigsty",
+          "source_title": "PIGSTY",
+          "adapter_identity_title": null,
+          "matcher_title": "Pigsty",
+          "program_series": null,
+          "runtime_min": 99,
+          "release_year": 1969,
+          "eligibility": "eligible",
+          "entity_kind": "feature_film",
+          "adapter_cleanup": false,
+          "matcher_cleanup": false,
+          "normalization_rules": [
+            "normalized_source_fallback"
+          ]
+        },
+        {
+          "source_identity_key": "id:privilege",
+          "source_title": "PRIVILEGE",
+          "adapter_identity_title": null,
+          "matcher_title": "Privilege",
+          "program_series": null,
+          "runtime_min": 103,
+          "release_year": 1967,
+          "eligibility": "eligible",
+          "entity_kind": "feature_film",
+          "adapter_cleanup": false,
+          "matcher_cleanup": false,
+          "normalization_rules": [
+            "normalized_source_fallback"
+          ]
+        },
+        {
+          "source_identity_key": "id:rat-acid-trippy-animation-of-the-70-s",
+          "source_title": "RAT ACID: TRIPPY ANIMATION OF THE 70’S",
+          "adapter_identity_title": null,
+          "matcher_title": "Rat Acid: Trippy Animation Of The 70’S",
+          "program_series": null,
+          "runtime_min": 95,
+          "release_year": null,
+          "eligibility": "eligible",
+          "entity_kind": "feature_film",
+          "adapter_cleanup": false,
+          "matcher_cleanup": false,
+          "normalization_rules": [
+            "normalized_source_fallback"
+          ]
+        },
+        {
+          "source_identity_key": "id:safe-in-hell",
+          "source_title": "SAFE IN HELL",
+          "adapter_identity_title": null,
+          "matcher_title": "Safe In Hell",
+          "program_series": null,
+          "runtime_min": 73,
+          "release_year": 1931,
+          "eligibility": "eligible",
+          "entity_kind": "feature_film",
+          "adapter_cleanup": false,
+          "matcher_cleanup": false,
+          "normalization_rules": [
+            "normalized_source_fallback"
+          ]
+        },
+        {
+          "source_identity_key": "id:spring-in-a-small-town",
+          "source_title": "SPRING IN A SMALL TOWN",
+          "adapter_identity_title": null,
+          "matcher_title": "Spring In A Small Town",
+          "program_series": null,
+          "runtime_min": 93,
+          "release_year": 1948,
+          "eligibility": "eligible",
+          "entity_kind": "feature_film",
+          "adapter_cleanup": false,
+          "matcher_cleanup": false,
+          "normalization_rules": [
+            "normalized_source_fallback"
+          ]
+        },
+        {
+          "source_identity_key": "id:taking-off",
+          "source_title": "TAKING OFF",
+          "adapter_identity_title": null,
+          "matcher_title": "Taking Off",
+          "program_series": null,
+          "runtime_min": 93,
+          "release_year": 1971,
           "eligibility": "eligible",
           "entity_kind": "feature_film",
           "adapter_cleanup": false,
@@ -1827,6 +2249,22 @@
           ]
         },
         {
+          "source_identity_key": "id:the-last-movie",
+          "source_title": "THE LAST MOVIE",
+          "adapter_identity_title": null,
+          "matcher_title": "The Last Movie",
+          "program_series": null,
+          "runtime_min": 108,
+          "release_year": 1971,
+          "eligibility": "eligible",
+          "entity_kind": "feature_film",
+          "adapter_cleanup": false,
+          "matcher_cleanup": false,
+          "normalization_rules": [
+            "normalized_source_fallback"
+          ]
+        },
+        {
           "source_identity_key": "id:the-palm-beach-story",
           "source_title": "THE PALM BEACH STORY",
           "adapter_identity_title": null,
@@ -1841,13 +2279,61 @@
           "normalization_rules": [
             "normalized_source_fallback"
           ]
+        },
+        {
+          "source_identity_key": "id:the-shanghai-gesture",
+          "source_title": "THE SHANGHAI GESTURE",
+          "adapter_identity_title": null,
+          "matcher_title": "The Shanghai Gesture",
+          "program_series": null,
+          "runtime_min": 99,
+          "release_year": 1941,
+          "eligibility": "eligible",
+          "entity_kind": "feature_film",
+          "adapter_cleanup": false,
+          "matcher_cleanup": false,
+          "normalization_rules": [
+            "normalized_source_fallback"
+          ]
+        },
+        {
+          "source_identity_key": "id:the-third-man",
+          "source_title": "THE THIRD MAN",
+          "adapter_identity_title": null,
+          "matcher_title": "The Third Man",
+          "program_series": null,
+          "runtime_min": 104,
+          "release_year": 1949,
+          "eligibility": "eligible",
+          "entity_kind": "feature_film",
+          "adapter_cleanup": false,
+          "matcher_cleanup": false,
+          "normalization_rules": [
+            "normalized_source_fallback"
+          ]
+        },
+        {
+          "source_identity_key": "id:themroc",
+          "source_title": "THEMROC",
+          "adapter_identity_title": null,
+          "matcher_title": "Themroc",
+          "program_series": null,
+          "runtime_min": 106,
+          "release_year": 1973,
+          "eligibility": "eligible",
+          "entity_kind": "feature_film",
+          "adapter_cleanup": false,
+          "matcher_cleanup": false,
+          "normalization_rules": [
+            "normalized_source_fallback"
+          ]
         }
       ]
     },
     "nwff": {
       "status": "ok",
-      "latest_log": "data/daily_logs/2026-12-23_nwff.json",
-      "generated_at": "2026-12-23T04:57:22-08:00",
+      "latest_log": "data/daily_logs/2026-12-24_nwff.json",
+      "generated_at": "2026-12-24T05:01:52-08:00",
       "record_count": 89,
       "malformed_record_count": 0,
       "warning_count": 0,
@@ -2479,55 +2965,62 @@
     },
     "central_cinema": {
       "status": "ok",
-      "latest_log": "data/daily_logs/2026-12-23_central_cinema.json",
-      "generated_at": "2026-12-23T04:57:47-08:00",
-      "record_count": 4,
+      "latest_log": "data/daily_logs/2026-12-24_central_cinema.json",
+      "generated_at": "2026-12-24T05:02:11-08:00",
+      "record_count": 3,
       "malformed_record_count": 0,
       "warning_count": 0,
       "error_count": 0,
-      "source_identity_count": 3,
-      "eligible_feature_count": 3,
+      "source_identity_count": 2,
+      "eligible_feature_count": 2,
       "title": {
-        "with_title": 3,
+        "with_title": 2,
         "missing": 0
       },
       "runtime": {
-        "eligible_features_with_runtime": 3,
+        "eligible_features_with_runtime": 2,
         "eligible_features_missing_runtime": 0,
         "missing_feature_samples": []
       },
       "release_year": {
         "strategy": "source_page_when_published",
         "eligible_features_with_year": 0,
-        "eligible_features_missing_year": 3,
+        "eligible_features_missing_year": 2,
         "missing_feature_samples": [
-          "Closed for Santa",
-          "Elf",
-          "The Totally Holiday Sing Along"
+          "Bāhubali: The Epic",
+          "Closed for Santa"
         ]
       },
       "cleanup": {
         "adapter_cleaned_identity_count": 0,
-        "matcher_cleaned_identity_count": 1,
+        "matcher_cleaned_identity_count": 0,
         "adapter_cleanup_samples": [],
-        "matcher_cleanup_samples": [
-          {
-            "source_title": "The Totally Holiday Sing Along",
-            "matcher_title": "The Totally Holiday",
-            "rules": [
-              "presentation_trailing_atoms"
-            ]
-          }
-        ]
+        "matcher_cleanup_samples": []
       },
       "series": {
         "identity_count": 0,
         "samples": []
       },
       "entity_kind_counts": {
-        "feature_film": 3
+        "feature_film": 2
       },
       "identities": [
+        {
+          "source_identity_key": "id:bhubali-the-epic",
+          "source_title": "Bāhubali: The Epic",
+          "adapter_identity_title": null,
+          "matcher_title": "Bāhubali: The Epic",
+          "program_series": null,
+          "runtime_min": 224,
+          "release_year": null,
+          "eligibility": "eligible",
+          "entity_kind": "feature_film",
+          "adapter_cleanup": false,
+          "matcher_cleanup": false,
+          "normalization_rules": [
+            "normalized_source_fallback"
+          ]
+        },
         {
           "source_identity_key": "id:closed-for-santa",
           "source_title": "Closed for Santa",
@@ -2543,49 +3036,17 @@
           "normalization_rules": [
             "normalized_source_fallback"
           ]
-        },
-        {
-          "source_identity_key": "id:elf",
-          "source_title": "Elf",
-          "adapter_identity_title": null,
-          "matcher_title": "Elf",
-          "program_series": null,
-          "runtime_min": 97,
-          "release_year": null,
-          "eligibility": "eligible",
-          "entity_kind": "feature_film",
-          "adapter_cleanup": false,
-          "matcher_cleanup": false,
-          "normalization_rules": [
-            "normalized_source_fallback"
-          ]
-        },
-        {
-          "source_identity_key": "id:the-totally-holiday-sing-along",
-          "source_title": "The Totally Holiday Sing Along",
-          "adapter_identity_title": null,
-          "matcher_title": "The Totally Holiday",
-          "program_series": null,
-          "runtime_min": 180,
-          "release_year": null,
-          "eligibility": "eligible",
-          "entity_kind": "feature_film",
-          "adapter_cleanup": false,
-          "matcher_cleanup": true,
-          "normalization_rules": [
-            "presentation_trailing_atoms"
-          ]
         }
       ]
     },
     "grand_illusion": {
       "status": "ok",
-      "latest_log": "data/daily_logs/2026-12-20_grand_illusion.json",
-      "generated_at": "2026-12-20T03:47:20-08:00",
+      "latest_log": "data/daily_logs/2026-12-24_grand_illusion.json",
+      "generated_at": "2026-12-24T05:02:25-08:00",
       "record_count": 0,
       "malformed_record_count": 0,
       "warning_count": 0,
-      "error_count": 0,
+      "error_count": 1,
       "source_identity_count": 0,
       "eligible_feature_count": 0,
       "title": {
@@ -2618,9 +3079,9 @@
     },
     "tasveer": {
       "status": "ok",
-      "latest_log": "data/daily_logs/2026-12-23_tasveer.json",
-      "generated_at": "2026-12-23T04:58:22-08:00",
-      "record_count": 54,
+      "latest_log": "data/daily_logs/2026-12-24_tasveer.json",
+      "generated_at": "2026-12-24T05:02:25-08:00",
+      "record_count": 50,
       "malformed_record_count": 0,
       "warning_count": 0,
       "error_count": 0,
@@ -2786,9 +3247,9 @@
     },
     "anderson_school": {
       "status": "ok",
-      "latest_log": "data/daily_logs/2026-12-23_anderson_school.json",
-      "generated_at": "2026-12-23T04:58:23-08:00",
-      "record_count": 24,
+      "latest_log": "data/daily_logs/2026-12-24_anderson_school.json",
+      "generated_at": "2026-12-24T05:02:27-08:00",
+      "record_count": 21,
       "malformed_record_count": 0,
       "warning_count": 0,
       "error_count": 0,
@@ -3105,29 +3566,28 @@
     },
     "majestic_bay": {
       "status": "ok",
-      "latest_log": "data/daily_logs/2026-12-23_majestic_bay.json",
-      "generated_at": "2026-12-23T04:58:24-08:00",
-      "record_count": 151,
+      "latest_log": "data/daily_logs/2026-12-24_majestic_bay.json",
+      "generated_at": "2026-12-24T05:02:27-08:00",
+      "record_count": 142,
       "malformed_record_count": 0,
       "warning_count": 0,
       "error_count": 0,
-      "source_identity_count": 11,
-      "eligible_feature_count": 11,
+      "source_identity_count": 10,
+      "eligible_feature_count": 10,
       "title": {
-        "with_title": 11,
+        "with_title": 10,
         "missing": 0
       },
       "runtime": {
-        "eligible_features_with_runtime": 11,
+        "eligible_features_with_runtime": 10,
         "eligible_features_missing_runtime": 0,
         "missing_feature_samples": []
       },
       "release_year": {
         "strategy": "not_exposed_by_listing",
         "eligible_features_with_year": 0,
-        "eligible_features_missing_year": 11,
+        "eligible_features_missing_year": 10,
         "missing_feature_samples": [
-          "The Hunger Games: Sunrise on the Reaping",
           "Dune: Part Three",
           "Avengers: Doomsday",
           "Gremlins",
@@ -3136,7 +3596,8 @@
           "Steel Magnolias",
           "The Debut",
           "Club Kid",
-          "Best in Show"
+          "Best in Show",
+          "Groundhog Day"
         ]
       },
       "cleanup": {
@@ -3150,25 +3611,9 @@
         "samples": []
       },
       "entity_kind_counts": {
-        "feature_film": 11
+        "feature_film": 10
       },
       "identities": [
-        {
-          "source_identity_key": "id:0000001787",
-          "source_title": "The Hunger Games: Sunrise on the Reaping",
-          "adapter_identity_title": null,
-          "matcher_title": "The Hunger Games: Sunrise on the Reaping",
-          "program_series": null,
-          "runtime_min": 158,
-          "release_year": null,
-          "eligibility": "eligible",
-          "entity_kind": "feature_film",
-          "adapter_cleanup": false,
-          "matcher_cleanup": false,
-          "normalization_rules": [
-            "normalized_source_fallback"
-          ]
-        },
         {
           "source_identity_key": "id:0000001805",
           "source_title": "Dune: Part Three",
@@ -3333,8 +3778,8 @@
     },
     "wflm": {
       "status": "ok",
-      "latest_log": "data/daily_logs/2026-12-23_wflm.json",
-      "generated_at": "2026-12-23T04:58:24-08:00",
+      "latest_log": "data/daily_logs/2026-12-24_wflm.json",
+      "generated_at": "2026-12-24T05:02:27-08:00",
       "record_count": 11,
       "malformed_record_count": 0,
       "warning_count": 5,
@@ -3575,6 +4020,7 @@
     "missing_logs": [],
     "sources_with_feature_runtime_gaps": [
       "siff",
+      "beacon",
       "stg",
       "wflm"
     ],

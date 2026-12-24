@@ -1,6 +1,6 @@
 {
   "schema_version": "1.1.0",
-  "generated_at": "2026-12-23T05:04:26-08:00",
+  "generated_at": "2026-12-24T05:09:00-08:00",
   "timezone": "America/Los_Angeles",
   "week": {
     "start_date": "2026-12-21",
@@ -12,13 +12,13 @@
     "description": "Citywide opening_date is the earliest non-canceled scheduled Date across enabled Seattle theaters after collapsing variants to parent film identity. A film is a member when week_start <= opening_date <= week_end (Pacific Monday–Sunday). Current showtimes join visibility metadata only. opening_type is soft QA classification (theatrical/repertory/event/limited) and does not affect membership."
   },
   "stats": {
-    "entry_count": 16,
+    "entry_count": 17,
     "low_confidence_count": 3,
     "override_applied_count": 0,
     "earliest_opening_date": "2026-12-21",
     "latest_opening_date": "2026-12-27",
     "opening_type_counts": {
-      "limited": 5,
+      "limited": 6,
       "repertory": 4,
       "theatrical": 7
     }
@@ -89,7 +89,7 @@
     {
       "showtime_film_key": "donovan-s-reef",
       "parent_film_key": "donovan-s-reef",
-      "film_id": "tmdb:15875",
+      "film_id": null,
       "film_title": "Donovan'S Reef",
       "opening_date": "2026-12-22",
       "theaters_on_opening_date": [
@@ -102,7 +102,7 @@
       "opening_type": "limited",
       "confidence": "high",
       "evidence": {
-        "identity_method": "film_id",
+        "identity_method": "showtime_film_key",
         "variant_showtime_film_keys": [
           "donovan-s-reef"
         ],
@@ -131,7 +131,7 @@
         "amc-southcenter-16"
       ],
       "theater_count_on_opening_date": 5,
-      "visible_showtime_count": 976,
+      "visible_showtime_count": 900,
       "engagement_days": 18,
       "historical_screening_count": 512,
       "opening_type": "theatrical",
@@ -168,7 +168,7 @@
         "central-cinema"
       ],
       "theater_count_on_opening_date": 1,
-      "visible_showtime_count": 1,
+      "visible_showtime_count": 0,
       "engagement_days": 2,
       "historical_screening_count": 2,
       "opening_type": "repertory",
@@ -200,7 +200,7 @@
         "amc-southcenter-16"
       ],
       "theater_count_on_opening_date": 2,
-      "visible_showtime_count": 24,
+      "visible_showtime_count": 18,
       "engagement_days": 8,
       "historical_screening_count": 12,
       "opening_type": "theatrical",
@@ -237,7 +237,7 @@
         "tasveer-film-center"
       ],
       "theater_count_on_opening_date": 6,
-      "visible_showtime_count": 138,
+      "visible_showtime_count": 116,
       "engagement_days": 9,
       "historical_screening_count": 69,
       "opening_type": "theatrical",
@@ -513,6 +513,37 @@
         ],
         "sources": [
           "siff"
+        ]
+      },
+      "override": null
+    },
+    {
+      "showtime_film_key": "b-hubali-the-epic",
+      "parent_film_key": "b-hubali-the-epic",
+      "film_id": null,
+      "film_title": "Bāhubali: The Epic",
+      "opening_date": "2026-12-26",
+      "theaters_on_opening_date": [
+        "central-cinema"
+      ],
+      "theater_count_on_opening_date": 1,
+      "visible_showtime_count": 2,
+      "engagement_days": 1,
+      "historical_screening_count": 1,
+      "opening_type": "limited",
+      "confidence": "high",
+      "evidence": {
+        "identity_method": "showtime_film_key",
+        "variant_showtime_film_keys": [
+          "b-hubali-the-epic"
+        ],
+        "distinct_scheduled_dates": 1,
+        "bootstrap_theater_ids": [],
+        "mature_theater_ids": [
+          "central-cinema"
+        ],
+        "sources": [
+          "central_cinema"
         ]
       },
       "override": null
