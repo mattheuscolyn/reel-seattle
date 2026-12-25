@@ -1,57 +1,50 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-24T05:16:22-08:00",
+  "generated_at": "2026-12-25T05:09:00-08:00",
   "audit_kind": "film_pipeline_source_metadata",
   "logs_dir": "data/daily_logs",
   "sources": {
     "amc": {
       "status": "ok",
-      "latest_log": "data/daily_logs/2026-12-24_amc.json",
-      "generated_at": "2026-12-24T05:03:01-08:00",
-      "record_count": 6303,
+      "latest_log": "data/daily_logs/2026-12-25_amc.json",
+      "generated_at": "2026-12-25T04:55:50-08:00",
+      "record_count": 6043,
       "malformed_record_count": 0,
       "warning_count": 0,
       "error_count": 0,
-      "source_identity_count": 48,
-      "eligible_feature_count": 38,
+      "source_identity_count": 45,
+      "eligible_feature_count": 35,
       "title": {
-        "with_title": 48,
+        "with_title": 45,
         "missing": 0
       },
       "runtime": {
-        "eligible_features_with_runtime": 38,
+        "eligible_features_with_runtime": 35,
         "eligible_features_missing_runtime": 0,
         "missing_feature_samples": []
       },
       "release_year": {
         "strategy": "source_catalog_join",
         "eligible_features_with_year": 0,
-        "eligible_features_missing_year": 38,
+        "eligible_features_missing_year": 35,
         "missing_feature_samples": [
           "Avengers: Doomsday",
           "Disney's Hexed",
           "Dune: Part Three",
           "The Hunger Games: Sunrise on the Reaping",
-          "Violent Night 2",
           "Jumanji: Open World",
           "Werwulf",
           "The Angry Birds Movie 3",
           "Focker In-Law",
-          "ZERO A.D.: The Birth of Christ"
+          "ZERO A.D.: The Birth of Christ",
+          "Pendulum"
         ]
       },
       "cleanup": {
         "adapter_cleaned_identity_count": 0,
-        "matcher_cleaned_identity_count": 14,
+        "matcher_cleaned_identity_count": 13,
         "adapter_cleanup_samples": [],
         "matcher_cleanup_samples": [
-          {
-            "source_title": "It's a Wonderful Life 80th Anniversary",
-            "matcher_title": "It's a Wonderful Life",
-            "rules": [
-              "presentation_trailing_atoms"
-            ]
-          },
           {
             "source_title": "Met Opera - Silent Night (2027)",
             "matcher_title": "Met Opera - Silent Night",
@@ -114,6 +107,13 @@
             "rules": [
               "film_year_paren"
             ]
+          },
+          {
+            "source_title": "The Prestige: 20th Anniversary",
+            "matcher_title": "The Prestige",
+            "rules": [
+              "presentation_segment"
+            ]
           }
         ]
       },
@@ -125,7 +125,7 @@
         "broadcast_event": 8,
         "composite_event": 1,
         "double_feature": 1,
-        "feature_film": 38
+        "feature_film": 35
       },
       "identities": [
         {
@@ -183,22 +183,6 @@
           "matcher_title": "The Hunger Games: Sunrise on the Reaping",
           "program_series": null,
           "runtime_min": 158,
-          "release_year": null,
-          "eligibility": "eligible",
-          "entity_kind": "feature_film",
-          "adapter_cleanup": false,
-          "matcher_cleanup": false,
-          "normalization_rules": [
-            "normalized_source_fallback"
-          ]
-        },
-        {
-          "source_identity_key": "id:77282",
-          "source_title": "Violent Night 2",
-          "adapter_identity_title": null,
-          "matcher_title": "Violent Night 2",
-          "program_series": null,
-          "runtime_min": 110,
           "release_year": null,
           "eligibility": "eligible",
           "entity_kind": "feature_film",
@@ -289,22 +273,6 @@
           ]
         },
         {
-          "source_identity_key": "id:81938",
-          "source_title": "Ebenezer",
-          "adapter_identity_title": null,
-          "matcher_title": "Ebenezer",
-          "program_series": null,
-          "runtime_min": 120,
-          "release_year": null,
-          "eligibility": "eligible",
-          "entity_kind": "feature_film",
-          "adapter_cleanup": false,
-          "matcher_cleanup": false,
-          "normalization_rules": [
-            "normalized_source_fallback"
-          ]
-        },
-        {
           "source_identity_key": "id:82510",
           "source_title": "Pendulum",
           "adapter_identity_title": null,
@@ -318,22 +286,6 @@
           "matcher_cleanup": false,
           "normalization_rules": [
             "normalized_source_fallback"
-          ]
-        },
-        {
-          "source_identity_key": "id:82788",
-          "source_title": "It's a Wonderful Life 80th Anniversary",
-          "adapter_identity_title": null,
-          "matcher_title": "It's a Wonderful Life",
-          "program_series": null,
-          "runtime_min": 135,
-          "release_year": null,
-          "eligibility": "eligible",
-          "entity_kind": "feature_film",
-          "adapter_cleanup": false,
-          "matcher_cleanup": true,
-          "normalization_rules": [
-            "presentation_trailing_atoms"
           ]
         },
         {
@@ -900,20 +852,20 @@
     },
     "siff": {
       "status": "ok",
-      "latest_log": "data/daily_logs/2026-12-24_siff.json",
-      "generated_at": "2026-12-24T05:02:27-08:00",
-      "record_count": 246,
+      "latest_log": "data/daily_logs/2026-12-25_siff.json",
+      "generated_at": "2026-12-25T04:55:10-08:00",
+      "record_count": 238,
       "malformed_record_count": 0,
       "warning_count": 8,
       "error_count": 0,
-      "source_identity_count": 32,
-      "eligible_feature_count": 29,
+      "source_identity_count": 30,
+      "eligible_feature_count": 27,
       "title": {
-        "with_title": 32,
+        "with_title": 30,
         "missing": 0
       },
       "runtime": {
-        "eligible_features_with_runtime": 28,
+        "eligible_features_with_runtime": 26,
         "eligible_features_missing_runtime": 1,
         "missing_feature_samples": [
           "The Debut"
@@ -921,7 +873,7 @@
       },
       "release_year": {
         "strategy": "source_page_metadata",
-        "eligible_features_with_year": 29,
+        "eligible_features_with_year": 27,
         "eligible_features_missing_year": 0,
         "missing_feature_samples": []
       },
@@ -1087,7 +1039,7 @@
       },
       "entity_kind_counts": {
         "broadcast_event": 3,
-        "feature_film": 29
+        "feature_film": 27
       },
       "identities": [
         {
@@ -1123,44 +1075,12 @@
           ]
         },
         {
-          "source_identity_key": "id:cinema/in-theaters/behemoth",
-          "source_title": "Behemoth!",
-          "adapter_identity_title": null,
-          "matcher_title": "Behemoth!",
-          "program_series": null,
-          "runtime_min": 127,
-          "release_year": 2026,
-          "eligibility": "eligible",
-          "entity_kind": "feature_film",
-          "adapter_cleanup": false,
-          "matcher_cleanup": false,
-          "normalization_rules": [
-            "normalized_source_fallback"
-          ]
-        },
-        {
           "source_identity_key": "id:cinema/in-theaters/dune-part-three",
           "source_title": "Dune: Part Three",
           "adapter_identity_title": null,
           "matcher_title": "Dune: Part Three",
           "program_series": null,
           "runtime_min": 150,
-          "release_year": 2026,
-          "eligibility": "eligible",
-          "entity_kind": "feature_film",
-          "adapter_cleanup": false,
-          "matcher_cleanup": false,
-          "normalization_rules": [
-            "normalized_source_fallback"
-          ]
-        },
-        {
-          "source_identity_key": "id:cinema/in-theaters/elsinore",
-          "source_title": "Elsinore",
-          "adapter_identity_title": null,
-          "matcher_title": "Elsinore",
-          "program_series": null,
-          "runtime_min": 111,
           "release_year": 2026,
           "eligibility": "eligible",
           "entity_kind": "feature_film",
@@ -1610,20 +1530,20 @@
     },
     "beacon": {
       "status": "ok",
-      "latest_log": "data/daily_logs/2026-12-24_beacon.json",
-      "generated_at": "2026-12-24T05:02:27-08:00",
-      "record_count": 70,
+      "latest_log": "data/daily_logs/2026-12-25_beacon.json",
+      "generated_at": "2026-12-25T04:55:10-08:00",
+      "record_count": 67,
       "malformed_record_count": 0,
       "warning_count": 0,
       "error_count": 0,
-      "source_identity_count": 42,
-      "eligible_feature_count": 42,
+      "source_identity_count": 39,
+      "eligible_feature_count": 39,
       "title": {
-        "with_title": 42,
+        "with_title": 39,
         "missing": 0
       },
       "runtime": {
-        "eligible_features_with_runtime": 41,
+        "eligible_features_with_runtime": 38,
         "eligible_features_missing_runtime": 1,
         "missing_feature_samples": [
           "?????? CINEMA"
@@ -1631,7 +1551,7 @@
       },
       "release_year": {
         "strategy": "source_page_when_published",
-        "eligible_features_with_year": 36,
+        "eligible_features_with_year": 33,
         "eligible_features_missing_year": 6,
         "missing_feature_samples": [
           "?????? CINEMA",
@@ -1653,7 +1573,7 @@
         "samples": []
       },
       "entity_kind_counts": {
-        "feature_film": 42
+        "feature_film": 39
       },
       "identities": [
         {
@@ -1824,22 +1744,6 @@
           "program_series": null,
           "runtime_min": 80,
           "release_year": null,
-          "eligibility": "eligible",
-          "entity_kind": "feature_film",
-          "adapter_cleanup": false,
-          "matcher_cleanup": false,
-          "normalization_rules": [
-            "normalized_source_fallback"
-          ]
-        },
-        {
-          "source_identity_key": "id:early-works",
-          "source_title": "EARLY WORKS",
-          "adapter_identity_title": null,
-          "matcher_title": "Early Works",
-          "program_series": null,
-          "runtime_min": 77,
-          "release_year": 1969,
           "eligibility": "eligible",
           "entity_kind": "feature_film",
           "adapter_cleanup": false,
@@ -2217,38 +2121,6 @@
           ]
         },
         {
-          "source_identity_key": "id:the-black-tavern",
-          "source_title": "THE BLACK TAVERN",
-          "adapter_identity_title": null,
-          "matcher_title": "The Black Tavern",
-          "program_series": null,
-          "runtime_min": 83,
-          "release_year": 1972,
-          "eligibility": "eligible",
-          "entity_kind": "feature_film",
-          "adapter_cleanup": false,
-          "matcher_cleanup": false,
-          "normalization_rules": [
-            "normalized_source_fallback"
-          ]
-        },
-        {
-          "source_identity_key": "id:the-day-of-the-beast",
-          "source_title": "THE DAY OF THE BEAST",
-          "adapter_identity_title": null,
-          "matcher_title": "The Day Of The Beast",
-          "program_series": null,
-          "runtime_min": 103,
-          "release_year": 1995,
-          "eligibility": "eligible",
-          "entity_kind": "feature_film",
-          "adapter_cleanup": false,
-          "matcher_cleanup": false,
-          "normalization_rules": [
-            "normalized_source_fallback"
-          ]
-        },
-        {
           "source_identity_key": "id:the-last-movie",
           "source_title": "THE LAST MOVIE",
           "adapter_identity_title": null,
@@ -2332,8 +2204,8 @@
     },
     "nwff": {
       "status": "ok",
-      "latest_log": "data/daily_logs/2026-12-24_nwff.json",
-      "generated_at": "2026-12-24T05:01:52-08:00",
+      "latest_log": "data/daily_logs/2026-12-25_nwff.json",
+      "generated_at": "2026-12-25T04:54:31-08:00",
       "record_count": 89,
       "malformed_record_count": 0,
       "warning_count": 0,
@@ -2965,30 +2837,31 @@
     },
     "central_cinema": {
       "status": "ok",
-      "latest_log": "data/daily_logs/2026-12-24_central_cinema.json",
-      "generated_at": "2026-12-24T05:02:11-08:00",
-      "record_count": 3,
+      "latest_log": "data/daily_logs/2026-12-25_central_cinema.json",
+      "generated_at": "2026-12-25T04:54:54-08:00",
+      "record_count": 4,
       "malformed_record_count": 0,
       "warning_count": 0,
       "error_count": 0,
-      "source_identity_count": 2,
-      "eligible_feature_count": 2,
+      "source_identity_count": 3,
+      "eligible_feature_count": 3,
       "title": {
-        "with_title": 2,
+        "with_title": 3,
         "missing": 0
       },
       "runtime": {
-        "eligible_features_with_runtime": 2,
+        "eligible_features_with_runtime": 3,
         "eligible_features_missing_runtime": 0,
         "missing_feature_samples": []
       },
       "release_year": {
         "strategy": "source_page_when_published",
         "eligible_features_with_year": 0,
-        "eligible_features_missing_year": 2,
+        "eligible_features_missing_year": 3,
         "missing_feature_samples": [
           "Bāhubali: The Epic",
-          "Closed for Santa"
+          "Closed for Santa",
+          "Speed Racer"
         ]
       },
       "cleanup": {
@@ -3002,7 +2875,7 @@
         "samples": []
       },
       "entity_kind_counts": {
-        "feature_film": 2
+        "feature_film": 3
       },
       "identities": [
         {
@@ -3028,6 +2901,22 @@
           "matcher_title": "Closed for Santa",
           "program_series": null,
           "runtime_min": 300,
+          "release_year": null,
+          "eligibility": "eligible",
+          "entity_kind": "feature_film",
+          "adapter_cleanup": false,
+          "matcher_cleanup": false,
+          "normalization_rules": [
+            "normalized_source_fallback"
+          ]
+        },
+        {
+          "source_identity_key": "id:speed-racer",
+          "source_title": "Speed Racer",
+          "adapter_identity_title": null,
+          "matcher_title": "Speed Racer",
+          "program_series": null,
+          "runtime_min": 135,
           "release_year": null,
           "eligibility": "eligible",
           "entity_kind": "feature_film",
@@ -3079,46 +2968,38 @@
     },
     "tasveer": {
       "status": "ok",
-      "latest_log": "data/daily_logs/2026-12-24_tasveer.json",
-      "generated_at": "2026-12-24T05:02:25-08:00",
-      "record_count": 50,
+      "latest_log": "data/daily_logs/2026-12-25_tasveer.json",
+      "generated_at": "2026-12-25T04:55:07-08:00",
+      "record_count": 42,
       "malformed_record_count": 0,
       "warning_count": 0,
       "error_count": 0,
-      "source_identity_count": 6,
-      "eligible_feature_count": 6,
+      "source_identity_count": 4,
+      "eligible_feature_count": 4,
       "title": {
-        "with_title": 6,
+        "with_title": 4,
         "missing": 0
       },
       "runtime": {
-        "eligible_features_with_runtime": 6,
+        "eligible_features_with_runtime": 4,
         "eligible_features_missing_runtime": 0,
         "missing_feature_samples": []
       },
       "release_year": {
         "strategy": "source_title_when_present",
-        "eligible_features_with_year": 5,
+        "eligible_features_with_year": 3,
         "eligible_features_missing_year": 1,
         "missing_feature_samples": [
           "All of a Sudden"
         ]
       },
       "cleanup": {
-        "adapter_cleaned_identity_count": 5,
-        "matcher_cleaned_identity_count": 1,
+        "adapter_cleaned_identity_count": 3,
+        "matcher_cleaned_identity_count": 0,
         "adapter_cleanup_samples": [
-          {
-            "source_title": "Elsinore (2026, UK, English)",
-            "identity_title": "Elsinore"
-          },
           {
             "source_title": "Avengers: Doomsday (2026, US, English)",
             "identity_title": "Avengers: Doomsday"
-          },
-          {
-            "source_title": "Minotaur (2026)",
-            "identity_title": "Minotaur"
           },
           {
             "source_title": "King (2026, India, Hindi)",
@@ -3129,40 +3010,16 @@
             "identity_title": "Christmas Pop-Up"
           }
         ],
-        "matcher_cleanup_samples": [
-          {
-            "source_title": "Minotaur (2026)",
-            "matcher_title": "Minotaur",
-            "rules": [
-              "film_year_paren"
-            ]
-          }
-        ]
+        "matcher_cleanup_samples": []
       },
       "series": {
         "identity_count": 0,
         "samples": []
       },
       "entity_kind_counts": {
-        "feature_film": 6
+        "feature_film": 4
       },
       "identities": [
-        {
-          "source_identity_key": "id:169029",
-          "source_title": "Elsinore (2026, UK, English)",
-          "adapter_identity_title": "Elsinore",
-          "matcher_title": "Elsinore (2026, UK, English)",
-          "program_series": null,
-          "runtime_min": 111,
-          "release_year": 2026,
-          "eligibility": "eligible",
-          "entity_kind": "feature_film",
-          "adapter_cleanup": true,
-          "matcher_cleanup": false,
-          "normalization_rules": [
-            "normalized_source_fallback"
-          ]
-        },
         {
           "source_identity_key": "id:169030",
           "source_title": "Avengers: Doomsday (2026, US, English)",
@@ -3177,22 +3034,6 @@
           "matcher_cleanup": false,
           "normalization_rules": [
             "normalized_source_fallback"
-          ]
-        },
-        {
-          "source_identity_key": "id:169858",
-          "source_title": "Minotaur (2026)",
-          "adapter_identity_title": "Minotaur",
-          "matcher_title": "Minotaur",
-          "program_series": null,
-          "runtime_min": 142,
-          "release_year": 2026,
-          "eligibility": "eligible",
-          "entity_kind": "feature_film",
-          "adapter_cleanup": true,
-          "matcher_cleanup": true,
-          "normalization_rules": [
-            "film_year_paren"
           ]
         },
         {
@@ -3247,9 +3088,9 @@
     },
     "anderson_school": {
       "status": "ok",
-      "latest_log": "data/daily_logs/2026-12-24_anderson_school.json",
-      "generated_at": "2026-12-24T05:02:27-08:00",
-      "record_count": 21,
+      "latest_log": "data/daily_logs/2026-12-25_anderson_school.json",
+      "generated_at": "2026-12-25T04:55:09-08:00",
+      "record_count": 18,
       "malformed_record_count": 0,
       "warning_count": 0,
       "error_count": 0,
@@ -3566,9 +3407,9 @@
     },
     "majestic_bay": {
       "status": "ok",
-      "latest_log": "data/daily_logs/2026-12-24_majestic_bay.json",
-      "generated_at": "2026-12-24T05:02:27-08:00",
-      "record_count": 142,
+      "latest_log": "data/daily_logs/2026-12-25_majestic_bay.json",
+      "generated_at": "2026-12-25T04:55:09-08:00",
+      "record_count": 133,
       "malformed_record_count": 0,
       "warning_count": 0,
       "error_count": 0,
@@ -3778,50 +3619,28 @@
     },
     "wflm": {
       "status": "ok",
-      "latest_log": "data/daily_logs/2026-12-24_wflm.json",
-      "generated_at": "2026-12-24T05:02:27-08:00",
-      "record_count": 11,
+      "latest_log": "data/daily_logs/2026-12-25_wflm.json",
+      "generated_at": "2026-12-25T04:55:10-08:00",
+      "record_count": 0,
       "malformed_record_count": 0,
-      "warning_count": 5,
+      "warning_count": 28,
       "error_count": 0,
-      "source_identity_count": 11,
-      "eligible_feature_count": 11,
+      "source_identity_count": 0,
+      "eligible_feature_count": 0,
       "title": {
-        "with_title": 11,
+        "with_title": 0,
         "missing": 0
       },
       "runtime": {
         "eligible_features_with_runtime": 0,
-        "eligible_features_missing_runtime": 11,
-        "missing_feature_samples": [
-          "Die Hard",
-          "Digger",
-          "Party Monster",
-          "Speed",
-          "The Devils",
-          "The Mummy 1999",
-          "2001: A Space Odyssey",
-          "Rebelle",
-          "Welcome to the Dollhouse",
-          "Tremors"
-        ]
+        "eligible_features_missing_runtime": 0,
+        "missing_feature_samples": []
       },
       "release_year": {
         "strategy": "not_exposed_by_listing",
         "eligible_features_with_year": 0,
-        "eligible_features_missing_year": 11,
-        "missing_feature_samples": [
-          "Die Hard",
-          "Digger",
-          "Party Monster",
-          "Speed",
-          "The Devils",
-          "The Mummy 1999",
-          "2001: A Space Odyssey",
-          "Rebelle",
-          "Welcome to the Dollhouse",
-          "Tremors"
-        ]
+        "eligible_features_missing_year": 0,
+        "missing_feature_samples": []
       },
       "cleanup": {
         "adapter_cleaned_identity_count": 0,
@@ -3833,187 +3652,8 @@
         "identity_count": 0,
         "samples": []
       },
-      "entity_kind_counts": {
-        "feature_film": 11
-      },
-      "identities": [
-        {
-          "source_identity_key": "id:app.promotix.com/events/details/die-hard-tickets",
-          "source_title": "Die Hard",
-          "adapter_identity_title": null,
-          "matcher_title": "Die Hard",
-          "program_series": null,
-          "runtime_min": null,
-          "release_year": null,
-          "eligibility": "eligible",
-          "entity_kind": "feature_film",
-          "adapter_cleanup": false,
-          "matcher_cleanup": false,
-          "normalization_rules": [
-            "normalized_source_fallback"
-          ]
-        },
-        {
-          "source_identity_key": "id:app.promotix.com/events/details/digger-tickets",
-          "source_title": "Digger",
-          "adapter_identity_title": null,
-          "matcher_title": "Digger",
-          "program_series": null,
-          "runtime_min": null,
-          "release_year": null,
-          "eligibility": "eligible",
-          "entity_kind": "feature_film",
-          "adapter_cleanup": false,
-          "matcher_cleanup": false,
-          "normalization_rules": [
-            "normalized_source_fallback"
-          ]
-        },
-        {
-          "source_identity_key": "id:app.promotix.com/events/details/midnight-movie---party-monster-tickets",
-          "source_title": "Party Monster",
-          "adapter_identity_title": null,
-          "matcher_title": "Party Monster",
-          "program_series": null,
-          "runtime_min": null,
-          "release_year": null,
-          "eligibility": "eligible",
-          "entity_kind": "feature_film",
-          "adapter_cleanup": false,
-          "matcher_cleanup": false,
-          "normalization_rules": [
-            "normalized_source_fallback"
-          ]
-        },
-        {
-          "source_identity_key": "id:app.promotix.com/events/details/speed-tickets",
-          "source_title": "Speed",
-          "adapter_identity_title": null,
-          "matcher_title": "Speed",
-          "program_series": null,
-          "runtime_min": null,
-          "release_year": null,
-          "eligibility": "eligible",
-          "entity_kind": "feature_film",
-          "adapter_cleanup": false,
-          "matcher_cleanup": false,
-          "normalization_rules": [
-            "normalized_source_fallback"
-          ]
-        },
-        {
-          "source_identity_key": "id:app.promotix.com/events/details/the-devils-tickets",
-          "source_title": "The Devils",
-          "adapter_identity_title": null,
-          "matcher_title": "The Devils",
-          "program_series": null,
-          "runtime_min": null,
-          "release_year": null,
-          "eligibility": "eligible",
-          "entity_kind": "feature_film",
-          "adapter_cleanup": false,
-          "matcher_cleanup": false,
-          "normalization_rules": [
-            "normalized_source_fallback"
-          ]
-        },
-        {
-          "source_identity_key": "id:app.promotix.com/events/details/the-mummy--1999--tickets",
-          "source_title": "The Mummy 1999",
-          "adapter_identity_title": null,
-          "matcher_title": "The Mummy 1999",
-          "program_series": null,
-          "runtime_min": null,
-          "release_year": null,
-          "eligibility": "eligible",
-          "entity_kind": "feature_film",
-          "adapter_cleanup": false,
-          "matcher_cleanup": false,
-          "normalization_rules": [
-            "normalized_source_fallback"
-          ]
-        },
-        {
-          "source_identity_key": "id:www.strangertickets.com/events/189956050/2001-a-space-odyssey",
-          "source_title": "2001: A Space Odyssey",
-          "adapter_identity_title": null,
-          "matcher_title": "2001: A Space Odyssey",
-          "program_series": null,
-          "runtime_min": null,
-          "release_year": null,
-          "eligibility": "eligible",
-          "entity_kind": "feature_film",
-          "adapter_cleanup": false,
-          "matcher_cleanup": false,
-          "normalization_rules": [
-            "normalized_source_fallback"
-          ]
-        },
-        {
-          "source_identity_key": "id:www.strangertickets.com/events/190035605/rebelle",
-          "source_title": "Rebelle",
-          "adapter_identity_title": null,
-          "matcher_title": "Rebelle",
-          "program_series": null,
-          "runtime_min": null,
-          "release_year": null,
-          "eligibility": "eligible",
-          "entity_kind": "feature_film",
-          "adapter_cleanup": false,
-          "matcher_cleanup": false,
-          "normalization_rules": [
-            "normalized_source_fallback"
-          ]
-        },
-        {
-          "source_identity_key": "id:www.strangertickets.com/events/190061400/welcome-to-the-dollhouse",
-          "source_title": "Welcome to the Dollhouse",
-          "adapter_identity_title": null,
-          "matcher_title": "Welcome to the Dollhouse",
-          "program_series": null,
-          "runtime_min": null,
-          "release_year": null,
-          "eligibility": "eligible",
-          "entity_kind": "feature_film",
-          "adapter_cleanup": false,
-          "matcher_cleanup": false,
-          "normalization_rules": [
-            "normalized_source_fallback"
-          ]
-        },
-        {
-          "source_identity_key": "id:www.strangertickets.com/events/190067157/tremors",
-          "source_title": "Tremors",
-          "adapter_identity_title": null,
-          "matcher_title": "Tremors",
-          "program_series": null,
-          "runtime_min": null,
-          "release_year": null,
-          "eligibility": "eligible",
-          "entity_kind": "feature_film",
-          "adapter_cleanup": false,
-          "matcher_cleanup": false,
-          "normalization_rules": [
-            "normalized_source_fallback"
-          ]
-        },
-        {
-          "source_identity_key": "id:www.strangertickets.com/events/190100183/nirvanna-the-band-the-show-the-movie-commentary-track",
-          "source_title": "Nirvanna the Band the Show the Movie Commentary Track",
-          "adapter_identity_title": null,
-          "matcher_title": "Nirvanna the Band the Show the Movie Commentary Track",
-          "program_series": null,
-          "runtime_min": null,
-          "release_year": null,
-          "eligibility": "eligible",
-          "entity_kind": "feature_film",
-          "adapter_cleanup": false,
-          "matcher_cleanup": false,
-          "normalization_rules": [
-            "normalized_source_fallback"
-          ]
-        }
-      ]
+      "entity_kind_counts": {},
+      "identities": []
     }
   },
   "findings": {
@@ -4021,8 +3661,7 @@
     "sources_with_feature_runtime_gaps": [
       "siff",
       "beacon",
-      "stg",
-      "wflm"
+      "stg"
     ],
     "sources_with_feature_year_gaps_requiring_review": [
       "beacon",

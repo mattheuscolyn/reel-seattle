@@ -1,18 +1,18 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-24T05:03:41-08:00",
+  "generated_at": "2026-12-25T04:56:32-08:00",
   "status": "success",
   "window": {
-    "start_date": "2026-12-24",
+    "start_date": "2026-12-25",
     "end_date": "2027-07-08"
   },
   "sources": {
     "amc": {
       "status": "success",
-      "showtime_count": 6297,
-      "film_count": 48,
+      "showtime_count": 6039,
+      "film_count": 45,
       "theater_count": 7,
-      "last_successful_run": "2026-12-24",
+      "last_successful_run": "2026-12-25",
       "warnings": [
         "AMC allowlist: 2 disabled registry matches skipped: AMC Kitsap 8, AMC Lakewood Mall 12"
       ],
@@ -20,10 +20,10 @@
     },
     "siff": {
       "status": "success",
-      "showtime_count": 246,
-      "film_count": 32,
+      "showtime_count": 238,
+      "film_count": 30,
       "theater_count": 3,
-      "last_successful_run": "2026-12-24",
+      "last_successful_run": "2026-12-25",
       "warnings": [
         "SIFF parent/series page with no direct showtimes: programs-and-events/celluloid-screenings",
         "SIFF parent/series page with no direct showtimes: programs-and-events/community-screenings",
@@ -38,10 +38,10 @@
     },
     "beacon": {
       "status": "success",
-      "showtime_count": 70,
-      "film_count": 42,
+      "showtime_count": 67,
+      "film_count": 39,
       "theater_count": 1,
-      "last_successful_run": "2026-12-24",
+      "last_successful_run": "2026-12-25",
       "warnings": [],
       "errors": []
     },
@@ -51,15 +51,17 @@
       "film_count": 28,
       "theater_count": 1,
       "last_successful_run": "2026-12-24",
-      "warnings": [],
+      "warnings": [
+        "NWFF scrape incomplete or unsafe (scrape_status=partial_failure); retained prior future rows."
+      ],
       "errors": []
     },
     "central_cinema": {
       "status": "success",
-      "showtime_count": 3,
-      "film_count": 2,
+      "showtime_count": 4,
+      "film_count": 3,
       "theater_count": 1,
-      "last_successful_run": "2026-12-24",
+      "last_successful_run": "2026-12-25",
       "warnings": [],
       "errors": []
     },
@@ -69,26 +71,26 @@
       "film_count": 0,
       "theater_count": 0,
       "last_successful_run": "2026-12-20",
-      "warnings": [],
-      "errors": [
-        "{'code': 'unknown_or_missing_venue', 'message': 'missing_screening_location', 'source_program_id': '3-women', 'source_value': None, 'affects_completeness': True}"
-      ]
+      "warnings": [
+        "No daily scrape log found for grand_illusion on 2026-12-25; diagnostics may be incomplete."
+      ],
+      "errors": []
     },
     "tasveer": {
       "status": "success",
-      "showtime_count": 50,
-      "film_count": 6,
+      "showtime_count": 42,
+      "film_count": 4,
       "theater_count": 1,
-      "last_successful_run": "2026-12-24",
+      "last_successful_run": "2026-12-25",
       "warnings": [],
       "errors": []
     },
     "anderson_school": {
       "status": "success",
-      "showtime_count": 21,
+      "showtime_count": 18,
       "film_count": 1,
       "theater_count": 1,
-      "last_successful_run": "2026-12-24",
+      "last_successful_run": "2026-12-25",
       "warnings": [],
       "errors": []
     },
@@ -105,10 +107,10 @@
     },
     "majestic_bay": {
       "status": "success",
-      "showtime_count": 142,
+      "showtime_count": 133,
       "film_count": 10,
       "theater_count": 1,
-      "last_successful_run": "2026-12-24",
+      "last_successful_run": "2026-12-25",
       "warnings": [],
       "errors": []
     },
@@ -119,19 +121,42 @@
       "theater_count": 1,
       "last_successful_run": "2026-12-24",
       "warnings": [
-        "unconfirmed_listing: WFLM announcement not yet timed: 01.24 // Tickets to be announced soon",
-        "unconfirmed_listing: WFLM announcement not yet timed: 01.29 // to be announced",
-        "unconfirmed_listing: WFLM announcement not yet timed: 01.29 // To be announced",
+        "unconfirmed_listing: WFLM announcement not yet timed: JAN 29 // TIME TO BE ANNOUNCED",
+        "unconfirmed_listing: WFLM announcement not yet timed: JAN 29 // TIME TO BE ANNOUNCED",
+        "unresolved_wflm_listing: FRIDAY // JAN 1 // 4:20 PM (https://www.strangertickets.com/events/189956050/2001-a-space-odyssey): missing numeric date",
         "unresolved_wflm_listing: SATURDAYS THROUGHOUT JANUARY // 4:00PM (https://www.strangertickets.com/events/190098892/nirvanna-the-band-the-show-seasons-1-2-and-nirvanna-the-band-the-show-the-movie-commentary-track): expected weekday, date and time",
-        "unresolved_wflm_listing: THU // 01.07// 7:00 PM // SFCS Awards and Screening of WILDWOOD (https://www.strangertickets.com/events/189972323/seattle-film-critics-society-awards): expected weekday, date and time",
+        "unresolved_wflm_listing: SATURDAY // JAN 2 // 6:15 PM (https://www.strangertickets.com/events/190100967/blade-runner-the-final-cut): missing numeric date",
+        "unresolved_wflm_listing: SATURDAY // JAN 2 // 9:15 PM (https://www.strangertickets.com/events/190127082/alien): missing numeric date",
+        "unresolved_wflm_listing: SATURDAY // JAN 2 // MIDNIGHT (https://www.strangertickets.com/events/190101073/bad-lieutenant-port-of-call-new-orleans): missing numeric date",
+        "unresolved_wflm_listing: THURSDAY // JAN 7 // 7:00 PM // SFCS Awards and Screening of WILDWOOD (https://www.strangertickets.com/events/189972323/seattle-film-critics-society-awards): expected weekday, date and time",
+        "unresolved_wflm_listing: FRIDAY // JAN 8 // 7:00 PM (https://www.strangertickets.com/events/190035605/rebelle): missing numeric date",
+        "unresolved_wflm_listing: FRIDAY // JAN 8 // 9:00 PM (https://www.strangertickets.com/events/190061400/welcome-to-the-dollhouse): missing numeric date",
+        "unresolved_wflm_listing: SATURDAY // JAN 9 // 6:15 PM (https://www.strangertickets.com/events/190101426/total-recall): missing numeric date",
+        "unresolved_wflm_listing: SATURDAY // JAN 9 // 9:00 PM (https://www.strangertickets.com/events/190067157/tremors): missing numeric date",
+        "unresolved_wflm_listing: SATURDAY // JAN 9 // MIDNIGHT (https://www.strangertickets.com/events/190101233/uhf): missing numeric date",
+        "unresolved_wflm_listing: SUNDAY // JAN 10 // 4:00 PM (https://www.strangertickets.com/events/190127532/master-and-commander): missing numeric date",
+        "unresolved_wflm_listing: SUNDAY // JAN 10 // 7:00 PM (https://www.strangertickets.com/events/190142236/pride-prejudice): missing numeric date",
+        "unresolved_wflm_listing: FRIDAY // JAN 15 // 7:00 PM (https://www.strangertickets.com/events/190101577/riverbend): missing numeric date",
+        "unresolved_wflm_listing: FRIDAY // JAN 15 // 9:30 PM (https://www.strangertickets.com/events/190127640/ninja-3-the-domination): missing numeric date",
+        "unresolved_wflm_listing: SATURDAY // JAN 16 // 6:30 PM (https://www.strangertickets.com/events/190127763/mad-hot-ballroom): missing numeric date",
+        "unresolved_wflm_listing: SATURDAY // JAN 16 // MIDNIGHT (https://www.strangertickets.com/events/190128041/dirty-work): missing numeric date",
+        "unresolved_wflm_listing: FRIDAY // JAN 22 // 7:00 PM (https://www.strangertickets.com/events/190128076/miracle-mile): missing numeric date",
+        "unresolved_wflm_listing: FRIDAY // JAN 22 // 9:30 PM (https://www.strangertickets.com/events/190128312/escape-from-new-york): missing numeric date",
+        "unresolved_wflm_listing: SATURDAY // JAN 23 // 6:30 PM (https://www.strangertickets.com/events/190128543/rumble-in-the-bronx): missing numeric date",
+        "unresolved_wflm_listing: SATURDAY // JAN 23 // MIDNIGHT (https://thestranger.boldtypetickets.com/events/190128584/hot-rod): no supported event-specific ticket link",
+        "unresolved_wflm_listing: SUNDAY // JAN 24 // 3:00 PM (https://www.strangertickets.com/events/190145612/heat): missing numeric date",
+        "unresolved_wflm_listing: SUNDAY // JAN 24 // 7:30 PM (https://www.strangertickets.com/events/190145659/sell-your-house): missing numeric date",
+        "unresolved_wflm_listing: SATURDAY // JAN 30 // 4:00PM (https://www.strangertickets.com/events/190100183/nirvanna-the-band-the-show-the-movie-commentary-track): missing numeric date",
+        "unresolved_wflm_listing: SATURDAY // JAN 30 // 7:30 PM (https://www.strangertickets.com/events/190129549/making-megaforce): missing numeric date",
+        "unresolved_wflm_listing: SUNDAY // JAN 31 //  1:30 PM, 3:30 PM, 7:00 PM (https://www.strangertickets.com/events/190142895/the-man-with-no-name-trilogy): missing numeric date",
         "WFLM gallery partial: confirmed screenings added; prior rows retained."
       ],
       "errors": []
     }
   },
   "totals": {
-    "showtime_count": 6929,
-    "film_count": 168,
+    "showtime_count": 6641,
+    "film_count": 160,
     "theater_count": 17
   },
   "messages": [],
@@ -144,15 +169,15 @@
     "outcome": "promoted",
     "artifacts_written_this_run": true,
     "artifacts_retained_from_prior": false,
-    "reported_at": "2026-12-24T05:16:22-08:00",
-    "last_successful_build_at": "2026-12-24T05:15:28-08:00",
+    "reported_at": "2026-12-25T05:09:00-08:00",
+    "last_successful_build_at": "2026-12-25T05:08:08-08:00",
     "message": "AMC source catalog: promoted",
     "warnings": [],
     "errors": [],
     "refresh": {
-      "active_ids": 48,
-      "selected": 48,
-      "success": 48,
+      "active_ids": 45,
+      "selected": 45,
+      "success": 45,
       "failed": 0,
       "invalid": 0
     },
@@ -163,7 +188,7 @@
         "exists": true,
         "valid": true,
         "schema_version": "1.0.0",
-        "generated_at": "2026-12-24T05:15:28-08:00",
+        "generated_at": "2026-12-25T05:08:08-08:00",
         "record_count": 525,
         "written_this_run": true,
         "retained_from_prior": false,
@@ -176,7 +201,7 @@
         "exists": true,
         "valid": true,
         "schema_version": "1.0.0",
-        "generated_at": "2026-12-24T05:15:28-08:00",
+        "generated_at": "2026-12-25T05:08:08-08:00",
         "record_count": 454,
         "written_this_run": true,
         "retained_from_prior": false,
@@ -186,8 +211,8 @@
     },
     "products_summary": {
       "total": 525,
-      "active": 48,
-      "inactive": 477,
+      "active": 45,
+      "inactive": 480,
       "with_release_id": 503,
       "without_release_id": 22,
       "refresh_pending": 0,
@@ -198,8 +223,8 @@
       "refresh_status_missing": 0,
       "stored_stats": {
         "products": 525,
-        "active_products": 48,
-        "inactive_products": 477,
+        "active_products": 45,
+        "inactive_products": 480,
         "with_release_id": 503,
         "without_release_id": 22,
         "refresh_pending": 0,
