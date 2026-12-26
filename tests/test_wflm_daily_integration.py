@@ -99,3 +99,26 @@ def test_classified_cinema_without_ticket_and_distributor_corrected_time():
         ("Classified Cinema: Secret Movie", "12/15/2026", "7:30 PM", None),
         ("To All the Books", "12/19/2026", "7:30 PM", ticket("TO-ALL-THE-BOOKS")),
     ]
+
+
+def test_named_months_explicit_midnight_and_multiple_showtimes():
+    result = sample(
+        card("FRIDAY // JAN 1 // 4:20 PM", "https://www.strangertickets.com/events/189956050/2001-a-space-odyssey"),
+        card("SATURDAY // JAN 2 // MIDNIGHT", "https://www.strangertickets.com/events/190101233/uhf"),
+        card("SUNDAY // JAN 31 // 1:30 PM, 3:30 PM, 7:00 PM", "https://www.strangertickets.com/events/190142895/the-man-with-no-name-trilogy"),
+    )
+    assert result.restate_safe
+    assert [(r.date_raw, r.time_raw) for r in result.records] == [
+        ("01/01/2027", "4:20 PM"), ("01/03/2027", "12:00 AM"),
+        ("01/31/2027", "1:30 PM"), ("01/31/2027", "3:30 PM"), ("01/31/2027", "7:00 PM"),
+    ]
+
+
+def test_named_month_date_disagreement_and_unconfirmed_slot_fail_closed():
+    result = sample(
+        card("MONDAY // JAN 1 // 4:20 PM", ticket("MISMATCH")),
+        card("SUNDAY // JAN 31 // 1:30 PM, TBD", ticket("AMBIGUOUS")),
+        card("SUNDAY // JANUFOO 31 // 1:30 PM", ticket("BAD-MONTH")),
+    )
+    assert not result.restate_safe
+    assert result.records == []
