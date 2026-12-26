@@ -25,6 +25,13 @@ TIME = re.compile(r"^(\d{1,2}):(\d{2})\s*([ap])\.?m\.?(?!\w)", re.I)
 WEEKDAYS = ("mon", "tue", "wed", "thu", "fri", "sat", "sun")
 PARTNER_HOSTS = {"grandillusioncinema.org", "www.grandillusioncinema.org"}
 CLASSIFIED_CINEMA_LINK = "https://www.instagram.com/classifiedcinema"
+# Venue gallery explicitly lists Saturdays throughout January; the ticket index
+# confirms Jan 2–30 at 4 PM. Jan 30 has its own movie-only ticket/caption.
+NIRVANNA_SERIES_ID = "190098892"
+NIRVANNA_FINAL_ID = "190100183"
+NIRVANNA_SERIES_TITLE = "Nirvanna the Band the Show (Seasons 1 & 2)"
+WILDWOOD_EVENT_ID = "189972323"
+STRANGER_HOSTS = {"www.strangertickets.com", "strangertickets.com", "thestranger.boldtypetickets.com"}
 # The distributor lists Dec 19, 7:30 PM with this identical ticket link.
 # Match only the exact erroneous venue caption; never repair other dates by guess.
 CORRECTED_SCREENINGS = {
@@ -46,7 +53,7 @@ def _ticket_identity(url: str) -> tuple[str, str, bool] | None:
         slug = match[1]
         midnight = slug.casefold().startswith("midnight-movie---")
         title = slug.split("---", 1)[-1] if midnight else slug
-    elif parsed.netloc in {"www.strangertickets.com", "strangertickets.com"}:
+    elif parsed.netloc in STRANGER_HOSTS:
         match = re.fullmatch(r"/events/(\d+)/([\w-]+)/?", unquote(parsed.path))
         if not match:
             return None
@@ -56,7 +63,9 @@ def _ticket_identity(url: str) -> tuple[str, str, bool] | None:
     name = title.replace("-", " ").title()
     name = re.sub(r"\b(To|In|The|Of)\b", lambda m: m[0].lower() if m.start() else m[0], name)
     special = {"Rex": "REX", "2001 A Space Odyssey": "2001: A Space Odyssey"}
-    return parsed.hostname + parsed.path.rstrip("/").casefold(), special.get(name, name), midnight
+    # The alternate official Stranger hostname uses the same event path.
+    identity_host = "www.strangertickets.com" if parsed.hostname == "thestranger.boldtypetickets.com" else parsed.hostname
+    return identity_host + parsed.path.rstrip("/").casefold(), special.get(name, name), midnight
 
 
 def _screening_times(caption: str, start: date) -> list[tuple[date, str]]:
@@ -124,6 +133,13 @@ def fetch_wflm(start_date: date, end_date: date, *, fetch=http_exchange, scraped
 
     screens, rejected, warnings = [], [], []
     seen = set()
+    # Do not double-list Jan 30 under the pass when the venue supplies a
+    # distinct movie-only listing with the same time. No episode split guessed.
+    final_listing_present = any(
+        str(a.get("href", "")).startswith(f"https://www.strangertickets.com/events/{NIRVANNA_FINAL_ID}/")
+        and f.select_one(".gallery-caption-content").get_text(" ", strip=True).casefold() == "saturday // jan 30 // 4:00pm"
+        for f in cards if (a := f.find("a", href=True)) is not None
+    )
     for figure in cards:
         caption = figure.select_one(".gallery-caption-content").get_text(" ", strip=True)
         a = figure.find("a", href=True)
@@ -146,8 +162,22 @@ def fetch_wflm(start_date: date, end_date: date, *, fetch=http_exchange, scraped
                     raise ValueError("no supported event-specific ticket link")
                 program_id, title, midnight_series = identity
                 ticket_url = url
+            identity_title = title
             correction = CORRECTED_SCREENINGS.get((url, caption))
-            screening_times = [correction] if correction else _screening_times(caption, start_date)
+            if parsed.netloc in STRANGER_HOSTS and parsed.path.startswith(f"/events/{NIRVANNA_SERIES_ID}/") and caption.casefold() == "saturdays throughout january // 4:00pm":
+                # Explicit series pass advertised for all Saturdays in Jan 2027.
+                # Jan 30's movie is separately advertised on the same gallery.
+                title = identity_title = NIRVANNA_SERIES_TITLE
+                screening_times = [(date(2027, 1, day), "16:00") for day in (2, 9, 16, 23)]
+                if not final_listing_present:
+                    screening_times.append((date(2027, 1, 30), "16:00"))
+            elif parsed.netloc in STRANGER_HOSTS and parsed.path.startswith(f"/events/{WILDWOOD_EVENT_ID}/") and caption.casefold() == "thursday // jan 7 // 7:00 pm // sfcs awards and screening of wildwood":
+                # The venue names the film; SFCS confirms the screening and Q&A.
+                # The listed start is the award event, not a guessed film start.
+                title, identity_title = "Wildwood (SFCS Awards and Q&A)", "Wildwood"
+                screening_times = _screening_times("THURSDAY // JAN 7 2027 // 7:00 PM", start_date)
+            else:
+                screening_times = [correction] if correction else _screening_times(caption, start_date)
             if correction and start_date <= correction[0] <= end_date:
                 local_date, time = correction
                 warnings.append({
@@ -172,14 +202,23 @@ def fetch_wflm(start_date: date, end_date: date, *, fetch=http_exchange, scraped
             if urlsplit(poster).netloc != "images.squarespace-cdn.com" or not poster.startswith("https://"):
                 poster = None
             screens.append(Screen(
-                program_id=program_id, source_title=title, identity_title=title,
+                program_id=program_id, source_title=title, identity_title=identity_title,
                 program_url=url, showtime_id=showing_id, theater_id=THEATER_ID,
                 theater_name=THEATER_NAME, local_date=local_date, local_time=time,
                 ticket_url=ticket_url, poster_url=poster, showtime_raw={"caption": caption},
             ))
+    # Galleries can roll over to next month's program before the current month
+    # finishes. Preserve previously announced current-month showtimes rather
+    # than treating their disappearance from a new-month gallery as a cancellation.
+    current_month_covered = not screens or any(
+        (s.local_date.year, s.local_date.month) == (start_date.year, start_date.month)
+        for s in screens
+    )
+    if not current_month_covered:
+        warnings.append({"code": "future_month_gallery", "message": "Gallery begins in a later month; preserve earlier cached screenings until their dates pass."})
     return assemble_option_c(
         **base, screens=screens, rejected=rejected, contract_warnings=warnings,
-        structure_present=True, inspected_complete=True,
+        structure_present=True, inspected_complete=current_month_covered,
         discovered_programs=len(screens) + len(rejected),
         pages_attempted=1, pages_succeeded=1,
     )
