@@ -394,8 +394,8 @@ def process_indie_csv_data(
             existing_future=existing_future,
             incoming_future=incoming_future,
         )
-        if source == "wflm" and input_kind != "json":
-            continue  # Never restate WFLM without its completeness metadata.
+        if source in {"wflm", "grand_illusion"} and input_kind != "json":
+            continue  # Never restate these sources without completeness metadata.
         if (
             not allowed and source == "wflm" and input_kind == "json"
             and (scrape_stats or {}).get("scrape_status") == "partial_failure"
