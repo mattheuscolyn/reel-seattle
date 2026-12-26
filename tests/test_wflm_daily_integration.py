@@ -107,7 +107,8 @@ def test_named_months_explicit_midnight_and_multiple_showtimes():
         card("SATURDAY // JAN 2 // MIDNIGHT", "https://www.strangertickets.com/events/190101233/uhf"),
         card("SUNDAY // JAN 31 // 1:30 PM, 3:30 PM, 7:00 PM", "https://www.strangertickets.com/events/190142895/the-man-with-no-name-trilogy"),
     )
-    assert result.restate_safe
+    # January-only gallery on Dec 14: accept the rows, keep prior December ones.
+    assert not result.restate_safe
     assert [(r.date_raw, r.time_raw) for r in result.records] == [
         ("01/01/2027", "4:20 PM"), ("01/03/2027", "12:00 AM"),
         ("01/31/2027", "1:30 PM"), ("01/31/2027", "3:30 PM"), ("01/31/2027", "7:00 PM"),
@@ -122,3 +123,26 @@ def test_named_month_date_disagreement_and_unconfirmed_slot_fail_closed():
     )
     assert not result.restate_safe
     assert result.records == []
+
+
+def test_series_pass_and_explicit_final_special_screening_and_alternate_ticket_host():
+    from reel_seattle.film_identity.eligibility import classify_eligibility, NON_FILM
+    result = sample(
+        card("SATURDAYS THROUGHOUT JANUARY // 4:00PM", "https://www.strangertickets.com/events/190098892/nirvanna-the-band-the-show-seasons-1-2-and-nirvanna-the-band-the-show-the-movie-commentary-track"),
+        card("SATURDAY // JAN 30 // 4:00PM", "https://www.strangertickets.com/events/190100183/nirvanna-the-band-the-show-the-movie-commentary-track"),
+        card("THURSDAY // JAN 7 // 7:00 PM // SFCS Awards and Screening of WILDWOOD", "https://www.strangertickets.com/events/189972323/seattle-film-critics-society-awards"),
+        card("SATURDAY // JAN 23 // MIDNIGHT", "https://thestranger.boldtypetickets.com/events/190128584/hot-rod"),
+    )
+    assert not result.restate_safe
+    assert len(result.records) == 7
+    series = [r for r in result.records if r.title_raw == "Nirvanna the Band the Show (Seasons 1 & 2)"]
+    assert [r.date_raw for r in series] == ["01/02/2027", "01/09/2027", "01/16/2027", "01/23/2027"]
+    assert classify_eligibility(source_title=series[0].title_raw, source="wflm").status == NON_FILM
+    final = [r for r in result.records if r.date_raw == "01/30/2027"]
+    assert len(final) == 1 and "Commentary Track" in final[0].title_raw
+    wildwood = next(r for r in result.records if r.title_raw.startswith("Wildwood"))
+    assert wildwood.attributes["identity_title"] == "Wildwood" and wildwood.time_raw == "7:00 PM"
+    hotrod = next(r for r in result.records if r.title_raw == "Hot Rod")
+    assert hotrod.date_raw == "01/24/2027" and hotrod.time_raw == "12:00 AM"
+    assert hotrod.ticket_url_raw.startswith("https://thestranger.boldtypetickets.com/")
+    assert not any("unresolved_wflm_listing" in w for w in result.warnings)
