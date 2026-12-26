@@ -1,14 +1,14 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-25T05:09:00-08:00",
+  "generated_at": "2026-12-26T04:23:56-08:00",
   "audit_kind": "film_pipeline_source_metadata",
   "logs_dir": "data/daily_logs",
   "sources": {
     "amc": {
       "status": "ok",
-      "latest_log": "data/daily_logs/2026-12-25_amc.json",
-      "generated_at": "2026-12-25T04:55:50-08:00",
-      "record_count": 6043,
+      "latest_log": "data/daily_logs/2026-12-26_amc.json",
+      "generated_at": "2026-12-26T04:13:37-08:00",
+      "record_count": 5607,
       "malformed_record_count": 0,
       "warning_count": 0,
       "error_count": 0,
@@ -852,20 +852,20 @@
     },
     "siff": {
       "status": "ok",
-      "latest_log": "data/daily_logs/2026-12-25_siff.json",
-      "generated_at": "2026-12-25T04:55:10-08:00",
-      "record_count": 238,
+      "latest_log": "data/daily_logs/2026-12-26_siff.json",
+      "generated_at": "2026-12-26T04:13:02-08:00",
+      "record_count": 226,
       "malformed_record_count": 0,
       "warning_count": 8,
       "error_count": 0,
-      "source_identity_count": 30,
-      "eligible_feature_count": 27,
+      "source_identity_count": 29,
+      "eligible_feature_count": 26,
       "title": {
-        "with_title": 30,
+        "with_title": 29,
         "missing": 0
       },
       "runtime": {
-        "eligible_features_with_runtime": 26,
+        "eligible_features_with_runtime": 25,
         "eligible_features_missing_runtime": 1,
         "missing_feature_samples": [
           "The Debut"
@@ -873,18 +873,14 @@
       },
       "release_year": {
         "strategy": "source_page_metadata",
-        "eligible_features_with_year": 27,
+        "eligible_features_with_year": 26,
         "eligible_features_missing_year": 0,
         "missing_feature_samples": []
       },
       "cleanup": {
-        "adapter_cleaned_identity_count": 9,
-        "matcher_cleaned_identity_count": 19,
+        "adapter_cleaned_identity_count": 8,
+        "matcher_cleaned_identity_count": 18,
         "adapter_cleanup_samples": [
-          {
-            "source_title": "Holiday Favorites: Fiddler on the Roof Sing-along",
-            "identity_title": "Fiddler on the Roof Sing-along"
-          },
           {
             "source_title": "SIFF Book Club: Carol",
             "identity_title": "Carol"
@@ -977,23 +973,23 @@
             ]
           },
           {
-            "source_title": "Holiday Favorites: Fiddler on the Roof Sing-along",
-            "matcher_title": "Holiday Favorites: Fiddler on the Roof",
-            "rules": [
-              "presentation_trailing_atoms"
-            ]
-          },
-          {
             "source_title": "Moulin Rouge! New Year’s Eve Sing-along",
             "matcher_title": "Moulin Rouge! New Year’s Eve",
             "rules": [
               "presentation_trailing_atoms"
             ]
+          },
+          {
+            "source_title": "SIFF Book Club: The Outsiders (35mm)",
+            "matcher_title": "SIFF Book Club: The Outsiders",
+            "rules": [
+              "format_or_accessibility_paren"
+            ]
           }
         ]
       },
       "series": {
-        "identity_count": 20,
+        "identity_count": 19,
         "samples": [
           {
             "source_title": "Community Screening: Ferris Bueller's Day Off",
@@ -1020,10 +1016,6 @@
             "program_series": "Community Screenings"
           },
           {
-            "source_title": "Holiday Favorites: Fiddler on the Roof Sing-along",
-            "program_series": "Holiday Favorites"
-          },
-          {
             "source_title": "Moulin Rouge! New Year’s Eve Sing-along",
             "program_series": "Holiday Favorites"
           },
@@ -1034,12 +1026,16 @@
           {
             "source_title": "SIFF Book Club: Orlando",
             "program_series": "SIFF Book Club"
+          },
+          {
+            "source_title": "SIFF Book Club: The Outsiders (35mm)",
+            "program_series": "SIFF Book Club"
           }
         ]
       },
       "entity_kind_counts": {
         "broadcast_event": 3,
-        "feature_film": 27
+        "feature_film": 26
       },
       "identities": [
         {
@@ -1300,22 +1296,6 @@
           ]
         },
         {
-          "source_identity_key": "id:programs-and-events/holiday-favorites/fiddler-on-the-roof",
-          "source_title": "Holiday Favorites: Fiddler on the Roof Sing-along",
-          "adapter_identity_title": "Fiddler on the Roof Sing-along",
-          "matcher_title": "Holiday Favorites: Fiddler on the Roof",
-          "program_series": "Holiday Favorites",
-          "runtime_min": 191,
-          "release_year": 1971,
-          "eligibility": "eligible",
-          "entity_kind": "feature_film",
-          "adapter_cleanup": true,
-          "matcher_cleanup": true,
-          "normalization_rules": [
-            "presentation_trailing_atoms"
-          ]
-        },
-        {
           "source_identity_key": "id:programs-and-events/holiday-favorites/moulin-rouge-new-years-eve-sing-along",
           "source_title": "Moulin Rouge! New Year’s Eve Sing-along",
           "adapter_identity_title": null,
@@ -1530,8 +1510,8 @@
     },
     "beacon": {
       "status": "ok",
-      "latest_log": "data/daily_logs/2026-12-25_beacon.json",
-      "generated_at": "2026-12-25T04:55:10-08:00",
+      "latest_log": "data/daily_logs/2026-12-26_beacon.json",
+      "generated_at": "2026-12-26T04:13:02-08:00",
       "record_count": 67,
       "malformed_record_count": 0,
       "warning_count": 0,
@@ -2204,8 +2184,8 @@
     },
     "nwff": {
       "status": "ok",
-      "latest_log": "data/daily_logs/2026-12-25_nwff.json",
-      "generated_at": "2026-12-25T04:54:31-08:00",
+      "latest_log": "data/daily_logs/2026-12-26_nwff.json",
+      "generated_at": "2026-12-26T04:12:28-08:00",
       "record_count": 89,
       "malformed_record_count": 0,
       "warning_count": 0,
@@ -2837,8 +2817,8 @@
     },
     "central_cinema": {
       "status": "ok",
-      "latest_log": "data/daily_logs/2026-12-25_central_cinema.json",
-      "generated_at": "2026-12-25T04:54:54-08:00",
+      "latest_log": "data/daily_logs/2026-12-26_central_cinema.json",
+      "generated_at": "2026-12-26T04:12:47-08:00",
       "record_count": 4,
       "malformed_record_count": 0,
       "warning_count": 0,
@@ -2860,7 +2840,7 @@
         "eligible_features_missing_year": 3,
         "missing_feature_samples": [
           "Bāhubali: The Epic",
-          "Closed for Santa",
+          "Kill Bill: The Whole Bloody Affair",
           "Speed Racer"
         ]
       },
@@ -2895,12 +2875,12 @@
           ]
         },
         {
-          "source_identity_key": "id:closed-for-santa",
-          "source_title": "Closed for Santa",
+          "source_identity_key": "id:kill-bill-the-whole-bloody-affair",
+          "source_title": "Kill Bill: The Whole Bloody Affair",
           "adapter_identity_title": null,
-          "matcher_title": "Closed for Santa",
+          "matcher_title": "Kill Bill: The Whole Bloody Affair",
           "program_series": null,
-          "runtime_min": 300,
+          "runtime_min": 254,
           "release_year": null,
           "eligibility": "eligible",
           "entity_kind": "feature_film",
@@ -2968,9 +2948,9 @@
     },
     "tasveer": {
       "status": "ok",
-      "latest_log": "data/daily_logs/2026-12-25_tasveer.json",
-      "generated_at": "2026-12-25T04:55:07-08:00",
-      "record_count": 42,
+      "latest_log": "data/daily_logs/2026-12-26_tasveer.json",
+      "generated_at": "2026-12-26T04:13:00-08:00",
+      "record_count": 39,
       "malformed_record_count": 0,
       "warning_count": 0,
       "error_count": 0,
@@ -3088,9 +3068,9 @@
     },
     "anderson_school": {
       "status": "ok",
-      "latest_log": "data/daily_logs/2026-12-25_anderson_school.json",
-      "generated_at": "2026-12-25T04:55:09-08:00",
-      "record_count": 18,
+      "latest_log": "data/daily_logs/2026-12-26_anderson_school.json",
+      "generated_at": "2026-12-26T04:13:01-08:00",
+      "record_count": 15,
       "malformed_record_count": 0,
       "warning_count": 0,
       "error_count": 0,
@@ -3407,9 +3387,9 @@
     },
     "majestic_bay": {
       "status": "ok",
-      "latest_log": "data/daily_logs/2026-12-25_majestic_bay.json",
-      "generated_at": "2026-12-25T04:55:09-08:00",
-      "record_count": 133,
+      "latest_log": "data/daily_logs/2026-12-26_majestic_bay.json",
+      "generated_at": "2026-12-26T04:13:01-08:00",
+      "record_count": 124,
       "malformed_record_count": 0,
       "warning_count": 0,
       "error_count": 0,
@@ -3619,8 +3599,8 @@
     },
     "wflm": {
       "status": "ok",
-      "latest_log": "data/daily_logs/2026-12-25_wflm.json",
-      "generated_at": "2026-12-25T04:55:10-08:00",
+      "latest_log": "data/daily_logs/2026-12-26_wflm.json",
+      "generated_at": "2026-12-26T04:13:02-08:00",
       "record_count": 0,
       "malformed_record_count": 0,
       "warning_count": 28,
