@@ -16,6 +16,11 @@ THEATER_ID = "the-egyptian"
 THEATER_NAME = "The Egyptian Theater"
 SCHEDULE_URL = "https://www.wflmseattle.com/coming-soon"
 DAY = re.compile(r"(\d{1,2})[./](\d{1,2})(?:[./](\d{2}|\d{4}))?")
+MONTHS = {name: i for i, month in enumerate((
+    "january", "february", "march", "april", "may", "june", "july", "august",
+    "september", "october", "november", "december"
+), 1) for name in (month, month[:3])}
+MONTH_DAY = re.compile(r"([A-Za-z]{3,9})\s+(\d{1,2})(?:,?\s+(\d{4}))?", re.I)
 TIME = re.compile(r"^(\d{1,2}):(\d{2})\s*([ap])\.?m\.?(?!\w)", re.I)
 WEEKDAYS = ("mon", "tue", "wed", "thu", "fri", "sat", "sun")
 PARTNER_HOSTS = {"grandillusioncinema.org", "www.grandillusioncinema.org"}
@@ -54,15 +59,19 @@ def _ticket_identity(url: str) -> tuple[str, str, bool] | None:
     return parsed.hostname + parsed.path.rstrip("/").casefold(), special.get(name, name), midnight
 
 
-def _screening_time(caption: str, start: date, midnight_series: bool) -> tuple[date, str]:
+def _screening_times(caption: str, start: date) -> list[tuple[date, str]]:
     items = [item.strip() for item in caption.split("//")]
     if len(items) != 3 or items[0][:3].casefold() not in WEEKDAYS:
         raise ValueError("expected weekday, date and time")
     weekday = WEEKDAYS.index(items[0][:3].casefold())
     match = DAY.fullmatch(items[1])
-    if not match:
-        raise ValueError("missing numeric date")
-    month, day, year = match.groups()
+    if match:
+        month, day, year = match.groups()
+    else:
+        named = MONTH_DAY.fullmatch(items[1])
+        if not named or named[1].casefold() not in MONTHS:
+            raise ValueError("missing recognized date")
+        month, day, year = MONTHS[named[1].casefold()], named[2], named[3]
     if year is not None:
         year_number = int(year) + (2000 if len(year) == 2 else 0)
         local_date = date(year_number, int(month), int(day))
@@ -78,15 +87,22 @@ def _screening_time(caption: str, start: date, midnight_series: bool) -> tuple[d
         local_date = min(candidates, key=lambda candidate: abs(candidate - start))
     if local_date.weekday() != weekday:
         raise ValueError("weekday and date disagree")
-    if midnight_series and items[2].casefold() == "midnight":
-        return local_date + timedelta(days=1), "00:00"
-    time_match = TIME.match(items[2])
-    if not time_match:
-        raise ValueError("unconfirmed time")
-    hour, minute, half = time_match.groups()
-    if not 1 <= int(hour) <= 12 or not 0 <= int(minute) <= 59:
-        raise ValueError("invalid time")
-    return local_date, f"{int(hour) % 12 + (12 if half.lower() == 'p' else 0):02d}:{minute}"
+    times = []
+    slots = items[2].split(",")
+    for item in slots:
+        item = item.strip()
+        if item.casefold() == "midnight":
+            # The caption's named weekday is the evening the show belongs to.
+            times.append((local_date + timedelta(days=1), "00:00"))
+            continue
+        time_match = TIME.fullmatch(item) if len(slots) > 1 else TIME.match(item)
+        if not time_match:
+            raise ValueError("unconfirmed time")
+        hour, minute, half = time_match.groups()
+        if not 1 <= int(hour) <= 12 or not 0 <= int(minute) <= 59:
+            raise ValueError("invalid time")
+        times.append((local_date, f"{int(hour) % 12 + (12 if half.lower() == 'p' else 0):02d}:{minute}"))
+    return times
 
 
 def fetch_wflm(start_date: date, end_date: date, *, fetch=http_exchange, scraped_at=None):
@@ -131,8 +147,9 @@ def fetch_wflm(start_date: date, end_date: date, *, fetch=http_exchange, scraped
                 program_id, title, midnight_series = identity
                 ticket_url = url
             correction = CORRECTED_SCREENINGS.get((url, caption))
-            local_date, time = correction or _screening_time(caption, start_date, midnight_series)
-            if correction and start_date <= local_date <= end_date:
+            screening_times = [correction] if correction else _screening_times(caption, start_date)
+            if correction and start_date <= correction[0] <= end_date:
+                local_date, time = correction
                 warnings.append({
                     "code": "distributor_confirmed_time",
                     "message": f"{title}: use distributor-confirmed {local_date} {time} Pacific.",
@@ -145,20 +162,21 @@ def fetch_wflm(start_date: date, end_date: date, *, fetch=http_exchange, scraped
                 "affects_completeness": True,
             })
             continue
-        showing_id = f"{program_id}:{local_date}:{time}"
-        if showing_id in seen or not start_date <= local_date <= end_date:
-            continue
-        seen.add(showing_id)
-        img = figure.find("img")
-        poster = str(img.get("data-src", "")) if img else ""
-        if urlsplit(poster).netloc != "images.squarespace-cdn.com" or not poster.startswith("https://"):
-            poster = None
-        screens.append(Screen(
-            program_id=program_id, source_title=title, identity_title=title,
-            program_url=url, showtime_id=showing_id, theater_id=THEATER_ID,
-            theater_name=THEATER_NAME, local_date=local_date, local_time=time,
-            ticket_url=ticket_url, poster_url=poster, showtime_raw={"caption": caption},
-        ))
+        for local_date, time in screening_times:
+            showing_id = f"{program_id}:{local_date}:{time}"
+            if showing_id in seen or not start_date <= local_date <= end_date:
+                continue
+            seen.add(showing_id)
+            img = figure.find("img")
+            poster = str(img.get("data-src", "")) if img else ""
+            if urlsplit(poster).netloc != "images.squarespace-cdn.com" or not poster.startswith("https://"):
+                poster = None
+            screens.append(Screen(
+                program_id=program_id, source_title=title, identity_title=title,
+                program_url=url, showtime_id=showing_id, theater_id=THEATER_ID,
+                theater_name=THEATER_NAME, local_date=local_date, local_time=time,
+                ticket_url=ticket_url, poster_url=poster, showtime_raw={"caption": caption},
+            ))
     return assemble_option_c(
         **base, screens=screens, rejected=rejected, contract_warnings=warnings,
         structure_present=True, inspected_complete=True,
