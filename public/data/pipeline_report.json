@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-26T04:14:03-08:00",
+  "generated_at": "2026-12-26T13:10:06-08:00",
   "status": "success",
   "window": {
     "start_date": "2026-12-26",
@@ -9,7 +9,7 @@
   "sources": {
     "amc": {
       "status": "success",
-      "showtime_count": 5603,
+      "showtime_count": 5604,
       "film_count": 45,
       "theater_count": 7,
       "last_successful_run": "2026-12-26",
@@ -20,7 +20,7 @@
     },
     "siff": {
       "status": "success",
-      "showtime_count": 226,
+      "showtime_count": 222,
       "film_count": 29,
       "theater_count": 3,
       "last_successful_run": "2026-12-26",
@@ -38,8 +38,8 @@
     },
     "beacon": {
       "status": "success",
-      "showtime_count": 67,
-      "film_count": 39,
+      "showtime_count": 66,
+      "film_count": 38,
       "theater_count": 1,
       "last_successful_run": "2026-12-26",
       "warnings": [],
@@ -69,10 +69,12 @@
       "film_count": 0,
       "theater_count": 0,
       "last_successful_run": "2026-12-20",
-      "warnings": [
-        "No daily scrape log found for grand_illusion on 2026-12-26; diagnostics may be incomplete."
-      ],
-      "errors": []
+      "warnings": [],
+      "errors": [
+        "{'code': 'unknown_or_missing_venue', 'message': 'mailing_address_not_venue', 'source_program_id': 'der-todesking', 'source_value': 'Grand Illusion’s new home! 4329 University Way NE, Seattle, 98105', 'affects_completeness': True}",
+        "{'code': 'unknown_or_missing_venue', 'message': 'mailing_address_not_venue', 'source_program_id': 'nekromantik-and-nekromantik-2-double-feature', 'source_value': 'Grand Illusion’s new home! 4329 University Way NE, Seattle, 98105', 'affects_completeness': True}",
+        "{'code': 'unknown_or_missing_venue', 'message': 'mailing_address_not_venue', 'source_program_id': 'schramm', 'source_value': 'Grand Illusion’s new home! 4329 University Way NE, Seattle, 98105', 'affects_completeness': True}"
+      ]
     },
     "tasveer": {
       "status": "success",
@@ -105,7 +107,7 @@
     },
     "majestic_bay": {
       "status": "success",
-      "showtime_count": 124,
+      "showtime_count": 121,
       "film_count": 10,
       "theater_count": 1,
       "last_successful_run": "2026-12-26",
@@ -114,47 +116,22 @@
     },
     "wflm": {
       "status": "success",
-      "showtime_count": 9,
-      "film_count": 9,
+      "showtime_count": 35,
+      "film_count": 30,
       "theater_count": 1,
-      "last_successful_run": "2026-12-24",
+      "last_successful_run": "2026-12-26",
       "warnings": [
         "unconfirmed_listing: WFLM announcement not yet timed: JAN 29 // TIME TO BE ANNOUNCED",
         "unconfirmed_listing: WFLM announcement not yet timed: JAN 29 // TIME TO BE ANNOUNCED",
-        "unresolved_wflm_listing: FRIDAY // JAN 1 // 4:20 PM (https://www.strangertickets.com/events/189956050/2001-a-space-odyssey): missing numeric date",
-        "unresolved_wflm_listing: SATURDAYS THROUGHOUT JANUARY // 4:00PM (https://www.strangertickets.com/events/190098892/nirvanna-the-band-the-show-seasons-1-2-and-nirvanna-the-band-the-show-the-movie-commentary-track): expected weekday, date and time",
-        "unresolved_wflm_listing: SATURDAY // JAN 2 // 6:15 PM (https://www.strangertickets.com/events/190100967/blade-runner-the-final-cut): missing numeric date",
-        "unresolved_wflm_listing: SATURDAY // JAN 2 // 9:15 PM (https://www.strangertickets.com/events/190127082/alien): missing numeric date",
-        "unresolved_wflm_listing: SATURDAY // JAN 2 // MIDNIGHT (https://www.strangertickets.com/events/190101073/bad-lieutenant-port-of-call-new-orleans): missing numeric date",
-        "unresolved_wflm_listing: THURSDAY // JAN 7 // 7:00 PM // SFCS Awards and Screening of WILDWOOD (https://www.strangertickets.com/events/189972323/seattle-film-critics-society-awards): expected weekday, date and time",
-        "unresolved_wflm_listing: FRIDAY // JAN 8 // 7:00 PM (https://www.strangertickets.com/events/190035605/rebelle): missing numeric date",
-        "unresolved_wflm_listing: FRIDAY // JAN 8 // 9:00 PM (https://www.strangertickets.com/events/190061400/welcome-to-the-dollhouse): missing numeric date",
-        "unresolved_wflm_listing: SATURDAY // JAN 9 // 6:15 PM (https://www.strangertickets.com/events/190101426/total-recall): missing numeric date",
-        "unresolved_wflm_listing: SATURDAY // JAN 9 // 9:00 PM (https://www.strangertickets.com/events/190067157/tremors): missing numeric date",
-        "unresolved_wflm_listing: SATURDAY // JAN 9 // MIDNIGHT (https://www.strangertickets.com/events/190101233/uhf): missing numeric date",
-        "unresolved_wflm_listing: SUNDAY // JAN 10 // 4:00 PM (https://www.strangertickets.com/events/190127532/master-and-commander): missing numeric date",
-        "unresolved_wflm_listing: SUNDAY // JAN 10 // 7:00 PM (https://www.strangertickets.com/events/190142236/pride-prejudice): missing numeric date",
-        "unresolved_wflm_listing: FRIDAY // JAN 15 // 7:00 PM (https://www.strangertickets.com/events/190101577/riverbend): missing numeric date",
-        "unresolved_wflm_listing: FRIDAY // JAN 15 // 9:30 PM (https://www.strangertickets.com/events/190127640/ninja-3-the-domination): missing numeric date",
-        "unresolved_wflm_listing: SATURDAY // JAN 16 // 6:30 PM (https://www.strangertickets.com/events/190127763/mad-hot-ballroom): missing numeric date",
-        "unresolved_wflm_listing: SATURDAY // JAN 16 // MIDNIGHT (https://www.strangertickets.com/events/190128041/dirty-work): missing numeric date",
-        "unresolved_wflm_listing: FRIDAY // JAN 22 // 7:00 PM (https://www.strangertickets.com/events/190128076/miracle-mile): missing numeric date",
-        "unresolved_wflm_listing: FRIDAY // JAN 22 // 9:30 PM (https://www.strangertickets.com/events/190128312/escape-from-new-york): missing numeric date",
-        "unresolved_wflm_listing: SATURDAY // JAN 23 // 6:30 PM (https://www.strangertickets.com/events/190128543/rumble-in-the-bronx): missing numeric date",
-        "unresolved_wflm_listing: SATURDAY // JAN 23 // MIDNIGHT (https://thestranger.boldtypetickets.com/events/190128584/hot-rod): no supported event-specific ticket link",
-        "unresolved_wflm_listing: SUNDAY // JAN 24 // 3:00 PM (https://www.strangertickets.com/events/190145612/heat): missing numeric date",
-        "unresolved_wflm_listing: SUNDAY // JAN 24 // 7:30 PM (https://www.strangertickets.com/events/190145659/sell-your-house): missing numeric date",
-        "unresolved_wflm_listing: SATURDAY // JAN 30 // 4:00PM (https://www.strangertickets.com/events/190100183/nirvanna-the-band-the-show-the-movie-commentary-track): missing numeric date",
-        "unresolved_wflm_listing: SATURDAY // JAN 30 // 7:30 PM (https://www.strangertickets.com/events/190129549/making-megaforce): missing numeric date",
-        "unresolved_wflm_listing: SUNDAY // JAN 31 //  1:30 PM, 3:30 PM, 7:00 PM (https://www.strangertickets.com/events/190142895/the-man-with-no-name-trilogy): missing numeric date",
+        "future_month_gallery: Gallery begins in a later month; preserve earlier cached screenings until their dates pass.",
         "WFLM gallery partial: confirmed screenings added; prior rows retained."
       ],
       "errors": []
     }
   },
   "totals": {
-    "showtime_count": 6176,
-    "film_count": 157,
+    "showtime_count": 6195,
+    "film_count": 177,
     "theater_count": 17
   },
   "messages": [],
@@ -167,8 +144,8 @@
     "outcome": "promoted",
     "artifacts_written_this_run": true,
     "artifacts_retained_from_prior": false,
-    "reported_at": "2026-12-26T04:23:56-08:00",
-    "last_successful_build_at": "2026-12-26T04:23:04-08:00",
+    "reported_at": "2026-12-26T13:20:32-08:00",
+    "last_successful_build_at": "2026-12-26T13:19:42-08:00",
     "message": "AMC source catalog: promoted",
     "warnings": [],
     "errors": [],
@@ -186,7 +163,7 @@
         "exists": true,
         "valid": true,
         "schema_version": "1.0.0",
-        "generated_at": "2026-12-26T04:23:04-08:00",
+        "generated_at": "2026-12-26T13:19:42-08:00",
         "record_count": 525,
         "written_this_run": true,
         "retained_from_prior": false,
@@ -199,7 +176,7 @@
         "exists": true,
         "valid": true,
         "schema_version": "1.0.0",
-        "generated_at": "2026-12-26T04:23:04-08:00",
+        "generated_at": "2026-12-26T13:19:42-08:00",
         "record_count": 454,
         "written_this_run": true,
         "retained_from_prior": false,
