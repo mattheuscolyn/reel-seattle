@@ -22773,43 +22773,253 @@
     },
     {
       "auto_confirm_blocked_reason": null,
-      "candidates": [],
+      "candidates": [
+        {
+          "director": "Quentin Tarantino",
+          "original_title": null,
+          "overview_excerpt": "A former assassin, known simply as The Bride, wakes from a coma four years after her jealous ex-lover Bill attempts to murder her on her wedding day. Fueled by an insatiable desire for revenge, she vows to get even with…",
+          "popularity": 8.1842,
+          "poster_path": "/nSOJfWJCdVFZQwXQA7RXn7FIIiY.jpg",
+          "release_year": 2011,
+          "runtime_min": 254,
+          "score": 1.0,
+          "search_query": "Kill Bill: The Whole Bloody Affair",
+          "search_query_reason": "normalized_title",
+          "search_year_used": null,
+          "signals": {
+            "available_weight": 0.6,
+            "contributions": {
+              "runtime": {
+                "kind": "match",
+                "matched": true,
+                "weight": 0.15
+              },
+              "title_exact": {
+                "kind": "match",
+                "matched": true,
+                "weight": 0.45
+              },
+              "year": {
+                "kind": "absent",
+                "matched": false,
+                "weight": 0.0
+              }
+            },
+            "director_candidate_normalized": [
+              "quentin tarantino"
+            ],
+            "director_conflict": false,
+            "director_overlap": false,
+            "director_source_normalized": [],
+            "director_status": "unavailable",
+            "director_weak_overlap": false,
+            "event_year_relaxed": false,
+            "external_id_exact": false,
+            "hard_conflict": false,
+            "matched_weight": 0.6,
+            "original_title_exact": false,
+            "popularity": 8.1842,
+            "runtime_compatible_max": 3,
+            "runtime_conflict": false,
+            "runtime_conflict_min": 25,
+            "runtime_delta_minutes": 0,
+            "runtime_near": true,
+            "runtime_soft": false,
+            "runtime_soft_max": 12,
+            "runtime_status": "match",
+            "search_query": "Kill Bill: The Whole Bloody Affair",
+            "search_query_reason": "normalized_title",
+            "search_year_used": null,
+            "title_conflict": false,
+            "title_exact": true,
+            "title_prefix_equivalence": false,
+            "year_conflict": false,
+            "year_evidence": "missing",
+            "year_exact": false,
+            "year_near": false,
+            "year_status": "unavailable"
+          },
+          "title": "Kill Bill: The Whole Bloody Affair",
+          "tmdb_id": 414419,
+          "warnings": [
+            "year_evidence_absent",
+            "missing_year_supported_by_other_evidence",
+            "director_unavailable"
+          ]
+        },
+        {
+          "director": "Quentin Tarantino",
+          "original_title": null,
+          "overview_excerpt": "Visionary director Quentin Tarantino had a dream of a Kill Bill chapter that never made it to the silver screen, a chapter known as \"Yuki's Revenge.\" Over twenty years later, Tarantino and Epic have come together to bri…",
+          "popularity": 1.6371,
+          "poster_path": "/x14YpgJ9Z77vufopLaPGDFSftcM.jpg",
+          "release_year": 2025,
+          "runtime_min": 10,
+          "score": 0.0,
+          "search_query": "Kill Bill: The Whole Bloody Affair",
+          "search_query_reason": "normalized_title",
+          "search_year_used": null,
+          "signals": {
+            "available_weight": 0.6,
+            "contributions": {
+              "runtime": {
+                "kind": "conflict",
+                "matched": false,
+                "weight": 0.15
+              },
+              "title_exact": {
+                "kind": "conflict",
+                "matched": false,
+                "weight": 0.45
+              },
+              "year": {
+                "kind": "absent",
+                "matched": false,
+                "weight": 0.0
+              }
+            },
+            "director_candidate_normalized": [
+              "quentin tarantino"
+            ],
+            "director_conflict": false,
+            "director_overlap": false,
+            "director_source_normalized": [],
+            "director_status": "unavailable",
+            "director_weak_overlap": false,
+            "event_year_relaxed": false,
+            "external_id_exact": false,
+            "hard_conflict": true,
+            "matched_weight": 0.0,
+            "original_title_exact": false,
+            "popularity": 1.6371,
+            "runtime_compatible_max": 3,
+            "runtime_conflict": true,
+            "runtime_conflict_min": 25,
+            "runtime_delta_minutes": 244,
+            "runtime_near": false,
+            "runtime_soft": false,
+            "runtime_soft_max": 12,
+            "runtime_status": "conflict",
+            "search_query": "Kill Bill: The Whole Bloody Affair",
+            "search_query_reason": "normalized_title",
+            "search_year_used": null,
+            "title_conflict": true,
+            "title_exact": false,
+            "title_prefix_equivalence": false,
+            "year_conflict": false,
+            "year_evidence": "missing",
+            "year_exact": false,
+            "year_near": false,
+            "year_status": "unavailable"
+          },
+          "title": "The Lost Chapter: Yuki's Revenge",
+          "tmdb_id": 1588237,
+          "warnings": [
+            "title_conflict",
+            "year_evidence_absent",
+            "runtime_conflict",
+            "director_unavailable"
+          ]
+        }
+      ],
       "directors_normalized": [],
       "directors_raw": null,
       "eligibility": "eligible",
       "entity_kind": "feature_film",
-      "film_id": "source:central_cinema:closed-for-santa",
+      "film_id": "tmdb:414419",
       "first_observed_at": null,
-      "identity_type": "source",
+      "identity_type": "tmdb",
       "last_observed_at": null,
-      "match_confidence": null,
-      "match_method": "fallback",
-      "match_status": "unmatched",
-      "normalized_title": "Closed for Santa",
+      "match_confidence": 1.0,
+      "match_method": "automatic",
+      "match_status": "confirmed_automatic",
+      "normalized_title": "Kill Bill: The Whole Bloody Affair",
       "presentation_labels": [],
       "provenance": {
-        "source_identity_key": "central_cinema|id|closed-for-santa",
+        "source_identity_key": "central_cinema|id|kill-bill-the-whole-bloody-affair",
         "tmdb_search_queries": [
           {
             "reason": "normalized_title",
-            "title": "Closed for Santa",
+            "title": "Kill Bill: The Whole Bloody Affair",
             "year": null
           }
         ]
       },
-      "runtime_min": 300,
-      "signals": null,
+      "runtime_min": 254,
+      "signals": {
+        "available_weight": 0.6,
+        "contributions": {
+          "runtime": {
+            "kind": "match",
+            "matched": true,
+            "weight": 0.15
+          },
+          "title_exact": {
+            "kind": "match",
+            "matched": true,
+            "weight": 0.45
+          },
+          "year": {
+            "kind": "absent",
+            "matched": false,
+            "weight": 0.0
+          }
+        },
+        "director_candidate_normalized": [
+          "quentin tarantino"
+        ],
+        "director_conflict": false,
+        "director_overlap": false,
+        "director_source_normalized": [],
+        "director_status": "unavailable",
+        "director_weak_overlap": false,
+        "event_year_relaxed": false,
+        "external_id_exact": false,
+        "hard_conflict": false,
+        "matched_weight": 0.6,
+        "original_title_exact": false,
+        "popularity": 8.1842,
+        "runtime_compatible_max": 3,
+        "runtime_conflict": false,
+        "runtime_conflict_min": 25,
+        "runtime_delta_minutes": 0,
+        "runtime_near": true,
+        "runtime_soft": false,
+        "runtime_soft_max": 12,
+        "runtime_status": "match",
+        "search_query": "Kill Bill: The Whole Bloody Affair",
+        "search_query_reason": "normalized_title",
+        "search_year_used": null,
+        "title_conflict": false,
+        "title_exact": true,
+        "title_prefix_equivalence": false,
+        "year_conflict": false,
+        "year_evidence": "missing",
+        "year_exact": false,
+        "year_near": false,
+        "year_status": "unavailable"
+      },
       "source_identities": [
         {
-          "showtime_film_key": "closed-for-santa",
+          "showtime_film_key": "kill-bill-the-whole-bloody-affair",
           "source": "central_cinema",
-          "source_film_id": "closed-for-santa",
-          "source_title": "Closed for Santa"
+          "source_film_id": "kill-bill-the-whole-bloody-affair",
+          "source_title": "Kill Bill: The Whole Bloody Affair"
         }
       ],
-      "tmdb_id": null,
-      "top_candidate_margin": null,
-      "warnings": [],
+      "tmdb_id": 414419,
+      "tmdb_original_title": null,
+      "tmdb_overview_excerpt": "A former assassin, known simply as The Bride, wakes from a coma four years after her jealous ex-lover Bill attempts to murder her on her wedding day. Fueled by an insatiable desire for revenge, she vows to get even with…",
+      "tmdb_poster_path": "/nSOJfWJCdVFZQwXQA7RXn7FIIiY.jpg",
+      "tmdb_release_year": 2011,
+      "tmdb_runtime_min": 254,
+      "tmdb_title": "Kill Bill: The Whole Bloody Affair",
+      "top_candidate_margin": 1.0,
+      "warnings": [
+        "year_evidence_absent",
+        "missing_year_supported_by_other_evidence",
+        "director_unavailable"
+      ],
       "year_hint": null,
       "year_interpretation": {
         "alternate_search_title": null,
@@ -22820,7 +23030,7 @@
         "applied_rules": [
           "normalized_source_fallback"
         ],
-        "base_title": "Closed for Santa",
+        "base_title": "Kill Bill: The Whole Bloody Affair",
         "canonical_year_candidate": null,
         "event_labels": [],
         "event_phrase": null,
@@ -38260,224 +38470,6 @@
     },
     {
       "auto_confirm_blocked_reason": null,
-      "candidates": [
-        {
-          "director": "Norman Jewison",
-          "original_title": null,
-          "overview_excerpt": "In a pre-revolutionary Russia, a poor Jewish milkman struggles with the challenges of a changing world as his daughters fall in love and antisemitism grows.",
-          "popularity": 4.945,
-          "poster_path": "/v65PHx7Q6Jx0anyNeUOX07SJic9.jpg",
-          "release_year": 1971,
-          "runtime_min": 181,
-          "score": 0.92,
-          "search_query": "Fiddler on the Roof",
-          "search_query_reason": "normalized_title_year",
-          "search_year_used": 1971,
-          "signals": {
-            "available_weight": 0.9,
-            "contributions": {
-              "runtime": {
-                "delta_minutes": 10,
-                "kind": "soft",
-                "matched": true,
-                "soft_weight": 0.0333,
-                "weight": 0.15
-              },
-              "title_exact": {
-                "kind": "match",
-                "matched": true,
-                "weight": 0.45
-              },
-              "year": {
-                "kind": "match",
-                "matched": true,
-                "weight": 0.3
-              }
-            },
-            "director_candidate_normalized": [
-              "norman jewison"
-            ],
-            "director_conflict": false,
-            "director_overlap": false,
-            "director_source_normalized": [],
-            "director_status": "unavailable",
-            "director_weak_overlap": false,
-            "event_year_relaxed": false,
-            "external_id_exact": false,
-            "hard_conflict": false,
-            "matched_weight": 0.7833,
-            "original_title_exact": false,
-            "popularity": 4.945,
-            "runtime_compatible_max": 3,
-            "runtime_conflict": false,
-            "runtime_conflict_min": 25,
-            "runtime_delta_minutes": 10,
-            "runtime_near": false,
-            "runtime_soft": true,
-            "runtime_soft_max": 12,
-            "runtime_status": "soft",
-            "search_query": "Fiddler on the Roof",
-            "search_query_reason": "normalized_title_year",
-            "search_year_used": 1971,
-            "title_conflict": false,
-            "title_exact": true,
-            "title_prefix_equivalence": false,
-            "year_conflict": false,
-            "year_evidence": "compatible",
-            "year_exact": true,
-            "year_near": false,
-            "year_status": "match"
-          },
-          "title": "Fiddler on the Roof",
-          "tmdb_id": 14811,
-          "warnings": [
-            "runtime_soft_penalty"
-          ]
-        }
-      ],
-      "directors_normalized": [],
-      "directors_raw": null,
-      "eligibility": "eligible",
-      "entity_kind": "feature_film",
-      "film_id": "tmdb:14811",
-      "first_observed_at": null,
-      "identity_type": "tmdb",
-      "last_observed_at": null,
-      "match_confidence": 0.92,
-      "match_method": "automatic",
-      "match_status": "confirmed_automatic",
-      "normalized_title": "Fiddler on the Roof",
-      "presentation_labels": [
-        "sing-along"
-      ],
-      "provenance": {
-        "identity_title_candidate": "Fiddler on the Roof",
-        "raw_search_title": "Fiddler on the Roof",
-        "source_identity_key": "siff|id|programs-and-events/holiday-favorites/fiddler-on-the-roof",
-        "tmdb_search_queries": [
-          {
-            "reason": "normalized_title_year",
-            "title": "Fiddler on the Roof",
-            "year": 1971
-          }
-        ]
-      },
-      "runtime_min": 191,
-      "signals": {
-        "available_weight": 0.9,
-        "contributions": {
-          "runtime": {
-            "delta_minutes": 10,
-            "kind": "soft",
-            "matched": true,
-            "soft_weight": 0.0333,
-            "weight": 0.15
-          },
-          "title_exact": {
-            "kind": "match",
-            "matched": true,
-            "weight": 0.45
-          },
-          "year": {
-            "kind": "match",
-            "matched": true,
-            "weight": 0.3
-          }
-        },
-        "director_candidate_normalized": [
-          "norman jewison"
-        ],
-        "director_conflict": false,
-        "director_overlap": false,
-        "director_source_normalized": [],
-        "director_status": "unavailable",
-        "director_weak_overlap": false,
-        "event_year_relaxed": false,
-        "external_id_exact": false,
-        "hard_conflict": false,
-        "matched_weight": 0.7833,
-        "original_title_exact": false,
-        "popularity": 4.945,
-        "runtime_compatible_max": 3,
-        "runtime_conflict": false,
-        "runtime_conflict_min": 25,
-        "runtime_delta_minutes": 10,
-        "runtime_near": false,
-        "runtime_soft": true,
-        "runtime_soft_max": 12,
-        "runtime_status": "soft",
-        "search_query": "Fiddler on the Roof",
-        "search_query_reason": "normalized_title_year",
-        "search_year_used": 1971,
-        "title_conflict": false,
-        "title_exact": true,
-        "title_prefix_equivalence": false,
-        "year_conflict": false,
-        "year_evidence": "compatible",
-        "year_exact": true,
-        "year_near": false,
-        "year_status": "match"
-      },
-      "source_identities": [
-        {
-          "showtime_film_key": "fiddler-on-the-roof-sing-along",
-          "source": "siff",
-          "source_film_id": "programs-and-events/holiday-favorites/fiddler-on-the-roof",
-          "source_title": "Holiday Favorites: Fiddler on the Roof Sing-along"
-        }
-      ],
-      "tmdb_id": 14811,
-      "tmdb_original_title": null,
-      "tmdb_overview_excerpt": "In a pre-revolutionary Russia, a poor Jewish milkman struggles with the challenges of a changing world as his daughters fall in love and antisemitism grows.",
-      "tmdb_poster_path": "/v65PHx7Q6Jx0anyNeUOX07SJic9.jpg",
-      "tmdb_release_year": 1971,
-      "tmdb_runtime_min": 181,
-      "tmdb_title": "Fiddler on the Roof",
-      "top_candidate_margin": null,
-      "warnings": [
-        "used_collection_identity_title_candidate",
-        "runtime_soft_penalty"
-      ],
-      "year_hint": 1971,
-      "year_interpretation": {
-        "alternate_search_title": null,
-        "anniversary_year_derived": false,
-        "anniversary_years": null,
-        "applied_alias": null,
-        "applied_alias_id": null,
-        "applied_rules": [
-          "presentation_trailing_atoms"
-        ],
-        "base_title": "Holiday Favorites: Fiddler on the Roof",
-        "canonical_year_candidate": 1971,
-        "event_labels": [
-          "Sing-along"
-        ],
-        "event_phrase": null,
-        "event_year": null,
-        "event_year_not_canonical": false,
-        "format_tags": [],
-        "presentation_labels": [
-          "sing-along"
-        ],
-        "product_year": null,
-        "product_year_weak": false,
-        "program_series": null,
-        "removed_phrases": [
-          "Sing-along"
-        ],
-        "scoring_year": 1971,
-        "search_abbreviation": null,
-        "search_year": 1971,
-        "title_years": [],
-        "warnings": [],
-        "year_confidence": "explicit",
-        "year_evidence": "derived_or_explicit",
-        "year_mismatch_relaxed": false
-      }
-    },
-    {
-      "auto_confirm_blocked_reason": null,
       "candidates": [],
       "directors_normalized": [],
       "directors_raw": null,
@@ -43365,718 +43357,6 @@
       "auto_confirm_blocked_reason": "weak_title_only_match",
       "candidates": [
         {
-          "director": "John McTiernan",
-          "original_title": null,
-          "overview_excerpt": "High above the city of L.A. a team of terrorists has seized a building, taken hostages, and declared war. One man has manages to escape... An off-duty cop hiding somewhere inside. He's alone, tired... and the only chanc…",
-          "popularity": 36.9024,
-          "poster_path": "/7Bjd8kfmDSOzpmhySpEhkUyK2oH.jpg",
-          "release_year": 1988,
-          "runtime_min": 132,
-          "score": 0.75,
-          "search_query": "Die Hard",
-          "search_query_reason": "normalized_title",
-          "search_year_used": null,
-          "signals": {
-            "available_weight": 0.45,
-            "contributions": {
-              "runtime": {
-                "kind": "absent",
-                "matched": false,
-                "weight": 0.0
-              },
-              "title_exact": {
-                "kind": "match",
-                "matched": true,
-                "weight": 0.45
-              },
-              "year": {
-                "kind": "absent",
-                "matched": false,
-                "weight": 0.0
-              }
-            },
-            "director_candidate_normalized": [
-              "john mctiernan"
-            ],
-            "director_conflict": false,
-            "director_overlap": false,
-            "director_source_normalized": [],
-            "director_status": "unavailable",
-            "director_weak_overlap": false,
-            "event_year_relaxed": false,
-            "external_id_exact": false,
-            "hard_conflict": false,
-            "matched_weight": 0.45,
-            "original_title_exact": false,
-            "popularity": 36.9024,
-            "runtime_compatible_max": 3,
-            "runtime_conflict": false,
-            "runtime_conflict_min": 25,
-            "runtime_delta_minutes": null,
-            "runtime_near": false,
-            "runtime_soft": false,
-            "runtime_soft_max": 12,
-            "runtime_status": "unavailable",
-            "search_query": "Die Hard",
-            "search_query_reason": "normalized_title",
-            "search_year_used": null,
-            "title_conflict": false,
-            "title_exact": true,
-            "title_prefix_equivalence": false,
-            "year_conflict": false,
-            "year_evidence": "missing",
-            "year_exact": false,
-            "year_near": false,
-            "year_status": "unavailable"
-          },
-          "title": "Die Hard",
-          "tmdb_id": 562,
-          "warnings": [
-            "year_evidence_absent",
-            "weak_title_only_match",
-            "director_unavailable"
-          ]
-        },
-        {
-          "director": null,
-          "original_title": "Крепкий орешек",
-          "overview_excerpt": "A film about the hard working days of a Hollywood action star.",
-          "popularity": 0.3337,
-          "poster_path": "/si1InVwdb1W6aix2aVioOvpR8lV.jpg",
-          "release_year": 1996,
-          "runtime_min": null,
-          "score": 0.75,
-          "search_query": "Die Hard",
-          "search_query_reason": "normalized_title",
-          "search_year_used": null,
-          "signals": {
-            "available_weight": 0.45,
-            "contributions": {
-              "runtime": {
-                "kind": "absent",
-                "matched": false,
-                "weight": 0.0
-              },
-              "title_exact": {
-                "kind": "match",
-                "matched": true,
-                "weight": 0.45
-              },
-              "year": {
-                "kind": "absent",
-                "matched": false,
-                "weight": 0.0
-              }
-            },
-            "director_candidate_normalized": [],
-            "director_conflict": false,
-            "director_overlap": false,
-            "director_source_normalized": [],
-            "director_status": "unavailable",
-            "director_weak_overlap": false,
-            "event_year_relaxed": false,
-            "external_id_exact": false,
-            "hard_conflict": false,
-            "matched_weight": 0.45,
-            "original_title_exact": false,
-            "popularity": 0.3337,
-            "runtime_compatible_max": 3,
-            "runtime_conflict": false,
-            "runtime_conflict_min": 25,
-            "runtime_delta_minutes": null,
-            "runtime_near": false,
-            "runtime_soft": false,
-            "runtime_soft_max": 12,
-            "runtime_status": "unavailable",
-            "search_query": "Die Hard",
-            "search_query_reason": "normalized_title",
-            "search_year_used": null,
-            "title_conflict": false,
-            "title_exact": true,
-            "title_prefix_equivalence": false,
-            "year_conflict": false,
-            "year_evidence": "missing",
-            "year_exact": false,
-            "year_near": false,
-            "year_status": "unavailable"
-          },
-          "title": "Die Hard",
-          "tmdb_id": 721037,
-          "warnings": [
-            "year_evidence_absent",
-            "weak_title_only_match",
-            "director_unavailable"
-          ]
-        },
-        {
-          "director": null,
-          "original_title": "جان سخت",
-          "overview_excerpt": "A young guy rolls into town to avenge his dad's death and settle the score with the people responsible. In the city, he crosses paths with a street-smart older dude who takes him under his wing. The guy gives him a ton …",
-          "popularity": 0.1171,
-          "poster_path": "/lCMo3v4gnvvGGUXuhWopXuL3DFk.jpg",
-          "release_year": 1971,
-          "runtime_min": null,
-          "score": 0.75,
-          "search_query": "Die Hard",
-          "search_query_reason": "normalized_title",
-          "search_year_used": null,
-          "signals": {
-            "available_weight": 0.45,
-            "contributions": {
-              "runtime": {
-                "kind": "absent",
-                "matched": false,
-                "weight": 0.0
-              },
-              "title_exact": {
-                "kind": "match",
-                "matched": true,
-                "weight": 0.45
-              },
-              "year": {
-                "kind": "absent",
-                "matched": false,
-                "weight": 0.0
-              }
-            },
-            "director_candidate_normalized": [],
-            "director_conflict": false,
-            "director_overlap": false,
-            "director_source_normalized": [],
-            "director_status": "unavailable",
-            "director_weak_overlap": false,
-            "event_year_relaxed": false,
-            "external_id_exact": false,
-            "hard_conflict": false,
-            "matched_weight": 0.45,
-            "original_title_exact": false,
-            "popularity": 0.1171,
-            "runtime_compatible_max": 3,
-            "runtime_conflict": false,
-            "runtime_conflict_min": 25,
-            "runtime_delta_minutes": null,
-            "runtime_near": false,
-            "runtime_soft": false,
-            "runtime_soft_max": 12,
-            "runtime_status": "unavailable",
-            "search_query": "Die Hard",
-            "search_query_reason": "normalized_title",
-            "search_year_used": null,
-            "title_conflict": false,
-            "title_exact": true,
-            "title_prefix_equivalence": false,
-            "year_conflict": false,
-            "year_evidence": "missing",
-            "year_exact": false,
-            "year_near": false,
-            "year_status": "unavailable"
-          },
-          "title": "Die Hard",
-          "tmdb_id": 1774905,
-          "warnings": [
-            "year_evidence_absent",
-            "weak_title_only_match",
-            "director_unavailable"
-          ]
-        },
-        {
-          "director": "John McTiernan",
-          "original_title": null,
-          "overview_excerpt": "New York detective John McClane is back and kicking bad-guy butt in the third installment of this action-packed series, which finds him teaming with civilian Zeus Carver to prevent the loss of innocent lives. McClane th…",
-          "popularity": 18.0736,
-          "poster_path": "/buqmCdFQEWwEpL3agGgg2GVjN2d.jpg",
-          "release_year": 1995,
-          "runtime_min": 128,
-          "score": 0.0002,
-          "search_query": "Die Hard",
-          "search_query_reason": "normalized_title",
-          "search_year_used": null,
-          "signals": {
-            "available_weight": 0.45,
-            "contributions": {
-              "runtime": {
-                "kind": "absent",
-                "matched": false,
-                "weight": 0.0
-              },
-              "title_exact": {
-                "kind": "conflict",
-                "matched": false,
-                "weight": 0.45
-              },
-              "year": {
-                "kind": "absent",
-                "matched": false,
-                "weight": 0.0
-              }
-            },
-            "director_candidate_normalized": [
-              "john mctiernan"
-            ],
-            "director_conflict": false,
-            "director_overlap": false,
-            "director_source_normalized": [],
-            "director_status": "unavailable",
-            "director_weak_overlap": false,
-            "event_year_relaxed": false,
-            "external_id_exact": false,
-            "hard_conflict": true,
-            "matched_weight": 0.0,
-            "original_title_exact": false,
-            "popularity": 18.0736,
-            "runtime_compatible_max": 3,
-            "runtime_conflict": false,
-            "runtime_conflict_min": 25,
-            "runtime_delta_minutes": null,
-            "runtime_near": false,
-            "runtime_soft": false,
-            "runtime_soft_max": 12,
-            "runtime_status": "unavailable",
-            "search_query": "Die Hard",
-            "search_query_reason": "normalized_title",
-            "search_year_used": null,
-            "title_conflict": true,
-            "title_exact": false,
-            "title_prefix_equivalence": false,
-            "year_conflict": false,
-            "year_evidence": "missing",
-            "year_exact": false,
-            "year_near": false,
-            "year_status": "unavailable"
-          },
-          "title": "Die Hard: With a Vengeance",
-          "tmdb_id": 1572,
-          "warnings": [
-            "title_conflict",
-            "year_evidence_absent",
-            "director_unavailable"
-          ]
-        },
-        {
-          "director": "Renny Harlin",
-          "original_title": null,
-          "overview_excerpt": "One year after his heroics in Los Angeles, John McClane is an off-duty cop who is the wrong guy in the wrong place at the wrong time. On a snowy Christmas Eve, as he waits for his wife's plane to land at Washington Dull…",
-          "popularity": 17.5544,
-          "poster_path": "/ybki0UWO3OPhaM6MSniuKC7sy1R.jpg",
-          "release_year": 1990,
-          "runtime_min": 124,
-          "score": 0.0002,
-          "search_query": "Die Hard",
-          "search_query_reason": "normalized_title",
-          "search_year_used": null,
-          "signals": {
-            "available_weight": 0.45,
-            "contributions": {
-              "runtime": {
-                "kind": "absent",
-                "matched": false,
-                "weight": 0.0
-              },
-              "title_exact": {
-                "kind": "conflict",
-                "matched": false,
-                "weight": 0.45
-              },
-              "year": {
-                "kind": "absent",
-                "matched": false,
-                "weight": 0.0
-              }
-            },
-            "director_candidate_normalized": [
-              "renny harlin"
-            ],
-            "director_conflict": false,
-            "director_overlap": false,
-            "director_source_normalized": [],
-            "director_status": "unavailable",
-            "director_weak_overlap": false,
-            "event_year_relaxed": false,
-            "external_id_exact": false,
-            "hard_conflict": true,
-            "matched_weight": 0.0,
-            "original_title_exact": false,
-            "popularity": 17.5544,
-            "runtime_compatible_max": 3,
-            "runtime_conflict": false,
-            "runtime_conflict_min": 25,
-            "runtime_delta_minutes": null,
-            "runtime_near": false,
-            "runtime_soft": false,
-            "runtime_soft_max": 12,
-            "runtime_status": "unavailable",
-            "search_query": "Die Hard",
-            "search_query_reason": "normalized_title",
-            "search_year_used": null,
-            "title_conflict": true,
-            "title_exact": false,
-            "title_prefix_equivalence": false,
-            "year_conflict": false,
-            "year_evidence": "missing",
-            "year_exact": false,
-            "year_near": false,
-            "year_status": "unavailable"
-          },
-          "title": "Die Hard 2",
-          "tmdb_id": 1573,
-          "warnings": [
-            "title_conflict",
-            "year_evidence_absent",
-            "director_unavailable"
-          ]
-        },
-        {
-          "director": "Len Wiseman",
-          "original_title": null,
-          "overview_excerpt": "John McClane is back and badder than ever, and this time he calls on the services of a young hacker in his bid to stop a ring of Internet terrorists intent on taking control of America's computer infrastructure.",
-          "popularity": 11.79,
-          "poster_path": "/31TT47YjBl7a7uvJ3ff1nrirXhP.jpg",
-          "release_year": 2007,
-          "runtime_min": 128,
-          "score": 0.0001,
-          "search_query": "Die Hard",
-          "search_query_reason": "normalized_title",
-          "search_year_used": null,
-          "signals": {
-            "available_weight": 0.45,
-            "contributions": {
-              "runtime": {
-                "kind": "absent",
-                "matched": false,
-                "weight": 0.0
-              },
-              "title_exact": {
-                "kind": "conflict",
-                "matched": false,
-                "weight": 0.45
-              },
-              "year": {
-                "kind": "absent",
-                "matched": false,
-                "weight": 0.0
-              }
-            },
-            "director_candidate_normalized": [
-              "len wiseman"
-            ],
-            "director_conflict": false,
-            "director_overlap": false,
-            "director_source_normalized": [],
-            "director_status": "unavailable",
-            "director_weak_overlap": false,
-            "event_year_relaxed": false,
-            "external_id_exact": false,
-            "hard_conflict": true,
-            "matched_weight": 0.0,
-            "original_title_exact": false,
-            "popularity": 11.79,
-            "runtime_compatible_max": 3,
-            "runtime_conflict": false,
-            "runtime_conflict_min": 25,
-            "runtime_delta_minutes": null,
-            "runtime_near": false,
-            "runtime_soft": false,
-            "runtime_soft_max": 12,
-            "runtime_status": "unavailable",
-            "search_query": "Die Hard",
-            "search_query_reason": "normalized_title",
-            "search_year_used": null,
-            "title_conflict": true,
-            "title_exact": false,
-            "title_prefix_equivalence": false,
-            "year_conflict": false,
-            "year_evidence": "missing",
-            "year_exact": false,
-            "year_near": false,
-            "year_status": "unavailable"
-          },
-          "title": "Live Free or Die Hard",
-          "tmdb_id": 1571,
-          "warnings": [
-            "title_conflict",
-            "year_evidence_absent",
-            "director_unavailable"
-          ]
-        },
-        {
-          "director": "Jim Wynorski",
-          "original_title": null,
-          "overview_excerpt": "While doing the inventory for a lingerie outlet in a high rise office building, five attractive women are terrorized by a series of bizarre killings. They suspect that the strange janitor, who witnessed another series o…",
-          "popularity": 5.1347,
-          "poster_path": "/sQPdz28o3LmEaknwwnKB8zqqIYF.jpg",
-          "release_year": 1990,
-          "runtime_min": 84,
-          "score": 0.0001,
-          "search_query": "Die Hard",
-          "search_query_reason": "normalized_title",
-          "search_year_used": null,
-          "signals": {
-            "available_weight": 0.45,
-            "contributions": {
-              "runtime": {
-                "kind": "absent",
-                "matched": false,
-                "weight": 0.0
-              },
-              "title_exact": {
-                "kind": "conflict",
-                "matched": false,
-                "weight": 0.45
-              },
-              "year": {
-                "kind": "absent",
-                "matched": false,
-                "weight": 0.0
-              }
-            },
-            "director_candidate_normalized": [
-              "jim wynorski"
-            ],
-            "director_conflict": false,
-            "director_overlap": false,
-            "director_source_normalized": [],
-            "director_status": "unavailable",
-            "director_weak_overlap": false,
-            "event_year_relaxed": false,
-            "external_id_exact": false,
-            "hard_conflict": true,
-            "matched_weight": 0.0,
-            "original_title_exact": false,
-            "popularity": 5.1347,
-            "runtime_compatible_max": 3,
-            "runtime_conflict": false,
-            "runtime_conflict_min": 25,
-            "runtime_delta_minutes": null,
-            "runtime_near": false,
-            "runtime_soft": false,
-            "runtime_soft_max": 12,
-            "runtime_status": "unavailable",
-            "search_query": "Die Hard",
-            "search_query_reason": "normalized_title",
-            "search_year_used": null,
-            "title_conflict": true,
-            "title_exact": false,
-            "title_prefix_equivalence": false,
-            "year_conflict": false,
-            "year_evidence": "missing",
-            "year_exact": false,
-            "year_near": false,
-            "year_status": "unavailable"
-          },
-          "title": "Hard to Die",
-          "tmdb_id": 28339,
-          "warnings": [
-            "title_conflict",
-            "year_evidence_absent",
-            "director_unavailable"
-          ]
-        },
-        {
-          "director": null,
-          "original_title": null,
-          "overview_excerpt": "Iconoclastic, take-no-prisoners cop John McClane, finds himself for the first time on foreign soil after traveling to Moscow to help his wayward son Jack - unaware that Jack is really a highly-trained CIA operative out …",
-          "popularity": 9.1188,
-          "poster_path": "/qJ0csDXAVFMsNn0cRcjy6W6PxAK.jpg",
-          "release_year": 2013,
-          "runtime_min": null,
-          "score": 0.0001,
-          "search_query": "Die Hard",
-          "search_query_reason": "normalized_title",
-          "search_year_used": null,
-          "signals": {
-            "available_weight": 0.45,
-            "contributions": {
-              "runtime": {
-                "kind": "absent",
-                "matched": false,
-                "weight": 0.0
-              },
-              "title_exact": {
-                "kind": "conflict",
-                "matched": false,
-                "weight": 0.45
-              },
-              "year": {
-                "kind": "absent",
-                "matched": false,
-                "weight": 0.0
-              }
-            },
-            "director_candidate_normalized": [],
-            "director_conflict": false,
-            "director_overlap": false,
-            "director_source_normalized": [],
-            "director_status": "unavailable",
-            "director_weak_overlap": false,
-            "event_year_relaxed": false,
-            "external_id_exact": false,
-            "hard_conflict": true,
-            "matched_weight": 0.0,
-            "original_title_exact": false,
-            "popularity": 9.1188,
-            "runtime_compatible_max": 3,
-            "runtime_conflict": false,
-            "runtime_conflict_min": 25,
-            "runtime_delta_minutes": null,
-            "runtime_near": false,
-            "runtime_soft": false,
-            "runtime_soft_max": 12,
-            "runtime_status": "unavailable",
-            "search_query": "Die Hard",
-            "search_query_reason": "normalized_title",
-            "search_year_used": null,
-            "title_conflict": true,
-            "title_exact": false,
-            "title_prefix_equivalence": false,
-            "year_conflict": false,
-            "year_evidence": "missing",
-            "year_exact": false,
-            "year_near": false,
-            "year_status": "unavailable"
-          },
-          "title": "A Good Day to Die Hard",
-          "tmdb_id": 47964,
-          "warnings": [
-            "title_conflict",
-            "year_evidence_absent",
-            "director_unavailable"
-          ]
-        }
-      ],
-      "directors_normalized": [],
-      "directors_raw": null,
-      "eligibility": "eligible",
-      "entity_kind": "feature_film",
-      "film_id": "source:wflm:app.promotix.com/events/details/die-hard-tickets",
-      "first_observed_at": null,
-      "identity_type": "source",
-      "last_observed_at": null,
-      "match_confidence": 0.75,
-      "match_method": "fallback",
-      "match_status": "review_required",
-      "normalized_title": "Die Hard",
-      "presentation_labels": [],
-      "provenance": {
-        "source_identity_key": "wflm|id|app.promotix.com/events/details/die-hard-tickets",
-        "tmdb_search_queries": [
-          {
-            "reason": "normalized_title",
-            "title": "Die Hard",
-            "year": null
-          }
-        ]
-      },
-      "runtime_min": null,
-      "signals": {
-        "available_weight": 0.45,
-        "contributions": {
-          "runtime": {
-            "kind": "absent",
-            "matched": false,
-            "weight": 0.0
-          },
-          "title_exact": {
-            "kind": "match",
-            "matched": true,
-            "weight": 0.45
-          },
-          "year": {
-            "kind": "absent",
-            "matched": false,
-            "weight": 0.0
-          }
-        },
-        "director_candidate_normalized": [
-          "john mctiernan"
-        ],
-        "director_conflict": false,
-        "director_overlap": false,
-        "director_source_normalized": [],
-        "director_status": "unavailable",
-        "director_weak_overlap": false,
-        "event_year_relaxed": false,
-        "external_id_exact": false,
-        "hard_conflict": false,
-        "matched_weight": 0.45,
-        "original_title_exact": false,
-        "popularity": 36.9024,
-        "runtime_compatible_max": 3,
-        "runtime_conflict": false,
-        "runtime_conflict_min": 25,
-        "runtime_delta_minutes": null,
-        "runtime_near": false,
-        "runtime_soft": false,
-        "runtime_soft_max": 12,
-        "runtime_status": "unavailable",
-        "search_query": "Die Hard",
-        "search_query_reason": "normalized_title",
-        "search_year_used": null,
-        "title_conflict": false,
-        "title_exact": true,
-        "title_prefix_equivalence": false,
-        "year_conflict": false,
-        "year_evidence": "missing",
-        "year_exact": false,
-        "year_near": false,
-        "year_status": "unavailable"
-      },
-      "source_identities": [
-        {
-          "showtime_film_key": "die-hard",
-          "source": "wflm",
-          "source_film_id": "app.promotix.com/events/details/die-hard-tickets",
-          "source_title": "Die Hard"
-        }
-      ],
-      "tmdb_id": null,
-      "tmdb_original_title": null,
-      "tmdb_overview_excerpt": "High above the city of L.A. a team of terrorists has seized a building, taken hostages, and declared war. One man has manages to escape... An off-duty cop hiding somewhere inside. He's alone, tired... and the only chanc…",
-      "tmdb_poster_path": "/7Bjd8kfmDSOzpmhySpEhkUyK2oH.jpg",
-      "tmdb_release_year": 1988,
-      "tmdb_runtime_min": 132,
-      "tmdb_title": "Die Hard",
-      "top_candidate_margin": 0.0,
-      "warnings": [
-        "year_evidence_absent",
-        "weak_title_only_match",
-        "director_unavailable"
-      ],
-      "year_hint": null,
-      "year_interpretation": {
-        "alternate_search_title": null,
-        "anniversary_year_derived": false,
-        "anniversary_years": null,
-        "applied_alias": null,
-        "applied_alias_id": null,
-        "applied_rules": [
-          "normalized_source_fallback"
-        ],
-        "base_title": "Die Hard",
-        "canonical_year_candidate": null,
-        "event_labels": [],
-        "event_phrase": null,
-        "event_year": null,
-        "event_year_not_canonical": false,
-        "format_tags": [],
-        "presentation_labels": [],
-        "product_year": null,
-        "product_year_weak": false,
-        "program_series": null,
-        "removed_phrases": [],
-        "scoring_year": null,
-        "search_abbreviation": null,
-        "search_year": null,
-        "title_years": [],
-        "warnings": [],
-        "year_confidence": "none",
-        "year_evidence": "missing",
-        "year_mismatch_relaxed": false
-      }
-    },
-    {
-      "auto_confirm_blocked_reason": "weak_title_only_match",
-      "candidates": [
-        {
           "director": "Rob Turner",
           "original_title": null,
           "overview_excerpt": "A young boy is sent to live with relatives when his parents break up. He befriends a dying boy who has an eerie connection with nature.",
@@ -45476,716 +44756,6 @@
           "normalized_source_fallback"
         ],
         "base_title": "Party Monster",
-        "canonical_year_candidate": null,
-        "event_labels": [],
-        "event_phrase": null,
-        "event_year": null,
-        "event_year_not_canonical": false,
-        "format_tags": [],
-        "presentation_labels": [],
-        "product_year": null,
-        "product_year_weak": false,
-        "program_series": null,
-        "removed_phrases": [],
-        "scoring_year": null,
-        "search_abbreviation": null,
-        "search_year": null,
-        "title_years": [],
-        "warnings": [],
-        "year_confidence": "none",
-        "year_evidence": "missing",
-        "year_mismatch_relaxed": false
-      }
-    },
-    {
-      "auto_confirm_blocked_reason": "weak_title_only_match",
-      "candidates": [
-        {
-          "director": "Jan de Bont",
-          "original_title": null,
-          "overview_excerpt": "Tensions run high when a crazed bomber rigs a Los Angeles bus with a device that will kill everyone on board if the vehicle's speed dips below fifty miles per hour.",
-          "popularity": 12.9065,
-          "poster_path": "/82PkCE4R95KhHICUDF7G4Ly2z3l.jpg",
-          "release_year": 1994,
-          "runtime_min": 116,
-          "score": 0.75,
-          "search_query": "Speed",
-          "search_query_reason": "normalized_title",
-          "search_year_used": null,
-          "signals": {
-            "available_weight": 0.45,
-            "contributions": {
-              "runtime": {
-                "kind": "absent",
-                "matched": false,
-                "weight": 0.0
-              },
-              "title_exact": {
-                "kind": "match",
-                "matched": true,
-                "weight": 0.45
-              },
-              "year": {
-                "kind": "absent",
-                "matched": false,
-                "weight": 0.0
-              }
-            },
-            "director_candidate_normalized": [
-              "jan de bont"
-            ],
-            "director_conflict": false,
-            "director_overlap": false,
-            "director_source_normalized": [],
-            "director_status": "unavailable",
-            "director_weak_overlap": false,
-            "event_year_relaxed": false,
-            "external_id_exact": false,
-            "hard_conflict": false,
-            "matched_weight": 0.45,
-            "original_title_exact": false,
-            "popularity": 12.9065,
-            "runtime_compatible_max": 3,
-            "runtime_conflict": false,
-            "runtime_conflict_min": 25,
-            "runtime_delta_minutes": null,
-            "runtime_near": false,
-            "runtime_soft": false,
-            "runtime_soft_max": 12,
-            "runtime_status": "unavailable",
-            "search_query": "Speed",
-            "search_query_reason": "normalized_title",
-            "search_year_used": null,
-            "title_conflict": false,
-            "title_exact": true,
-            "title_prefix_equivalence": false,
-            "year_conflict": false,
-            "year_evidence": "missing",
-            "year_exact": false,
-            "year_near": false,
-            "year_status": "unavailable"
-          },
-          "title": "Speed",
-          "tmdb_id": 1637,
-          "warnings": [
-            "year_evidence_absent",
-            "weak_title_only_match",
-            "director_unavailable"
-          ]
-        },
-        {
-          "director": null,
-          "original_title": null,
-          "overview_excerpt": "Terry is the chief car tester for Emery Motors and Frank is an Engineer. Jane has just been hired to work in publicity. Frank and Terry both want Jane to be their girl. Terry has designed a new carburetor that should br…",
-          "popularity": 1.1147,
-          "poster_path": "/n22vSjDCcD0nr1vJcZh2ILYqtge.jpg",
-          "release_year": 1936,
-          "runtime_min": null,
-          "score": 0.75,
-          "search_query": "Speed",
-          "search_query_reason": "normalized_title",
-          "search_year_used": null,
-          "signals": {
-            "available_weight": 0.45,
-            "contributions": {
-              "runtime": {
-                "kind": "absent",
-                "matched": false,
-                "weight": 0.0
-              },
-              "title_exact": {
-                "kind": "match",
-                "matched": true,
-                "weight": 0.45
-              },
-              "year": {
-                "kind": "absent",
-                "matched": false,
-                "weight": 0.0
-              }
-            },
-            "director_candidate_normalized": [],
-            "director_conflict": false,
-            "director_overlap": false,
-            "director_source_normalized": [],
-            "director_status": "unavailable",
-            "director_weak_overlap": false,
-            "event_year_relaxed": false,
-            "external_id_exact": false,
-            "hard_conflict": false,
-            "matched_weight": 0.45,
-            "original_title_exact": false,
-            "popularity": 1.1147,
-            "runtime_compatible_max": 3,
-            "runtime_conflict": false,
-            "runtime_conflict_min": 25,
-            "runtime_delta_minutes": null,
-            "runtime_near": false,
-            "runtime_soft": false,
-            "runtime_soft_max": 12,
-            "runtime_status": "unavailable",
-            "search_query": "Speed",
-            "search_query_reason": "normalized_title",
-            "search_year_used": null,
-            "title_conflict": false,
-            "title_exact": true,
-            "title_prefix_equivalence": false,
-            "year_conflict": false,
-            "year_evidence": "missing",
-            "year_exact": false,
-            "year_near": false,
-            "year_status": "unavailable"
-          },
-          "title": "Speed",
-          "tmdb_id": 177937,
-          "warnings": [
-            "year_evidence_absent",
-            "weak_title_only_match",
-            "director_unavailable"
-          ]
-        },
-        {
-          "director": "Jan de Bont",
-          "original_title": null,
-          "overview_excerpt": "A disgruntled former employee hijacks the Seabourn Legend cruise liner. Set on a fixed course, without any means of communication and at the mercy of the hijacker, it's up to the one cop on vacation and his soon to be f…",
-          "popularity": 6.594,
-          "poster_path": "/gnK1ocpwUTj24zAktzomOJsD2bu.jpg",
-          "release_year": 1997,
-          "runtime_min": 125,
-          "score": 0.0001,
-          "search_query": "Speed",
-          "search_query_reason": "normalized_title",
-          "search_year_used": null,
-          "signals": {
-            "available_weight": 0.45,
-            "contributions": {
-              "runtime": {
-                "kind": "absent",
-                "matched": false,
-                "weight": 0.0
-              },
-              "title_exact": {
-                "kind": "conflict",
-                "matched": false,
-                "weight": 0.45
-              },
-              "year": {
-                "kind": "absent",
-                "matched": false,
-                "weight": 0.0
-              }
-            },
-            "director_candidate_normalized": [
-              "jan de bont"
-            ],
-            "director_conflict": false,
-            "director_overlap": false,
-            "director_source_normalized": [],
-            "director_status": "unavailable",
-            "director_weak_overlap": false,
-            "event_year_relaxed": false,
-            "external_id_exact": false,
-            "hard_conflict": true,
-            "matched_weight": 0.0,
-            "original_title_exact": false,
-            "popularity": 6.594,
-            "runtime_compatible_max": 3,
-            "runtime_conflict": false,
-            "runtime_conflict_min": 25,
-            "runtime_delta_minutes": null,
-            "runtime_near": false,
-            "runtime_soft": false,
-            "runtime_soft_max": 12,
-            "runtime_status": "unavailable",
-            "search_query": "Speed",
-            "search_query_reason": "normalized_title",
-            "search_year_used": null,
-            "title_conflict": true,
-            "title_exact": false,
-            "title_prefix_equivalence": false,
-            "year_conflict": false,
-            "year_evidence": "missing",
-            "year_exact": false,
-            "year_near": false,
-            "year_status": "unavailable"
-          },
-          "title": "Speed 2: Cruise Control",
-          "tmdb_id": 1639,
-          "warnings": [
-            "title_conflict",
-            "year_evidence_absent",
-            "director_unavailable"
-          ]
-        },
-        {
-          "director": "Lana Wachowski",
-          "original_title": null,
-          "overview_excerpt": "Speed Racer is a young and brilliant racing driver. When corruption in the racing leagues costs his brother his life, Speed must team up with the police and the mysterious Racer X to bring an end to the corruption and c…",
-          "popularity": 7.7775,
-          "poster_path": "/rVNpkV6ksY1hqjkun1WCTxqyK9v.jpg",
-          "release_year": 2008,
-          "runtime_min": 135,
-          "score": 0.0001,
-          "search_query": "Speed",
-          "search_query_reason": "normalized_title",
-          "search_year_used": null,
-          "signals": {
-            "available_weight": 0.45,
-            "contributions": {
-              "runtime": {
-                "kind": "absent",
-                "matched": false,
-                "weight": 0.0
-              },
-              "title_exact": {
-                "kind": "conflict",
-                "matched": false,
-                "weight": 0.45
-              },
-              "year": {
-                "kind": "absent",
-                "matched": false,
-                "weight": 0.0
-              }
-            },
-            "director_candidate_normalized": [
-              "lana wachowski"
-            ],
-            "director_conflict": false,
-            "director_overlap": false,
-            "director_source_normalized": [],
-            "director_status": "unavailable",
-            "director_weak_overlap": false,
-            "event_year_relaxed": false,
-            "external_id_exact": false,
-            "hard_conflict": true,
-            "matched_weight": 0.0,
-            "original_title_exact": false,
-            "popularity": 7.7775,
-            "runtime_compatible_max": 3,
-            "runtime_conflict": false,
-            "runtime_conflict_min": 25,
-            "runtime_delta_minutes": null,
-            "runtime_near": false,
-            "runtime_soft": false,
-            "runtime_soft_max": 12,
-            "runtime_status": "unavailable",
-            "search_query": "Speed",
-            "search_query_reason": "normalized_title",
-            "search_year_used": null,
-            "title_conflict": true,
-            "title_exact": false,
-            "title_prefix_equivalence": false,
-            "year_conflict": false,
-            "year_evidence": "missing",
-            "year_exact": false,
-            "year_near": false,
-            "year_status": "unavailable"
-          },
-          "title": "Speed Racer",
-          "tmdb_id": 7459,
-          "warnings": [
-            "title_conflict",
-            "year_evidence_absent",
-            "director_unavailable"
-          ]
-        },
-        {
-          "director": "Scott Waugh",
-          "original_title": null,
-          "overview_excerpt": "The film revolves around a local street-racer who partners with a rich and arrogant business associate, only to find himself framed by his colleague and sent to prison. After he gets out, he joins a New York-to-Los Ange…",
-          "popularity": 6.8644,
-          "poster_path": "/4ktdbrhCnAoDGLW36afjB717Sa.jpg",
-          "release_year": 2014,
-          "runtime_min": 132,
-          "score": 0.0001,
-          "search_query": "Speed",
-          "search_query_reason": "normalized_title",
-          "search_year_used": null,
-          "signals": {
-            "available_weight": 0.45,
-            "contributions": {
-              "runtime": {
-                "kind": "absent",
-                "matched": false,
-                "weight": 0.0
-              },
-              "title_exact": {
-                "kind": "conflict",
-                "matched": false,
-                "weight": 0.45
-              },
-              "year": {
-                "kind": "absent",
-                "matched": false,
-                "weight": 0.0
-              }
-            },
-            "director_candidate_normalized": [
-              "scott waugh"
-            ],
-            "director_conflict": false,
-            "director_overlap": false,
-            "director_source_normalized": [],
-            "director_status": "unavailable",
-            "director_weak_overlap": false,
-            "event_year_relaxed": false,
-            "external_id_exact": false,
-            "hard_conflict": true,
-            "matched_weight": 0.0,
-            "original_title_exact": false,
-            "popularity": 6.8644,
-            "runtime_compatible_max": 3,
-            "runtime_conflict": false,
-            "runtime_conflict_min": 25,
-            "runtime_delta_minutes": null,
-            "runtime_near": false,
-            "runtime_soft": false,
-            "runtime_soft_max": 12,
-            "runtime_status": "unavailable",
-            "search_query": "Speed",
-            "search_query_reason": "normalized_title",
-            "search_year_used": null,
-            "title_conflict": true,
-            "title_exact": false,
-            "title_prefix_equivalence": false,
-            "year_conflict": false,
-            "year_evidence": "missing",
-            "year_exact": false,
-            "year_near": false,
-            "year_status": "unavailable"
-          },
-          "title": "Need for Speed",
-          "tmdb_id": 136797,
-          "warnings": [
-            "title_conflict",
-            "year_evidence_absent",
-            "director_unavailable"
-          ]
-        },
-        {
-          "director": null,
-          "original_title": null,
-          "overview_excerpt": "An illegal race that takes place over the United States and nothing will stop this bunch of racers except for the occasional cop or a damsel in distress. Jackie Chan's car is not in this one, but many new cars make up f…",
-          "popularity": 2.1007,
-          "poster_path": "/cmAgnjrH7TlKjYUpS9NMGMlbkre.jpg",
-          "release_year": 1989,
-          "runtime_min": null,
-          "score": 0.0,
-          "search_query": "Speed",
-          "search_query_reason": "normalized_title",
-          "search_year_used": null,
-          "signals": {
-            "available_weight": 0.45,
-            "contributions": {
-              "runtime": {
-                "kind": "absent",
-                "matched": false,
-                "weight": 0.0
-              },
-              "title_exact": {
-                "kind": "conflict",
-                "matched": false,
-                "weight": 0.45
-              },
-              "year": {
-                "kind": "absent",
-                "matched": false,
-                "weight": 0.0
-              }
-            },
-            "director_candidate_normalized": [],
-            "director_conflict": false,
-            "director_overlap": false,
-            "director_source_normalized": [],
-            "director_status": "unavailable",
-            "director_weak_overlap": false,
-            "event_year_relaxed": false,
-            "external_id_exact": false,
-            "hard_conflict": true,
-            "matched_weight": 0.0,
-            "original_title_exact": false,
-            "popularity": 2.1007,
-            "runtime_compatible_max": 3,
-            "runtime_conflict": false,
-            "runtime_conflict_min": 25,
-            "runtime_delta_minutes": null,
-            "runtime_near": false,
-            "runtime_soft": false,
-            "runtime_soft_max": 12,
-            "runtime_status": "unavailable",
-            "search_query": "Speed",
-            "search_query_reason": "normalized_title",
-            "search_year_used": null,
-            "title_conflict": true,
-            "title_exact": false,
-            "title_prefix_equivalence": false,
-            "year_conflict": false,
-            "year_evidence": "missing",
-            "year_exact": false,
-            "year_near": false,
-            "year_status": "unavailable"
-          },
-          "title": "Speed Zone",
-          "tmdb_id": 12236,
-          "warnings": [
-            "title_conflict",
-            "year_evidence_absent",
-            "director_unavailable"
-          ]
-        },
-        {
-          "director": null,
-          "original_title": "À fond",
-          "overview_excerpt": "A family together with their grandpa go on a vacation, when their new car won't stop and it nearly escapes crashing into a hundred cars.",
-          "popularity": 2.5731,
-          "poster_path": "/hrExpoA2E2bCrSZ6VPWHHdzY2y.jpg",
-          "release_year": 2016,
-          "runtime_min": null,
-          "score": 0.0,
-          "search_query": "Speed",
-          "search_query_reason": "normalized_title",
-          "search_year_used": null,
-          "signals": {
-            "available_weight": 0.45,
-            "contributions": {
-              "runtime": {
-                "kind": "absent",
-                "matched": false,
-                "weight": 0.0
-              },
-              "title_exact": {
-                "kind": "conflict",
-                "matched": false,
-                "weight": 0.45
-              },
-              "year": {
-                "kind": "absent",
-                "matched": false,
-                "weight": 0.0
-              }
-            },
-            "director_candidate_normalized": [],
-            "director_conflict": false,
-            "director_overlap": false,
-            "director_source_normalized": [],
-            "director_status": "unavailable",
-            "director_weak_overlap": false,
-            "event_year_relaxed": false,
-            "external_id_exact": false,
-            "hard_conflict": true,
-            "matched_weight": 0.0,
-            "original_title_exact": false,
-            "popularity": 2.5731,
-            "runtime_compatible_max": 3,
-            "runtime_conflict": false,
-            "runtime_conflict_min": 25,
-            "runtime_delta_minutes": null,
-            "runtime_near": false,
-            "runtime_soft": false,
-            "runtime_soft_max": 12,
-            "runtime_status": "unavailable",
-            "search_query": "Speed",
-            "search_query_reason": "normalized_title",
-            "search_year_used": null,
-            "title_conflict": true,
-            "title_exact": false,
-            "title_prefix_equivalence": false,
-            "year_conflict": false,
-            "year_evidence": "missing",
-            "year_exact": false,
-            "year_near": false,
-            "year_status": "unavailable"
-          },
-          "title": "Full Speed",
-          "tmdb_id": 382598,
-          "warnings": [
-            "title_conflict",
-            "year_evidence_absent",
-            "director_unavailable"
-          ]
-        },
-        {
-          "director": null,
-          "original_title": null,
-          "overview_excerpt": "Speedboat racing champion and multimillionaire Ben Aronoff leads a double life that lands him in trouble with the law and drug lords.",
-          "popularity": 2.1318,
-          "poster_path": "/f4p18CwxidvznZYMA6m4qv5FCvp.jpg",
-          "release_year": 2018,
-          "runtime_min": null,
-          "score": 0.0,
-          "search_query": "Speed",
-          "search_query_reason": "normalized_title",
-          "search_year_used": null,
-          "signals": {
-            "available_weight": 0.45,
-            "contributions": {
-              "runtime": {
-                "kind": "absent",
-                "matched": false,
-                "weight": 0.0
-              },
-              "title_exact": {
-                "kind": "conflict",
-                "matched": false,
-                "weight": 0.45
-              },
-              "year": {
-                "kind": "absent",
-                "matched": false,
-                "weight": 0.0
-              }
-            },
-            "director_candidate_normalized": [],
-            "director_conflict": false,
-            "director_overlap": false,
-            "director_source_normalized": [],
-            "director_status": "unavailable",
-            "director_weak_overlap": false,
-            "event_year_relaxed": false,
-            "external_id_exact": false,
-            "hard_conflict": true,
-            "matched_weight": 0.0,
-            "original_title_exact": false,
-            "popularity": 2.1318,
-            "runtime_compatible_max": 3,
-            "runtime_conflict": false,
-            "runtime_conflict_min": 25,
-            "runtime_delta_minutes": null,
-            "runtime_near": false,
-            "runtime_soft": false,
-            "runtime_soft_max": 12,
-            "runtime_status": "unavailable",
-            "search_query": "Speed",
-            "search_query_reason": "normalized_title",
-            "search_year_used": null,
-            "title_conflict": true,
-            "title_exact": false,
-            "title_prefix_equivalence": false,
-            "year_conflict": false,
-            "year_evidence": "missing",
-            "year_exact": false,
-            "year_near": false,
-            "year_status": "unavailable"
-          },
-          "title": "Speed Kills",
-          "tmdb_id": 466411,
-          "warnings": [
-            "title_conflict",
-            "year_evidence_absent",
-            "director_unavailable"
-          ]
-        }
-      ],
-      "directors_normalized": [],
-      "directors_raw": null,
-      "eligibility": "eligible",
-      "entity_kind": "feature_film",
-      "film_id": "source:wflm:app.promotix.com/events/details/speed-tickets",
-      "first_observed_at": null,
-      "identity_type": "source",
-      "last_observed_at": null,
-      "match_confidence": 0.75,
-      "match_method": "fallback",
-      "match_status": "review_required",
-      "normalized_title": "Speed",
-      "presentation_labels": [],
-      "provenance": {
-        "source_identity_key": "wflm|id|app.promotix.com/events/details/speed-tickets",
-        "tmdb_search_queries": [
-          {
-            "reason": "normalized_title",
-            "title": "Speed",
-            "year": null
-          }
-        ]
-      },
-      "runtime_min": null,
-      "signals": {
-        "available_weight": 0.45,
-        "contributions": {
-          "runtime": {
-            "kind": "absent",
-            "matched": false,
-            "weight": 0.0
-          },
-          "title_exact": {
-            "kind": "match",
-            "matched": true,
-            "weight": 0.45
-          },
-          "year": {
-            "kind": "absent",
-            "matched": false,
-            "weight": 0.0
-          }
-        },
-        "director_candidate_normalized": [
-          "jan de bont"
-        ],
-        "director_conflict": false,
-        "director_overlap": false,
-        "director_source_normalized": [],
-        "director_status": "unavailable",
-        "director_weak_overlap": false,
-        "event_year_relaxed": false,
-        "external_id_exact": false,
-        "hard_conflict": false,
-        "matched_weight": 0.45,
-        "original_title_exact": false,
-        "popularity": 12.9065,
-        "runtime_compatible_max": 3,
-        "runtime_conflict": false,
-        "runtime_conflict_min": 25,
-        "runtime_delta_minutes": null,
-        "runtime_near": false,
-        "runtime_soft": false,
-        "runtime_soft_max": 12,
-        "runtime_status": "unavailable",
-        "search_query": "Speed",
-        "search_query_reason": "normalized_title",
-        "search_year_used": null,
-        "title_conflict": false,
-        "title_exact": true,
-        "title_prefix_equivalence": false,
-        "year_conflict": false,
-        "year_evidence": "missing",
-        "year_exact": false,
-        "year_near": false,
-        "year_status": "unavailable"
-      },
-      "source_identities": [
-        {
-          "showtime_film_key": "speed",
-          "source": "wflm",
-          "source_film_id": "app.promotix.com/events/details/speed-tickets",
-          "source_title": "Speed"
-        }
-      ],
-      "tmdb_id": null,
-      "tmdb_original_title": null,
-      "tmdb_overview_excerpt": "Tensions run high when a crazed bomber rigs a Los Angeles bus with a device that will kill everyone on board if the vehicle's speed dips below fifty miles per hour.",
-      "tmdb_poster_path": "/82PkCE4R95KhHICUDF7G4Ly2z3l.jpg",
-      "tmdb_release_year": 1994,
-      "tmdb_runtime_min": 116,
-      "tmdb_title": "Speed",
-      "top_candidate_margin": 0.0,
-      "warnings": [
-        "year_evidence_absent",
-        "weak_title_only_match",
-        "director_unavailable"
-      ],
-      "year_hint": null,
-      "year_interpretation": {
-        "alternate_search_title": null,
-        "anniversary_year_derived": false,
-        "anniversary_years": null,
-        "applied_alias": null,
-        "applied_alias_id": null,
-        "applied_rules": [
-          "normalized_source_fallback"
-        ],
-        "base_title": "Speed",
         "canonical_year_candidate": null,
         "event_labels": [],
         "event_phrase": null,
@@ -48312,6 +46882,6 @@
       }
     }
   ],
-  "generated_at": "2026-12-25T14:23:14+00:00",
+  "generated_at": "2026-12-26T13:51:52+00:00",
   "schema_version": "1.0.0"
 }
