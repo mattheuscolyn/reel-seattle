@@ -48,6 +48,7 @@ GI_PARTNER_THEATER_IDS = frozenset(
         "central-cinema",
         "the-beacon",
         "the-egyptian",
+        "grand-illusion-varsity",
     }
 )
 
@@ -64,6 +65,7 @@ THEATER_DISPLAY_NAMES = {
     "central-cinema": "Central Cinema",
     "the-beacon": "The Beacon",
     "the-egyptian": "The Egyptian Theater",
+    "grand-illusion-varsity": "Grand Illusion at the Varsity",
 }
 
 
