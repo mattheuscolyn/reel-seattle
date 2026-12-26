@@ -76,6 +76,26 @@ def test_429_retry_then_success():
     assert states["n"] == 2
 
 
+@pytest.mark.parametrize("status", [0, 200])
+def test_malformed_response_retries_then_succeeds(status):
+    results = iter([(status, None, "Unterminated string"), (200, {"id": 5}, None)])
+    waits = []
+    auth = resolve_tmdb_auth(environ={"TMDB_API_KEY": "k"})
+    client = TmdbClient(auth, fetch_json=lambda *_: next(results), sleep_fn=waits.append)
+    assert client.movie_details(5) == {"id": 5}
+    assert waits == [0.5]
+
+
+def test_invalid_payload_retries_are_bounded_and_auth_errors_not_retried():
+    auth = resolve_tmdb_auth(environ={"TMDB_API_KEY": "k"})
+    for status, expected_waits in [(0, [0.5, 1.0]), (401, [])]:
+        waits = []
+        client = TmdbClient(auth, fetch_json=lambda *_: (status, None, "failed"), sleep_fn=waits.append)
+        with pytest.raises(RuntimeError, match="failed"):
+            client.movie_details(5)
+        assert waits == expected_waits
+
+
 def test_sanitize_and_leak_guard():
     assert "redacted" in (sanitize_error_message("Authorization: Bearer abcdef") or "")
     with pytest.raises(ValueError):

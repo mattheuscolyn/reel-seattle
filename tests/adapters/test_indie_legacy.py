@@ -121,6 +121,7 @@ def test_webscrapetheaters_wrapper_collects_fixture_records(monkeypatch):
     monkeypatch.setattr("webscrapetheaters.fetch_anderson_school", fake_added)
     monkeypatch.setattr("webscrapetheaters.fetch_stg", fake_added)
     monkeypatch.setattr("webscrapetheaters.fetch_majestic_bay", fake_added)
+    monkeypatch.setattr("webscrapetheaters.fetch_wflm", fake_added)
 
     context = FetchContext(
         run_date=date(2026, 6, 26),
@@ -136,7 +137,7 @@ def test_webscrapetheaters_wrapper_collects_fixture_records(monkeypatch):
     assert nwff_result is not None
     assert central_result is not None
     assert gi_result is None or gi_result is not None
-    assert set(added) == {"tasveer", "anderson_school", "stg", "majestic_bay"}
+    assert set(added) == {"tasveer", "anderson_school", "stg", "majestic_bay", "wflm"}
     assert len(records) >= 3
     theaters = {record.theater_name_raw for record in records}
     assert "SIFF Cinema Uptown" in theaters
