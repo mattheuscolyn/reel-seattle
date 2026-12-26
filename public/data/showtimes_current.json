@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-26T13:10:06-08:00",
+  "generated_at": "2026-12-26T13:38:02-08:00",
   "timezone": "America/Los_Angeles",
   "window": {
     "start_date": "2026-12-26",
@@ -11,6 +11,7 @@
     "anderson_school",
     "beacon",
     "central_cinema",
+    "grand_illusion",
     "majestic_bay",
     "nwff",
     "siff",
@@ -54,11 +55,11 @@
       "last_successful_run": "2026-12-26"
     },
     "grand_illusion": {
-      "status": "stale",
-      "showtime_count": 0,
-      "film_count": 0,
-      "theater_count": 0,
-      "last_successful_run": "2026-12-20"
+      "status": "success",
+      "showtime_count": 3,
+      "film_count": 3,
+      "theater_count": 1,
+      "last_successful_run": "2026-12-26"
     },
     "tasveer": {
       "status": "success",
@@ -97,9 +98,9 @@
     }
   },
   "stats": {
-    "showtime_count": 6195,
-    "film_count": 177,
-    "theater_count": 17
+    "showtime_count": 6198,
+    "film_count": 180,
+    "theater_count": 18
   },
   "theaters": [
     {
@@ -205,6 +206,23 @@
       "type": "indie",
       "city": "Seattle",
       "neighborhood": "Central District",
+      "timezone": "America/Los_Angeles"
+    },
+    {
+      "id": "grand-illusion-varsity",
+      "name": "Grand Illusion at the Varsity",
+      "aliases": [
+        "Grand Illusion’s new home!",
+        "Grand Illusion's new home!",
+        "Varsity Theatre",
+        "Varsity Theater",
+        "Grand Illusion at the Varsity Theatre"
+      ],
+      "source": "grand_illusion",
+      "enabled": true,
+      "type": "indie",
+      "city": "Seattle",
+      "neighborhood": "University District",
       "timezone": "America/Los_Angeles"
     },
     {
@@ -950,6 +968,19 @@
       "is_special_screening": false,
       "source_film_id": "84449",
       "film_id": "tmdb:1391239",
+      "content_classification": null
+    },
+    {
+      "showtime_film_key": "der-todesking",
+      "title": "Der Todesking",
+      "runtime_min": 80,
+      "poster_url": "https://grandillusioncinema.org/wp-content/uploads/2026/12/2027_jorg_buttgereit_11x17_v02_a.jpg",
+      "parent_film_key": "der-todesking",
+      "parent_display_title": "Der Todesking",
+      "screening_variant_type": "none",
+      "is_special_screening": false,
+      "source_film_id": "der-todesking",
+      "film_id": null,
       "content_classification": null
     },
     {
@@ -1811,6 +1842,19 @@
       "content_classification": null
     },
     {
+      "showtime_film_key": "nekromantik-and-nekromantik-2-double-feature",
+      "title": "Nekromantik and Nekromantik 2 double feature",
+      "runtime_min": 180,
+      "poster_url": "https://grandillusioncinema.org/wp-content/uploads/2026/12/2027_jorg_buttgereit_11x17_v02_a-1.jpg",
+      "parent_film_key": "nekromantik-and-nekromantik-2-double-feature",
+      "parent_display_title": "Nekromantik and Nekromantik 2 double feature",
+      "screening_variant_type": "double_feature",
+      "is_special_screening": true,
+      "source_film_id": "nekromantik-and-nekromantik-2-double-feature",
+      "film_id": null,
+      "content_classification": null
+    },
+    {
       "showtime_film_key": "newtok",
       "title": "Newtok",
       "runtime_min": 93,
@@ -2237,6 +2281,19 @@
       "is_special_screening": false,
       "source_film_id": "safe-in-hell",
       "film_id": "tmdb:82397",
+      "content_classification": null
+    },
+    {
+      "showtime_film_key": "schramm",
+      "title": "Schramm",
+      "runtime_min": 65,
+      "poster_url": "https://grandillusioncinema.org/wp-content/uploads/2026/12/2027_jorg_buttgereit_11x17_v02_a-2.jpg",
+      "parent_film_key": "schramm",
+      "parent_display_title": "Schramm",
+      "screening_variant_type": "none",
+      "is_special_screening": false,
+      "source_film_id": "schramm",
+      "film_id": null,
       "content_classification": null
     },
     {
@@ -8858,7 +8915,7 @@
       "film_title": "Jumanji: Open World",
       "runtime_min": 126,
       "poster_url": "https://amc-theatres-res.cloudinary.com/v1792422460/amc-cdn/content/general/q6wpkur7pebq0apo40r1.jpg",
-      "status": "active",
+      "status": "sold_out",
       "format_tags": [
         "closed-caption",
         "audio-description"
@@ -250567,6 +250624,163 @@
       "parent_display_title": "F For Fake",
       "screening_variant_type": "none",
       "is_special_screening": false
+    },
+    {
+      "id": "56d76a97a4ccbf33",
+      "date": "2027-02-16",
+      "time": "19:00",
+      "time_display": "7:00 PM",
+      "theater_id": "grand-illusion-varsity",
+      "showtime_film_key": "nekromantik-and-nekromantik-2-double-feature",
+      "film_title": "Nekromantik and Nekromantik 2 double feature",
+      "runtime_min": 180,
+      "poster_url": "https://grandillusioncinema.org/wp-content/uploads/2026/12/2027_jorg_buttgereit_11x17_v02_a-1.jpg",
+      "status": "active",
+      "format_tags": [],
+      "ticket_url": "https://prod5.agileticketing.net/websales/pages/info.aspx?evtinfo=679071~db6ae971-a7a0-4ce7-8336-1f487b58723c&",
+      "source": "grand_illusion",
+      "source_film_id": "nekromantik-and-nekromantik-2-double-feature",
+      "source_title": "Nekromantik and Nekromantik 2 double feature",
+      "identity_title": null,
+      "release_year": null,
+      "program_series": null,
+      "source_showtime_id": null,
+      "attributes": {
+        "presenters": [
+          {
+            "id": "grand-illusion",
+            "name": "Grand Illusion Cinema",
+            "source_url": "https://grandillusioncinema.org/film/nekromantik-and-nekromantik-2-double-feature/"
+          }
+        ],
+        "program_url": "https://grandillusioncinema.org/film/nekromantik-and-nekromantik-2-double-feature/",
+        "presenter_id": "grand-illusion",
+        "source_occurrence_id": "nekromantik-and-nekromantik-2-double-feature|grand-illusion-varsity|2027-02-16|19:00",
+        "ticket_url": "https://prod5.agileticketing.net/websales/pages/info.aspx?evtinfo=679071~db6ae971-a7a0-4ce7-8336-1f487b58723c&",
+        "source_url": "https://grandillusioncinema.org/film/nekromantik-and-nekromantik-2-double-feature/"
+      },
+      "special_event": {
+        "is_special_event": false,
+        "types": [],
+        "labels": [],
+        "confidence": null,
+        "evidence": [
+          {
+            "kind": "title_double_feature_or_marathon",
+            "signal": "double_feature",
+            "detail": "double feature",
+            "confidence": "medium"
+          }
+        ],
+        "audit_signals": [
+          "double_feature"
+        ]
+      },
+      "first_seen_at": "2026-12-26",
+      "last_seen_at": "2026-12-26",
+      "parent_film_key": "nekromantik-and-nekromantik-2-double-feature",
+      "parent_display_title": "Nekromantik and Nekromantik 2 double feature",
+      "screening_variant_type": "double_feature",
+      "is_special_screening": true,
+      "performance_id": "xsrc:grand-illusion:d52a8a3e8066b911"
+    },
+    {
+      "id": "6ecb5e228af482f3",
+      "date": "2027-02-17",
+      "time": "19:00",
+      "time_display": "7:00 PM",
+      "theater_id": "grand-illusion-varsity",
+      "showtime_film_key": "der-todesking",
+      "film_title": "Der Todesking",
+      "runtime_min": 80,
+      "poster_url": "https://grandillusioncinema.org/wp-content/uploads/2026/12/2027_jorg_buttgereit_11x17_v02_a.jpg",
+      "status": "active",
+      "format_tags": [],
+      "ticket_url": "https://prod5.agileticketing.net/websales/pages/info.aspx?evtinfo=679097~db6ae971-a7a0-4ce7-8336-1f487b58723c&",
+      "source": "grand_illusion",
+      "source_film_id": "der-todesking",
+      "source_title": "Der Todesking",
+      "identity_title": null,
+      "release_year": 1990,
+      "program_series": null,
+      "source_showtime_id": null,
+      "attributes": {
+        "presenters": [
+          {
+            "id": "grand-illusion",
+            "name": "Grand Illusion Cinema",
+            "source_url": "https://grandillusioncinema.org/film/der-todesking/"
+          }
+        ],
+        "program_url": "https://grandillusioncinema.org/film/der-todesking/",
+        "presenter_id": "grand-illusion",
+        "source_occurrence_id": "der-todesking|grand-illusion-varsity|2027-02-17|19:00",
+        "ticket_url": "https://prod5.agileticketing.net/websales/pages/info.aspx?evtinfo=679097~db6ae971-a7a0-4ce7-8336-1f487b58723c&",
+        "source_url": "https://grandillusioncinema.org/film/der-todesking/"
+      },
+      "special_event": {
+        "is_special_event": false,
+        "types": [],
+        "labels": [],
+        "confidence": null,
+        "evidence": []
+      },
+      "first_seen_at": "2026-12-26",
+      "last_seen_at": "2026-12-26",
+      "parent_film_key": "der-todesking",
+      "parent_display_title": "Der Todesking",
+      "screening_variant_type": "none",
+      "is_special_screening": false,
+      "performance_id": "xsrc:grand-illusion:c9414d6f960df79c"
+    },
+    {
+      "id": "bb97bc8c151e56a6",
+      "date": "2027-02-17",
+      "time": "21:30",
+      "time_display": "9:30 PM",
+      "theater_id": "grand-illusion-varsity",
+      "showtime_film_key": "schramm",
+      "film_title": "Schramm",
+      "runtime_min": 65,
+      "poster_url": "https://grandillusioncinema.org/wp-content/uploads/2026/12/2027_jorg_buttgereit_11x17_v02_a-2.jpg",
+      "status": "active",
+      "format_tags": [],
+      "ticket_url": "https://prod5.agileticketing.net/websales/pages/info.aspx?evtinfo=679100~db6ae971-a7a0-4ce7-8336-1f487b58723c&",
+      "source": "grand_illusion",
+      "source_film_id": "schramm",
+      "source_title": "Schramm",
+      "identity_title": null,
+      "release_year": 1993,
+      "program_series": null,
+      "source_showtime_id": null,
+      "attributes": {
+        "presenters": [
+          {
+            "id": "grand-illusion",
+            "name": "Grand Illusion Cinema",
+            "source_url": "https://grandillusioncinema.org/film/schramm/"
+          }
+        ],
+        "program_url": "https://grandillusioncinema.org/film/schramm/",
+        "presenter_id": "grand-illusion",
+        "source_occurrence_id": "schramm|grand-illusion-varsity|2027-02-17|21:30",
+        "ticket_url": "https://prod5.agileticketing.net/websales/pages/info.aspx?evtinfo=679100~db6ae971-a7a0-4ce7-8336-1f487b58723c&",
+        "source_url": "https://grandillusioncinema.org/film/schramm/"
+      },
+      "special_event": {
+        "is_special_event": false,
+        "types": [],
+        "labels": [],
+        "confidence": null,
+        "evidence": []
+      },
+      "first_seen_at": "2026-12-26",
+      "last_seen_at": "2026-12-26",
+      "parent_film_key": "schramm",
+      "parent_display_title": "Schramm",
+      "screening_variant_type": "none",
+      "is_special_screening": false,
+      "performance_id": "xsrc:grand-illusion:8495194715adab09"
     }
   ]
 }

@@ -1,13 +1,13 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-26T13:20:32-08:00",
+  "generated_at": "2026-12-26T13:49:02-08:00",
   "audit_kind": "film_pipeline_source_metadata",
   "logs_dir": "data/daily_logs",
   "sources": {
     "amc": {
       "status": "ok",
       "latest_log": "data/daily_logs/2026-12-26_amc.json",
-      "generated_at": "2026-12-26T13:09:40-08:00",
+      "generated_at": "2026-12-26T13:37:18-08:00",
       "record_count": 5608,
       "malformed_record_count": 0,
       "warning_count": 0,
@@ -853,7 +853,7 @@
     "siff": {
       "status": "ok",
       "latest_log": "data/daily_logs/2026-12-26_siff.json",
-      "generated_at": "2026-12-26T13:09:11-08:00",
+      "generated_at": "2026-12-26T13:36:42-08:00",
       "record_count": 222,
       "malformed_record_count": 0,
       "warning_count": 8,
@@ -1511,7 +1511,7 @@
     "beacon": {
       "status": "ok",
       "latest_log": "data/daily_logs/2026-12-26_beacon.json",
-      "generated_at": "2026-12-26T13:09:11-08:00",
+      "generated_at": "2026-12-26T13:36:42-08:00",
       "record_count": 66,
       "malformed_record_count": 0,
       "warning_count": 0,
@@ -2169,7 +2169,7 @@
     "nwff": {
       "status": "ok",
       "latest_log": "data/daily_logs/2026-12-26_nwff.json",
-      "generated_at": "2026-12-26T13:07:58-08:00",
+      "generated_at": "2026-12-26T13:35:18-08:00",
       "record_count": 89,
       "malformed_record_count": 0,
       "warning_count": 0,
@@ -2802,7 +2802,7 @@
     "central_cinema": {
       "status": "ok",
       "latest_log": "data/daily_logs/2026-12-26_central_cinema.json",
-      "generated_at": "2026-12-26T13:08:17-08:00",
+      "generated_at": "2026-12-26T13:35:35-08:00",
       "record_count": 4,
       "malformed_record_count": 0,
       "warning_count": 0,
@@ -2895,25 +2895,25 @@
     "grand_illusion": {
       "status": "ok",
       "latest_log": "data/daily_logs/2026-12-26_grand_illusion.json",
-      "generated_at": "2026-12-26T13:08:33-08:00",
-      "record_count": 0,
+      "generated_at": "2026-12-26T13:35:55-08:00",
+      "record_count": 3,
       "malformed_record_count": 0,
       "warning_count": 0,
-      "error_count": 3,
-      "source_identity_count": 0,
-      "eligible_feature_count": 0,
+      "error_count": 0,
+      "source_identity_count": 3,
+      "eligible_feature_count": 2,
       "title": {
-        "with_title": 0,
+        "with_title": 3,
         "missing": 0
       },
       "runtime": {
-        "eligible_features_with_runtime": 0,
+        "eligible_features_with_runtime": 2,
         "eligible_features_missing_runtime": 0,
         "missing_feature_samples": []
       },
       "release_year": {
         "strategy": "source_page_when_published",
-        "eligible_features_with_year": 0,
+        "eligible_features_with_year": 2,
         "eligible_features_missing_year": 0,
         "missing_feature_samples": []
       },
@@ -2927,13 +2927,65 @@
         "identity_count": 0,
         "samples": []
       },
-      "entity_kind_counts": {},
-      "identities": []
+      "entity_kind_counts": {
+        "double_feature": 1,
+        "feature_film": 2
+      },
+      "identities": [
+        {
+          "source_identity_key": "id:der-todesking",
+          "source_title": "Der Todesking",
+          "adapter_identity_title": null,
+          "matcher_title": "Der Todesking",
+          "program_series": null,
+          "runtime_min": 80,
+          "release_year": 1990,
+          "eligibility": "eligible",
+          "entity_kind": "feature_film",
+          "adapter_cleanup": false,
+          "matcher_cleanup": false,
+          "normalization_rules": [
+            "normalized_source_fallback"
+          ]
+        },
+        {
+          "source_identity_key": "id:nekromantik-and-nekromantik-2-double-feature",
+          "source_title": "Nekromantik and Nekromantik 2 double feature",
+          "adapter_identity_title": null,
+          "matcher_title": "Nekromantik and Nekromantik 2 double feature",
+          "program_series": null,
+          "runtime_min": 180,
+          "release_year": null,
+          "eligibility": "non_film",
+          "entity_kind": "double_feature",
+          "adapter_cleanup": false,
+          "matcher_cleanup": false,
+          "normalization_rules": [
+            "normalized_source_fallback"
+          ]
+        },
+        {
+          "source_identity_key": "id:schramm",
+          "source_title": "Schramm",
+          "adapter_identity_title": null,
+          "matcher_title": "Schramm",
+          "program_series": null,
+          "runtime_min": 65,
+          "release_year": 1993,
+          "eligibility": "eligible",
+          "entity_kind": "feature_film",
+          "adapter_cleanup": false,
+          "matcher_cleanup": false,
+          "normalization_rules": [
+            "normalized_source_fallback"
+          ]
+        }
+      ]
     },
     "tasveer": {
       "status": "ok",
       "latest_log": "data/daily_logs/2026-12-26_tasveer.json",
-      "generated_at": "2026-12-26T13:08:33-08:00",
+      "generated_at": "2026-12-26T13:35:55-08:00",
       "record_count": 39,
       "malformed_record_count": 0,
       "warning_count": 0,
@@ -3372,7 +3424,7 @@
     "majestic_bay": {
       "status": "ok",
       "latest_log": "data/daily_logs/2026-12-26_majestic_bay.json",
-      "generated_at": "2026-12-26T13:09:11-08:00",
+      "generated_at": "2026-12-26T13:36:41-08:00",
       "record_count": 121,
       "malformed_record_count": 0,
       "warning_count": 0,
@@ -3584,7 +3636,7 @@
     "wflm": {
       "status": "ok",
       "latest_log": "data/daily_logs/2026-12-26_wflm.json",
-      "generated_at": "2026-12-26T13:09:11-08:00",
+      "generated_at": "2026-12-26T13:36:42-08:00",
       "record_count": 31,
       "malformed_record_count": 0,
       "warning_count": 3,
