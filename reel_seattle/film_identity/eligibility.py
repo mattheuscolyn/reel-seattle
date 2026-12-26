@@ -149,6 +149,9 @@ def classify_eligibility(
         reasons.append("source_non_film_program")
     if source == "amc" and folded_title in _AMC_NON_FILM_PROGRAM_TITLES:
         reasons.append("source_non_film_program")
+    if source == "wflm" and folded_title == "nirvanna the band the show (seasons 1 & 2)":
+        # A recurring TV-episode program, not the separately booked feature.
+        reasons.append("source_non_film_program")
     if (
         source == "beacon"
         and folded_title in _BEACON_MULTI_FILM_PROGRAM_TITLES
