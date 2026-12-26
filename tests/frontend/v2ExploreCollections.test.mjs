@@ -571,16 +571,19 @@ test('real collections_current.json default list is much smaller than the archiv
   );
   const loaded = await loadCollectionsCurrent({ artifact: raw });
   assert.equal(loaded.status, 'ready');
-  const index = composeCollectionsIndex(loaded.artifact, {
-    now: NOW,
-  });
-  assert.ok(index.totalArtifactCount >= 90);
+  // The published artifact changes daily; evaluate it at its own timestamp.
+  // The Nouvelles Femmes label and visibility assertions above use a fixed fixture.
+  const now = new Date(raw.generated_at);
+  assert.ok(Number.isFinite(now.getTime()));
+  const index = composeCollectionsIndex(loaded.artifact, { now });
+  assert.equal(index.totalArtifactCount, raw.collections.length);
+  assert.ok(index.totalArtifactCount > 0);
   assert.ok(index.collections.length < index.totalArtifactCount);
   assert.ok(index.collections.length <= 40);
-  const nf = index.collections.find(
-    (row) => row.collectionId === 'siff:nouvelles-femmes',
-  );
-  assert.ok(nf);
-  assert.equal(nf.sourceLabel, 'SIFF');
-  assert.equal(nf.typeLabel, 'Series');
+  const labels = { siff: 'SIFF', beacon: 'The Beacon', nwff: 'NW Film Forum' };
+  for (const row of index.collections) {
+    assert.ok(raw.collections.some((item) => item.collectionId === row.collectionId));
+    assert.equal(row.sourceLabel, labels[row.source]);
+    assert.ok(row.typeLabel);
+  }
 });
