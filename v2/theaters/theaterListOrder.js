@@ -17,6 +17,7 @@ const VENUE_POINTS = Object.freeze({
   'siff-cinema-uptown': [47.62345, -122.35681], // 511 QUEEN ANNE AVE N
   'siff-film-center': [47.62321, -122.35457], // 167 REPUBLICAN ST
   'the-egyptian': [47.61517, -122.32200], // 805 E PINE ST
+  'grand-illusion-varsity': [47.66060, -122.31323], // 4329 UNIVERSITY WAY NE, Census Geocoder
   'the-beacon': [47.56403, -122.28826], // 4405 RAINIER AVE S
   'northwest-film-forum': [47.61431, -122.31693], // 1515 12TH AVE
   'central-cinema': [47.61309, -122.30503], // 1411 21ST AVE
