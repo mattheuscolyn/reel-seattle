@@ -6,11 +6,12 @@ Discovery (verified live 2026-09-20):
   or AJAX ``cinema_theme_ajax_call`` modal HTML containing the film link.
 - Durable program identity is the ``/film/{slug}/`` path slug.
 - Physical venue comes from the film page ``Screening location:`` field.
-- Grand Illusion is not itself a screening venue while operating at partners.
+- Grand Illusion is a presenter across partner venues and its physical Varsity home.
 """
 
 from __future__ import annotations
 
+import calendar
 import html as html_lib
 import re
 import time
@@ -309,7 +310,14 @@ def resolve_screening_venue(
     label = _split_location_label(location_raw)
     if not label:
         return None, None, True, "empty_screening_location"
-    # Explicitly reject mailing-address confusion.
+    # The new venue has a distinct confirmed address, not the postal box at 4730.
+    if re.search(r"\b4329\s+university\s+way\s+ne\b", label, re.I) and (
+        "grand illusion" in label.casefold() or "varsity" in label.casefold()
+    ):
+        entry = theater_index.theaters_by_id.get("grand-illusion-varsity")
+        if entry:
+            return "grand-illusion-varsity", str(entry["name"]), False, None
+    # Explicitly reject mailing-address confusion and unknown address-only labels.
     if "university way" in label.casefold() or "#1330" in label:
         return None, None, True, "mailing_address_not_venue"
     resolution = resolve_theater(label, theater_index)
@@ -562,7 +570,19 @@ def build_grand_illusion_result(
                 )
             )
             continue
-        _label, occs = parse_calendar_html(resp.text)
+        label, occs = parse_calendar_html(resp.text)
+        # An HTTP 200 alone does not prove a truly empty calendar. Require the
+        # expected month, every dated day, and one parsed row per event button.
+        soup = _soup(resp.text)
+        dates = {parse_calendar_day_date(el.get_text(" ", strip=True))
+                 for el in soup.select("li.day .date-display--day__full")}
+        expected_dates = {date(year, month, day) for day in range(1, calendar.monthrange(year, month)[1] + 1)}
+        month_label = f"{calendar.month_name[month]} {year}"
+        raw_buttons = soup.select("li.day button.film[data-filmid]")
+        if label != month_label or not expected_dates <= dates or len(raw_buttons) != len(occs):
+            calendar_failures += 1
+            warnings.append(_warning("calendar_structure_incomplete", f"Calendar {url} did not prove all dates/event rows were inspected"))
+            # A partially parsed page can still provide verified occurrences.
         for occ in occs:
             if start_date <= occ.local_date <= end_date:
                 calendar_occurrences.append(occ)
@@ -752,8 +772,9 @@ def build_grand_illusion_result(
         restate_safe = False
         inspected_complete = False
     elif not showtimes:
-        # Valid empty only when calendars succeeded and window has no programs.
-        status = STATUS_VALID_EMPTY if not calendar_failures else STATUS_STRUCTURAL_FAILURE
+        # Calendar announcements whose detail pages have no in-window showtime
+        # are not proof of an empty schedule; retain previously collected rows.
+        status = STATUS_VALID_EMPTY if not calendar_occurrences else STATUS_PARTIAL_FAILURE
         restate_safe = status == STATUS_VALID_EMPTY
         inspected_complete = restate_safe
     else:
@@ -821,6 +842,7 @@ def build_grand_illusion_result(
     }
     if status == STATUS_VALID_EMPTY:
         result["valid_empty_evidence"] = {
+            "proven": True,
             "calendars_inspected": len(months) - calendar_failures,
             "occurrences_in_window": 0,
         }
