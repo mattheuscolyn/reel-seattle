@@ -6,11 +6,12 @@ on:
   schedule:
     - cron: "0 9 * * *"
   workflow_dispatch:
-  # Exercise workflow repairs once, without running after every data commit.
+  # Exercise workflow and TMDB client repairs once, without running after every data commit.
   push:
     branches: [main]
     paths:
       - '.github/workflows/remaining_run_shadow.yml'
+      - 'reel_seattle/film_identity/tmdb_client.py'
 
 permissions:
   contents: write
