@@ -98,3 +98,27 @@ def test_build_result_from_fixtures_discovers_via_wp_id():
     assert "siff-film-center" in theaters
     assert "central-cinema" in theaters
     assert "northwest-film-forum" in theaters
+
+
+def test_new_varsity_venue_and_distinct_postal_address():
+    from reel_seattle.ingestion.grand_illusion_mapping import GI_PARTNER_THEATER_IDS
+    idx = load_theater_index()
+    resolved = resolve_screening_venue("Grand Illusion’s new home! 4329 University Way NE, Seattle, 98105", idx)
+    assert resolved == ("grand-illusion-varsity", "Grand Illusion at the Varsity", False, None)
+    assert resolved[0] in GI_PARTNER_THEATER_IDS
+    assert resolve_screening_venue("Grand Illusion 4730 University Way NE #1330", idx)[2]
+    assert resolve_screening_venue("Varsity Theatre – 4329 University Way NE", idx)[0] == resolved[0]
+
+
+def test_valid_empty_requires_verified_calendar_structure():
+    from bs4 import BeautifulSoup
+    from reel_seattle.prototypes.grand_illusion import FetchResponse
+    from reel_seattle.ingestion.independent_contract import assert_valid_independent_source_result
+    html = BeautifulSoup((FIXTURE_DIR / "calendar_2026-09.html").read_text(), "html.parser")
+    for button in html.select("button.film[data-filmid]"):
+        button.decompose()
+    empty = build_grand_illusion_result(start_date=date(2026, 9, 1), end_date=date(2026, 9, 30), fetch=lambda url: FetchResponse(url=url,status_code=200,text=str(html),final_url=url))
+    assert empty["status"] == "valid_empty" and empty["valid_empty_evidence"]["proven"]
+    assert_valid_independent_source_result(empty)
+    bad = build_grand_illusion_result(start_date=date(2026, 9, 1), end_date=date(2026, 9, 30), fetch=lambda url: FetchResponse(url=url,status_code=200,text="<html><h1>Placeholder</h1></html>",final_url=url))
+    assert bad["status"] != "valid_empty" and not bad["restate_safe"]

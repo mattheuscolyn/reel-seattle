@@ -241,3 +241,11 @@ def test_emit_prefers_host_and_publishes_unmatched_gi(theater_index, tmp_path):
     assert gi_only[0]["theater_id"] == "northwest-film-forum"
     assert gi_only[0]["performance_id"].startswith("xsrc:grand-illusion:")
     assert gi_only[0]["ticket_url"]
+
+
+def test_gi_missing_log_does_not_restate_from_legacy_csv(tmp_path, theater_index):
+    logs = tmp_path / "logs"
+    logs.mkdir()
+    history = [_row(date(2026, 9, 29), film="Retained GI film", theater="SIFF Film Center", source="grand_illusion", source_film_id="gi-retained")]
+    process_indie_csv_data(str(tmp_path / "missing.csv"), history, [], RUN_DATE, theater_index, today_date=WINDOW_START, run_date_iso=RUN_DATE, logs_dir=logs)
+    assert len(history) == 1 and history[0]["Film"] == "Retained GI film"
