@@ -138,7 +138,11 @@ class TmdbClient:
                     self.cache.put(kind, {"path": path, **dict(params)}, body)
                 return body
             last_error = sanitize_error_message(error or f"HTTP {status}")
-            if status in {429, 500, 502, 503, 504} and attempt + 1 < self.max_retries:
+            # A truncated/malformed response or a transport failure can be transient.
+            # _default_fetch_json returns status 0 when decoding or reading fails.
+            # A malformed 200 response is retryable too, but never cache it.
+            retryable = status in {0, 429, 500, 502, 503, 504} or status == 200
+            if retryable and attempt + 1 < self.max_retries:
                 self.sleep_fn(min(8.0, 0.5 * (2**attempt)))
                 continue
             break
