@@ -1,12 +1,12 @@
 {
   "catalog_path": "data/film_identity/film_identity_catalog.json",
   "collisions": 0,
-  "coverage_rate": 0.5555555555555556,
-  "generated_at": "2026-12-27T12:28:48+00:00",
-  "index_size": 108,
+  "coverage_rate": 0.5833333333333334,
+  "generated_at": "2026-12-27T14:07:22+00:00",
+  "index_size": 112,
   "invalid_identities": 0,
-  "mapping_misses": 80,
-  "non_null_film_id": 100,
+  "mapping_misses": 75,
+  "non_null_film_id": 105,
   "notes": [
     "Public film_id emits confirmed tmdb:<id> only; unmatched/program → null.",
     "Mapping key is source_identity_key (source|id|sid preferred).",
@@ -14,7 +14,7 @@
     "Saved/Seen/NI readers prefer filmId with showtimeFilmKey aliases (T-FILMID-03).",
     "Film Detail / Home / Search join enrichment by exact filmId only."
   ],
-  "null_film_id": 80,
+  "null_film_id": 75,
   "per_source": {
     "amc": {
       "films": 45,
@@ -33,13 +33,13 @@
     },
     "central_cinema": {
       "films": 3,
-      "null_film_id": 1,
-      "with_film_id": 2
+      "null_film_id": 0,
+      "with_film_id": 3
     },
     "grand_illusion": {
       "films": 3,
-      "null_film_id": 3,
-      "with_film_id": 0
+      "null_film_id": 2,
+      "with_film_id": 1
     },
     "majestic_bay": {
       "films": 10,
@@ -58,8 +58,8 @@
     },
     "tasveer": {
       "films": 8,
-      "null_film_id": 3,
-      "with_film_id": 5
+      "null_film_id": 0,
+      "with_film_id": 8
     },
     "wflm": {
       "films": 28,
@@ -67,21 +67,12 @@
       "with_film_id": 1
     }
   },
-  "performance_identity": {
-    "ambiguous": 0,
-    "inherited_from_registry": 3,
-    "matched": 0,
-    "registry_path": "data/performance_identity/performance_identity_current.json",
-    "registry_persisted": false,
-    "registry_upserts": 0,
-    "unmatched_gi": 3
-  },
   "repeated_canonical_across_films": 3,
   "schema_version": "1.0.0",
   "source_fallback_emitted": 0,
   "status": "ok",
   "total_public_films": 180,
-  "unique_tmdb_ids": 97,
+  "unique_tmdb_ids": 102,
   "warning_count": 0,
   "warnings": []
 }
