@@ -2,7 +2,8 @@
 
 ``site-id`` and ``circuit-id`` are the consumer-site constants published in the
 unauthenticated showtimes bundle. They are not API credentials. Introspection
-is disabled; the query below is the field set the public site already requests.
+is disabled; the query uses the public consumer catalog for current and upcoming
+movies rather than the default paginated historical movies list.
 """
 
 from __future__ import annotations
@@ -37,7 +38,8 @@ CIRCUIT_ID = "138"
 
 _QUERY = """
 {
-  movies {
+  currentAndUpcomingMovies {
+    count
     data {
       id
       name
@@ -245,25 +247,35 @@ def fetch_tasveer(
             structural_error="Tasveer GraphQL response was not an object",
             scraped_at=scraped_at,
         )
-    if parsed.get("errors") and not isinstance(parsed.get("data"), dict):
+    if parsed.get("errors"):
         return _failure(
             start_date,
             end_date,
-            request_error="Tasveer GraphQL returned errors without movie data",
+            request_error="Tasveer GraphQL returned errors; completeness cannot be verified",
             scraped_at=scraped_at,
         )
-    movies = parsed.get("data", {}).get("movies") if isinstance(parsed.get("data"), dict) else None
+    movies = parsed.get("data", {}).get("currentAndUpcomingMovies") if isinstance(parsed.get("data"), dict) else None
     rows = movies.get("data") if isinstance(movies, dict) else None
     if not isinstance(rows, list):
         return _failure(
             start_date,
             end_date,
-            structural_error="Tasveer response is missing movies.data",
+            structural_error="Tasveer response is missing currentAndUpcomingMovies.data",
+            scraped_at=scraped_at,
+        )
+
+    count = movies.get("count")
+    if type(count) is not int or count < 0 or count != len(rows):
+        return _failure(
+            start_date,
+            end_date,
+            structural_error="Tasveer active catalog count missing or does not match returned movies",
             scraped_at=scraped_at,
         )
 
     screens: list[Screen] = []
     rejected: list[dict[str, Any]] = []
+    seen_movies: set[str] = set()
     for movie in rows:
         if not isinstance(movie, dict):
             rejected.append(
@@ -286,7 +298,17 @@ def fetch_tasveer(
                 }
             )
             continue
-        showings = movie.get("showings") or []
+        if movie_id in seen_movies:
+            rejected.append(
+                {
+                    "code": "duplicate_movie_identity",
+                    "message": f"Tasveer active catalog repeated movie {movie_id}",
+                    "affects_completeness": True,
+                }
+            )
+            continue
+        seen_movies.add(movie_id)
+        showings = movie.get("showings")
         if not isinstance(showings, list):
             rejected.append(
                 {
@@ -303,6 +325,13 @@ def fetch_tasveer(
         program_url = f"{ORIGIN}/movie/{slug}"
         for showing in showings:
             if not isinstance(showing, dict):
+                rejected.append(
+                    {
+                        "code": "invalid_showing",
+                        "message": f"Tasveer showing on movie {movie_id} was not an object",
+                        "affects_completeness": True,
+                    }
+                )
                 continue
             showing_id = str(showing.get("id") or "").strip()
             local = _to_pacific(str(showing.get("time") or ""))
