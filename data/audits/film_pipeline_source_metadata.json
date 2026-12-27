@@ -1,14 +1,14 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-26T21:24:07-08:00",
+  "generated_at": "2026-12-27T04:41:57-08:00",
   "audit_kind": "film_pipeline_source_metadata",
   "logs_dir": "data/daily_logs",
   "sources": {
     "amc": {
       "status": "ok",
-      "latest_log": "data/daily_logs/2026-12-26_amc.json",
-      "generated_at": "2026-12-26T21:13:27-08:00",
-      "record_count": 5623,
+      "latest_log": "data/daily_logs/2026-12-27_amc.json",
+      "generated_at": "2026-12-27T04:28:01-08:00",
+      "record_count": 5180,
       "malformed_record_count": 0,
       "warning_count": 0,
       "error_count": 0,
@@ -852,8 +852,8 @@
     },
     "siff": {
       "status": "ok",
-      "latest_log": "data/daily_logs/2026-12-26_siff.json",
-      "generated_at": "2026-12-26T21:12:52-08:00",
+      "latest_log": "data/daily_logs/2026-12-27_siff.json",
+      "generated_at": "2026-12-27T04:27:31-08:00",
       "record_count": 214,
       "malformed_record_count": 0,
       "warning_count": 8,
@@ -1510,8 +1510,8 @@
     },
     "beacon": {
       "status": "ok",
-      "latest_log": "data/daily_logs/2026-12-26_beacon.json",
-      "generated_at": "2026-12-26T21:12:52-08:00",
+      "latest_log": "data/daily_logs/2026-12-27_beacon.json",
+      "generated_at": "2026-12-27T04:27:31-08:00",
       "record_count": 65,
       "malformed_record_count": 0,
       "warning_count": 0,
@@ -2151,8 +2151,8 @@
     },
     "nwff": {
       "status": "ok",
-      "latest_log": "data/daily_logs/2026-12-26_nwff.json",
-      "generated_at": "2026-12-26T20:52:27-08:00",
+      "latest_log": "data/daily_logs/2026-12-27_nwff.json",
+      "generated_at": "2026-12-27T04:26:55-08:00",
       "record_count": 89,
       "malformed_record_count": 0,
       "warning_count": 0,
@@ -2784,9 +2784,9 @@
     },
     "central_cinema": {
       "status": "ok",
-      "latest_log": "data/daily_logs/2026-12-26_central_cinema.json",
-      "generated_at": "2026-12-26T20:52:48-08:00",
-      "record_count": 4,
+      "latest_log": "data/daily_logs/2026-12-27_central_cinema.json",
+      "generated_at": "2026-12-27T04:27:14-08:00",
+      "record_count": 5,
       "malformed_record_count": 0,
       "warning_count": 0,
       "error_count": 0,
@@ -2806,8 +2806,8 @@
         "eligible_features_with_year": 0,
         "eligible_features_missing_year": 3,
         "missing_feature_samples": [
-          "Bāhubali: The Epic",
           "Kill Bill: The Whole Bloody Affair",
+          "Southland Tales",
           "Speed Racer"
         ]
       },
@@ -2826,12 +2826,12 @@
       },
       "identities": [
         {
-          "source_identity_key": "id:bhubali-the-epic",
-          "source_title": "Bāhubali: The Epic",
+          "source_identity_key": "id:kill-bill-the-whole-bloody-affair",
+          "source_title": "Kill Bill: The Whole Bloody Affair",
           "adapter_identity_title": null,
-          "matcher_title": "Bāhubali: The Epic",
+          "matcher_title": "Kill Bill: The Whole Bloody Affair",
           "program_series": null,
-          "runtime_min": 224,
+          "runtime_min": 254,
           "release_year": null,
           "eligibility": "eligible",
           "entity_kind": "feature_film",
@@ -2842,12 +2842,12 @@
           ]
         },
         {
-          "source_identity_key": "id:kill-bill-the-whole-bloody-affair",
-          "source_title": "Kill Bill: The Whole Bloody Affair",
+          "source_identity_key": "id:southland-tales",
+          "source_title": "Southland Tales",
           "adapter_identity_title": null,
-          "matcher_title": "Kill Bill: The Whole Bloody Affair",
+          "matcher_title": "Southland Tales",
           "program_series": null,
-          "runtime_min": 254,
+          "runtime_min": 145,
           "release_year": null,
           "eligibility": "eligible",
           "entity_kind": "feature_film",
@@ -2877,26 +2877,26 @@
     },
     "grand_illusion": {
       "status": "ok",
-      "latest_log": "data/daily_logs/2026-12-26_grand_illusion.json",
-      "generated_at": "2026-12-26T21:12:19-08:00",
-      "record_count": 0,
+      "latest_log": "data/daily_logs/2026-12-27_grand_illusion.json",
+      "generated_at": "2026-12-27T04:27:28-08:00",
+      "record_count": 3,
       "malformed_record_count": 0,
       "warning_count": 0,
       "error_count": 0,
-      "source_identity_count": 0,
-      "eligible_feature_count": 0,
+      "source_identity_count": 3,
+      "eligible_feature_count": 2,
       "title": {
-        "with_title": 0,
+        "with_title": 3,
         "missing": 0
       },
       "runtime": {
-        "eligible_features_with_runtime": 0,
+        "eligible_features_with_runtime": 2,
         "eligible_features_missing_runtime": 0,
         "missing_feature_samples": []
       },
       "release_year": {
         "strategy": "source_page_when_published",
-        "eligible_features_with_year": 0,
+        "eligible_features_with_year": 2,
         "eligible_features_missing_year": 0,
         "missing_feature_samples": []
       },
@@ -2910,38 +2910,90 @@
         "identity_count": 0,
         "samples": []
       },
-      "entity_kind_counts": {},
-      "identities": []
+      "entity_kind_counts": {
+        "double_feature": 1,
+        "feature_film": 2
+      },
+      "identities": [
+        {
+          "source_identity_key": "id:der-todesking",
+          "source_title": "Der Todesking",
+          "adapter_identity_title": null,
+          "matcher_title": "Der Todesking",
+          "program_series": null,
+          "runtime_min": 80,
+          "release_year": 1990,
+          "eligibility": "eligible",
+          "entity_kind": "feature_film",
+          "adapter_cleanup": false,
+          "matcher_cleanup": false,
+          "normalization_rules": [
+            "normalized_source_fallback"
+          ]
+        },
+        {
+          "source_identity_key": "id:nekromantik-and-nekromantik-2-double-feature",
+          "source_title": "Nekromantik and Nekromantik 2 double feature",
+          "adapter_identity_title": null,
+          "matcher_title": "Nekromantik and Nekromantik 2 double feature",
+          "program_series": null,
+          "runtime_min": 180,
+          "release_year": null,
+          "eligibility": "non_film",
+          "entity_kind": "double_feature",
+          "adapter_cleanup": false,
+          "matcher_cleanup": false,
+          "normalization_rules": [
+            "normalized_source_fallback"
+          ]
+        },
+        {
+          "source_identity_key": "id:schramm",
+          "source_title": "Schramm",
+          "adapter_identity_title": null,
+          "matcher_title": "Schramm",
+          "program_series": null,
+          "runtime_min": 65,
+          "release_year": 1993,
+          "eligibility": "eligible",
+          "entity_kind": "feature_film",
+          "adapter_cleanup": false,
+          "matcher_cleanup": false,
+          "normalization_rules": [
+            "normalized_source_fallback"
+          ]
+        }
+      ]
     },
     "tasveer": {
       "status": "ok",
-      "latest_log": "data/daily_logs/2026-12-26_tasveer.json",
-      "generated_at": "2026-12-26T21:12:20-08:00",
-      "record_count": 68,
+      "latest_log": "data/daily_logs/2026-12-27_tasveer.json",
+      "generated_at": "2026-12-27T04:27:29-08:00",
+      "record_count": 62,
       "malformed_record_count": 0,
       "warning_count": 0,
       "error_count": 0,
-      "source_identity_count": 9,
-      "eligible_feature_count": 9,
+      "source_identity_count": 8,
+      "eligible_feature_count": 8,
       "title": {
-        "with_title": 9,
+        "with_title": 8,
         "missing": 0
       },
       "runtime": {
-        "eligible_features_with_runtime": 9,
+        "eligible_features_with_runtime": 8,
         "eligible_features_missing_runtime": 0,
         "missing_feature_samples": []
       },
       "release_year": {
         "strategy": "source_title_when_present",
-        "eligible_features_with_year": 8,
+        "eligible_features_with_year": 7,
         "eligible_features_missing_year": 1,
         "missing_feature_samples": [
           "All of a Sudden"
         ]
       },
       "cleanup": {
-        "adapter_cleaned_identity_count": 8,
+        "adapter_cleaned_identity_count": 7,
         "matcher_cleaned_identity_count": 0,
         "adapter_cleanup_samples": [
           {
@@ -2955,10 +3007,6 @@
           {
             "source_title": "Filipiñana (2026, Philippines, Filipino/English/Ilocano)",
             "identity_title": "Filipiñana"
-          },
-          {
-            "source_title": "Once Upon a Time in Harlem (2026, US, English)",
-            "identity_title": "Once Upon a Time in Harlem"
           },
           {
             "source_title": "The Debut (2026, US, English)",
@@ -2984,7 +3032,7 @@
         "samples": []
       },
       "entity_kind_counts": {
-        "feature_film": 9
+        "feature_film": 8
       },
       "identities": [
         {
@@ -3026,22 +3074,6 @@
           "matcher_title": "Filipiñana (2026, Philippines, Filipino/English/Ilocano)",
           "program_series": null,
           "runtime_min": 102,
-          "release_year": 2026,
-          "eligibility": "eligible",
-          "entity_kind": "feature_film",
-          "adapter_cleanup": true,
-          "matcher_cleanup": false,
-          "normalization_rules": [
-            "normalized_source_fallback"
-          ]
-        },
-        {
-          "source_identity_key": "id:161437",
-          "source_title": "Once Upon a Time in Harlem (2026, US, English)",
-          "adapter_identity_title": "Once Upon a Time in Harlem",
-          "matcher_title": "Once Upon a Time in Harlem (2026, US, English)",
-          "program_series": null,
-          "runtime_min": 100,
           "release_year": 2026,
           "eligibility": "eligible",
           "entity_kind": "feature_film",
@@ -3135,9 +3167,9 @@
     },
     "anderson_school": {
       "status": "ok",
-      "latest_log": "data/daily_logs/2026-12-26_anderson_school.json",
-      "generated_at": "2026-12-26T21:12:50-08:00",
-      "record_count": 15,
+      "latest_log": "data/daily_logs/2026-12-27_anderson_school.json",
+      "generated_at": "2026-12-27T04:27:30-08:00",
+      "record_count": 12,
       "malformed_record_count": 0,
       "warning_count": 0,
       "error_count": 0,
@@ -3454,9 +3486,9 @@
     },
     "majestic_bay": {
       "status": "ok",
-      "latest_log": "data/daily_logs/2026-12-26_majestic_bay.json",
-      "generated_at": "2026-12-26T21:12:51-08:00",
-      "record_count": 115,
+      "latest_log": "data/daily_logs/2026-12-27_majestic_bay.json",
+      "generated_at": "2026-12-27T04:27:31-08:00",
+      "record_count": 112,
       "malformed_record_count": 0,
       "warning_count": 0,
       "error_count": 0,
@@ -3666,8 +3698,8 @@
     },
     "wflm": {
       "status": "ok",
-      "latest_log": "data/daily_logs/2026-12-26_wflm.json",
-      "generated_at": "2026-12-26T21:12:52-08:00",
+      "latest_log": "data/daily_logs/2026-12-27_wflm.json",
+      "generated_at": "2026-12-27T04:27:31-08:00",
       "record_count": 31,
       "malformed_record_count": 0,
       "warning_count": 3,
