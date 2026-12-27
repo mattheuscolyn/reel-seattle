@@ -112,7 +112,8 @@ def test_stg_title_split_is_series_specific():
 def test_tasveer_maps_ids_timezone_and_open_captions():
     payload = {
         "data": {
-            "movies": {
+            "currentAndUpcomingMovies": {
+                "count": 1,
                 "data": [
                     {
                         "id": "155992",
@@ -153,6 +154,71 @@ def test_tasveer_maps_ids_timezone_and_open_captions():
     assert record.ticket_url_raw.endswith("/checkout/showing/primetime/4003596")
     assert record.source_film_url == "https://filmcenter.tasveer.org/movie/primetime"
     assert record.theater_name_raw == "Tasveer Film Center"
+
+
+def test_tasveer_uses_complete_current_and_upcoming_catalog():
+    # Representative real source showing ids from Dec 26, 2026. The original
+    # default movies page omitted both special screenings.
+    movies = [
+        {
+            "id": "150554", "name": "Filipiñana (2026, Philippines, Filipino/English/Ilocano)",
+            "urlSlug": "filipiana", "duration": 102, "showings": [
+                {"id": "4550588", "time": "2026-12-29T01:15:00Z"},
+            ],
+        },
+        {
+            "id": "145602", "name": "American Doctor (2026, USA)",
+            "urlSlug": "american-doctor", "duration": 93, "showings": [
+                {"id": "4550589", "time": "2026-12-30T01:15:00Z"},
+            ],
+        },
+        {
+            "id": "170726", "name": "All of a Sudden",
+            "urlSlug": "all-of-a-sudden", "duration": 197, "showings": [
+                {"id": showing_id, "time": time}
+                for showing_id, time in [
+                    ("4556326", "2027-01-02T02:25:00Z"),
+                    ("4556334", "2027-01-03T02:25:00Z"),
+                    ("4556339", "2027-01-03T23:00:00Z"),
+                    ("4556344", "2027-01-05T02:25:00Z"),
+                    ("4556349", "2027-01-06T02:25:00Z"),
+                    ("4556354", "2027-01-07T02:25:00Z"),
+                    ("4556359", "2027-01-08T02:25:00Z"),
+                ]
+            ],
+        },
+    ]
+    def fetch(url, method, data, headers):
+        query = json.loads(data)["query"]
+        assert method == "POST"
+        assert "currentAndUpcomingMovies" in query and "count" in query
+        return 200, json.dumps({
+            "data": {"currentAndUpcomingMovies": {"count": len(movies), "data": movies}}
+        }).encode(), {}
+
+    result = fetch_tasveer(date(2026, 12, 26), date(2027, 1, 10), fetch=fetch)
+    assert result.restate_safe
+    assert len(result.records) == 9
+    records = {r.source_showtime_id: r for r in result.records}
+    assert records["4550588"].date_raw == "12/28/2026"
+    assert records["4550588"].time_raw == "5:15 PM"
+    assert records["4550589"].date_raw == "12/29/2026"
+    assert records["4550589"].time_raw == "5:15 PM"
+    assert len([r for r in result.records if r.title_raw == "All of a Sudden"]) == 7
+
+
+def test_tasveer_rejects_unproven_catalog_and_partial_graphql_errors():
+    for payload in [
+        {"data": {"currentAndUpcomingMovies": {"count": 1, "data": []}}},
+        {"data": {"currentAndUpcomingMovies": {"data": []}}},
+        {"data": {"currentAndUpcomingMovies": {"count": 0, "data": []}}, "errors": [{"message": "partial"}]},
+    ]:
+        result = fetch_tasveer(START, END, fetch=_http(json.dumps(payload)))
+        assert not result.restate_safe
+    empty = fetch_tasveer(START, END, fetch=_http(json.dumps(
+        {"data": {"currentAndUpcomingMovies": {"count": 0, "data": []}}}
+    )))
+    assert empty.restate_safe and not empty.records
 
 
 def test_tasveer_title_metadata_parser_handles_current_source_shapes():
@@ -199,7 +265,7 @@ def test_tasveer_graphql_and_http_failures_are_not_empty_success():
     structural = fetch_tasveer(
         START,
         END,
-        fetch=_http(json.dumps({"data": {"movies": {}}})),
+        fetch=_http(json.dumps({"data": {"currentAndUpcomingMovies": {}}})),
         scraped_at=SCRAPED_AT,
     )
     assert structural.contract["status"] == "structural_failure"
@@ -498,7 +564,8 @@ def test_processor_skips_paused_stg_but_keeps_other_sources(tmp_path):
             json.dumps(
                 {
                     "data": {
-                        "movies": {
+                        "currentAndUpcomingMovies": {
+                            "count": 1,
                             "data": [
                                 {
                                     "id": "1",
