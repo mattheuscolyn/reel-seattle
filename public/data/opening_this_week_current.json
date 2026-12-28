@@ -1,10 +1,10 @@
 {
   "schema_version": "1.1.0",
-  "generated_at": "2026-12-27T04:34:22-08:00",
+  "generated_at": "2026-12-28T07:20:13-08:00",
   "timezone": "America/Los_Angeles",
   "week": {
-    "start_date": "2026-12-21",
-    "end_date": "2026-12-27"
+    "start_date": "2026-12-28",
+    "end_date": "2027-01-03"
   },
   "method": {
     "name": "citywide_earliest_scheduled_date",
@@ -12,141 +12,47 @@
     "description": "Citywide opening_date is the earliest non-canceled scheduled Date across enabled Seattle theaters after collapsing variants to parent film identity. A film is a member when week_start <= opening_date <= week_end (Pacific Monday–Sunday). Current showtimes join visibility metadata only. opening_type is soft QA classification (theatrical/repertory/event/limited) and does not affect membership."
   },
   "stats": {
-    "entry_count": 17,
-    "low_confidence_count": 3,
+    "entry_count": 9,
+    "low_confidence_count": 5,
     "override_applied_count": 0,
-    "earliest_opening_date": "2026-12-21",
-    "latest_opening_date": "2026-12-27",
+    "earliest_opening_date": "2026-12-29",
+    "latest_opening_date": "2027-01-03",
     "opening_type_counts": {
-      "limited": 6,
-      "repertory": 4,
-      "theatrical": 7
+      "event": 1,
+      "repertory": 3,
+      "limited": 3,
+      "theatrical": 2
     }
   },
   "entries": [
     {
-      "showtime_film_key": "hecklevision-die-hard",
-      "parent_film_key": "hecklevision-die-hard",
+      "showtime_film_key": "bts-world-tour-arirang-in-jakarta-live-viewing",
+      "parent_film_key": "bts-world-tour-arirang-in-jakarta-viewing",
       "film_id": null,
-      "film_title": "Hecklevision: Die Hard",
-      "opening_date": "2026-12-21",
-      "theaters_on_opening_date": [
-        "central-cinema"
-      ],
-      "theater_count_on_opening_date": 1,
-      "visible_showtime_count": 0,
-      "engagement_days": 1,
-      "historical_screening_count": 1,
-      "opening_type": "limited",
-      "confidence": "high",
-      "evidence": {
-        "identity_method": "showtime_film_key",
-        "variant_showtime_film_keys": [
-          "hecklevision-die-hard"
-        ],
-        "distinct_scheduled_dates": 1,
-        "bootstrap_theater_ids": [],
-        "mature_theater_ids": [
-          "central-cinema"
-        ],
-        "sources": [
-          "central_cinema"
-        ]
-      },
-      "override": null
-    },
-    {
-      "showtime_film_key": "day-of-the-beast",
-      "parent_film_key": "day-of-the-beast",
-      "film_id": null,
-      "film_title": "The Day Of The Beast",
-      "opening_date": "2026-12-21",
-      "theaters_on_opening_date": [
-        "the-beacon"
-      ],
-      "theater_count_on_opening_date": 1,
-      "visible_showtime_count": 0,
-      "engagement_days": 2,
-      "historical_screening_count": 2,
-      "opening_type": "repertory",
-      "confidence": "high",
-      "evidence": {
-        "identity_method": "showtime_film_key",
-        "variant_showtime_film_keys": [
-          "day-of-the-beast"
-        ],
-        "distinct_scheduled_dates": 2,
-        "bootstrap_theater_ids": [],
-        "mature_theater_ids": [
-          "the-beacon"
-        ],
-        "sources": [
-          "beacon"
-        ]
-      },
-      "override": null
-    },
-    {
-      "showtime_film_key": "donovan-s-reef",
-      "parent_film_key": "donovan-s-reef",
-      "film_id": null,
-      "film_title": "Donovan'S Reef",
-      "opening_date": "2026-12-22",
-      "theaters_on_opening_date": [
-        "the-beacon"
-      ],
-      "theater_count_on_opening_date": 1,
-      "visible_showtime_count": 0,
-      "engagement_days": 1,
-      "historical_screening_count": 1,
-      "opening_type": "limited",
-      "confidence": "high",
-      "evidence": {
-        "identity_method": "showtime_film_key",
-        "variant_showtime_film_keys": [
-          "donovan-s-reef"
-        ],
-        "distinct_scheduled_dates": 1,
-        "bootstrap_theater_ids": [],
-        "mature_theater_ids": [
-          "the-beacon"
-        ],
-        "sources": [
-          "beacon"
-        ]
-      },
-      "override": null
-    },
-    {
-      "showtime_film_key": "angry-birds-movie-3",
-      "parent_film_key": "angry-birds-movie-3",
-      "film_id": "tmdb:1300926",
-      "film_title": "The Angry Birds Movie 3",
-      "opening_date": "2026-12-22",
+      "film_title": "Bts World Tour 'Arirang' In Jakarta Viewing",
+      "opening_date": "2026-12-29",
       "theaters_on_opening_date": [
         "amc-alderwood-mall-16",
-        "amc-factoria-8",
         "amc-kent-station-14",
         "amc-pacific-place-11",
-        "amc-southcenter-16"
+        "amc-southcenter-16",
+        "amc-woodinville-12"
       ],
       "theater_count_on_opening_date": 5,
-      "visible_showtime_count": 704,
-      "engagement_days": 18,
-      "historical_screening_count": 512,
-      "opening_type": "theatrical",
+      "visible_showtime_count": 5,
+      "engagement_days": 1,
+      "historical_screening_count": 9,
+      "opening_type": "event",
       "confidence": "high",
       "evidence": {
-        "identity_method": "film_id",
+        "identity_method": "parent_film_key",
         "variant_showtime_film_keys": [
-          "angry-birds-movie-3",
-          "angry-birds-movie-3-sensory-friendly-screening"
+          "bts-world-tour-arirang-in-jakarta-live-viewing"
         ],
-        "distinct_scheduled_dates": 18,
+        "distinct_scheduled_dates": 1,
         "bootstrap_theater_ids": [],
         "mature_theater_ids": [
           "amc-alderwood-mall-16",
-          "amc-factoria-8",
           "amc-kent-station-14",
           "amc-pacific-place-11",
           "amc-southcenter-16",
@@ -159,26 +65,57 @@
       "override": null
     },
     {
-      "showtime_film_key": "totally-holiday-sing-along",
-      "parent_film_key": "totally-holiday",
-      "film_id": null,
-      "film_title": "The Totally Holiday",
-      "opening_date": "2026-12-22",
+      "showtime_film_key": "ordet",
+      "parent_film_key": "ordet",
+      "film_id": "tmdb:48035",
+      "film_title": "Ordet",
+      "opening_date": "2026-12-29",
+      "theaters_on_opening_date": [
+        "the-beacon"
+      ],
+      "theater_count_on_opening_date": 1,
+      "visible_showtime_count": 6,
+      "engagement_days": 3,
+      "historical_screening_count": 3,
+      "opening_type": "repertory",
+      "confidence": "high",
+      "evidence": {
+        "identity_method": "film_id",
+        "variant_showtime_film_keys": [
+          "ordet"
+        ],
+        "distinct_scheduled_dates": 3,
+        "bootstrap_theater_ids": [],
+        "mature_theater_ids": [
+          "the-beacon"
+        ],
+        "sources": [
+          "beacon"
+        ]
+      },
+      "override": null
+    },
+    {
+      "showtime_film_key": "southland-tales",
+      "parent_film_key": "southland-tales",
+      "film_id": "tmdb:4723",
+      "film_title": "Southland Tales",
+      "opening_date": "2026-12-29",
       "theaters_on_opening_date": [
         "central-cinema"
       ],
       "theater_count_on_opening_date": 1,
-      "visible_showtime_count": 0,
-      "engagement_days": 2,
+      "visible_showtime_count": 4,
+      "engagement_days": 1,
       "historical_screening_count": 2,
-      "opening_type": "repertory",
+      "opening_type": "limited",
       "confidence": "high",
       "evidence": {
-        "identity_method": "parent_film_key",
+        "identity_method": "film_id",
         "variant_showtime_film_keys": [
-          "totally-holiday-sing-along"
+          "southland-tales"
         ],
-        "distinct_scheduled_dates": 2,
+        "distinct_scheduled_dates": 1,
         "bootstrap_theater_ids": [],
         "mature_theater_ids": [
           "central-cinema"
@@ -190,27 +127,190 @@
       "override": null
     },
     {
-      "showtime_film_key": "dada",
-      "parent_film_key": "dada",
+      "showtime_film_key": "apartment",
+      "parent_film_key": "apartment",
+      "film_id": "tmdb:284",
+      "film_title": "The Apartment",
+      "opening_date": "2026-12-29",
+      "theaters_on_opening_date": [
+        "the-beacon"
+      ],
+      "theater_count_on_opening_date": 1,
+      "visible_showtime_count": 6,
+      "engagement_days": 3,
+      "historical_screening_count": 3,
+      "opening_type": "repertory",
+      "confidence": "high",
+      "evidence": {
+        "identity_method": "film_id",
+        "variant_showtime_film_keys": [
+          "apartment"
+        ],
+        "distinct_scheduled_dates": 3,
+        "bootstrap_theater_ids": [],
+        "mature_theater_ids": [
+          "the-beacon"
+        ],
+        "sources": [
+          "beacon"
+        ]
+      },
+      "override": null
+    },
+    {
+      "showtime_film_key": "hecklevision-waterworld",
+      "parent_film_key": "hecklevision-waterworld",
       "film_id": null,
-      "film_title": "Dada",
-      "opening_date": "2026-12-23",
+      "film_title": "Hecklevision: Waterworld",
+      "opening_date": "2026-12-30",
+      "theaters_on_opening_date": [
+        "central-cinema"
+      ],
+      "theater_count_on_opening_date": 1,
+      "visible_showtime_count": 2,
+      "engagement_days": 1,
+      "historical_screening_count": 1,
+      "opening_type": "limited",
+      "confidence": "high",
+      "evidence": {
+        "identity_method": "showtime_film_key",
+        "variant_showtime_film_keys": [
+          "hecklevision-waterworld"
+        ],
+        "distinct_scheduled_dates": 1,
+        "bootstrap_theater_ids": [],
+        "mature_theater_ids": [
+          "central-cinema"
+        ],
+        "sources": [
+          "central_cinema"
+        ]
+      },
+      "override": null
+    },
+    {
+      "showtime_film_key": "waterworld",
+      "parent_film_key": "waterworld",
+      "film_id": null,
+      "film_title": "Waterworld",
+      "opening_date": "2026-12-30",
+      "theaters_on_opening_date": [
+        "central-cinema"
+      ],
+      "theater_count_on_opening_date": 1,
+      "visible_showtime_count": 2,
+      "engagement_days": 1,
+      "historical_screening_count": 1,
+      "opening_type": "limited",
+      "confidence": "high",
+      "evidence": {
+        "identity_method": "showtime_film_key",
+        "variant_showtime_film_keys": [
+          "waterworld"
+        ],
+        "distinct_scheduled_dates": 1,
+        "bootstrap_theater_ids": [],
+        "mature_theater_ids": [
+          "central-cinema"
+        ],
+        "sources": [
+          "central_cinema"
+        ]
+      },
+      "override": null
+    },
+    {
+      "showtime_film_key": "pendulum",
+      "parent_film_key": "pendulum",
+      "film_id": null,
+      "film_title": "Pendulum",
+      "opening_date": "2026-12-31",
       "theaters_on_opening_date": [
         "amc-alderwood-mall-16",
-        "amc-southcenter-16"
+        "amc-kent-station-14",
+        "amc-pacific-place-11",
+        "amc-southcenter-16",
+        "amc-woodinville-12"
       ],
-      "theater_count_on_opening_date": 2,
-      "visible_showtime_count": 4,
-      "engagement_days": 6,
-      "historical_screening_count": 10,
+      "theater_count_on_opening_date": 5,
+      "visible_showtime_count": 256,
+      "engagement_days": 8,
+      "historical_screening_count": 128,
       "opening_type": "theatrical",
       "confidence": "high",
       "evidence": {
         "identity_method": "showtime_film_key",
         "variant_showtime_film_keys": [
-          "dada"
+          "pendulum"
         ],
-        "distinct_scheduled_dates": 6,
+        "distinct_scheduled_dates": 8,
+        "bootstrap_theater_ids": [],
+        "mature_theater_ids": [
+          "amc-alderwood-mall-16",
+          "amc-kent-station-14",
+          "amc-pacific-place-11",
+          "amc-southcenter-16",
+          "amc-woodinville-12"
+        ],
+        "sources": [
+          "amc"
+        ]
+      },
+      "override": null
+    },
+    {
+      "showtime_film_key": "only-angels-have-wings",
+      "parent_film_key": "only-angels-have-wings",
+      "film_id": "tmdb:43832",
+      "film_title": "Only Angels Have Wings",
+      "opening_date": "2027-01-03",
+      "theaters_on_opening_date": [
+        "the-beacon"
+      ],
+      "theater_count_on_opening_date": 1,
+      "visible_showtime_count": 4,
+      "engagement_days": 2,
+      "historical_screening_count": 2,
+      "opening_type": "repertory",
+      "confidence": "high",
+      "evidence": {
+        "identity_method": "film_id",
+        "variant_showtime_film_keys": [
+          "only-angels-have-wings"
+        ],
+        "distinct_scheduled_dates": 2,
+        "bootstrap_theater_ids": [],
+        "mature_theater_ids": [
+          "the-beacon"
+        ],
+        "sources": [
+          "beacon"
+        ]
+      },
+      "override": null
+    },
+    {
+      "showtime_film_key": "puella-magi-madoka-magica-the-movie-rebellion",
+      "parent_film_key": "puella-magi-madoka-magica-the-movie-rebellion",
+      "film_id": "tmdb:212162",
+      "film_title": "Puella Magi Madoka Magica the Movie -Rebellion",
+      "opening_date": "2027-01-03",
+      "theaters_on_opening_date": [
+        "amc-alderwood-mall-16",
+        "amc-southcenter-16"
+      ],
+      "theater_count_on_opening_date": 2,
+      "visible_showtime_count": 8,
+      "engagement_days": 2,
+      "historical_screening_count": 4,
+      "opening_type": "theatrical",
+      "confidence": "high",
+      "evidence": {
+        "identity_method": "film_id",
+        "variant_showtime_film_keys": [
+          "puella-magi-madoka-magica-the-movie-rebellion"
+        ],
+        "distinct_scheduled_dates": 2,
         "bootstrap_theater_ids": [],
         "mature_theater_ids": [
           "amc-alderwood-mall-16",
@@ -221,416 +321,28 @@
         ]
       },
       "override": null
-    },
-    {
-      "showtime_film_key": "king",
-      "parent_film_key": "king",
-      "film_id": "tmdb:1145110",
-      "film_title": "King",
-      "opening_date": "2026-12-23",
-      "theaters_on_opening_date": [
-        "amc-alderwood-mall-16",
-        "amc-factoria-8",
-        "amc-pacific-place-11",
-        "amc-southcenter-16",
-        "amc-woodinville-12",
-        "tasveer-film-center"
-      ],
-      "theater_count_on_opening_date": 6,
-      "visible_showtime_count": 82,
-      "engagement_days": 9,
-      "historical_screening_count": 77,
-      "opening_type": "theatrical",
-      "confidence": "high",
-      "evidence": {
-        "identity_method": "film_id",
-        "variant_showtime_film_keys": [
-          "king"
-        ],
-        "distinct_scheduled_dates": 9,
-        "bootstrap_theater_ids": [],
-        "mature_theater_ids": [
-          "amc-alderwood-mall-16",
-          "amc-factoria-8",
-          "amc-pacific-place-11",
-          "amc-southcenter-16",
-          "amc-woodinville-12",
-          "tasveer-film-center"
-        ],
-        "sources": [
-          "amc",
-          "tasveer"
-        ]
-      },
-      "override": null
-    },
-    {
-      "showtime_film_key": "closed-for-santa",
-      "parent_film_key": "closed-for-santa",
-      "film_id": null,
-      "film_title": "Closed for Santa",
-      "opening_date": "2026-12-24",
-      "theaters_on_opening_date": [
-        "central-cinema"
-      ],
-      "theater_count_on_opening_date": 1,
-      "visible_showtime_count": 0,
-      "engagement_days": 2,
-      "historical_screening_count": 2,
-      "opening_type": "repertory",
-      "confidence": "high",
-      "evidence": {
-        "identity_method": "showtime_film_key",
-        "variant_showtime_film_keys": [
-          "closed-for-santa"
-        ],
-        "distinct_scheduled_dates": 2,
-        "bootstrap_theater_ids": [],
-        "mature_theater_ids": [
-          "central-cinema"
-        ],
-        "sources": [
-          "central_cinema"
-        ]
-      },
-      "override": null
-    },
-    {
-      "showtime_film_key": "how-the-grinch-stole-christmas",
-      "parent_film_key": "how-the-grinch-stole-christmas",
-      "film_id": "tmdb:8871",
-      "film_title": "How the Grinch Stole Christmas",
-      "opening_date": "2026-12-24",
-      "theaters_on_opening_date": [
-        "majestic-bay"
-      ],
-      "theater_count_on_opening_date": 1,
-      "visible_showtime_count": 22,
-      "engagement_days": 7,
-      "historical_screening_count": 18,
-      "opening_type": "theatrical",
-      "confidence": "high",
-      "evidence": {
-        "identity_method": "film_id",
-        "variant_showtime_film_keys": [
-          "how-the-grinch-stole-christmas"
-        ],
-        "distinct_scheduled_dates": 7,
-        "bootstrap_theater_ids": [],
-        "mature_theater_ids": [
-          "majestic-bay"
-        ],
-        "sources": [
-          "majestic_bay"
-        ]
-      },
-      "override": null
-    },
-    {
-      "showtime_film_key": "jumanji-open-world",
-      "parent_film_key": "jumanji-open-world",
-      "film_id": "tmdb:1260649",
-      "film_title": "Jumanji: Open World",
-      "opening_date": "2026-12-24",
-      "theaters_on_opening_date": [
-        "amc-alderwood-mall-16",
-        "amc-factoria-8",
-        "amc-kent-station-14",
-        "amc-oak-tree-6",
-        "amc-pacific-place-11",
-        "amc-southcenter-16",
-        "amc-woodinville-12"
-      ],
-      "theater_count_on_opening_date": 7,
-      "visible_showtime_count": 1348,
-      "engagement_days": 21,
-      "historical_screening_count": 843,
-      "opening_type": "theatrical",
-      "confidence": "high",
-      "evidence": {
-        "identity_method": "film_id",
-        "variant_showtime_film_keys": [
-          "jumanji-open-world"
-        ],
-        "distinct_scheduled_dates": 21,
-        "bootstrap_theater_ids": [],
-        "mature_theater_ids": [
-          "amc-alderwood-mall-16",
-          "amc-factoria-8",
-          "amc-kent-station-14",
-          "amc-oak-tree-6",
-          "amc-pacific-place-11",
-          "amc-southcenter-16",
-          "amc-woodinville-12"
-        ],
-        "sources": [
-          "amc"
-        ]
-      },
-      "override": null
-    },
-    {
-      "showtime_film_key": "mr-irrelevant",
-      "parent_film_key": "mr-irrelevant",
-      "film_id": "tmdb:1372443",
-      "film_title": "Mr. Irrelevant",
-      "opening_date": "2026-12-24",
-      "theaters_on_opening_date": [
-        "amc-alderwood-mall-16",
-        "amc-factoria-8",
-        "amc-kent-station-14",
-        "amc-pacific-place-11",
-        "amc-southcenter-16",
-        "amc-woodinville-12"
-      ],
-      "theater_count_on_opening_date": 6,
-      "visible_showtime_count": 654,
-      "engagement_days": 15,
-      "historical_screening_count": 413,
-      "opening_type": "theatrical",
-      "confidence": "high",
-      "evidence": {
-        "identity_method": "film_id",
-        "variant_showtime_film_keys": [
-          "mr-irrelevant"
-        ],
-        "distinct_scheduled_dates": 15,
-        "bootstrap_theater_ids": [],
-        "mature_theater_ids": [
-          "amc-alderwood-mall-16",
-          "amc-factoria-8",
-          "amc-kent-station-14",
-          "amc-pacific-place-11",
-          "amc-southcenter-16",
-          "amc-woodinville-12"
-        ],
-        "sources": [
-          "amc"
-        ]
-      },
-      "override": null
-    },
-    {
-      "showtime_film_key": "black-tavern",
-      "parent_film_key": "black-tavern",
-      "film_id": null,
-      "film_title": "The Black Tavern",
-      "opening_date": "2026-12-24",
-      "theaters_on_opening_date": [
-        "the-beacon"
-      ],
-      "theater_count_on_opening_date": 1,
-      "visible_showtime_count": 0,
-      "engagement_days": 1,
-      "historical_screening_count": 1,
-      "opening_type": "limited",
-      "confidence": "high",
-      "evidence": {
-        "identity_method": "showtime_film_key",
-        "variant_showtime_film_keys": [
-          "black-tavern"
-        ],
-        "distinct_scheduled_dates": 1,
-        "bootstrap_theater_ids": [],
-        "mature_theater_ids": [
-          "the-beacon"
-        ],
-        "sources": [
-          "beacon"
-        ]
-      },
-      "override": null
-    },
-    {
-      "showtime_film_key": "werwulf",
-      "parent_film_key": "werwulf",
-      "film_id": "tmdb:1421903",
-      "film_title": "Werwulf",
-      "opening_date": "2026-12-24",
-      "theaters_on_opening_date": [
-        "amc-alderwood-mall-16",
-        "amc-factoria-8",
-        "amc-kent-station-14",
-        "amc-oak-tree-6",
-        "amc-pacific-place-11",
-        "amc-southcenter-16",
-        "amc-woodinville-12"
-      ],
-      "theater_count_on_opening_date": 7,
-      "visible_showtime_count": 924,
-      "engagement_days": 22,
-      "historical_screening_count": 581,
-      "opening_type": "theatrical",
-      "confidence": "high",
-      "evidence": {
-        "identity_method": "film_id",
-        "variant_showtime_film_keys": [
-          "werwulf"
-        ],
-        "distinct_scheduled_dates": 22,
-        "bootstrap_theater_ids": [],
-        "mature_theater_ids": [
-          "amc-alderwood-mall-16",
-          "amc-factoria-8",
-          "amc-kent-station-14",
-          "amc-oak-tree-6",
-          "amc-pacific-place-11",
-          "amc-southcenter-16",
-          "amc-woodinville-12",
-          "siff-cinema-uptown"
-        ],
-        "sources": [
-          "amc",
-          "siff"
-        ]
-      },
-      "override": null
-    },
-    {
-      "showtime_film_key": "fiddler-on-the-roof-sing-along",
-      "parent_film_key": "fiddler-on-the-roof",
-      "film_id": null,
-      "film_title": "Fiddler on the Roof",
-      "opening_date": "2026-12-25",
-      "theaters_on_opening_date": [
-        "siff-cinema-uptown"
-      ],
-      "theater_count_on_opening_date": 1,
-      "visible_showtime_count": 0,
-      "engagement_days": 1,
-      "historical_screening_count": 1,
-      "opening_type": "limited",
-      "confidence": "high",
-      "evidence": {
-        "identity_method": "parent_film_key",
-        "variant_showtime_film_keys": [
-          "fiddler-on-the-roof-sing-along"
-        ],
-        "distinct_scheduled_dates": 1,
-        "bootstrap_theater_ids": [],
-        "mature_theater_ids": [
-          "siff-cinema-uptown"
-        ],
-        "sources": [
-          "siff"
-        ]
-      },
-      "override": null
-    },
-    {
-      "showtime_film_key": "b-hubali-the-epic",
-      "parent_film_key": "b-hubali-the-epic",
-      "film_id": "tmdb:1511417",
-      "film_title": "Bāhubali: The Epic",
-      "opening_date": "2026-12-26",
-      "theaters_on_opening_date": [
-        "central-cinema"
-      ],
-      "theater_count_on_opening_date": 1,
-      "visible_showtime_count": 0,
-      "engagement_days": 1,
-      "historical_screening_count": 1,
-      "opening_type": "limited",
-      "confidence": "high",
-      "evidence": {
-        "identity_method": "film_id",
-        "variant_showtime_film_keys": [
-          "b-hubali-the-epic"
-        ],
-        "distinct_scheduled_dates": 1,
-        "bootstrap_theater_ids": [],
-        "mature_theater_ids": [
-          "central-cinema"
-        ],
-        "sources": [
-          "central_cinema"
-        ]
-      },
-      "override": null
-    },
-    {
-      "showtime_film_key": "11-x-14",
-      "parent_film_key": "11-x-14",
-      "film_id": "tmdb:138535",
-      "film_title": "11 X 14",
-      "opening_date": "2026-12-27",
-      "theaters_on_opening_date": [
-        "the-beacon"
-      ],
-      "theater_count_on_opening_date": 1,
-      "visible_showtime_count": 2,
-      "engagement_days": 1,
-      "historical_screening_count": 1,
-      "opening_type": "limited",
-      "confidence": "high",
-      "evidence": {
-        "identity_method": "film_id",
-        "variant_showtime_film_keys": [
-          "11-x-14"
-        ],
-        "distinct_scheduled_dates": 1,
-        "bootstrap_theater_ids": [],
-        "mature_theater_ids": [
-          "the-beacon"
-        ],
-        "sources": [
-          "beacon"
-        ]
-      },
-      "override": null
-    },
-    {
-      "showtime_film_key": "palm-beach-story",
-      "parent_film_key": "palm-beach-story",
-      "film_id": "tmdb:32255",
-      "film_title": "The Palm Beach Story",
-      "opening_date": "2026-12-27",
-      "theaters_on_opening_date": [
-        "the-beacon"
-      ],
-      "theater_count_on_opening_date": 1,
-      "visible_showtime_count": 4,
-      "engagement_days": 2,
-      "historical_screening_count": 2,
-      "opening_type": "repertory",
-      "confidence": "high",
-      "evidence": {
-        "identity_method": "film_id",
-        "variant_showtime_film_keys": [
-          "palm-beach-story"
-        ],
-        "distinct_scheduled_dates": 2,
-        "bootstrap_theater_ids": [],
-        "mature_theater_ids": [
-          "the-beacon"
-        ],
-        "sources": [
-          "beacon"
-        ]
-      },
-      "override": null
     }
   ],
   "low_confidence_candidates": [
     {
-      "showtime_film_key": "speed",
-      "parent_film_key": "speed",
+      "showtime_film_key": "mummy-1999",
+      "parent_film_key": "amc-movie-app-promotix-com-events-details-the-mummy-1999-tickets",
       "film_id": null,
-      "film_title": "Speed",
-      "opening_date": "2026-12-25",
+      "film_title": "The Mummy 1999",
+      "opening_date": "2026-12-29",
       "theaters_on_opening_date": [
         "the-egyptian"
       ],
       "theater_count_on_opening_date": 1,
-      "visible_showtime_count": 0,
+      "visible_showtime_count": 1,
       "engagement_days": 1,
       "historical_screening_count": 1,
       "opening_type": "limited",
       "confidence": "low",
       "evidence": {
-        "identity_method": "showtime_film_key",
+        "identity_method": "parent_film_key",
         "variant_showtime_film_keys": [
-          "speed"
+          "mummy-1999"
         ],
         "distinct_scheduled_dates": 1,
         "bootstrap_theater_ids": [
@@ -644,16 +356,16 @@
       "override": null
     },
     {
-      "showtime_film_key": "devils",
-      "parent_film_key": "devils",
-      "film_id": "tmdb:31767",
-      "film_title": "The Devils",
-      "opening_date": "2026-12-26",
+      "showtime_film_key": "2001-a-space-odyssey-2001",
+      "parent_film_key": "amc-movie-www-strangertickets-com-events-189956050-2001-a-space-odyssey",
+      "film_id": "tmdb:62",
+      "film_title": "2001: A Space Odyssey",
+      "opening_date": "2027-01-01",
       "theaters_on_opening_date": [
         "the-egyptian"
       ],
       "theater_count_on_opening_date": 1,
-      "visible_showtime_count": 0,
+      "visible_showtime_count": 1,
       "engagement_days": 1,
       "historical_screening_count": 1,
       "opening_type": "limited",
@@ -661,7 +373,7 @@
       "evidence": {
         "identity_method": "film_id",
         "variant_showtime_film_keys": [
-          "devils"
+          "2001-a-space-odyssey-2001"
         ],
         "distinct_scheduled_dates": 1,
         "bootstrap_theater_ids": [
@@ -675,11 +387,11 @@
       "override": null
     },
     {
-      "showtime_film_key": "party-monster",
-      "parent_film_key": "party-monster",
+      "showtime_film_key": "blade-runner-the-final-cut",
+      "parent_film_key": "blade-runner-the-final-cut",
       "film_id": null,
-      "film_title": "Party Monster",
-      "opening_date": "2026-12-27",
+      "film_title": "Blade Runner the Final Cut",
+      "opening_date": "2027-01-02",
       "theaters_on_opening_date": [
         "the-egyptian"
       ],
@@ -692,7 +404,69 @@
       "evidence": {
         "identity_method": "showtime_film_key",
         "variant_showtime_film_keys": [
-          "party-monster"
+          "blade-runner-the-final-cut"
+        ],
+        "distinct_scheduled_dates": 1,
+        "bootstrap_theater_ids": [
+          "the-egyptian"
+        ],
+        "mature_theater_ids": [],
+        "sources": [
+          "wflm"
+        ]
+      },
+      "override": null
+    },
+    {
+      "showtime_film_key": "nirvanna-the-band-the-show-seasons-1-2",
+      "parent_film_key": "nirvanna-the-band-the-show-seasons-1-2",
+      "film_id": null,
+      "film_title": "Nirvanna the Band the Show (Seasons 1 & 2)",
+      "opening_date": "2027-01-02",
+      "theaters_on_opening_date": [
+        "the-egyptian"
+      ],
+      "theater_count_on_opening_date": 1,
+      "visible_showtime_count": 8,
+      "engagement_days": 4,
+      "historical_screening_count": 4,
+      "opening_type": "theatrical",
+      "confidence": "low",
+      "evidence": {
+        "identity_method": "showtime_film_key",
+        "variant_showtime_film_keys": [
+          "nirvanna-the-band-the-show-seasons-1-2"
+        ],
+        "distinct_scheduled_dates": 4,
+        "bootstrap_theater_ids": [
+          "the-egyptian"
+        ],
+        "mature_theater_ids": [],
+        "sources": [
+          "wflm"
+        ]
+      },
+      "override": null
+    },
+    {
+      "showtime_film_key": "bad-lieutenant-port-of-call-new-orleans",
+      "parent_film_key": "bad-lieutenant-port-of-call-new-orleans",
+      "film_id": null,
+      "film_title": "Bad Lieutenant Port of Call New Orleans",
+      "opening_date": "2027-01-03",
+      "theaters_on_opening_date": [
+        "the-egyptian"
+      ],
+      "theater_count_on_opening_date": 1,
+      "visible_showtime_count": 2,
+      "engagement_days": 1,
+      "historical_screening_count": 1,
+      "opening_type": "limited",
+      "confidence": "low",
+      "evidence": {
+        "identity_method": "showtime_film_key",
+        "variant_showtime_film_keys": [
+          "bad-lieutenant-port-of-call-new-orleans"
         ],
         "distinct_scheduled_dates": 1,
         "bootstrap_theater_ids": [
