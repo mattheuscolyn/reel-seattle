@@ -1,32 +1,32 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-28T07:25:53-08:00",
+  "generated_at": "2026-12-29T06:33:55-08:00",
   "audit_kind": "film_pipeline_source_metadata",
   "logs_dir": "data/daily_logs",
   "sources": {
     "amc": {
       "status": "ok",
-      "latest_log": "data/daily_logs/2026-12-28_amc.json",
-      "generated_at": "2026-12-28T07:15:29-08:00",
-      "record_count": 4714,
+      "latest_log": "data/daily_logs/2026-12-29_amc.json",
+      "generated_at": "2026-12-29T06:20:41-08:00",
+      "record_count": 4415,
       "malformed_record_count": 0,
       "warning_count": 0,
       "error_count": 0,
-      "source_identity_count": 46,
-      "eligible_feature_count": 36,
+      "source_identity_count": 51,
+      "eligible_feature_count": 41,
       "title": {
-        "with_title": 46,
+        "with_title": 51,
         "missing": 0
       },
       "runtime": {
-        "eligible_features_with_runtime": 36,
+        "eligible_features_with_runtime": 41,
         "eligible_features_missing_runtime": 0,
         "missing_feature_samples": []
       },
       "release_year": {
         "strategy": "source_catalog_join",
         "eligible_features_with_year": 0,
-        "eligible_features_missing_year": 36,
+        "eligible_features_missing_year": 41,
         "missing_feature_samples": [
           "Avengers: Doomsday",
           "Disney's Hexed",
@@ -125,7 +125,7 @@
         "broadcast_event": 8,
         "composite_event": 1,
         "double_feature": 1,
-        "feature_film": 36
+        "feature_film": 41
       },
       "identities": [
         {
@@ -497,12 +497,44 @@
           ]
         },
         {
+          "source_identity_key": "id:84503",
+          "source_title": "The Liberation",
+          "adapter_identity_title": null,
+          "matcher_title": "The Liberation",
+          "program_series": null,
+          "runtime_min": 120,
+          "release_year": null,
+          "eligibility": "eligible",
+          "entity_kind": "feature_film",
+          "adapter_cleanup": false,
+          "matcher_cleanup": false,
+          "normalization_rules": [
+            "normalized_source_fallback"
+          ]
+        },
+        {
           "source_identity_key": "id:84718",
           "source_title": "King",
           "adapter_identity_title": null,
           "matcher_title": "King",
           "program_series": null,
           "runtime_min": 197,
+          "release_year": null,
+          "eligibility": "eligible",
+          "entity_kind": "feature_film",
+          "adapter_cleanup": false,
+          "matcher_cleanup": false,
+          "normalization_rules": [
+            "normalized_source_fallback"
+          ]
+        },
+        {
+          "source_identity_key": "id:84862",
+          "source_title": "Kristina Kuzmic - Hope & Humor",
+          "adapter_identity_title": null,
+          "matcher_title": "Kristina Kuzmic - Hope & Humor",
+          "program_series": null,
+          "runtime_min": 99,
           "release_year": null,
           "eligibility": "eligible",
           "entity_kind": "feature_film",
@@ -737,6 +769,38 @@
           ]
         },
         {
+          "source_identity_key": "id:85696",
+          "source_title": "Irandu Vaanam",
+          "adapter_identity_title": null,
+          "matcher_title": "Irandu Vaanam",
+          "program_series": null,
+          "runtime_min": 137,
+          "release_year": null,
+          "eligibility": "eligible",
+          "entity_kind": "feature_film",
+          "adapter_cleanup": false,
+          "matcher_cleanup": false,
+          "normalization_rules": [
+            "normalized_source_fallback"
+          ]
+        },
+        {
+          "source_identity_key": "id:85719",
+          "source_title": "Blood Behind Us",
+          "adapter_identity_title": null,
+          "matcher_title": "Blood Behind Us",
+          "program_series": null,
+          "runtime_min": 110,
+          "release_year": null,
+          "eligibility": "eligible",
+          "entity_kind": "feature_film",
+          "adapter_cleanup": false,
+          "matcher_cleanup": false,
+          "normalization_rules": [
+            "normalized_source_fallback"
+          ]
+        },
+        {
           "source_identity_key": "id:85770",
           "source_title": "Puella Magi Madoka Magica The Movie -Walpurgisnacht Rising-",
           "adapter_identity_title": null,
@@ -849,6 +913,22 @@
           ]
         },
         {
+          "source_identity_key": "id:85853",
+          "source_title": "Asareeri",
+          "adapter_identity_title": null,
+          "matcher_title": "Asareeri",
+          "program_series": null,
+          "runtime_min": 160,
+          "release_year": null,
+          "eligibility": "eligible",
+          "entity_kind": "feature_film",
+          "adapter_cleanup": false,
+          "matcher_cleanup": false,
+          "normalization_rules": [
+            "normalized_source_fallback"
+          ]
+        },
+        {
           "source_identity_key": "id:85956",
           "source_title": "ARTIFICIAL Featuring a Q&A Livestream From London with Composer + Songwriter Damon Albarn",
           "adapter_identity_title": null,
@@ -868,20 +948,20 @@
     },
     "siff": {
       "status": "ok",
-      "latest_log": "data/daily_logs/2026-12-28_siff.json",
-      "generated_at": "2026-12-28T07:14:57-08:00",
-      "record_count": 202,
+      "latest_log": "data/daily_logs/2026-12-29_siff.json",
+      "generated_at": "2026-12-29T06:20:13-08:00",
+      "record_count": 205,
       "malformed_record_count": 0,
       "warning_count": 8,
       "error_count": 0,
-      "source_identity_count": 29,
-      "eligible_feature_count": 26,
+      "source_identity_count": 30,
+      "eligible_feature_count": 27,
       "title": {
-        "with_title": 29,
+        "with_title": 30,
         "missing": 0
       },
       "runtime": {
-        "eligible_features_with_runtime": 25,
+        "eligible_features_with_runtime": 26,
         "eligible_features_missing_runtime": 1,
         "missing_feature_samples": [
           "The Debut"
@@ -889,7 +969,7 @@
       },
       "release_year": {
         "strategy": "source_page_metadata",
-        "eligible_features_with_year": 26,
+        "eligible_features_with_year": 27,
         "eligible_features_missing_year": 0,
         "missing_feature_samples": []
       },
@@ -1051,7 +1131,7 @@
       },
       "entity_kind_counts": {
         "broadcast_event": 3,
-        "feature_film": 26
+        "feature_film": 27
       },
       "identities": [
         {
@@ -1157,6 +1237,22 @@
           "matcher_title": "The Debut",
           "program_series": null,
           "runtime_min": null,
+          "release_year": 2026,
+          "eligibility": "eligible",
+          "entity_kind": "feature_film",
+          "adapter_cleanup": false,
+          "matcher_cleanup": false,
+          "normalization_rules": [
+            "normalized_source_fallback"
+          ]
+        },
+        {
+          "source_identity_key": "id:cinema/in-theaters/the-friends-house-is-here-yr",
+          "source_title": "The Friend's House is Here",
+          "adapter_identity_title": null,
+          "matcher_title": "The Friend's House is Here",
+          "program_series": null,
+          "runtime_min": 97,
           "release_year": 2026,
           "eligibility": "eligible",
           "entity_kind": "feature_film",
@@ -1526,20 +1622,20 @@
     },
     "beacon": {
       "status": "ok",
-      "latest_log": "data/daily_logs/2026-12-28_beacon.json",
-      "generated_at": "2026-12-28T07:14:57-08:00",
-      "record_count": 63,
+      "latest_log": "data/daily_logs/2026-12-29_beacon.json",
+      "generated_at": "2026-12-29T06:20:13-08:00",
+      "record_count": 62,
       "malformed_record_count": 0,
       "warning_count": 0,
       "error_count": 0,
-      "source_identity_count": 36,
-      "eligible_feature_count": 36,
+      "source_identity_count": 35,
+      "eligible_feature_count": 35,
       "title": {
-        "with_title": 36,
+        "with_title": 35,
         "missing": 0
       },
       "runtime": {
-        "eligible_features_with_runtime": 35,
+        "eligible_features_with_runtime": 34,
         "eligible_features_missing_runtime": 1,
         "missing_feature_samples": [
           "?????? CINEMA"
@@ -1547,7 +1643,7 @@
       },
       "release_year": {
         "strategy": "source_page_when_published",
-        "eligible_features_with_year": 31,
+        "eligible_features_with_year": 30,
         "eligible_features_missing_year": 5,
         "missing_feature_samples": [
           "?????? CINEMA",
@@ -1568,7 +1664,7 @@
         "samples": []
       },
       "entity_kind_counts": {
-        "feature_film": 36
+        "feature_film": 35
       },
       "identities": [
         {
@@ -2084,22 +2180,6 @@
           ]
         },
         {
-          "source_identity_key": "id:the-palm-beach-story",
-          "source_title": "THE PALM BEACH STORY",
-          "adapter_identity_title": null,
-          "matcher_title": "The Palm Beach Story",
-          "program_series": null,
-          "runtime_min": 88,
-          "release_year": 1942,
-          "eligibility": "eligible",
-          "entity_kind": "feature_film",
-          "adapter_cleanup": false,
-          "matcher_cleanup": false,
-          "normalization_rules": [
-            "normalized_source_fallback"
-          ]
-        },
-        {
           "source_identity_key": "id:the-shanghai-gesture",
           "source_title": "THE SHANGHAI GESTURE",
           "adapter_identity_title": null,
@@ -2151,8 +2231,8 @@
     },
     "nwff": {
       "status": "ok",
-      "latest_log": "data/daily_logs/2026-12-28_nwff.json",
-      "generated_at": "2026-12-28T07:14:15-08:00",
+      "latest_log": "data/daily_logs/2026-12-29_nwff.json",
+      "generated_at": "2026-12-29T06:19:39-08:00",
       "record_count": 89,
       "malformed_record_count": 0,
       "warning_count": 0,
@@ -2784,31 +2864,32 @@
     },
     "central_cinema": {
       "status": "ok",
-      "latest_log": "data/daily_logs/2026-12-28_central_cinema.json",
-      "generated_at": "2026-12-28T07:14:35-08:00",
-      "record_count": 5,
+      "latest_log": "data/daily_logs/2026-12-29_central_cinema.json",
+      "generated_at": "2026-12-29T06:19:55-08:00",
+      "record_count": 6,
       "malformed_record_count": 0,
       "warning_count": 0,
       "error_count": 0,
-      "source_identity_count": 4,
-      "eligible_feature_count": 4,
+      "source_identity_count": 5,
+      "eligible_feature_count": 5,
       "title": {
-        "with_title": 4,
+        "with_title": 5,
         "missing": 0
       },
       "runtime": {
-        "eligible_features_with_runtime": 4,
+        "eligible_features_with_runtime": 5,
         "eligible_features_missing_runtime": 0,
         "missing_feature_samples": []
       },
       "release_year": {
         "strategy": "source_page_when_published",
         "eligible_features_with_year": 0,
-        "eligible_features_missing_year": 4,
+        "eligible_features_missing_year": 5,
         "missing_feature_samples": [
+          "Cartoon New Year's Eve",
           "Hecklevision: Waterworld",
-          "Kill Bill: The Whole Bloody Affair",
           "Southland Tales",
+          "The Room NYE Edition",
           "Waterworld"
         ]
       },
@@ -2823,9 +2904,25 @@
         "samples": []
       },
       "entity_kind_counts": {
-        "feature_film": 4
+        "feature_film": 5
       },
       "identities": [
+        {
+          "source_identity_key": "id:cartoon-new-years-eve",
+          "source_title": "Cartoon New Year's Eve",
+          "adapter_identity_title": null,
+          "matcher_title": "Cartoon New Year's Eve",
+          "program_series": null,
+          "runtime_min": 120,
+          "release_year": null,
+          "eligibility": "eligible",
+          "entity_kind": "feature_film",
+          "adapter_cleanup": false,
+          "matcher_cleanup": false,
+          "normalization_rules": [
+            "normalized_source_fallback"
+          ]
+        },
         {
           "source_identity_key": "id:hecklevision-waterworld",
           "source_title": "Hecklevision: Waterworld",
@@ -2843,12 +2940,12 @@
           ]
         },
         {
-          "source_identity_key": "id:kill-bill-the-whole-bloody-affair",
-          "source_title": "Kill Bill: The Whole Bloody Affair",
+          "source_identity_key": "id:southland-tales",
+          "source_title": "Southland Tales",
           "adapter_identity_title": null,
-          "matcher_title": "Kill Bill: The Whole Bloody Affair",
+          "matcher_title": "Southland Tales",
           "program_series": null,
-          "runtime_min": 254,
+          "runtime_min": 145,
           "release_year": null,
           "eligibility": "eligible",
           "entity_kind": "feature_film",
@@ -2859,12 +2956,12 @@
           ]
         },
         {
-          "source_identity_key": "id:southland-tales",
-          "source_title": "Southland Tales",
+          "source_identity_key": "id:the-room-nye-edition",
+          "source_title": "The Room NYE Edition",
           "adapter_identity_title": null,
-          "matcher_title": "Southland Tales",
+          "matcher_title": "The Room NYE Edition",
           "program_series": null,
-          "runtime_min": 145,
+          "runtime_min": 99,
           "release_year": null,
           "eligibility": "eligible",
           "entity_kind": "feature_film",
@@ -2894,8 +2991,8 @@
     },
     "grand_illusion": {
       "status": "ok",
-      "latest_log": "data/daily_logs/2026-12-28_grand_illusion.json",
-      "generated_at": "2026-12-28T07:14:55-08:00",
+      "latest_log": "data/daily_logs/2026-12-29_grand_illusion.json",
+      "generated_at": "2026-12-29T06:20:10-08:00",
       "record_count": 3,
       "malformed_record_count": 0,
       "warning_count": 0,
@@ -2984,9 +3081,9 @@
     },
     "tasveer": {
       "status": "ok",
-      "latest_log": "data/daily_logs/2026-12-28_tasveer.json",
-      "generated_at": "2026-12-28T07:14:56-08:00",
-      "record_count": 56,
+      "latest_log": "data/daily_logs/2026-12-29_tasveer.json",
+      "generated_at": "2026-12-29T06:20:11-08:00",
+      "record_count": 70,
       "malformed_record_count": 0,
       "warning_count": 0,
       "error_count": 0,
@@ -3018,12 +3115,12 @@
             "identity_title": "American Doctor"
           },
           {
-            "source_title": "Filipiñana (2026, Philippines, Filipino/English/Ilocano)",
-            "identity_title": "Filipiñana"
-          },
-          {
             "source_title": "The Debut (2026, US, English)",
             "identity_title": "The Debut"
+          },
+          {
+            "source_title": "Artificial (2026, Italy/US/UK, English)",
+            "identity_title": "Artificial"
           },
           {
             "source_title": "Avengers: Doomsday (2026, US, English)",
@@ -3065,12 +3162,12 @@
           ]
         },
         {
-          "source_identity_key": "id:150554",
-          "source_title": "Filipiñana (2026, Philippines, Filipino/English/Ilocano)",
-          "adapter_identity_title": "Filipiñana",
-          "matcher_title": "Filipiñana (2026, Philippines, Filipino/English/Ilocano)",
+          "source_identity_key": "id:167545",
+          "source_title": "The Debut (2026, US, English)",
+          "adapter_identity_title": "The Debut",
+          "matcher_title": "The Debut (2026, US, English)",
           "program_series": null,
-          "runtime_min": 102,
+          "runtime_min": 105,
           "release_year": 2026,
           "eligibility": "eligible",
           "entity_kind": "feature_film",
@@ -3081,12 +3178,12 @@
           ]
         },
         {
-          "source_identity_key": "id:167545",
-          "source_title": "The Debut (2026, US, English)",
-          "adapter_identity_title": "The Debut",
-          "matcher_title": "The Debut (2026, US, English)",
+          "source_identity_key": "id:168250",
+          "source_title": "Artificial (2026, Italy/US/UK, English)",
+          "adapter_identity_title": "Artificial",
+          "matcher_title": "Artificial (2026, Italy/US/UK, English)",
           "program_series": null,
-          "runtime_min": 105,
+          "runtime_min": 140,
           "release_year": 2026,
           "eligibility": "eligible",
           "entity_kind": "feature_film",
@@ -3164,9 +3261,9 @@
     },
     "anderson_school": {
       "status": "ok",
-      "latest_log": "data/daily_logs/2026-12-28_anderson_school.json",
-      "generated_at": "2026-12-28T07:14:56-08:00",
-      "record_count": 9,
+      "latest_log": "data/daily_logs/2026-12-29_anderson_school.json",
+      "generated_at": "2026-12-29T06:20:12-08:00",
+      "record_count": 6,
       "malformed_record_count": 0,
       "warning_count": 0,
       "error_count": 0,
@@ -3483,9 +3580,9 @@
     },
     "majestic_bay": {
       "status": "ok",
-      "latest_log": "data/daily_logs/2026-12-28_majestic_bay.json",
-      "generated_at": "2026-12-28T07:14:57-08:00",
-      "record_count": 97,
+      "latest_log": "data/daily_logs/2026-12-29_majestic_bay.json",
+      "generated_at": "2026-12-29T06:20:13-08:00",
+      "record_count": 91,
       "malformed_record_count": 0,
       "warning_count": 0,
       "error_count": 0,
@@ -3695,8 +3792,8 @@
     },
     "wflm": {
       "status": "ok",
-      "latest_log": "data/daily_logs/2026-12-28_wflm.json",
-      "generated_at": "2026-12-28T07:14:57-08:00",
+      "latest_log": "data/daily_logs/2026-12-29_wflm.json",
+      "generated_at": "2026-12-29T06:20:13-08:00",
       "record_count": 31,
       "malformed_record_count": 0,
       "warning_count": 3,

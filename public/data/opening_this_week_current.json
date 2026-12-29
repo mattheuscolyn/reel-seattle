@@ -1,6 +1,6 @@
 {
   "schema_version": "1.1.0",
-  "generated_at": "2026-12-28T11:14:26-08:00",
+  "generated_at": "2026-12-29T06:26:41-08:00",
   "timezone": "America/Los_Angeles",
   "week": {
     "start_date": "2026-12-28",
@@ -12,7 +12,7 @@
     "description": "Citywide opening_date is the earliest non-canceled scheduled Date across enabled Seattle theaters after collapsing variants to parent film identity. A film is a member when week_start <= opening_date <= week_end (Pacific Monday–Sunday). Current showtimes join visibility metadata only. opening_type is soft QA classification (theatrical/repertory/event/limited) and does not affect membership."
   },
   "stats": {
-    "entry_count": 9,
+    "entry_count": 13,
     "low_confidence_count": 5,
     "override_applied_count": 0,
     "earliest_opening_date": "2026-12-29",
@@ -20,8 +20,8 @@
     "opening_type_counts": {
       "event": 1,
       "repertory": 3,
-      "limited": 3,
-      "theatrical": 2
+      "limited": 6,
+      "theatrical": 3
     }
   },
   "entries": [
@@ -220,6 +220,70 @@
       "override": null
     },
     {
+      "showtime_film_key": "cartoon-new-year-s-eve",
+      "parent_film_key": "cartoon-new-year-s-eve",
+      "film_id": null,
+      "film_title": "Cartoon New Year's Eve",
+      "opening_date": "2026-12-31",
+      "theaters_on_opening_date": [
+        "central-cinema"
+      ],
+      "theater_count_on_opening_date": 1,
+      "visible_showtime_count": 2,
+      "engagement_days": 1,
+      "historical_screening_count": 1,
+      "opening_type": "limited",
+      "confidence": "high",
+      "evidence": {
+        "identity_method": "showtime_film_key",
+        "variant_showtime_film_keys": [
+          "cartoon-new-year-s-eve"
+        ],
+        "distinct_scheduled_dates": 1,
+        "bootstrap_theater_ids": [],
+        "mature_theater_ids": [
+          "central-cinema"
+        ],
+        "sources": [
+          "central_cinema"
+        ]
+      },
+      "override": null
+    },
+    {
+      "showtime_film_key": "irandu-vaanam",
+      "parent_film_key": "irandu-vaanam",
+      "film_id": null,
+      "film_title": "Irandu Vaanam",
+      "opening_date": "2026-12-31",
+      "theaters_on_opening_date": [
+        "amc-alderwood-mall-16",
+        "amc-southcenter-16"
+      ],
+      "theater_count_on_opening_date": 2,
+      "visible_showtime_count": 26,
+      "engagement_days": 7,
+      "historical_screening_count": 13,
+      "opening_type": "theatrical",
+      "confidence": "high",
+      "evidence": {
+        "identity_method": "showtime_film_key",
+        "variant_showtime_film_keys": [
+          "irandu-vaanam"
+        ],
+        "distinct_scheduled_dates": 7,
+        "bootstrap_theater_ids": [],
+        "mature_theater_ids": [
+          "amc-alderwood-mall-16",
+          "amc-southcenter-16"
+        ],
+        "sources": [
+          "amc"
+        ]
+      },
+      "override": null
+    },
+    {
       "showtime_film_key": "pendulum",
       "parent_film_key": "pendulum",
       "film_id": null,
@@ -233,9 +297,9 @@
         "amc-woodinville-12"
       ],
       "theater_count_on_opening_date": 5,
-      "visible_showtime_count": 256,
+      "visible_showtime_count": 260,
       "engagement_days": 8,
-      "historical_screening_count": 128,
+      "historical_screening_count": 130,
       "opening_type": "theatrical",
       "confidence": "high",
       "evidence": {
@@ -251,6 +315,68 @@
           "amc-pacific-place-11",
           "amc-southcenter-16",
           "amc-woodinville-12"
+        ],
+        "sources": [
+          "amc"
+        ]
+      },
+      "override": null
+    },
+    {
+      "showtime_film_key": "room-nye-edition",
+      "parent_film_key": "room-nye-edition",
+      "film_id": null,
+      "film_title": "The Room NYE Edition",
+      "opening_date": "2026-12-31",
+      "theaters_on_opening_date": [
+        "central-cinema"
+      ],
+      "theater_count_on_opening_date": 1,
+      "visible_showtime_count": 2,
+      "engagement_days": 1,
+      "historical_screening_count": 1,
+      "opening_type": "limited",
+      "confidence": "high",
+      "evidence": {
+        "identity_method": "showtime_film_key",
+        "variant_showtime_film_keys": [
+          "room-nye-edition"
+        ],
+        "distinct_scheduled_dates": 1,
+        "bootstrap_theater_ids": [],
+        "mature_theater_ids": [
+          "central-cinema"
+        ],
+        "sources": [
+          "central_cinema"
+        ]
+      },
+      "override": null
+    },
+    {
+      "showtime_film_key": "asareeri",
+      "parent_film_key": "asareeri",
+      "film_id": null,
+      "film_title": "Asareeri",
+      "opening_date": "2027-01-03",
+      "theaters_on_opening_date": [
+        "amc-southcenter-16"
+      ],
+      "theater_count_on_opening_date": 1,
+      "visible_showtime_count": 2,
+      "engagement_days": 1,
+      "historical_screening_count": 1,
+      "opening_type": "limited",
+      "confidence": "high",
+      "evidence": {
+        "identity_method": "showtime_film_key",
+        "variant_showtime_film_keys": [
+          "asareeri"
+        ],
+        "distinct_scheduled_dates": 1,
+        "bootstrap_theater_ids": [],
+        "mature_theater_ids": [
+          "amc-southcenter-16"
         ],
         "sources": [
           "amc"
@@ -300,9 +426,9 @@
         "amc-southcenter-16"
       ],
       "theater_count_on_opening_date": 2,
-      "visible_showtime_count": 8,
+      "visible_showtime_count": 10,
       "engagement_days": 2,
-      "historical_screening_count": 4,
+      "historical_screening_count": 5,
       "opening_type": "theatrical",
       "confidence": "high",
       "evidence": {
