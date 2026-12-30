@@ -1,6 +1,6 @@
 {
   "schema_version": "1.1.0",
-  "generated_at": "2026-12-29T06:26:41-08:00",
+  "generated_at": "2026-12-30T05:35:50-08:00",
   "timezone": "America/Los_Angeles",
   "week": {
     "start_date": "2026-12-28",
@@ -12,16 +12,16 @@
     "description": "Citywide opening_date is the earliest non-canceled scheduled Date across enabled Seattle theaters after collapsing variants to parent film identity. A film is a member when week_start <= opening_date <= week_end (Pacific Monday–Sunday). Current showtimes join visibility metadata only. opening_type is soft QA classification (theatrical/repertory/event/limited) and does not affect membership."
   },
   "stats": {
-    "entry_count": 13,
-    "low_confidence_count": 5,
+    "entry_count": 18,
+    "low_confidence_count": 0,
     "override_applied_count": 0,
     "earliest_opening_date": "2026-12-29",
     "latest_opening_date": "2027-01-03",
     "opening_type_counts": {
       "event": 1,
       "repertory": 3,
-      "limited": 6,
-      "theatrical": 3
+      "limited": 9,
+      "theatrical": 5
     }
   },
   "entries": [
@@ -39,7 +39,7 @@
         "amc-woodinville-12"
       ],
       "theater_count_on_opening_date": 5,
-      "visible_showtime_count": 5,
+      "visible_showtime_count": 0,
       "engagement_days": 1,
       "historical_screening_count": 9,
       "opening_type": "event",
@@ -74,7 +74,7 @@
         "the-beacon"
       ],
       "theater_count_on_opening_date": 1,
-      "visible_showtime_count": 6,
+      "visible_showtime_count": 4,
       "engagement_days": 3,
       "historical_screening_count": 3,
       "opening_type": "repertory",
@@ -105,7 +105,7 @@
         "central-cinema"
       ],
       "theater_count_on_opening_date": 1,
-      "visible_showtime_count": 4,
+      "visible_showtime_count": 0,
       "engagement_days": 1,
       "historical_screening_count": 2,
       "opening_type": "limited",
@@ -136,7 +136,7 @@
         "the-beacon"
       ],
       "theater_count_on_opening_date": 1,
-      "visible_showtime_count": 6,
+      "visible_showtime_count": 4,
       "engagement_days": 3,
       "historical_screening_count": 3,
       "opening_type": "repertory",
@@ -153,6 +153,37 @@
         ],
         "sources": [
           "beacon"
+        ]
+      },
+      "override": null
+    },
+    {
+      "showtime_film_key": "mummy-1999",
+      "parent_film_key": "amc-movie-app-promotix-com-events-details-the-mummy-1999-tickets",
+      "film_id": null,
+      "film_title": "The Mummy 1999",
+      "opening_date": "2026-12-29",
+      "theaters_on_opening_date": [
+        "the-egyptian"
+      ],
+      "theater_count_on_opening_date": 1,
+      "visible_showtime_count": 0,
+      "engagement_days": 1,
+      "historical_screening_count": 1,
+      "opening_type": "limited",
+      "confidence": "high",
+      "evidence": {
+        "identity_method": "parent_film_key",
+        "variant_showtime_film_keys": [
+          "mummy-1999"
+        ],
+        "distinct_scheduled_dates": 1,
+        "bootstrap_theater_ids": [],
+        "mature_theater_ids": [
+          "the-egyptian"
+        ],
+        "sources": [
+          "wflm"
         ]
       },
       "override": null
@@ -261,9 +292,9 @@
         "amc-southcenter-16"
       ],
       "theater_count_on_opening_date": 2,
-      "visible_showtime_count": 26,
+      "visible_showtime_count": 36,
       "engagement_days": 7,
-      "historical_screening_count": 13,
+      "historical_screening_count": 18,
       "opening_type": "theatrical",
       "confidence": "high",
       "evidence": {
@@ -276,6 +307,37 @@
         "mature_theater_ids": [
           "amc-alderwood-mall-16",
           "amc-southcenter-16"
+        ],
+        "sources": [
+          "amc"
+        ]
+      },
+      "override": null
+    },
+    {
+      "showtime_film_key": "mysaa",
+      "parent_film_key": "mysaa",
+      "film_id": null,
+      "film_title": "Mysaa",
+      "opening_date": "2026-12-31",
+      "theaters_on_opening_date": [
+        "amc-alderwood-mall-16"
+      ],
+      "theater_count_on_opening_date": 1,
+      "visible_showtime_count": 14,
+      "engagement_days": 7,
+      "historical_screening_count": 7,
+      "opening_type": "theatrical",
+      "confidence": "high",
+      "evidence": {
+        "identity_method": "showtime_film_key",
+        "variant_showtime_film_keys": [
+          "mysaa"
+        ],
+        "distinct_scheduled_dates": 7,
+        "bootstrap_theater_ids": [],
+        "mature_theater_ids": [
+          "amc-alderwood-mall-16"
         ],
         "sources": [
           "amc"
@@ -297,9 +359,9 @@
         "amc-woodinville-12"
       ],
       "theater_count_on_opening_date": 5,
-      "visible_showtime_count": 260,
+      "visible_showtime_count": 308,
       "engagement_days": 8,
-      "historical_screening_count": 130,
+      "historical_screening_count": 154,
       "opening_type": "theatrical",
       "confidence": "high",
       "evidence": {
@@ -354,13 +416,44 @@
       "override": null
     },
     {
-      "showtime_film_key": "asareeri",
-      "parent_film_key": "asareeri",
-      "film_id": null,
-      "film_title": "Asareeri",
-      "opening_date": "2027-01-03",
+      "showtime_film_key": "2001-a-space-odyssey-2001",
+      "parent_film_key": "amc-movie-www-strangertickets-com-events-189956050-2001-a-space-odyssey",
+      "film_id": "tmdb:62",
+      "film_title": "2001: A Space Odyssey",
+      "opening_date": "2027-01-01",
       "theaters_on_opening_date": [
-        "amc-southcenter-16"
+        "the-egyptian"
+      ],
+      "theater_count_on_opening_date": 1,
+      "visible_showtime_count": 1,
+      "engagement_days": 1,
+      "historical_screening_count": 1,
+      "opening_type": "limited",
+      "confidence": "high",
+      "evidence": {
+        "identity_method": "film_id",
+        "variant_showtime_film_keys": [
+          "2001-a-space-odyssey-2001"
+        ],
+        "distinct_scheduled_dates": 1,
+        "bootstrap_theater_ids": [],
+        "mature_theater_ids": [
+          "the-egyptian"
+        ],
+        "sources": [
+          "wflm"
+        ]
+      },
+      "override": null
+    },
+    {
+      "showtime_film_key": "blade-runner-the-final-cut",
+      "parent_film_key": "blade-runner-the-final-cut",
+      "film_id": null,
+      "film_title": "Blade Runner the Final Cut",
+      "opening_date": "2027-01-02",
+      "theaters_on_opening_date": [
+        "the-egyptian"
       ],
       "theater_count_on_opening_date": 1,
       "visible_showtime_count": 2,
@@ -371,15 +464,77 @@
       "evidence": {
         "identity_method": "showtime_film_key",
         "variant_showtime_film_keys": [
-          "asareeri"
+          "blade-runner-the-final-cut"
         ],
         "distinct_scheduled_dates": 1,
         "bootstrap_theater_ids": [],
         "mature_theater_ids": [
-          "amc-southcenter-16"
+          "the-egyptian"
         ],
         "sources": [
-          "amc"
+          "wflm"
+        ]
+      },
+      "override": null
+    },
+    {
+      "showtime_film_key": "nirvanna-the-band-the-show-seasons-1-2",
+      "parent_film_key": "nirvanna-the-band-the-show-seasons-1-2",
+      "film_id": null,
+      "film_title": "Nirvanna the Band the Show (Seasons 1 & 2)",
+      "opening_date": "2027-01-02",
+      "theaters_on_opening_date": [
+        "the-egyptian"
+      ],
+      "theater_count_on_opening_date": 1,
+      "visible_showtime_count": 8,
+      "engagement_days": 4,
+      "historical_screening_count": 4,
+      "opening_type": "theatrical",
+      "confidence": "high",
+      "evidence": {
+        "identity_method": "showtime_film_key",
+        "variant_showtime_film_keys": [
+          "nirvanna-the-band-the-show-seasons-1-2"
+        ],
+        "distinct_scheduled_dates": 4,
+        "bootstrap_theater_ids": [],
+        "mature_theater_ids": [
+          "the-egyptian"
+        ],
+        "sources": [
+          "wflm"
+        ]
+      },
+      "override": null
+    },
+    {
+      "showtime_film_key": "bad-lieutenant-port-of-call-new-orleans",
+      "parent_film_key": "bad-lieutenant-port-of-call-new-orleans",
+      "film_id": null,
+      "film_title": "Bad Lieutenant Port of Call New Orleans",
+      "opening_date": "2027-01-03",
+      "theaters_on_opening_date": [
+        "the-egyptian"
+      ],
+      "theater_count_on_opening_date": 1,
+      "visible_showtime_count": 2,
+      "engagement_days": 1,
+      "historical_screening_count": 1,
+      "opening_type": "limited",
+      "confidence": "high",
+      "evidence": {
+        "identity_method": "showtime_film_key",
+        "variant_showtime_film_keys": [
+          "bad-lieutenant-port-of-call-new-orleans"
+        ],
+        "distinct_scheduled_dates": 1,
+        "bootstrap_theater_ids": [],
+        "mature_theater_ids": [
+          "the-egyptian"
+        ],
+        "sources": [
+          "wflm"
         ]
       },
       "override": null
@@ -426,9 +581,9 @@
         "amc-southcenter-16"
       ],
       "theater_count_on_opening_date": 2,
-      "visible_showtime_count": 10,
+      "visible_showtime_count": 14,
       "engagement_days": 2,
-      "historical_screening_count": 5,
+      "historical_screening_count": 7,
       "opening_type": "theatrical",
       "confidence": "high",
       "evidence": {
@@ -449,161 +604,5 @@
       "override": null
     }
   ],
-  "low_confidence_candidates": [
-    {
-      "showtime_film_key": "mummy-1999",
-      "parent_film_key": "amc-movie-app-promotix-com-events-details-the-mummy-1999-tickets",
-      "film_id": null,
-      "film_title": "The Mummy 1999",
-      "opening_date": "2026-12-29",
-      "theaters_on_opening_date": [
-        "the-egyptian"
-      ],
-      "theater_count_on_opening_date": 1,
-      "visible_showtime_count": 1,
-      "engagement_days": 1,
-      "historical_screening_count": 1,
-      "opening_type": "limited",
-      "confidence": "low",
-      "evidence": {
-        "identity_method": "parent_film_key",
-        "variant_showtime_film_keys": [
-          "mummy-1999"
-        ],
-        "distinct_scheduled_dates": 1,
-        "bootstrap_theater_ids": [
-          "the-egyptian"
-        ],
-        "mature_theater_ids": [],
-        "sources": [
-          "wflm"
-        ]
-      },
-      "override": null
-    },
-    {
-      "showtime_film_key": "2001-a-space-odyssey-2001",
-      "parent_film_key": "amc-movie-www-strangertickets-com-events-189956050-2001-a-space-odyssey",
-      "film_id": "tmdb:62",
-      "film_title": "2001: A Space Odyssey",
-      "opening_date": "2027-01-01",
-      "theaters_on_opening_date": [
-        "the-egyptian"
-      ],
-      "theater_count_on_opening_date": 1,
-      "visible_showtime_count": 1,
-      "engagement_days": 1,
-      "historical_screening_count": 1,
-      "opening_type": "limited",
-      "confidence": "low",
-      "evidence": {
-        "identity_method": "film_id",
-        "variant_showtime_film_keys": [
-          "2001-a-space-odyssey-2001"
-        ],
-        "distinct_scheduled_dates": 1,
-        "bootstrap_theater_ids": [
-          "the-egyptian"
-        ],
-        "mature_theater_ids": [],
-        "sources": [
-          "wflm"
-        ]
-      },
-      "override": null
-    },
-    {
-      "showtime_film_key": "blade-runner-the-final-cut",
-      "parent_film_key": "blade-runner-the-final-cut",
-      "film_id": null,
-      "film_title": "Blade Runner the Final Cut",
-      "opening_date": "2027-01-02",
-      "theaters_on_opening_date": [
-        "the-egyptian"
-      ],
-      "theater_count_on_opening_date": 1,
-      "visible_showtime_count": 2,
-      "engagement_days": 1,
-      "historical_screening_count": 1,
-      "opening_type": "limited",
-      "confidence": "low",
-      "evidence": {
-        "identity_method": "showtime_film_key",
-        "variant_showtime_film_keys": [
-          "blade-runner-the-final-cut"
-        ],
-        "distinct_scheduled_dates": 1,
-        "bootstrap_theater_ids": [
-          "the-egyptian"
-        ],
-        "mature_theater_ids": [],
-        "sources": [
-          "wflm"
-        ]
-      },
-      "override": null
-    },
-    {
-      "showtime_film_key": "nirvanna-the-band-the-show-seasons-1-2",
-      "parent_film_key": "nirvanna-the-band-the-show-seasons-1-2",
-      "film_id": null,
-      "film_title": "Nirvanna the Band the Show (Seasons 1 & 2)",
-      "opening_date": "2027-01-02",
-      "theaters_on_opening_date": [
-        "the-egyptian"
-      ],
-      "theater_count_on_opening_date": 1,
-      "visible_showtime_count": 8,
-      "engagement_days": 4,
-      "historical_screening_count": 4,
-      "opening_type": "theatrical",
-      "confidence": "low",
-      "evidence": {
-        "identity_method": "showtime_film_key",
-        "variant_showtime_film_keys": [
-          "nirvanna-the-band-the-show-seasons-1-2"
-        ],
-        "distinct_scheduled_dates": 4,
-        "bootstrap_theater_ids": [
-          "the-egyptian"
-        ],
-        "mature_theater_ids": [],
-        "sources": [
-          "wflm"
-        ]
-      },
-      "override": null
-    },
-    {
-      "showtime_film_key": "bad-lieutenant-port-of-call-new-orleans",
-      "parent_film_key": "bad-lieutenant-port-of-call-new-orleans",
-      "film_id": null,
-      "film_title": "Bad Lieutenant Port of Call New Orleans",
-      "opening_date": "2027-01-03",
-      "theaters_on_opening_date": [
-        "the-egyptian"
-      ],
-      "theater_count_on_opening_date": 1,
-      "visible_showtime_count": 2,
-      "engagement_days": 1,
-      "historical_screening_count": 1,
-      "opening_type": "limited",
-      "confidence": "low",
-      "evidence": {
-        "identity_method": "showtime_film_key",
-        "variant_showtime_film_keys": [
-          "bad-lieutenant-port-of-call-new-orleans"
-        ],
-        "distinct_scheduled_dates": 1,
-        "bootstrap_theater_ids": [
-          "the-egyptian"
-        ],
-        "mature_theater_ids": [],
-        "sources": [
-          "wflm"
-        ]
-      },
-      "override": null
-    }
-  ]
+  "low_confidence_candidates": []
 }
