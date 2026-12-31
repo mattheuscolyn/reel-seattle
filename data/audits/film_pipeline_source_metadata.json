@@ -1,32 +1,32 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-30T05:42:54-08:00",
+  "generated_at": "2026-12-31T05:57:21-08:00",
   "audit_kind": "film_pipeline_source_metadata",
   "logs_dir": "data/daily_logs",
   "sources": {
     "amc": {
       "status": "ok",
-      "latest_log": "data/daily_logs/2026-12-30_amc.json",
-      "generated_at": "2026-12-30T05:30:26-08:00",
-      "record_count": 4114,
+      "latest_log": "data/daily_logs/2026-12-31_amc.json",
+      "generated_at": "2026-12-31T05:45:22-08:00",
+      "record_count": 3716,
       "malformed_record_count": 0,
       "warning_count": 0,
       "error_count": 0,
-      "source_identity_count": 51,
-      "eligible_feature_count": 40,
+      "source_identity_count": 52,
+      "eligible_feature_count": 41,
       "title": {
-        "with_title": 51,
+        "with_title": 52,
         "missing": 0
       },
       "runtime": {
-        "eligible_features_with_runtime": 40,
+        "eligible_features_with_runtime": 41,
         "eligible_features_missing_runtime": 0,
         "missing_feature_samples": []
       },
       "release_year": {
         "strategy": "source_catalog_join",
         "eligible_features_with_year": 0,
-        "eligible_features_missing_year": 40,
+        "eligible_features_missing_year": 41,
         "missing_feature_samples": [
           "Avengers: Doomsday",
           "Disney's Hexed",
@@ -125,7 +125,7 @@
         "broadcast_event": 8,
         "composite_event": 1,
         "double_feature": 1,
-        "feature_film": 40,
+        "feature_film": 41,
         "mystery_screening": 1
       },
       "identities": [
@@ -594,22 +594,6 @@
           ]
         },
         {
-          "source_identity_key": "id:85251",
-          "source_title": "Dada",
-          "adapter_identity_title": null,
-          "matcher_title": "Dada",
-          "program_series": null,
-          "runtime_min": 157,
-          "release_year": null,
-          "eligibility": "eligible",
-          "entity_kind": "feature_film",
-          "adapter_cleanup": false,
-          "matcher_cleanup": false,
-          "normalization_rules": [
-            "normalized_source_fallback"
-          ]
-        },
-        {
           "source_identity_key": "id:85319",
           "source_title": "Look Back",
           "adapter_identity_title": null,
@@ -770,6 +754,22 @@
           ]
         },
         {
+          "source_identity_key": "id:85692",
+          "source_title": "Ugly Cry",
+          "adapter_identity_title": null,
+          "matcher_title": "Ugly Cry",
+          "program_series": null,
+          "runtime_min": 94,
+          "release_year": null,
+          "eligibility": "eligible",
+          "entity_kind": "feature_film",
+          "adapter_cleanup": false,
+          "matcher_cleanup": false,
+          "normalization_rules": [
+            "normalized_source_fallback"
+          ]
+        },
+        {
           "source_identity_key": "id:85696",
           "source_title": "Irandu Vaanam",
           "adapter_identity_title": null,
@@ -792,6 +792,22 @@
           "matcher_title": "Blood Behind Us",
           "program_series": null,
           "runtime_min": 110,
+          "release_year": null,
+          "eligibility": "eligible",
+          "entity_kind": "feature_film",
+          "adapter_cleanup": false,
+          "matcher_cleanup": false,
+          "normalization_rules": [
+            "normalized_source_fallback"
+          ]
+        },
+        {
+          "source_identity_key": "id:85767",
+          "source_title": "Cloud Girl",
+          "adapter_identity_title": null,
+          "matcher_title": "Cloud Girl",
+          "program_series": null,
+          "runtime_min": 87,
           "release_year": null,
           "eligibility": "eligible",
           "entity_kind": "feature_film",
@@ -949,9 +965,9 @@
     },
     "siff": {
       "status": "ok",
-      "latest_log": "data/daily_logs/2026-12-30_siff.json",
-      "generated_at": "2026-12-30T05:29:56-08:00",
-      "record_count": 194,
+      "latest_log": "data/daily_logs/2026-12-31_siff.json",
+      "generated_at": "2026-12-31T05:44:54-08:00",
+      "record_count": 183,
       "malformed_record_count": 0,
       "warning_count": 8,
       "error_count": 0,
@@ -1623,20 +1639,20 @@
     },
     "beacon": {
       "status": "ok",
-      "latest_log": "data/daily_logs/2026-12-30_beacon.json",
-      "generated_at": "2026-12-30T05:29:57-08:00",
-      "record_count": 60,
+      "latest_log": "data/daily_logs/2026-12-31_beacon.json",
+      "generated_at": "2026-12-31T05:44:54-08:00",
+      "record_count": 62,
       "malformed_record_count": 0,
       "warning_count": 0,
       "error_count": 0,
-      "source_identity_count": 35,
-      "eligible_feature_count": 35,
+      "source_identity_count": 37,
+      "eligible_feature_count": 37,
       "title": {
-        "with_title": 35,
+        "with_title": 37,
         "missing": 0
       },
       "runtime": {
-        "eligible_features_with_runtime": 34,
+        "eligible_features_with_runtime": 36,
         "eligible_features_missing_runtime": 1,
         "missing_feature_samples": [
           "?????? CINEMA"
@@ -1644,7 +1660,7 @@
       },
       "release_year": {
         "strategy": "source_page_when_published",
-        "eligible_features_with_year": 30,
+        "eligible_features_with_year": 32,
         "eligible_features_missing_year": 5,
         "missing_feature_samples": [
           "?????? CINEMA",
@@ -1665,7 +1681,7 @@
         "samples": []
       },
       "entity_kind_counts": {
-        "feature_film": 35
+        "feature_film": 37
       },
       "identities": [
         {
@@ -1692,6 +1708,22 @@
           "program_series": null,
           "runtime_min": 100,
           "release_year": 2027,
+          "eligibility": "eligible",
+          "entity_kind": "feature_film",
+          "adapter_cleanup": false,
+          "matcher_cleanup": false,
+          "normalization_rules": [
+            "normalized_source_fallback"
+          ]
+        },
+        {
+          "source_identity_key": "id:athens-ga-inside-out",
+          "source_title": "ATHENS, GA - INSIDE/OUT",
+          "adapter_identity_title": null,
+          "matcher_title": "Athens, Ga - Inside/Out",
+          "program_series": null,
+          "runtime_min": 82,
+          "release_year": 1986,
           "eligibility": "eligible",
           "entity_kind": "feature_film",
           "adapter_cleanup": false,
@@ -1932,6 +1964,22 @@
           "program_series": null,
           "runtime_min": 87,
           "release_year": 1970,
+          "eligibility": "eligible",
+          "entity_kind": "feature_film",
+          "adapter_cleanup": false,
+          "matcher_cleanup": false,
+          "normalization_rules": [
+            "normalized_source_fallback"
+          ]
+        },
+        {
+          "source_identity_key": "id:i-drink-your-blood",
+          "source_title": "I DRINK YOUR BLOOD",
+          "adapter_identity_title": null,
+          "matcher_title": "I Drink Your Blood",
+          "program_series": null,
+          "runtime_min": 90,
+          "release_year": 1971,
           "eligibility": "eligible",
           "entity_kind": "feature_film",
           "adapter_cleanup": false,
@@ -2232,8 +2280,8 @@
     },
     "nwff": {
       "status": "ok",
-      "latest_log": "data/daily_logs/2026-12-30_nwff.json",
-      "generated_at": "2026-12-30T05:29:15-08:00",
+      "latest_log": "data/daily_logs/2026-12-31_nwff.json",
+      "generated_at": "2026-12-31T05:44:16-08:00",
       "record_count": 89,
       "malformed_record_count": 0,
       "warning_count": 0,
@@ -2865,9 +2913,9 @@
     },
     "central_cinema": {
       "status": "ok",
-      "latest_log": "data/daily_logs/2026-12-30_central_cinema.json",
-      "generated_at": "2026-12-30T05:29:35-08:00",
-      "record_count": 4,
+      "latest_log": "data/daily_logs/2026-12-31_central_cinema.json",
+      "generated_at": "2026-12-31T05:44:33-08:00",
+      "record_count": 5,
       "malformed_record_count": 0,
       "warning_count": 0,
       "error_count": 0,
@@ -2887,10 +2935,10 @@
         "eligible_features_with_year": 0,
         "eligible_features_missing_year": 4,
         "missing_feature_samples": [
+          "Better Off Dead...",
           "Cartoon New Year's Eve",
-          "Hecklevision: Waterworld",
-          "The Room NYE Edition",
-          "Waterworld"
+          "In Bruges",
+          "The Room NYE Edition"
         ]
       },
       "cleanup": {
@@ -2908,6 +2956,22 @@
       },
       "identities": [
         {
+          "source_identity_key": "id:better-off-dead",
+          "source_title": "Better Off Dead...",
+          "adapter_identity_title": null,
+          "matcher_title": "Better Off Dead...",
+          "program_series": null,
+          "runtime_min": 97,
+          "release_year": null,
+          "eligibility": "eligible",
+          "entity_kind": "feature_film",
+          "adapter_cleanup": false,
+          "matcher_cleanup": false,
+          "normalization_rules": [
+            "normalized_source_fallback"
+          ]
+        },
+        {
           "source_identity_key": "id:cartoon-new-years-eve",
           "source_title": "Cartoon New Year's Eve",
           "adapter_identity_title": null,
@@ -2924,12 +2988,12 @@
           ]
         },
         {
-          "source_identity_key": "id:hecklevision-waterworld",
-          "source_title": "Hecklevision: Waterworld",
+          "source_identity_key": "id:in-bruges",
+          "source_title": "In Bruges",
           "adapter_identity_title": null,
-          "matcher_title": "Hecklevision: Waterworld",
+          "matcher_title": "In Bruges",
           "program_series": null,
-          "runtime_min": 135,
+          "runtime_min": 108,
           "release_year": null,
           "eligibility": "eligible",
           "entity_kind": "feature_film",
@@ -2954,29 +3018,13 @@
           "normalization_rules": [
             "normalized_source_fallback"
           ]
-        },
-        {
-          "source_identity_key": "id:waterworld",
-          "source_title": "Waterworld",
-          "adapter_identity_title": null,
-          "matcher_title": "Waterworld",
-          "program_series": null,
-          "runtime_min": 135,
-          "release_year": null,
-          "eligibility": "eligible",
-          "entity_kind": "feature_film",
-          "adapter_cleanup": false,
-          "matcher_cleanup": false,
-          "normalization_rules": [
-            "normalized_source_fallback"
-          ]
         }
       ]
     },
     "grand_illusion": {
       "status": "ok",
-      "latest_log": "data/daily_logs/2026-12-30_grand_illusion.json",
-      "generated_at": "2026-12-30T05:29:54-08:00",
+      "latest_log": "data/daily_logs/2026-12-31_grand_illusion.json",
+      "generated_at": "2026-12-31T05:44:51-08:00",
       "record_count": 3,
       "malformed_record_count": 0,
       "warning_count": 0,
@@ -3065,33 +3113,33 @@
     },
     "tasveer": {
       "status": "ok",
-      "latest_log": "data/daily_logs/2026-12-30_tasveer.json",
-      "generated_at": "2026-12-30T05:29:54-08:00",
-      "record_count": 59,
+      "latest_log": "data/daily_logs/2026-12-31_tasveer.json",
+      "generated_at": "2026-12-31T05:44:51-08:00",
+      "record_count": 49,
       "malformed_record_count": 0,
       "warning_count": 0,
       "error_count": 0,
-      "source_identity_count": 6,
-      "eligible_feature_count": 6,
+      "source_identity_count": 5,
+      "eligible_feature_count": 5,
       "title": {
-        "with_title": 6,
+        "with_title": 5,
         "missing": 0
       },
       "runtime": {
-        "eligible_features_with_runtime": 6,
+        "eligible_features_with_runtime": 5,
         "eligible_features_missing_runtime": 0,
         "missing_feature_samples": []
       },
       "release_year": {
         "strategy": "source_title_when_present",
-        "eligible_features_with_year": 5,
+        "eligible_features_with_year": 4,
         "eligible_features_missing_year": 1,
         "missing_feature_samples": [
           "All of a Sudden"
         ]
       },
       "cleanup": {
-        "adapter_cleaned_identity_count": 5,
+        "adapter_cleaned_identity_count": 4,
         "matcher_cleaned_identity_count": 0,
         "adapter_cleanup_samples": [
           {
@@ -3107,10 +3155,6 @@
             "identity_title": "Avengers: Doomsday"
           },
           {
-            "source_title": "King (2026, India, Hindi)",
-            "identity_title": "King"
-          },
-          {
             "source_title": "Christmas Pop-Up (2026, English, USA)",
             "identity_title": "Christmas Pop-Up"
           }
@@ -3122,7 +3166,7 @@
         "samples": []
       },
       "entity_kind_counts": {
-        "feature_film": 6
+        "feature_film": 5
       },
       "identities": [
         {
@@ -3174,22 +3218,6 @@
           ]
         },
         {
-          "source_identity_key": "id:169909",
-          "source_title": "King (2026, India, Hindi)",
-          "adapter_identity_title": "King",
-          "matcher_title": "King (2026, India, Hindi)",
-          "program_series": null,
-          "runtime_min": 197,
-          "release_year": 2026,
-          "eligibility": "eligible",
-          "entity_kind": "feature_film",
-          "adapter_cleanup": true,
-          "matcher_cleanup": false,
-          "normalization_rules": [
-            "normalized_source_fallback"
-          ]
-        },
-        {
           "source_identity_key": "id:170726",
           "source_title": "All of a Sudden",
           "adapter_identity_title": null,
@@ -3225,9 +3253,9 @@
     },
     "anderson_school": {
       "status": "ok",
-      "latest_log": "data/daily_logs/2026-12-30_anderson_school.json",
-      "generated_at": "2026-12-30T05:29:56-08:00",
-      "record_count": 19,
+      "latest_log": "data/daily_logs/2026-12-31_anderson_school.json",
+      "generated_at": "2026-12-31T05:44:52-08:00",
+      "record_count": 16,
       "malformed_record_count": 0,
       "warning_count": 0,
       "error_count": 0,
@@ -3544,33 +3572,31 @@
     },
     "majestic_bay": {
       "status": "ok",
-      "latest_log": "data/daily_logs/2026-12-30_majestic_bay.json",
-      "generated_at": "2026-12-30T05:29:56-08:00",
-      "record_count": 82,
+      "latest_log": "data/daily_logs/2026-12-31_majestic_bay.json",
+      "generated_at": "2026-12-31T05:44:53-08:00",
+      "record_count": 73,
       "malformed_record_count": 0,
       "warning_count": 0,
       "error_count": 0,
-      "source_identity_count": 10,
-      "eligible_feature_count": 10,
+      "source_identity_count": 8,
+      "eligible_feature_count": 8,
       "title": {
-        "with_title": 10,
+        "with_title": 8,
         "missing": 0
       },
       "runtime": {
-        "eligible_features_with_runtime": 10,
+        "eligible_features_with_runtime": 8,
         "eligible_features_missing_runtime": 0,
         "missing_feature_samples": []
       },
       "release_year": {
         "strategy": "not_exposed_by_listing",
         "eligible_features_with_year": 0,
-        "eligible_features_missing_year": 10,
+        "eligible_features_missing_year": 8,
         "missing_feature_samples": [
           "Dune: Part Three",
           "Avengers: Doomsday",
-          "Gremlins",
           "The Last Picture Shows (live Q&A with filmmaker)",
-          "How the Grinch Stole Christmas",
           "Steel Magnolias",
           "The Debut",
           "Club Kid",
@@ -3589,7 +3615,7 @@
         "samples": []
       },
       "entity_kind_counts": {
-        "feature_film": 10
+        "feature_film": 8
       },
       "identities": [
         {
@@ -3625,44 +3651,12 @@
           ]
         },
         {
-          "source_identity_key": "id:0000001819",
-          "source_title": "Gremlins",
-          "adapter_identity_title": null,
-          "matcher_title": "Gremlins",
-          "program_series": null,
-          "runtime_min": 106,
-          "release_year": null,
-          "eligibility": "eligible",
-          "entity_kind": "feature_film",
-          "adapter_cleanup": false,
-          "matcher_cleanup": false,
-          "normalization_rules": [
-            "normalized_source_fallback"
-          ]
-        },
-        {
           "source_identity_key": "id:0000001826",
           "source_title": "The Last Picture Shows (live Q&A with filmmaker)",
           "adapter_identity_title": null,
           "matcher_title": "The Last Picture Shows (live Q&A with filmmaker)",
           "program_series": null,
           "runtime_min": 120,
-          "release_year": null,
-          "eligibility": "eligible",
-          "entity_kind": "feature_film",
-          "adapter_cleanup": false,
-          "matcher_cleanup": false,
-          "normalization_rules": [
-            "normalized_source_fallback"
-          ]
-        },
-        {
-          "source_identity_key": "id:0000001829",
-          "source_title": "How the Grinch Stole Christmas",
-          "adapter_identity_title": null,
-          "matcher_title": "How the Grinch Stole Christmas",
-          "program_series": null,
-          "runtime_min": 104,
           "release_year": null,
           "eligibility": "eligible",
           "entity_kind": "feature_film",
@@ -3756,8 +3750,8 @@
     },
     "wflm": {
       "status": "ok",
-      "latest_log": "data/daily_logs/2026-12-30_wflm.json",
-      "generated_at": "2026-12-30T05:29:56-08:00",
+      "latest_log": "data/daily_logs/2026-12-31_wflm.json",
+      "generated_at": "2026-12-31T05:44:54-08:00",
       "record_count": 31,
       "malformed_record_count": 0,
       "warning_count": 3,

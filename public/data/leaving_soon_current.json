@@ -1,12 +1,12 @@
 {
   "schema_version": "1.2.0",
-  "generated_at": "2026-12-30T05:35:50-08:00",
+  "generated_at": "2026-12-31T05:50:31-08:00",
   "source": "amc",
   "model_version": "amc_remaining_run_survival_v1",
   "published": true,
   "skipped_reason": null,
   "window": {
-    "start_date": "2026-12-30",
+    "start_date": "2026-12-31",
     "end_date": "2027-07-08"
   },
   "method": {
@@ -23,10 +23,10 @@
     "fourteen_day_calibration": "unchanged_v1_platt"
   },
   "stats": {
-    "candidate_film_count": 13,
-    "flagged_film_count": 5,
-    "last_chance_count": 2,
-    "leaving_soon_count": 3
+    "candidate_film_count": 15,
+    "flagged_film_count": 6,
+    "last_chance_count": 1,
+    "leaving_soon_count": 5
   },
   "items": [
     {
@@ -40,10 +40,10 @@
       "run_id": "79935#01",
       "run_type": "probable_normal_first_run",
       "sort_rank": 1,
-      "visible_show_date_count": 2,
-      "min_show_date": "2026-12-30",
+      "visible_show_date_count": 1,
+      "min_show_date": "2026-12-31",
       "max_show_date": "2026-12-31",
-      "total_visible_showtimes": 2,
+      "total_visible_showtimes": 1,
       "total_visible_theaters": 1,
       "theaters": [
         {
@@ -52,49 +52,13 @@
         }
       ],
       "show_dates": [
-        "2026-12-30",
         "2026-12-31"
       ],
       "has_primetime": false,
       "has_weekend_show": false,
       "poster_url": "https://amc-theatres-res.cloudinary.com/v1797029776/amc-cdn/content/general/brx6fuembynvqjbg6tly.jpg",
       "runtime_min": 115,
-      "prediction_as_of": "2026-12-30",
-      "predicted_end_date": "2026-12-31",
-      "timing_confidence": "high",
-      "timing_mode": "likely_around",
-      "prediction_scope": "amc"
-    },
-    {
-      "film_key": "dada",
-      "film_title": "Dada",
-      "risk_level": "high",
-      "reason": "This theatrical run looks likely to end this week.",
-      "leaving_soon_bucket": "last_chance",
-      "model_version": "amc_remaining_run_survival_v1",
-      "source_film_id": "85251",
-      "run_id": "85251#01",
-      "run_type": "probable_normal_first_run",
-      "sort_rank": 2,
-      "visible_show_date_count": 1,
-      "min_show_date": "2026-12-30",
-      "max_show_date": "2026-12-30",
-      "total_visible_showtimes": 1,
-      "total_visible_theaters": 1,
-      "theaters": [
-        {
-          "theater_id": "amc-alderwood-mall-16",
-          "theater_name": "AMC Alderwood Mall 16"
-        }
-      ],
-      "show_dates": [
-        "2026-12-30"
-      ],
-      "has_primetime": false,
-      "has_weekend_show": false,
-      "poster_url": "https://amc-theatres-res.cloudinary.com/v1793386898/amc-cdn/content/general/ppxtqvhy54ep0rx8yeew.jpg",
-      "runtime_min": 157,
-      "prediction_as_of": "2026-12-30",
+      "prediction_as_of": "2026-12-31",
       "predicted_end_date": "2026-12-31",
       "timing_confidence": "high",
       "timing_mode": "likely_around",
@@ -110,11 +74,11 @@
       "source_film_id": "72478",
       "run_id": "72478#01",
       "run_type": "probable_normal_first_run",
-      "sort_rank": 3,
-      "visible_show_date_count": 8,
-      "min_show_date": "2026-12-30",
+      "sort_rank": 2,
+      "visible_show_date_count": 7,
+      "min_show_date": "2026-12-31",
       "max_show_date": "2027-01-06",
-      "total_visible_showtimes": 25,
+      "total_visible_showtimes": 22,
       "total_visible_theaters": 3,
       "theaters": [
         {
@@ -131,7 +95,6 @@
         }
       ],
       "show_dates": [
-        "2026-12-30",
         "2026-12-31",
         "2027-01-01",
         "2027-01-02",
@@ -144,7 +107,48 @@
       "has_weekend_show": true,
       "poster_url": "https://amc-theatres-res.cloudinary.com/v1791816124/amc-cdn/content/general/tdm8nbk8jzdo3e75vblm.jpg",
       "runtime_min": 110,
-      "prediction_as_of": "2026-12-30",
+      "prediction_as_of": "2026-12-31",
+      "predicted_end_date": null,
+      "timing_confidence": "low",
+      "timing_mode": "horizon_only",
+      "prediction_scope": "amc"
+    },
+    {
+      "film_key": "mysaa",
+      "film_title": "Mysaa",
+      "risk_level": "elevated",
+      "reason": "This theatrical run may be winding down soon.",
+      "leaving_soon_bucket": "leaving_soon",
+      "model_version": "amc_remaining_run_survival_v1",
+      "source_film_id": "85481",
+      "run_id": "85481#01",
+      "run_type": "probable_normal_first_run",
+      "sort_rank": 3,
+      "visible_show_date_count": 7,
+      "min_show_date": "2026-12-31",
+      "max_show_date": "2027-01-06",
+      "total_visible_showtimes": 7,
+      "total_visible_theaters": 1,
+      "theaters": [
+        {
+          "theater_id": "amc-alderwood-mall-16",
+          "theater_name": "AMC Alderwood Mall 16"
+        }
+      ],
+      "show_dates": [
+        "2026-12-31",
+        "2027-01-01",
+        "2027-01-02",
+        "2027-01-03",
+        "2027-01-04",
+        "2027-01-05",
+        "2027-01-06"
+      ],
+      "has_primetime": true,
+      "has_weekend_show": true,
+      "poster_url": "https://amc-theatres-res.cloudinary.com/v1794917401/amc-cdn/production/2/movies/85500/85481/Poster/396079R1.jpg",
+      "runtime_min": 157,
+      "prediction_as_of": "2026-12-31",
       "predicted_end_date": null,
       "timing_confidence": "low",
       "timing_mode": "horizon_only",
@@ -161,10 +165,10 @@
       "run_id": "79564#01",
       "run_type": "probable_normal_first_run",
       "sort_rank": 4,
-      "visible_show_date_count": 8,
-      "min_show_date": "2026-12-30",
+      "visible_show_date_count": 7,
+      "min_show_date": "2026-12-31",
       "max_show_date": "2027-01-06",
-      "total_visible_showtimes": 21,
+      "total_visible_showtimes": 16,
       "total_visible_theaters": 3,
       "theaters": [
         {
@@ -181,7 +185,6 @@
         }
       ],
       "show_dates": [
-        "2026-12-30",
         "2026-12-31",
         "2027-01-01",
         "2027-01-02",
@@ -194,7 +197,7 @@
       "has_weekend_show": true,
       "poster_url": "https://amc-theatres-res.cloudinary.com/v1788532367/amc-cdn/content/general/lxxdbdcataoeacuq6etm.jpg",
       "runtime_min": 105,
-      "prediction_as_of": "2026-12-30",
+      "prediction_as_of": "2026-12-31",
       "predicted_end_date": null,
       "timing_confidence": "low",
       "timing_mode": "horizon_only",
@@ -211,11 +214,11 @@
       "run_id": "84718#01",
       "run_type": "probable_normal_first_run",
       "sort_rank": 5,
-      "visible_show_date_count": 8,
-      "min_show_date": "2026-12-30",
+      "visible_show_date_count": 7,
+      "min_show_date": "2026-12-31",
       "max_show_date": "2027-01-06",
-      "total_visible_showtimes": 26,
-      "total_visible_theaters": 4,
+      "total_visible_showtimes": 18,
+      "total_visible_theaters": 3,
       "theaters": [
         {
           "theater_id": "amc-alderwood-mall-16",
@@ -228,14 +231,9 @@
         {
           "theater_id": "amc-southcenter-16",
           "theater_name": "AMC Southcenter 16"
-        },
-        {
-          "theater_id": "amc-woodinville-12",
-          "theater_name": "AMC Woodinville 12"
         }
       ],
       "show_dates": [
-        "2026-12-30",
         "2026-12-31",
         "2027-01-01",
         "2027-01-02",
@@ -248,7 +246,52 @@
       "has_weekend_show": true,
       "poster_url": "https://amc-theatres-res.cloudinary.com/v1796333744/amc-cdn/content/general/xx40qlkr6ettk9skf1m3.jpg",
       "runtime_min": 197,
-      "prediction_as_of": "2026-12-30",
+      "prediction_as_of": "2026-12-31",
+      "predicted_end_date": null,
+      "timing_confidence": "low",
+      "timing_mode": "horizon_only",
+      "prediction_scope": "amc"
+    },
+    {
+      "film_key": "irandu-vaanam",
+      "film_title": "Irandu Vaanam",
+      "risk_level": "elevated",
+      "reason": "This theatrical run may be winding down soon.",
+      "leaving_soon_bucket": "leaving_soon",
+      "model_version": "amc_remaining_run_survival_v1",
+      "source_film_id": "85696",
+      "run_id": "85696#01",
+      "run_type": "probable_normal_first_run",
+      "sort_rank": 6,
+      "visible_show_date_count": 7,
+      "min_show_date": "2026-12-31",
+      "max_show_date": "2027-01-06",
+      "total_visible_showtimes": 18,
+      "total_visible_theaters": 2,
+      "theaters": [
+        {
+          "theater_id": "amc-alderwood-mall-16",
+          "theater_name": "AMC Alderwood Mall 16"
+        },
+        {
+          "theater_id": "amc-southcenter-16",
+          "theater_name": "AMC Southcenter 16"
+        }
+      ],
+      "show_dates": [
+        "2026-12-31",
+        "2027-01-01",
+        "2027-01-02",
+        "2027-01-03",
+        "2027-01-04",
+        "2027-01-05",
+        "2027-01-06"
+      ],
+      "has_primetime": true,
+      "has_weekend_show": true,
+      "poster_url": "https://amc-theatres-res.cloudinary.com/v1797624624/amc-cdn/content/general/glvktxskm77jztswbfex.jpg",
+      "runtime_min": 159,
+      "prediction_as_of": "2026-12-31",
       "predicted_end_date": null,
       "timing_confidence": "low",
       "timing_mode": "horizon_only",
