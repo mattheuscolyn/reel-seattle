@@ -1577,77 +1577,6 @@
       }
     },
     {
-      "auto_confirm_blocked_reason": null,
-      "candidates": [],
-      "directors_normalized": [
-        "alejandro monteverde"
-      ],
-      "directors_raw": "ALEJANDRO MONTEVERDE",
-      "eligibility": "eligible",
-      "entity_kind": "feature_film",
-      "film_id": "tmdb:1408207",
-      "first_observed_at": null,
-      "identity_type": "tmdb",
-      "last_observed_at": null,
-      "match_confidence": 1.0,
-      "match_method": "manual",
-      "match_status": "confirmed_manual",
-      "normalized_title": "ZERO A.D.: The Birth of Christ",
-      "presentation_labels": [],
-      "provenance": {
-        "decision_id": "dec_review_amc_79935_20261215",
-        "source_identity_key": "amc|id|79935"
-      },
-      "runtime_min": 115,
-      "signals": null,
-      "source_identities": [
-        {
-          "showtime_film_key": "zero-a-d-the-birth-of-christ",
-          "source": "amc",
-          "source_film_id": "79935",
-          "source_title": "ZERO A.D.: The Birth of Christ"
-        }
-      ],
-      "tmdb_id": 1408207,
-      "top_candidate_margin": null,
-      "warnings": [
-        "product_year_weak_evidence"
-      ],
-      "year_hint": 2026,
-      "year_interpretation": {
-        "alternate_search_title": null,
-        "anniversary_year_derived": false,
-        "anniversary_years": null,
-        "applied_alias": null,
-        "applied_alias_id": null,
-        "applied_rules": [
-          "normalized_source_fallback"
-        ],
-        "base_title": "ZERO A.D.: The Birth of Christ",
-        "canonical_year_candidate": null,
-        "event_labels": [],
-        "event_phrase": null,
-        "event_year": null,
-        "event_year_not_canonical": false,
-        "format_tags": [],
-        "presentation_labels": [],
-        "product_year": 2026,
-        "product_year_weak": true,
-        "program_series": null,
-        "removed_phrases": [],
-        "scoring_year": 2026,
-        "search_abbreviation": null,
-        "search_year": null,
-        "title_years": [],
-        "warnings": [
-          "product_year_weak_evidence"
-        ],
-        "year_confidence": "product",
-        "year_evidence": "derived_or_explicit",
-        "year_mismatch_relaxed": true
-      }
-    },
-    {
       "auto_confirm_blocked_reason": "same_title_remake_ambiguity",
       "candidates": [
         {
@@ -15782,6 +15711,235 @@
     },
     {
       "auto_confirm_blocked_reason": null,
+      "candidates": [
+        {
+          "director": "C. Prem Kumar",
+          "original_title": "அசரீரி",
+          "overview_excerpt": "As Raja approaches fifty, an eerie phone call sets off a dark unraveling where his violent impulses and erratic acts escalate.",
+          "popularity": 3.3802,
+          "poster_path": "/lUJARoXhW8kL5elZC11bLJP4OI2.jpg",
+          "release_year": 2027,
+          "runtime_min": 156,
+          "score": 0.9792,
+          "search_query": "Asareeri",
+          "search_query_reason": "normalized_title",
+          "search_year_used": null,
+          "signals": {
+            "available_weight": 0.8,
+            "contributions": {
+              "director": {
+                "kind": "match",
+                "matched": true,
+                "weight": 0.2
+              },
+              "runtime": {
+                "delta_minutes": 4,
+                "kind": "soft",
+                "matched": true,
+                "soft_weight": 0.1333,
+                "weight": 0.15
+              },
+              "title_exact": {
+                "kind": "match",
+                "matched": true,
+                "weight": 0.45
+              },
+              "year": {
+                "kind": "absent",
+                "matched": false,
+                "weight": 0.0
+              }
+            },
+            "director_candidate_normalized": [
+              "c prem kumar"
+            ],
+            "director_conflict": false,
+            "director_overlap": true,
+            "director_source_normalized": [
+              "c prem kumar"
+            ],
+            "director_status": "match",
+            "director_weak_overlap": false,
+            "event_year_relaxed": true,
+            "external_id_exact": false,
+            "hard_conflict": false,
+            "matched_weight": 0.7833,
+            "original_title_exact": false,
+            "popularity": 3.3802,
+            "runtime_compatible_max": 3,
+            "runtime_conflict": false,
+            "runtime_conflict_min": 25,
+            "runtime_delta_minutes": 4,
+            "runtime_near": false,
+            "runtime_soft": true,
+            "runtime_soft_max": 12,
+            "runtime_status": "soft",
+            "search_query": "Asareeri",
+            "search_query_reason": "normalized_title",
+            "search_year_used": null,
+            "title_conflict": false,
+            "title_exact": true,
+            "title_prefix_equivalence": false,
+            "year_conflict": false,
+            "year_evidence": "uncertain_rerelease_restoration",
+            "year_exact": false,
+            "year_near": false,
+            "year_status": "unavailable"
+          },
+          "title": "Asareeri",
+          "tmdb_id": 1544033,
+          "warnings": [
+            "year_evidence_absent",
+            "runtime_soft_penalty",
+            "missing_year_supported_by_other_evidence"
+          ]
+        }
+      ],
+      "directors_normalized": [
+        "c prem kumar"
+      ],
+      "directors_raw": "C. PREM KUMAR",
+      "eligibility": "eligible",
+      "entity_kind": "feature_film",
+      "film_id": "source:amc:85853",
+      "first_observed_at": null,
+      "identity_type": "source",
+      "last_observed_at": null,
+      "match_confidence": 0.9792,
+      "match_method": "fallback",
+      "match_status": "review_required",
+      "normalized_title": "Asareeri",
+      "presentation_labels": [],
+      "provenance": {
+        "source_identity_key": "amc|id|85853",
+        "tmdb_search_queries": [
+          {
+            "reason": "normalized_title",
+            "title": "Asareeri",
+            "year": null
+          }
+        ]
+      },
+      "runtime_min": 160,
+      "signals": {
+        "available_weight": 0.8,
+        "contributions": {
+          "director": {
+            "kind": "match",
+            "matched": true,
+            "weight": 0.2
+          },
+          "runtime": {
+            "delta_minutes": 4,
+            "kind": "soft",
+            "matched": true,
+            "soft_weight": 0.1333,
+            "weight": 0.15
+          },
+          "title_exact": {
+            "kind": "match",
+            "matched": true,
+            "weight": 0.45
+          },
+          "year": {
+            "kind": "absent",
+            "matched": false,
+            "weight": 0.0
+          }
+        },
+        "director_candidate_normalized": [
+          "c prem kumar"
+        ],
+        "director_conflict": false,
+        "director_overlap": true,
+        "director_source_normalized": [
+          "c prem kumar"
+        ],
+        "director_status": "match",
+        "director_weak_overlap": false,
+        "event_year_relaxed": true,
+        "external_id_exact": false,
+        "hard_conflict": false,
+        "matched_weight": 0.7833,
+        "original_title_exact": false,
+        "popularity": 3.3802,
+        "runtime_compatible_max": 3,
+        "runtime_conflict": false,
+        "runtime_conflict_min": 25,
+        "runtime_delta_minutes": 4,
+        "runtime_near": false,
+        "runtime_soft": true,
+        "runtime_soft_max": 12,
+        "runtime_status": "soft",
+        "search_query": "Asareeri",
+        "search_query_reason": "normalized_title",
+        "search_year_used": null,
+        "title_conflict": false,
+        "title_exact": true,
+        "title_prefix_equivalence": false,
+        "year_conflict": false,
+        "year_evidence": "uncertain_rerelease_restoration",
+        "year_exact": false,
+        "year_near": false,
+        "year_status": "unavailable"
+      },
+      "source_identities": [
+        {
+          "showtime_film_key": "asareeri",
+          "source": "amc",
+          "source_film_id": "85853",
+          "source_title": "Asareeri"
+        }
+      ],
+      "tmdb_id": null,
+      "tmdb_original_title": "அசரீரி",
+      "tmdb_overview_excerpt": "As Raja approaches fifty, an eerie phone call sets off a dark unraveling where his violent impulses and erratic acts escalate.",
+      "tmdb_poster_path": "/lUJARoXhW8kL5elZC11bLJP4OI2.jpg",
+      "tmdb_release_year": 2027,
+      "tmdb_runtime_min": 156,
+      "tmdb_title": "Asareeri",
+      "top_candidate_margin": null,
+      "warnings": [
+        "year_evidence_absent",
+        "runtime_soft_penalty",
+        "missing_year_supported_by_other_evidence"
+      ],
+      "year_hint": 1900,
+      "year_interpretation": {
+        "alternate_search_title": null,
+        "anniversary_year_derived": false,
+        "anniversary_years": null,
+        "applied_alias": null,
+        "applied_alias_id": null,
+        "applied_rules": [
+          "normalized_source_fallback"
+        ],
+        "base_title": "Asareeri",
+        "canonical_year_candidate": null,
+        "event_labels": [],
+        "event_phrase": null,
+        "event_year": null,
+        "event_year_not_canonical": false,
+        "format_tags": [],
+        "presentation_labels": [],
+        "product_year": 1900,
+        "product_year_weak": true,
+        "program_series": null,
+        "removed_phrases": [],
+        "scoring_year": 1900,
+        "search_abbreviation": null,
+        "search_year": null,
+        "title_years": [],
+        "warnings": [
+          "product_year_weak_evidence"
+        ],
+        "year_confidence": "product",
+        "year_evidence": "derived_or_explicit",
+        "year_mismatch_relaxed": true
+      }
+    },
+    {
+      "auto_confirm_blocked_reason": null,
       "candidates": [],
       "directors_normalized": [],
       "directors_raw": null,
@@ -20941,205 +21099,6 @@
       "auto_confirm_blocked_reason": null,
       "candidates": [
         {
-          "director": "Carl Theodor Dreyer",
-          "original_title": null,
-          "overview_excerpt": "The three sons of devout Danish farmer Morten have widely disparate religious beliefs. Youngest son Anders shares his father's religion, but eldest son Mikkel has lost his faith, while middle child Johannes has become d…",
-          "popularity": 3.9632,
-          "poster_path": "/c9Oef9uQEuadZlnvv8hphRmTIgx.jpg",
-          "release_year": 1955,
-          "runtime_min": 125,
-          "score": 1.0,
-          "search_query": "Ordet",
-          "search_query_reason": "normalized_title_year",
-          "search_year_used": 1955,
-          "signals": {
-            "available_weight": 0.9,
-            "contributions": {
-              "runtime": {
-                "kind": "match",
-                "matched": true,
-                "weight": 0.15
-              },
-              "title_exact": {
-                "kind": "match",
-                "matched": true,
-                "weight": 0.45
-              },
-              "year": {
-                "kind": "match",
-                "matched": true,
-                "weight": 0.3
-              }
-            },
-            "director_candidate_normalized": [
-              "carl theodor dreyer"
-            ],
-            "director_conflict": false,
-            "director_overlap": false,
-            "director_source_normalized": [],
-            "director_status": "unavailable",
-            "director_weak_overlap": false,
-            "event_year_relaxed": false,
-            "external_id_exact": false,
-            "hard_conflict": false,
-            "matched_weight": 0.9,
-            "original_title_exact": false,
-            "popularity": 3.9632,
-            "runtime_compatible_max": 3,
-            "runtime_conflict": false,
-            "runtime_conflict_min": 25,
-            "runtime_delta_minutes": 1,
-            "runtime_near": true,
-            "runtime_soft": false,
-            "runtime_soft_max": 12,
-            "runtime_status": "match",
-            "search_query": "Ordet",
-            "search_query_reason": "normalized_title_year",
-            "search_year_used": 1955,
-            "title_conflict": false,
-            "title_exact": true,
-            "title_prefix_equivalence": false,
-            "year_conflict": false,
-            "year_evidence": "compatible",
-            "year_exact": true,
-            "year_near": false,
-            "year_status": "match"
-          },
-          "title": "Ordet",
-          "tmdb_id": 48035,
-          "warnings": []
-        }
-      ],
-      "directors_normalized": [],
-      "directors_raw": null,
-      "eligibility": "eligible",
-      "entity_kind": "feature_film",
-      "film_id": "tmdb:48035",
-      "first_observed_at": null,
-      "identity_type": "tmdb",
-      "last_observed_at": null,
-      "match_confidence": 1.0,
-      "match_method": "automatic",
-      "match_status": "confirmed_automatic",
-      "normalized_title": "Ordet",
-      "presentation_labels": [],
-      "provenance": {
-        "source_identity_key": "beacon|id|ordet",
-        "tmdb_search_queries": [
-          {
-            "reason": "normalized_title_year",
-            "title": "Ordet",
-            "year": 1955
-          }
-        ]
-      },
-      "runtime_min": 126,
-      "signals": {
-        "available_weight": 0.9,
-        "contributions": {
-          "runtime": {
-            "kind": "match",
-            "matched": true,
-            "weight": 0.15
-          },
-          "title_exact": {
-            "kind": "match",
-            "matched": true,
-            "weight": 0.45
-          },
-          "year": {
-            "kind": "match",
-            "matched": true,
-            "weight": 0.3
-          }
-        },
-        "director_candidate_normalized": [
-          "carl theodor dreyer"
-        ],
-        "director_conflict": false,
-        "director_overlap": false,
-        "director_source_normalized": [],
-        "director_status": "unavailable",
-        "director_weak_overlap": false,
-        "event_year_relaxed": false,
-        "external_id_exact": false,
-        "hard_conflict": false,
-        "matched_weight": 0.9,
-        "original_title_exact": false,
-        "popularity": 3.9632,
-        "runtime_compatible_max": 3,
-        "runtime_conflict": false,
-        "runtime_conflict_min": 25,
-        "runtime_delta_minutes": 1,
-        "runtime_near": true,
-        "runtime_soft": false,
-        "runtime_soft_max": 12,
-        "runtime_status": "match",
-        "search_query": "Ordet",
-        "search_query_reason": "normalized_title_year",
-        "search_year_used": 1955,
-        "title_conflict": false,
-        "title_exact": true,
-        "title_prefix_equivalence": false,
-        "year_conflict": false,
-        "year_evidence": "compatible",
-        "year_exact": true,
-        "year_near": false,
-        "year_status": "match"
-      },
-      "source_identities": [
-        {
-          "showtime_film_key": "ordet",
-          "source": "beacon",
-          "source_film_id": "ordet",
-          "source_title": "ORDET"
-        }
-      ],
-      "tmdb_id": 48035,
-      "tmdb_original_title": null,
-      "tmdb_overview_excerpt": "The three sons of devout Danish farmer Morten have widely disparate religious beliefs. Youngest son Anders shares his father's religion, but eldest son Mikkel has lost his faith, while middle child Johannes has become d…",
-      "tmdb_poster_path": "/c9Oef9uQEuadZlnvv8hphRmTIgx.jpg",
-      "tmdb_release_year": 1955,
-      "tmdb_runtime_min": 125,
-      "tmdb_title": "Ordet",
-      "top_candidate_margin": null,
-      "warnings": [],
-      "year_hint": 1955,
-      "year_interpretation": {
-        "alternate_search_title": null,
-        "anniversary_year_derived": false,
-        "anniversary_years": null,
-        "applied_alias": null,
-        "applied_alias_id": null,
-        "applied_rules": [
-          "normalized_source_fallback"
-        ],
-        "base_title": "Ordet",
-        "canonical_year_candidate": 1955,
-        "event_labels": [],
-        "event_phrase": null,
-        "event_year": null,
-        "event_year_not_canonical": false,
-        "format_tags": [],
-        "presentation_labels": [],
-        "product_year": null,
-        "product_year_weak": false,
-        "program_series": null,
-        "removed_phrases": [],
-        "scoring_year": 1955,
-        "search_abbreviation": null,
-        "search_year": 1955,
-        "title_years": [],
-        "warnings": [],
-        "year_confidence": "explicit",
-        "year_evidence": "derived_or_explicit",
-        "year_mismatch_relaxed": false
-      }
-    },
-    {
-      "auto_confirm_blocked_reason": null,
-      "candidates": [
-        {
           "director": "Julien Duvivier",
           "original_title": null,
           "overview_excerpt": "Pépé le Moko, one of France's most wanted criminals, hides out in the Casbah section of Algiers. He knows police will be waiting for him if he tries to leave the city. When Pépé meets Gaby, a gorgeous woman from Paris w…",
@@ -22888,349 +22847,6 @@
       "auto_confirm_blocked_reason": null,
       "candidates": [
         {
-          "director": "Billy Wilder",
-          "original_title": null,
-          "overview_excerpt": "Bud Baxter is a minor clerk in a huge New York insurance company, until he discovers a quick way to climb the corporate ladder. He lends out his apartment to the executives as a place to take their mistresses. Although …",
-          "popularity": 7.2043,
-          "poster_path": "/hhSRt1KKfRT0yEhEtRW3qp31JFU.jpg",
-          "release_year": 1960,
-          "runtime_min": 126,
-          "score": 1.0,
-          "search_query": "The Apartment",
-          "search_query_reason": "normalized_title_year",
-          "search_year_used": 1960,
-          "signals": {
-            "available_weight": 0.9,
-            "contributions": {
-              "runtime": {
-                "kind": "match",
-                "matched": true,
-                "weight": 0.15
-              },
-              "title_exact": {
-                "kind": "match",
-                "matched": true,
-                "weight": 0.45
-              },
-              "year": {
-                "kind": "match",
-                "matched": true,
-                "weight": 0.3
-              }
-            },
-            "director_candidate_normalized": [
-              "billy wilder"
-            ],
-            "director_conflict": false,
-            "director_overlap": false,
-            "director_source_normalized": [],
-            "director_status": "unavailable",
-            "director_weak_overlap": false,
-            "event_year_relaxed": false,
-            "external_id_exact": false,
-            "hard_conflict": false,
-            "matched_weight": 0.9,
-            "original_title_exact": false,
-            "popularity": 7.2043,
-            "runtime_compatible_max": 3,
-            "runtime_conflict": false,
-            "runtime_conflict_min": 25,
-            "runtime_delta_minutes": 1,
-            "runtime_near": true,
-            "runtime_soft": false,
-            "runtime_soft_max": 12,
-            "runtime_status": "match",
-            "search_query": "The Apartment",
-            "search_query_reason": "normalized_title_year",
-            "search_year_used": 1960,
-            "title_conflict": false,
-            "title_exact": true,
-            "title_prefix_equivalence": false,
-            "year_conflict": false,
-            "year_evidence": "compatible",
-            "year_exact": true,
-            "year_near": false,
-            "year_status": "match"
-          },
-          "title": "The Apartment",
-          "tmdb_id": 284,
-          "warnings": []
-        },
-        {
-          "director": "Giuseppe De Santis",
-          "original_title": "La garçonnière",
-          "overview_excerpt": "A building instructor cheats on his wife with a young fashion model.",
-          "popularity": 0.6639,
-          "poster_path": "/rSHMN03fKbmJUGNsQsAwjpn6kfA.jpg",
-          "release_year": 1960,
-          "runtime_min": 90,
-          "score": 0.91,
-          "search_query": "The Apartment",
-          "search_query_reason": "normalized_title_year",
-          "search_year_used": 1960,
-          "signals": {
-            "available_weight": 0.9,
-            "contributions": {
-              "runtime": {
-                "kind": "conflict",
-                "matched": false,
-                "weight": 0.15
-              },
-              "title_exact": {
-                "kind": "match",
-                "matched": true,
-                "weight": 0.45
-              },
-              "year": {
-                "kind": "match",
-                "matched": true,
-                "weight": 0.3
-              }
-            },
-            "director_candidate_normalized": [
-              "giuseppe de santis"
-            ],
-            "director_conflict": false,
-            "director_overlap": false,
-            "director_source_normalized": [],
-            "director_status": "unavailable",
-            "director_weak_overlap": false,
-            "event_year_relaxed": false,
-            "external_id_exact": false,
-            "hard_conflict": true,
-            "matched_weight": 0.75,
-            "original_title_exact": false,
-            "popularity": 0.6639,
-            "runtime_compatible_max": 3,
-            "runtime_conflict": true,
-            "runtime_conflict_min": 25,
-            "runtime_delta_minutes": 35,
-            "runtime_near": false,
-            "runtime_soft": false,
-            "runtime_soft_max": 12,
-            "runtime_status": "conflict",
-            "search_query": "The Apartment",
-            "search_query_reason": "normalized_title_year",
-            "search_year_used": 1960,
-            "title_conflict": false,
-            "title_exact": true,
-            "title_prefix_equivalence": false,
-            "year_conflict": false,
-            "year_evidence": "compatible",
-            "year_exact": true,
-            "year_near": false,
-            "year_status": "match"
-          },
-          "title": "The Apartment",
-          "tmdb_id": 364520,
-          "warnings": [
-            "runtime_conflict"
-          ]
-        },
-        {
-          "director": "Herbert Wilcox",
-          "original_title": null,
-          "overview_excerpt": "American scientist Dr. Frank Smith is brought to Britain to help the C.I.A. There is a defecting East block scientist they want him to debrief. The commies are less than amused and set Dr. Smith up for a murder.",
-          "popularity": 1.042,
-          "poster_path": "/ywthU8LWSPae589Bxr9sMrwBRXR.jpg",
-          "release_year": 1958,
-          "runtime_min": 97,
-          "score": 0.0,
-          "search_query": "The Apartment",
-          "search_query_reason": "normalized_title_year",
-          "search_year_used": 1960,
-          "signals": {
-            "available_weight": 0.9,
-            "contributions": {
-              "runtime": {
-                "kind": "conflict",
-                "matched": false,
-                "weight": 0.15
-              },
-              "title_exact": {
-                "kind": "conflict",
-                "matched": false,
-                "weight": 0.45
-              },
-              "year": {
-                "kind": "conflict",
-                "matched": false,
-                "weight": 0.3
-              }
-            },
-            "director_candidate_normalized": [
-              "herbert wilcox"
-            ],
-            "director_conflict": false,
-            "director_overlap": false,
-            "director_source_normalized": [],
-            "director_status": "unavailable",
-            "director_weak_overlap": false,
-            "event_year_relaxed": false,
-            "external_id_exact": false,
-            "hard_conflict": true,
-            "matched_weight": 0.0,
-            "original_title_exact": false,
-            "popularity": 1.042,
-            "runtime_compatible_max": 3,
-            "runtime_conflict": true,
-            "runtime_conflict_min": 25,
-            "runtime_delta_minutes": 28,
-            "runtime_near": false,
-            "runtime_soft": false,
-            "runtime_soft_max": 12,
-            "runtime_status": "conflict",
-            "search_query": "The Apartment",
-            "search_query_reason": "normalized_title_year",
-            "search_year_used": 1960,
-            "title_conflict": true,
-            "title_exact": false,
-            "title_prefix_equivalence": false,
-            "year_conflict": true,
-            "year_evidence": "conflict",
-            "year_exact": false,
-            "year_near": false,
-            "year_status": "conflict"
-          },
-          "title": "The Man Who Wouldn't Talk",
-          "tmdb_id": 93175,
-          "warnings": [
-            "title_conflict",
-            "year_conflict",
-            "runtime_conflict"
-          ]
-        }
-      ],
-      "directors_normalized": [],
-      "directors_raw": null,
-      "eligibility": "eligible",
-      "entity_kind": "feature_film",
-      "film_id": "tmdb:284",
-      "first_observed_at": null,
-      "identity_type": "tmdb",
-      "last_observed_at": null,
-      "match_confidence": 1.0,
-      "match_method": "automatic",
-      "match_status": "confirmed_automatic",
-      "normalized_title": "The Apartment",
-      "presentation_labels": [],
-      "provenance": {
-        "source_identity_key": "beacon|id|the-apartment",
-        "tmdb_search_queries": [
-          {
-            "reason": "normalized_title_year",
-            "title": "The Apartment",
-            "year": 1960
-          }
-        ]
-      },
-      "runtime_min": 125,
-      "signals": {
-        "available_weight": 0.9,
-        "contributions": {
-          "runtime": {
-            "kind": "match",
-            "matched": true,
-            "weight": 0.15
-          },
-          "title_exact": {
-            "kind": "match",
-            "matched": true,
-            "weight": 0.45
-          },
-          "year": {
-            "kind": "match",
-            "matched": true,
-            "weight": 0.3
-          }
-        },
-        "director_candidate_normalized": [
-          "billy wilder"
-        ],
-        "director_conflict": false,
-        "director_overlap": false,
-        "director_source_normalized": [],
-        "director_status": "unavailable",
-        "director_weak_overlap": false,
-        "event_year_relaxed": false,
-        "external_id_exact": false,
-        "hard_conflict": false,
-        "matched_weight": 0.9,
-        "original_title_exact": false,
-        "popularity": 7.2043,
-        "runtime_compatible_max": 3,
-        "runtime_conflict": false,
-        "runtime_conflict_min": 25,
-        "runtime_delta_minutes": 1,
-        "runtime_near": true,
-        "runtime_soft": false,
-        "runtime_soft_max": 12,
-        "runtime_status": "match",
-        "search_query": "The Apartment",
-        "search_query_reason": "normalized_title_year",
-        "search_year_used": 1960,
-        "title_conflict": false,
-        "title_exact": true,
-        "title_prefix_equivalence": false,
-        "year_conflict": false,
-        "year_evidence": "compatible",
-        "year_exact": true,
-        "year_near": false,
-        "year_status": "match"
-      },
-      "source_identities": [
-        {
-          "showtime_film_key": "apartment",
-          "source": "beacon",
-          "source_film_id": "the-apartment",
-          "source_title": "THE APARTMENT"
-        }
-      ],
-      "tmdb_id": 284,
-      "tmdb_original_title": null,
-      "tmdb_overview_excerpt": "Bud Baxter is a minor clerk in a huge New York insurance company, until he discovers a quick way to climb the corporate ladder. He lends out his apartment to the executives as a place to take their mistresses. Although …",
-      "tmdb_poster_path": "/hhSRt1KKfRT0yEhEtRW3qp31JFU.jpg",
-      "tmdb_release_year": 1960,
-      "tmdb_runtime_min": 126,
-      "tmdb_title": "The Apartment",
-      "top_candidate_margin": 0.09,
-      "warnings": [],
-      "year_hint": 1960,
-      "year_interpretation": {
-        "alternate_search_title": null,
-        "anniversary_year_derived": false,
-        "anniversary_years": null,
-        "applied_alias": null,
-        "applied_alias_id": null,
-        "applied_rules": [
-          "normalized_source_fallback"
-        ],
-        "base_title": "The Apartment",
-        "canonical_year_candidate": 1960,
-        "event_labels": [],
-        "event_phrase": null,
-        "event_year": null,
-        "event_year_not_canonical": false,
-        "format_tags": [],
-        "presentation_labels": [],
-        "product_year": null,
-        "product_year_weak": false,
-        "program_series": null,
-        "removed_phrases": [],
-        "scoring_year": 1960,
-        "search_abbreviation": null,
-        "search_year": 1960,
-        "title_years": [],
-        "warnings": [],
-        "year_confidence": "explicit",
-        "year_evidence": "derived_or_explicit",
-        "year_mismatch_relaxed": false
-      }
-    },
-    {
-      "auto_confirm_blocked_reason": null,
-      "candidates": [
-        {
           "director": "Dennis Hopper",
           "original_title": null,
           "overview_excerpt": "After a film production wraps in Peru, an American wrangler decides to stay behind, witnessing how filmmaking affects the locals.",
@@ -24454,77 +24070,6 @@
     },
     {
       "auto_confirm_blocked_reason": null,
-      "candidates": [],
-      "directors_normalized": [],
-      "directors_raw": null,
-      "eligibility": "eligible",
-      "entity_kind": "feature_film",
-      "film_id": "source:central_cinema:cartoon-new-years-eve",
-      "first_observed_at": null,
-      "identity_type": "source",
-      "last_observed_at": null,
-      "match_confidence": null,
-      "match_method": "fallback",
-      "match_status": "unmatched",
-      "normalized_title": "Cartoon New Year's Eve",
-      "presentation_labels": [],
-      "provenance": {
-        "source_identity_key": "central_cinema|id|cartoon-new-years-eve",
-        "tmdb_search_queries": [
-          {
-            "reason": "normalized_title",
-            "title": "Cartoon New Year's Eve",
-            "year": null
-          }
-        ]
-      },
-      "runtime_min": 120,
-      "signals": null,
-      "source_identities": [
-        {
-          "showtime_film_key": "cartoon-new-year-s-eve",
-          "source": "central_cinema",
-          "source_film_id": "cartoon-new-years-eve",
-          "source_title": "Cartoon New Year's Eve"
-        }
-      ],
-      "tmdb_id": null,
-      "top_candidate_margin": null,
-      "warnings": [],
-      "year_hint": null,
-      "year_interpretation": {
-        "alternate_search_title": null,
-        "anniversary_year_derived": false,
-        "anniversary_years": null,
-        "applied_alias": null,
-        "applied_alias_id": null,
-        "applied_rules": [
-          "normalized_source_fallback"
-        ],
-        "base_title": "Cartoon New Year's Eve",
-        "canonical_year_candidate": null,
-        "event_labels": [],
-        "event_phrase": null,
-        "event_year": null,
-        "event_year_not_canonical": false,
-        "format_tags": [],
-        "presentation_labels": [],
-        "product_year": null,
-        "product_year_weak": false,
-        "program_series": null,
-        "removed_phrases": [],
-        "scoring_year": null,
-        "search_abbreviation": null,
-        "search_year": null,
-        "title_years": [],
-        "warnings": [],
-        "year_confidence": "none",
-        "year_evidence": "missing",
-        "year_mismatch_relaxed": false
-      }
-    },
-    {
-      "auto_confirm_blocked_reason": null,
       "candidates": [
         {
           "director": "Martin McDonagh",
@@ -24853,77 +24398,6 @@
           "normalized_source_fallback"
         ],
         "base_title": "In Bruges",
-        "canonical_year_candidate": null,
-        "event_labels": [],
-        "event_phrase": null,
-        "event_year": null,
-        "event_year_not_canonical": false,
-        "format_tags": [],
-        "presentation_labels": [],
-        "product_year": null,
-        "product_year_weak": false,
-        "program_series": null,
-        "removed_phrases": [],
-        "scoring_year": null,
-        "search_abbreviation": null,
-        "search_year": null,
-        "title_years": [],
-        "warnings": [],
-        "year_confidence": "none",
-        "year_evidence": "missing",
-        "year_mismatch_relaxed": false
-      }
-    },
-    {
-      "auto_confirm_blocked_reason": null,
-      "candidates": [],
-      "directors_normalized": [],
-      "directors_raw": null,
-      "eligibility": "eligible",
-      "entity_kind": "feature_film",
-      "film_id": "source:central_cinema:the-room-nye-edition",
-      "first_observed_at": null,
-      "identity_type": "source",
-      "last_observed_at": null,
-      "match_confidence": null,
-      "match_method": "fallback",
-      "match_status": "unmatched",
-      "normalized_title": "The Room NYE Edition",
-      "presentation_labels": [],
-      "provenance": {
-        "source_identity_key": "central_cinema|id|the-room-nye-edition",
-        "tmdb_search_queries": [
-          {
-            "reason": "normalized_title",
-            "title": "The Room NYE Edition",
-            "year": null
-          }
-        ]
-      },
-      "runtime_min": 99,
-      "signals": null,
-      "source_identities": [
-        {
-          "showtime_film_key": "room-nye-edition",
-          "source": "central_cinema",
-          "source_film_id": "the-room-nye-edition",
-          "source_title": "The Room NYE Edition"
-        }
-      ],
-      "tmdb_id": null,
-      "top_candidate_margin": null,
-      "warnings": [],
-      "year_hint": null,
-      "year_interpretation": {
-        "alternate_search_title": null,
-        "anniversary_year_derived": false,
-        "anniversary_years": null,
-        "applied_alias": null,
-        "applied_alias_id": null,
-        "applied_rules": [
-          "normalized_source_fallback"
-        ],
-        "base_title": "The Room NYE Edition",
         "canonical_year_candidate": null,
         "event_labels": [],
         "event_phrase": null,
@@ -38959,90 +38433,6 @@
     },
     {
       "auto_confirm_blocked_reason": null,
-      "candidates": [],
-      "directors_normalized": [],
-      "directors_raw": null,
-      "eligibility": "eligible",
-      "entity_kind": "feature_film",
-      "film_id": "source:siff:programs-and-events/holiday-favorites/moulin-rouge-new-years-eve-sing-along",
-      "first_observed_at": null,
-      "identity_type": "source",
-      "last_observed_at": null,
-      "match_confidence": null,
-      "match_method": "fallback",
-      "match_status": "unmatched",
-      "normalized_title": "Moulin Rouge! New Year’s Eve",
-      "presentation_labels": [
-        "sing-along"
-      ],
-      "provenance": {
-        "source_identity_key": "siff|id|programs-and-events/holiday-favorites/moulin-rouge-new-years-eve-sing-along",
-        "tmdb_search_queries": [
-          {
-            "reason": "normalized_title_year",
-            "title": "Moulin Rouge! New Year’s Eve",
-            "year": 2001
-          },
-          {
-            "reason": "normalized_title",
-            "title": "Moulin Rouge! New Year’s Eve",
-            "year": null
-          }
-        ]
-      },
-      "runtime_min": 127,
-      "signals": null,
-      "source_identities": [
-        {
-          "showtime_film_key": "moulin-rouge-new-year-s-eve-sing-along",
-          "source": "siff",
-          "source_film_id": "programs-and-events/holiday-favorites/moulin-rouge-new-years-eve-sing-along",
-          "source_title": "Moulin Rouge! New Year’s Eve Sing-along"
-        }
-      ],
-      "tmdb_id": null,
-      "top_candidate_margin": null,
-      "warnings": [],
-      "year_hint": 2001,
-      "year_interpretation": {
-        "alternate_search_title": null,
-        "anniversary_year_derived": false,
-        "anniversary_years": null,
-        "applied_alias": null,
-        "applied_alias_id": null,
-        "applied_rules": [
-          "presentation_trailing_atoms"
-        ],
-        "base_title": "Moulin Rouge! New Year’s Eve",
-        "canonical_year_candidate": 2001,
-        "event_labels": [
-          "Sing-along"
-        ],
-        "event_phrase": null,
-        "event_year": null,
-        "event_year_not_canonical": false,
-        "format_tags": [],
-        "presentation_labels": [
-          "sing-along"
-        ],
-        "product_year": null,
-        "product_year_weak": false,
-        "program_series": null,
-        "removed_phrases": [
-          "Sing-along"
-        ],
-        "scoring_year": 2001,
-        "search_abbreviation": null,
-        "search_year": 2001,
-        "title_years": [],
-        "warnings": [],
-        "year_confidence": "explicit",
-        "year_evidence": "derived_or_explicit",
-        "year_mismatch_relaxed": false
-      }
-    },
-    {
-      "auto_confirm_blocked_reason": null,
       "candidates": [
         {
           "director": "Todd Haynes",
@@ -44058,19 +43448,19 @@
       "auto_confirm_blocked_reason": null,
       "candidates": [
         {
-          "director": "Molly Muse",
+          "director": "Mike Leigh",
           "original_title": null,
-          "overview_excerpt": "Desperate for a fresh start, an unlucky-in-love set decorator takes a job designing a Christmas Eve pop-up event for a jaded celebrity chef, hoping to escape her current hell - living with her ex and his new girlfriend …",
-          "popularity": 1.8424,
-          "poster_path": "/wcIA2CjRWyWAfhTSU57YZ2IRePe.jpg",
+          "overview_excerpt": "A government child protection worker moves back in with her upbeat best friend, a social services officer struggling with daily hostility, while her aging parents worry about her happiness amid their own family crisis.",
+          "popularity": 5.891,
+          "poster_path": "/4QEeGzS06NwbzvqUWVdyKjsQCrK.jpg",
           "release_year": 2026,
-          "runtime_min": 93,
+          "runtime_min": 108,
           "score": 1.0,
-          "search_query": "Christmas Pop-Up",
-          "search_query_reason": "normalized_title_year",
-          "search_year_used": 2026,
+          "search_query": "Tender Loving Care",
+          "search_query_reason": "normalized_title",
+          "search_year_used": null,
           "signals": {
-            "available_weight": 0.9,
+            "available_weight": 0.6,
             "contributions": {
               "runtime": {
                 "kind": "match",
@@ -44083,13 +43473,13 @@
                 "weight": 0.45
               },
               "year": {
-                "kind": "match",
-                "matched": true,
-                "weight": 0.3
+                "kind": "absent",
+                "matched": false,
+                "weight": 0.0
               }
             },
             "director_candidate_normalized": [
-              "molly muse"
+              "mike leigh"
             ],
             "director_conflict": false,
             "director_overlap": false,
@@ -44099,9 +43489,9 @@
             "event_year_relaxed": false,
             "external_id_exact": false,
             "hard_conflict": false,
-            "matched_weight": 0.9,
+            "matched_weight": 0.6,
             "original_title_exact": false,
-            "popularity": 1.8424,
+            "popularity": 5.891,
             "runtime_compatible_max": 3,
             "runtime_conflict": false,
             "runtime_conflict_min": 25,
@@ -44110,49 +43500,541 @@
             "runtime_soft": false,
             "runtime_soft_max": 12,
             "runtime_status": "match",
-            "search_query": "Christmas Pop-Up",
-            "search_query_reason": "normalized_title_year",
-            "search_year_used": 2026,
+            "search_query": "Tender Loving Care",
+            "search_query_reason": "normalized_title",
+            "search_year_used": null,
             "title_conflict": false,
             "title_exact": true,
             "title_prefix_equivalence": false,
             "year_conflict": false,
-            "year_evidence": "compatible",
-            "year_exact": true,
+            "year_evidence": "missing",
+            "year_exact": false,
             "year_near": false,
-            "year_status": "match"
+            "year_status": "unavailable"
           },
-          "title": "Christmas Pop-Up",
-          "tmdb_id": 1708599,
-          "warnings": []
+          "title": "Tender Loving Care",
+          "tmdb_id": 1370191,
+          "warnings": [
+            "year_evidence_absent",
+            "missing_year_supported_by_other_evidence",
+            "director_unavailable"
+          ]
+        },
+        {
+          "director": "Bob Wyatt",
+          "original_title": null,
+          "overview_excerpt": "A hair restoration doctor whose fresh-out-of-school nurses help him attract and maintain a clientele. The director plays a guy who wants to get the doctor evicted, and Rhonda Shear plays his dominatrix girlfriend.",
+          "popularity": 0.7521,
+          "poster_path": "/nSjc0kxhAybmYi9Z5UFyq0dvNvo.jpg",
+          "release_year": 1994,
+          "runtime_min": null,
+          "score": 0.75,
+          "search_query": "Tender Loving Care",
+          "search_query_reason": "normalized_title",
+          "search_year_used": null,
+          "signals": {
+            "available_weight": 0.45,
+            "contributions": {
+              "title_exact": {
+                "kind": "match",
+                "matched": true,
+                "weight": 0.45
+              },
+              "year": {
+                "kind": "absent",
+                "matched": false,
+                "weight": 0.0
+              }
+            },
+            "director_candidate_normalized": [
+              "bob wyatt"
+            ],
+            "director_conflict": false,
+            "director_overlap": false,
+            "director_source_normalized": [],
+            "director_status": "unavailable",
+            "director_weak_overlap": false,
+            "event_year_relaxed": false,
+            "external_id_exact": false,
+            "hard_conflict": false,
+            "matched_weight": 0.45,
+            "original_title_exact": false,
+            "popularity": 0.7521,
+            "runtime_compatible_max": 3,
+            "runtime_conflict": false,
+            "runtime_conflict_min": 25,
+            "runtime_delta_minutes": null,
+            "runtime_near": false,
+            "runtime_soft": false,
+            "runtime_soft_max": 12,
+            "runtime_status": "unavailable",
+            "search_query": "Tender Loving Care",
+            "search_query_reason": "normalized_title",
+            "search_year_used": null,
+            "title_conflict": false,
+            "title_exact": true,
+            "title_prefix_equivalence": false,
+            "year_conflict": false,
+            "year_evidence": "missing",
+            "year_exact": false,
+            "year_near": false,
+            "year_status": "unavailable"
+          },
+          "title": "Tender Loving Care",
+          "tmdb_id": 20082,
+          "warnings": [
+            "year_evidence_absent",
+            "weak_title_only_match",
+            "director_unavailable"
+          ]
+        },
+        {
+          "director": "Dewi Humphreys",
+          "original_title": null,
+          "overview_excerpt": "Night nurse Elaine Dobbs may be overworked and underpaid, but she has created a very special atmosphere in her ward and is extremely attentive to her patients. However, rather too many of them are dying.Inspired by the …",
+          "popularity": 1.1086,
+          "poster_path": "/wesHieLhye4c8fHangRq3xVnKNR.jpg",
+          "release_year": 1993,
+          "runtime_min": 74,
+          "score": 0.75,
+          "search_query": "Tender Loving Care",
+          "search_query_reason": "normalized_title",
+          "search_year_used": null,
+          "signals": {
+            "available_weight": 0.6,
+            "contributions": {
+              "runtime": {
+                "kind": "conflict",
+                "matched": false,
+                "weight": 0.15
+              },
+              "title_exact": {
+                "kind": "match",
+                "matched": true,
+                "weight": 0.45
+              },
+              "year": {
+                "kind": "absent",
+                "matched": false,
+                "weight": 0.0
+              }
+            },
+            "director_candidate_normalized": [
+              "dewi humphreys"
+            ],
+            "director_conflict": false,
+            "director_overlap": false,
+            "director_source_normalized": [],
+            "director_status": "unavailable",
+            "director_weak_overlap": false,
+            "event_year_relaxed": false,
+            "external_id_exact": false,
+            "hard_conflict": true,
+            "matched_weight": 0.45,
+            "original_title_exact": false,
+            "popularity": 1.1086,
+            "runtime_compatible_max": 3,
+            "runtime_conflict": true,
+            "runtime_conflict_min": 25,
+            "runtime_delta_minutes": 34,
+            "runtime_near": false,
+            "runtime_soft": false,
+            "runtime_soft_max": 12,
+            "runtime_status": "conflict",
+            "search_query": "Tender Loving Care",
+            "search_query_reason": "normalized_title",
+            "search_year_used": null,
+            "title_conflict": false,
+            "title_exact": true,
+            "title_prefix_equivalence": false,
+            "year_conflict": false,
+            "year_evidence": "missing",
+            "year_exact": false,
+            "year_near": false,
+            "year_status": "unavailable"
+          },
+          "title": "Tender Loving Care",
+          "tmdb_id": 380512,
+          "warnings": [
+            "year_evidence_absent",
+            "runtime_conflict",
+            "weak_title_only_match",
+            "director_unavailable"
+          ]
+        },
+        {
+          "director": null,
+          "original_title": null,
+          "overview_excerpt": "Three talented nurses share an apartment and work at a large hospital. Together they face a world of part-time lovers, sadistic doctors, sexy patients and more!",
+          "popularity": 1.0546,
+          "poster_path": "/2s6gsqhZQg3baxZRU2juv6qfPh.jpg",
+          "release_year": 1974,
+          "runtime_min": null,
+          "score": 0.75,
+          "search_query": "Tender Loving Care",
+          "search_query_reason": "normalized_title",
+          "search_year_used": null,
+          "signals": {
+            "available_weight": 0.45,
+            "contributions": {
+              "title_exact": {
+                "kind": "match",
+                "matched": true,
+                "weight": 0.45
+              },
+              "year": {
+                "kind": "absent",
+                "matched": false,
+                "weight": 0.0
+              }
+            },
+            "director_candidate_normalized": [],
+            "director_conflict": false,
+            "director_overlap": false,
+            "director_source_normalized": [],
+            "director_status": "unavailable",
+            "director_weak_overlap": false,
+            "event_year_relaxed": false,
+            "external_id_exact": false,
+            "hard_conflict": false,
+            "matched_weight": 0.45,
+            "original_title_exact": false,
+            "popularity": 1.0546,
+            "runtime_compatible_max": 3,
+            "runtime_conflict": false,
+            "runtime_conflict_min": 25,
+            "runtime_delta_minutes": null,
+            "runtime_near": false,
+            "runtime_soft": false,
+            "runtime_soft_max": 12,
+            "runtime_status": "unavailable",
+            "search_query": "Tender Loving Care",
+            "search_query_reason": "normalized_title",
+            "search_year_used": null,
+            "title_conflict": false,
+            "title_exact": true,
+            "title_prefix_equivalence": false,
+            "year_conflict": false,
+            "year_evidence": "missing",
+            "year_exact": false,
+            "year_near": false,
+            "year_status": "unavailable"
+          },
+          "title": "Tender Loving Care",
+          "tmdb_id": 426184,
+          "warnings": [
+            "year_evidence_absent",
+            "weak_title_only_match",
+            "director_unavailable"
+          ]
+        },
+        {
+          "director": "David Wheeler",
+          "original_title": null,
+          "overview_excerpt": "When their only child, Jody, is killed in a car accident, Michael and Allison, face an uncertain future. Michael appears to be coping but Allison is so severely traumatized that she is convinced that their daughter is s…",
+          "popularity": 1.1927,
+          "poster_path": "/2wemqD3vZgm8fz9ngsWRIWnqxmW.jpg",
+          "release_year": 1996,
+          "runtime_min": 125,
+          "score": 0.75,
+          "search_query": "Tender Loving Care",
+          "search_query_reason": "normalized_title",
+          "search_year_used": null,
+          "signals": {
+            "available_weight": 0.6,
+            "contributions": {
+              "runtime": {
+                "kind": "miss",
+                "matched": false,
+                "weight": 0.15
+              },
+              "title_exact": {
+                "kind": "match",
+                "matched": true,
+                "weight": 0.45
+              },
+              "year": {
+                "kind": "absent",
+                "matched": false,
+                "weight": 0.0
+              }
+            },
+            "director_candidate_normalized": [
+              "david wheeler"
+            ],
+            "director_conflict": false,
+            "director_overlap": false,
+            "director_source_normalized": [],
+            "director_status": "unavailable",
+            "director_weak_overlap": false,
+            "event_year_relaxed": false,
+            "external_id_exact": false,
+            "hard_conflict": false,
+            "matched_weight": 0.45,
+            "original_title_exact": false,
+            "popularity": 1.1927,
+            "runtime_compatible_max": 3,
+            "runtime_conflict": false,
+            "runtime_conflict_min": 25,
+            "runtime_delta_minutes": 17,
+            "runtime_near": false,
+            "runtime_soft": false,
+            "runtime_soft_max": 12,
+            "runtime_status": "miss",
+            "search_query": "Tender Loving Care",
+            "search_query_reason": "normalized_title",
+            "search_year_used": null,
+            "title_conflict": false,
+            "title_exact": true,
+            "title_prefix_equivalence": false,
+            "year_conflict": false,
+            "year_evidence": "missing",
+            "year_exact": false,
+            "year_near": false,
+            "year_status": "unavailable"
+          },
+          "title": "Tender Loving Care",
+          "tmdb_id": 447955,
+          "warnings": [
+            "year_evidence_absent",
+            "runtime_mismatch",
+            "weak_title_only_match",
+            "director_unavailable"
+          ]
+        },
+        {
+          "director": "Kalina Pulit",
+          "original_title": null,
+          "overview_excerpt": "A film about connection in the literal and metaphorical sense - daily interactions chart the sense of loneliness and concerns of one individual.",
+          "popularity": 0.4006,
+          "poster_path": "/gdnPvnyWKvUfKXyqrFjkMO5xTxd.jpg",
+          "release_year": 2023,
+          "runtime_min": 21,
+          "score": 0.75,
+          "search_query": "Tender Loving Care",
+          "search_query_reason": "normalized_title",
+          "search_year_used": null,
+          "signals": {
+            "available_weight": 0.6,
+            "contributions": {
+              "runtime": {
+                "kind": "conflict",
+                "matched": false,
+                "weight": 0.15
+              },
+              "title_exact": {
+                "kind": "match",
+                "matched": true,
+                "weight": 0.45
+              },
+              "year": {
+                "kind": "absent",
+                "matched": false,
+                "weight": 0.0
+              }
+            },
+            "director_candidate_normalized": [
+              "kalina pulit"
+            ],
+            "director_conflict": false,
+            "director_overlap": false,
+            "director_source_normalized": [],
+            "director_status": "unavailable",
+            "director_weak_overlap": false,
+            "event_year_relaxed": false,
+            "external_id_exact": false,
+            "hard_conflict": true,
+            "matched_weight": 0.45,
+            "original_title_exact": false,
+            "popularity": 0.4006,
+            "runtime_compatible_max": 3,
+            "runtime_conflict": true,
+            "runtime_conflict_min": 25,
+            "runtime_delta_minutes": 87,
+            "runtime_near": false,
+            "runtime_soft": false,
+            "runtime_soft_max": 12,
+            "runtime_status": "conflict",
+            "search_query": "Tender Loving Care",
+            "search_query_reason": "normalized_title",
+            "search_year_used": null,
+            "title_conflict": false,
+            "title_exact": true,
+            "title_prefix_equivalence": false,
+            "year_conflict": false,
+            "year_evidence": "missing",
+            "year_exact": false,
+            "year_near": false,
+            "year_status": "unavailable"
+          },
+          "title": "Tender Loving Care",
+          "tmdb_id": 1191556,
+          "warnings": [
+            "year_evidence_absent",
+            "runtime_conflict",
+            "weak_title_only_match",
+            "director_unavailable"
+          ]
+        },
+        {
+          "director": null,
+          "original_title": null,
+          "overview_excerpt": "Olivia takes care of her ailing Grandmother while doting mom is away. They share a dry, cynical sense of humor. They drink whisky, smoke weed and take a nap. Mom leaves a voicemail telling them that she will be home soo…",
+          "popularity": 0.0699,
+          "poster_path": null,
+          "release_year": 2024,
+          "runtime_min": null,
+          "score": 0.75,
+          "search_query": "Tender Loving Care",
+          "search_query_reason": "normalized_title",
+          "search_year_used": null,
+          "signals": {
+            "available_weight": 0.45,
+            "contributions": {
+              "title_exact": {
+                "kind": "match",
+                "matched": true,
+                "weight": 0.45
+              },
+              "year": {
+                "kind": "absent",
+                "matched": false,
+                "weight": 0.0
+              }
+            },
+            "director_candidate_normalized": [],
+            "director_conflict": false,
+            "director_overlap": false,
+            "director_source_normalized": [],
+            "director_status": "unavailable",
+            "director_weak_overlap": false,
+            "event_year_relaxed": false,
+            "external_id_exact": false,
+            "hard_conflict": false,
+            "matched_weight": 0.45,
+            "original_title_exact": false,
+            "popularity": 0.0699,
+            "runtime_compatible_max": 3,
+            "runtime_conflict": false,
+            "runtime_conflict_min": 25,
+            "runtime_delta_minutes": null,
+            "runtime_near": false,
+            "runtime_soft": false,
+            "runtime_soft_max": 12,
+            "runtime_status": "unavailable",
+            "search_query": "Tender Loving Care",
+            "search_query_reason": "normalized_title",
+            "search_year_used": null,
+            "title_conflict": false,
+            "title_exact": true,
+            "title_prefix_equivalence": false,
+            "year_conflict": false,
+            "year_evidence": "missing",
+            "year_exact": false,
+            "year_near": false,
+            "year_status": "unavailable"
+          },
+          "title": "Tender Loving Care",
+          "tmdb_id": 1388690,
+          "warnings": [
+            "year_evidence_absent",
+            "weak_title_only_match",
+            "director_unavailable"
+          ]
+        },
+        {
+          "director": null,
+          "original_title": null,
+          "overview_excerpt": "A short film about how filmmakers can extend the life of their motion pictures, made and distributed by the Society of Amateur Cinematographers (SAC).",
+          "popularity": 0.0464,
+          "poster_path": null,
+          "release_year": 1963,
+          "runtime_min": null,
+          "score": 0.0,
+          "search_query": "Tender Loving Care",
+          "search_query_reason": "normalized_title",
+          "search_year_used": null,
+          "signals": {
+            "available_weight": 0.45,
+            "contributions": {
+              "title_exact": {
+                "kind": "conflict",
+                "matched": false,
+                "weight": 0.45
+              },
+              "year": {
+                "kind": "absent",
+                "matched": false,
+                "weight": 0.0
+              }
+            },
+            "director_candidate_normalized": [],
+            "director_conflict": false,
+            "director_overlap": false,
+            "director_source_normalized": [],
+            "director_status": "unavailable",
+            "director_weak_overlap": false,
+            "event_year_relaxed": false,
+            "external_id_exact": false,
+            "hard_conflict": true,
+            "matched_weight": 0.0,
+            "original_title_exact": false,
+            "popularity": 0.0464,
+            "runtime_compatible_max": 3,
+            "runtime_conflict": false,
+            "runtime_conflict_min": 25,
+            "runtime_delta_minutes": null,
+            "runtime_near": false,
+            "runtime_soft": false,
+            "runtime_soft_max": 12,
+            "runtime_status": "unavailable",
+            "search_query": "Tender Loving Care",
+            "search_query_reason": "normalized_title",
+            "search_year_used": null,
+            "title_conflict": true,
+            "title_exact": false,
+            "title_prefix_equivalence": false,
+            "year_conflict": false,
+            "year_evidence": "missing",
+            "year_exact": false,
+            "year_near": false,
+            "year_status": "unavailable"
+          },
+          "title": "Tender Loving Care of Your Films",
+          "tmdb_id": 1447594,
+          "warnings": [
+            "title_conflict",
+            "year_evidence_absent",
+            "director_unavailable"
+          ]
         }
       ],
       "directors_normalized": [],
       "directors_raw": null,
       "eligibility": "eligible",
       "entity_kind": "feature_film",
-      "film_id": "tmdb:1708599",
+      "film_id": "tmdb:1370191",
       "first_observed_at": null,
       "identity_type": "tmdb",
       "last_observed_at": null,
       "match_confidence": 1.0,
       "match_method": "automatic",
       "match_status": "confirmed_automatic",
-      "normalized_title": "Christmas Pop-Up",
+      "normalized_title": "Tender Loving Care",
       "presentation_labels": [],
       "provenance": {
-        "source_identity_key": "tasveer|id|170734",
+        "source_identity_key": "tasveer|id|172361",
         "tmdb_search_queries": [
           {
-            "reason": "normalized_title_year",
-            "title": "Christmas Pop-Up",
-            "year": 2026
+            "reason": "normalized_title",
+            "title": "Tender Loving Care",
+            "year": null
           }
         ]
       },
-      "runtime_min": 93,
+      "runtime_min": 108,
       "signals": {
-        "available_weight": 0.9,
+        "available_weight": 0.6,
         "contributions": {
           "runtime": {
             "kind": "match",
@@ -44165,13 +44047,13 @@
             "weight": 0.45
           },
           "year": {
-            "kind": "match",
-            "matched": true,
-            "weight": 0.3
+            "kind": "absent",
+            "matched": false,
+            "weight": 0.0
           }
         },
         "director_candidate_normalized": [
-          "molly muse"
+          "mike leigh"
         ],
         "director_conflict": false,
         "director_overlap": false,
@@ -44181,9 +44063,9 @@
         "event_year_relaxed": false,
         "external_id_exact": false,
         "hard_conflict": false,
-        "matched_weight": 0.9,
+        "matched_weight": 0.6,
         "original_title_exact": false,
-        "popularity": 1.8424,
+        "popularity": 5.891,
         "runtime_compatible_max": 3,
         "runtime_conflict": false,
         "runtime_conflict_min": 25,
@@ -44192,36 +44074,40 @@
         "runtime_soft": false,
         "runtime_soft_max": 12,
         "runtime_status": "match",
-        "search_query": "Christmas Pop-Up",
-        "search_query_reason": "normalized_title_year",
-        "search_year_used": 2026,
+        "search_query": "Tender Loving Care",
+        "search_query_reason": "normalized_title",
+        "search_year_used": null,
         "title_conflict": false,
         "title_exact": true,
         "title_prefix_equivalence": false,
         "year_conflict": false,
-        "year_evidence": "compatible",
-        "year_exact": true,
+        "year_evidence": "missing",
+        "year_exact": false,
         "year_near": false,
-        "year_status": "match"
+        "year_status": "unavailable"
       },
       "source_identities": [
         {
-          "showtime_film_key": "christmas-pop-up",
+          "showtime_film_key": "tender-loving-care",
           "source": "tasveer",
-          "source_film_id": "170734",
-          "source_title": "Christmas Pop-Up (2026, English, USA)"
+          "source_film_id": "172361",
+          "source_title": "Tender Loving Care"
         }
       ],
-      "tmdb_id": 1708599,
+      "tmdb_id": 1370191,
       "tmdb_original_title": null,
-      "tmdb_overview_excerpt": "Desperate for a fresh start, an unlucky-in-love set decorator takes a job designing a Christmas Eve pop-up event for a jaded celebrity chef, hoping to escape her current hell - living with her ex and his new girlfriend …",
-      "tmdb_poster_path": "/wcIA2CjRWyWAfhTSU57YZ2IRePe.jpg",
+      "tmdb_overview_excerpt": "A government child protection worker moves back in with her upbeat best friend, a social services officer struggling with daily hostility, while her aging parents worry about her happiness amid their own family crisis.",
+      "tmdb_poster_path": "/4QEeGzS06NwbzvqUWVdyKjsQCrK.jpg",
       "tmdb_release_year": 2026,
-      "tmdb_runtime_min": 93,
-      "tmdb_title": "Christmas Pop-Up",
-      "top_candidate_margin": null,
-      "warnings": [],
-      "year_hint": 2026,
+      "tmdb_runtime_min": 108,
+      "tmdb_title": "Tender Loving Care",
+      "top_candidate_margin": 0.25,
+      "warnings": [
+        "year_evidence_absent",
+        "missing_year_supported_by_other_evidence",
+        "director_unavailable"
+      ],
+      "year_hint": null,
       "year_interpretation": {
         "alternate_search_title": null,
         "anniversary_year_derived": false,
@@ -44231,8 +44117,8 @@
         "applied_rules": [
           "normalized_source_fallback"
         ],
-        "base_title": "Christmas Pop-Up (2026, English, USA)",
-        "canonical_year_candidate": 2026,
+        "base_title": "Tender Loving Care",
+        "canonical_year_candidate": null,
         "event_labels": [],
         "event_phrase": null,
         "event_year": null,
@@ -44243,15 +44129,13 @@
         "product_year_weak": false,
         "program_series": null,
         "removed_phrases": [],
-        "scoring_year": 2026,
+        "scoring_year": null,
         "search_abbreviation": null,
-        "search_year": 2026,
-        "title_years": [
-          2026
-        ],
+        "search_year": null,
+        "title_years": [],
         "warnings": [],
-        "year_confidence": "explicit",
-        "year_evidence": "derived_or_explicit",
+        "year_confidence": "none",
+        "year_evidence": "missing",
         "year_mismatch_relaxed": false
       }
     },
@@ -54684,6 +54568,6 @@
       }
     }
   ],
-  "generated_at": "2026-12-31T14:59:05+00:00",
+  "generated_at": "2027-01-01T15:28:05+00:00",
   "schema_version": "1.0.0"
 }
