@@ -1,14 +1,14 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-31T05:57:21-08:00",
+  "generated_at": "2027-01-01T06:27:44-08:00",
   "audit_kind": "film_pipeline_source_metadata",
   "logs_dir": "data/daily_logs",
   "sources": {
     "amc": {
       "status": "ok",
-      "latest_log": "data/daily_logs/2026-12-31_amc.json",
-      "generated_at": "2026-12-31T05:45:22-08:00",
-      "record_count": 3716,
+      "latest_log": "data/daily_logs/2027-01-01_amc.json",
+      "generated_at": "2027-01-01T06:17:08-08:00",
+      "record_count": 3321,
       "malformed_record_count": 0,
       "warning_count": 0,
       "error_count": 0,
@@ -36,8 +36,8 @@
           "Werwulf",
           "The Angry Birds Movie 3",
           "Focker In-Law",
-          "ZERO A.D.: The Birth of Christ",
-          "Pendulum"
+          "Pendulum",
+          "Mr. Irrelevant"
         ]
       },
       "cleanup": {
@@ -248,22 +248,6 @@
           "matcher_title": "Focker In-Law",
           "program_series": null,
           "runtime_min": 105,
-          "release_year": null,
-          "eligibility": "eligible",
-          "entity_kind": "feature_film",
-          "adapter_cleanup": false,
-          "matcher_cleanup": false,
-          "normalization_rules": [
-            "normalized_source_fallback"
-          ]
-        },
-        {
-          "source_identity_key": "id:79935",
-          "source_title": "ZERO A.D.: The Birth of Christ",
-          "adapter_identity_title": null,
-          "matcher_title": "ZERO A.D.: The Birth of Christ",
-          "program_series": null,
-          "runtime_min": 115,
           "release_year": null,
           "eligibility": "eligible",
           "entity_kind": "feature_film",
@@ -946,6 +930,22 @@
           ]
         },
         {
+          "source_identity_key": "id:85853",
+          "source_title": "Asareeri",
+          "adapter_identity_title": null,
+          "matcher_title": "Asareeri",
+          "program_series": null,
+          "runtime_min": 160,
+          "release_year": null,
+          "eligibility": "eligible",
+          "entity_kind": "feature_film",
+          "adapter_cleanup": false,
+          "matcher_cleanup": false,
+          "normalization_rules": [
+            "normalized_source_fallback"
+          ]
+        },
+        {
           "source_identity_key": "id:85956",
           "source_title": "ARTIFICIAL Featuring a Q&A Livestream From London with Composer + Songwriter Damon Albarn",
           "adapter_identity_title": null,
@@ -965,20 +965,20 @@
     },
     "siff": {
       "status": "ok",
-      "latest_log": "data/daily_logs/2026-12-31_siff.json",
-      "generated_at": "2026-12-31T05:44:54-08:00",
-      "record_count": 183,
+      "latest_log": "data/daily_logs/2027-01-01_siff.json",
+      "generated_at": "2027-01-01T06:16:45-08:00",
+      "record_count": 175,
       "malformed_record_count": 0,
       "warning_count": 8,
       "error_count": 0,
-      "source_identity_count": 30,
-      "eligible_feature_count": 27,
+      "source_identity_count": 29,
+      "eligible_feature_count": 26,
       "title": {
-        "with_title": 30,
+        "with_title": 29,
         "missing": 0
       },
       "runtime": {
-        "eligible_features_with_runtime": 26,
+        "eligible_features_with_runtime": 25,
         "eligible_features_missing_runtime": 1,
         "missing_feature_samples": [
           "The Debut"
@@ -986,13 +986,13 @@
       },
       "release_year": {
         "strategy": "source_page_metadata",
-        "eligible_features_with_year": 27,
+        "eligible_features_with_year": 26,
         "eligible_features_missing_year": 0,
         "missing_feature_samples": []
       },
       "cleanup": {
         "adapter_cleaned_identity_count": 8,
-        "matcher_cleaned_identity_count": 18,
+        "matcher_cleaned_identity_count": 17,
         "adapter_cleanup_samples": [
           {
             "source_title": "SIFF Book Club: Carol",
@@ -1086,23 +1086,23 @@
             ]
           },
           {
-            "source_title": "Moulin Rouge! New Year’s Eve Sing-along",
-            "matcher_title": "Moulin Rouge! New Year’s Eve",
-            "rules": [
-              "presentation_trailing_atoms"
-            ]
-          },
-          {
             "source_title": "SIFF Book Club: The Outsiders (35mm)",
             "matcher_title": "SIFF Book Club: The Outsiders",
             "rules": [
               "format_or_accessibility_paren"
             ]
+          },
+          {
+            "source_title": "SIFF Movie Club: 20,000 Species of Bees",
+            "matcher_title": "20,000 Species of Bees",
+            "rules": [
+              "program_series:siff-movie-club"
+            ]
           }
         ]
       },
       "series": {
-        "identity_count": 19,
+        "identity_count": 18,
         "samples": [
           {
             "source_title": "Community Screening: Ferris Bueller's Day Off",
@@ -1129,10 +1129,6 @@
             "program_series": "Community Screenings"
           },
           {
-            "source_title": "Moulin Rouge! New Year’s Eve Sing-along",
-            "program_series": "Holiday Favorites"
-          },
-          {
             "source_title": "SIFF Book Club: Carol",
             "program_series": "SIFF Book Club"
           },
@@ -1143,12 +1139,16 @@
           {
             "source_title": "SIFF Book Club: The Outsiders (35mm)",
             "program_series": "SIFF Book Club"
+          },
+          {
+            "source_title": "SIFF Movie Club: 20,000 Species of Bees",
+            "program_series": "SIFF Movie Club"
           }
         ]
       },
       "entity_kind_counts": {
         "broadcast_event": 3,
-        "feature_film": 27
+        "feature_film": 26
       },
       "identities": [
         {
@@ -1425,22 +1425,6 @@
           ]
         },
         {
-          "source_identity_key": "id:programs-and-events/holiday-favorites/moulin-rouge-new-years-eve-sing-along",
-          "source_title": "Moulin Rouge! New Year’s Eve Sing-along",
-          "adapter_identity_title": null,
-          "matcher_title": "Moulin Rouge! New Year’s Eve",
-          "program_series": "Holiday Favorites",
-          "runtime_min": 127,
-          "release_year": 2001,
-          "eligibility": "eligible",
-          "entity_kind": "feature_film",
-          "adapter_cleanup": false,
-          "matcher_cleanup": true,
-          "normalization_rules": [
-            "presentation_trailing_atoms"
-          ]
-        },
-        {
           "source_identity_key": "id:programs-and-events/siff-book-club/carol",
           "source_title": "SIFF Book Club: Carol",
           "adapter_identity_title": "Carol",
@@ -1639,20 +1623,20 @@
     },
     "beacon": {
       "status": "ok",
-      "latest_log": "data/daily_logs/2026-12-31_beacon.json",
-      "generated_at": "2026-12-31T05:44:54-08:00",
-      "record_count": 62,
+      "latest_log": "data/daily_logs/2027-01-01_beacon.json",
+      "generated_at": "2027-01-01T06:16:45-08:00",
+      "record_count": 60,
       "malformed_record_count": 0,
       "warning_count": 0,
       "error_count": 0,
-      "source_identity_count": 37,
-      "eligible_feature_count": 37,
+      "source_identity_count": 35,
+      "eligible_feature_count": 35,
       "title": {
-        "with_title": 37,
+        "with_title": 35,
         "missing": 0
       },
       "runtime": {
-        "eligible_features_with_runtime": 36,
+        "eligible_features_with_runtime": 34,
         "eligible_features_missing_runtime": 1,
         "missing_feature_samples": [
           "?????? CINEMA"
@@ -1660,7 +1644,7 @@
       },
       "release_year": {
         "strategy": "source_page_when_published",
-        "eligible_features_with_year": 32,
+        "eligible_features_with_year": 30,
         "eligible_features_missing_year": 5,
         "missing_feature_samples": [
           "?????? CINEMA",
@@ -1681,7 +1665,7 @@
         "samples": []
       },
       "entity_kind_counts": {
-        "feature_film": 37
+        "feature_film": 35
       },
       "identities": [
         {
@@ -2053,22 +2037,6 @@
           ]
         },
         {
-          "source_identity_key": "id:ordet",
-          "source_title": "ORDET",
-          "adapter_identity_title": null,
-          "matcher_title": "Ordet",
-          "program_series": null,
-          "runtime_min": 126,
-          "release_year": 1955,
-          "eligibility": "eligible",
-          "entity_kind": "feature_film",
-          "adapter_cleanup": false,
-          "matcher_cleanup": false,
-          "normalization_rules": [
-            "normalized_source_fallback"
-          ]
-        },
-        {
           "source_identity_key": "id:pepe-le-moko",
           "source_title": "PÉPÉ LE MOKO",
           "adapter_identity_title": null,
@@ -2197,22 +2165,6 @@
           ]
         },
         {
-          "source_identity_key": "id:the-apartment",
-          "source_title": "THE APARTMENT",
-          "adapter_identity_title": null,
-          "matcher_title": "The Apartment",
-          "program_series": null,
-          "runtime_min": 125,
-          "release_year": 1960,
-          "eligibility": "eligible",
-          "entity_kind": "feature_film",
-          "adapter_cleanup": false,
-          "matcher_cleanup": false,
-          "normalization_rules": [
-            "normalized_source_fallback"
-          ]
-        },
-        {
           "source_identity_key": "id:the-last-movie",
           "source_title": "THE LAST MOVIE",
           "adapter_identity_title": null,
@@ -2280,8 +2232,8 @@
     },
     "nwff": {
       "status": "ok",
-      "latest_log": "data/daily_logs/2026-12-31_nwff.json",
-      "generated_at": "2026-12-31T05:44:16-08:00",
+      "latest_log": "data/daily_logs/2027-01-01_nwff.json",
+      "generated_at": "2027-01-01T06:16:09-08:00",
       "record_count": 89,
       "malformed_record_count": 0,
       "warning_count": 0,
@@ -2913,32 +2865,30 @@
     },
     "central_cinema": {
       "status": "ok",
-      "latest_log": "data/daily_logs/2026-12-31_central_cinema.json",
-      "generated_at": "2026-12-31T05:44:33-08:00",
-      "record_count": 5,
+      "latest_log": "data/daily_logs/2027-01-01_central_cinema.json",
+      "generated_at": "2027-01-01T06:16:24-08:00",
+      "record_count": 6,
       "malformed_record_count": 0,
       "warning_count": 0,
       "error_count": 0,
-      "source_identity_count": 4,
-      "eligible_feature_count": 4,
+      "source_identity_count": 2,
+      "eligible_feature_count": 2,
       "title": {
-        "with_title": 4,
+        "with_title": 2,
         "missing": 0
       },
       "runtime": {
-        "eligible_features_with_runtime": 4,
+        "eligible_features_with_runtime": 2,
         "eligible_features_missing_runtime": 0,
         "missing_feature_samples": []
       },
       "release_year": {
         "strategy": "source_page_when_published",
         "eligible_features_with_year": 0,
-        "eligible_features_missing_year": 4,
+        "eligible_features_missing_year": 2,
         "missing_feature_samples": [
           "Better Off Dead...",
-          "Cartoon New Year's Eve",
-          "In Bruges",
-          "The Room NYE Edition"
+          "In Bruges"
         ]
       },
       "cleanup": {
@@ -2952,7 +2902,7 @@
         "samples": []
       },
       "entity_kind_counts": {
-        "feature_film": 4
+        "feature_film": 2
       },
       "identities": [
         {
@@ -2962,22 +2912,6 @@
           "matcher_title": "Better Off Dead...",
           "program_series": null,
           "runtime_min": 97,
-          "release_year": null,
-          "eligibility": "eligible",
-          "entity_kind": "feature_film",
-          "adapter_cleanup": false,
-          "matcher_cleanup": false,
-          "normalization_rules": [
-            "normalized_source_fallback"
-          ]
-        },
-        {
-          "source_identity_key": "id:cartoon-new-years-eve",
-          "source_title": "Cartoon New Year's Eve",
-          "adapter_identity_title": null,
-          "matcher_title": "Cartoon New Year's Eve",
-          "program_series": null,
-          "runtime_min": 120,
           "release_year": null,
           "eligibility": "eligible",
           "entity_kind": "feature_film",
@@ -3002,29 +2936,13 @@
           "normalization_rules": [
             "normalized_source_fallback"
           ]
-        },
-        {
-          "source_identity_key": "id:the-room-nye-edition",
-          "source_title": "The Room NYE Edition",
-          "adapter_identity_title": null,
-          "matcher_title": "The Room NYE Edition",
-          "program_series": null,
-          "runtime_min": 99,
-          "release_year": null,
-          "eligibility": "eligible",
-          "entity_kind": "feature_film",
-          "adapter_cleanup": false,
-          "matcher_cleanup": false,
-          "normalization_rules": [
-            "normalized_source_fallback"
-          ]
         }
       ]
     },
     "grand_illusion": {
       "status": "ok",
-      "latest_log": "data/daily_logs/2026-12-31_grand_illusion.json",
-      "generated_at": "2026-12-31T05:44:51-08:00",
+      "latest_log": "data/daily_logs/2027-01-01_grand_illusion.json",
+      "generated_at": "2027-01-01T06:16:42-08:00",
       "record_count": 3,
       "malformed_record_count": 0,
       "warning_count": 0,
@@ -3113,9 +3031,9 @@
     },
     "tasveer": {
       "status": "ok",
-      "latest_log": "data/daily_logs/2026-12-31_tasveer.json",
-      "generated_at": "2026-12-31T05:44:51-08:00",
-      "record_count": 49,
+      "latest_log": "data/daily_logs/2027-01-01_tasveer.json",
+      "generated_at": "2027-01-01T06:16:42-08:00",
+      "record_count": 77,
       "malformed_record_count": 0,
       "warning_count": 0,
       "error_count": 0,
@@ -3132,14 +3050,15 @@
       },
       "release_year": {
         "strategy": "source_title_when_present",
-        "eligible_features_with_year": 4,
-        "eligible_features_missing_year": 1,
+        "eligible_features_with_year": 3,
+        "eligible_features_missing_year": 2,
         "missing_feature_samples": [
-          "All of a Sudden"
+          "All of a Sudden",
+          "Tender Loving Care"
         ]
       },
       "cleanup": {
-        "adapter_cleaned_identity_count": 4,
+        "adapter_cleaned_identity_count": 3,
         "matcher_cleaned_identity_count": 0,
         "adapter_cleanup_samples": [
           {
@@ -3153,10 +3072,6 @@
           {
             "source_title": "Avengers: Doomsday (2026, US, English)",
             "identity_title": "Avengers: Doomsday"
-          },
-          {
-            "source_title": "Christmas Pop-Up (2026, English, USA)",
-            "identity_title": "Christmas Pop-Up"
           }
         ],
         "matcher_cleanup_samples": []
@@ -3234,16 +3149,16 @@
           ]
         },
         {
-          "source_identity_key": "id:170734",
-          "source_title": "Christmas Pop-Up (2026, English, USA)",
-          "adapter_identity_title": "Christmas Pop-Up",
-          "matcher_title": "Christmas Pop-Up (2026, English, USA)",
+          "source_identity_key": "id:172361",
+          "source_title": "Tender Loving Care",
+          "adapter_identity_title": null,
+          "matcher_title": "Tender Loving Care",
           "program_series": null,
-          "runtime_min": 93,
-          "release_year": 2026,
+          "runtime_min": 108,
+          "release_year": null,
           "eligibility": "eligible",
           "entity_kind": "feature_film",
-          "adapter_cleanup": true,
+          "adapter_cleanup": false,
           "matcher_cleanup": false,
           "normalization_rules": [
             "normalized_source_fallback"
@@ -3253,9 +3168,9 @@
     },
     "anderson_school": {
       "status": "ok",
-      "latest_log": "data/daily_logs/2026-12-31_anderson_school.json",
-      "generated_at": "2026-12-31T05:44:52-08:00",
-      "record_count": 16,
+      "latest_log": "data/daily_logs/2027-01-01_anderson_school.json",
+      "generated_at": "2027-01-01T06:16:44-08:00",
+      "record_count": 14,
       "malformed_record_count": 0,
       "warning_count": 0,
       "error_count": 0,
@@ -3572,9 +3487,9 @@
     },
     "majestic_bay": {
       "status": "ok",
-      "latest_log": "data/daily_logs/2026-12-31_majestic_bay.json",
-      "generated_at": "2026-12-31T05:44:53-08:00",
-      "record_count": 73,
+      "latest_log": "data/daily_logs/2027-01-01_majestic_bay.json",
+      "generated_at": "2027-01-01T06:16:44-08:00",
+      "record_count": 64,
       "malformed_record_count": 0,
       "warning_count": 0,
       "error_count": 0,
@@ -3750,11 +3665,11 @@
     },
     "wflm": {
       "status": "ok",
-      "latest_log": "data/daily_logs/2026-12-31_wflm.json",
-      "generated_at": "2026-12-31T05:44:54-08:00",
+      "latest_log": "data/daily_logs/2027-01-01_wflm.json",
+      "generated_at": "2027-01-01T06:16:45-08:00",
       "record_count": 31,
       "malformed_record_count": 0,
-      "warning_count": 3,
+      "warning_count": 2,
       "error_count": 0,
       "source_identity_count": 26,
       "eligible_feature_count": 25,
